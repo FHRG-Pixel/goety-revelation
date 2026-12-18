@@ -1,0 +1,92 @@
+# W2 命令记录
+
+## 启动
+
+```bash
+cd /home/trae/reprotest/run_w2
+mapfile -t ARGS < /tmp/grw1_run_jar_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw2_console.log
+```
+
+说明：沿用 W1 的 jar-on-classpath 参数，classpath 首位为 `/home/trae/reprotest/run_w2/mods/goety-revelation-0.1.0.jar`，不含 `build/classes` / `build/resources` / `-Dfml.modFolders`。
+
+## 服务端探针（控制台执行，无玩家）
+
+```mcfunction
+forceload add 0 0
+
+summon minecraft:item 8 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_goetyrevelation_gr_spectre"]}
+data get entity @e[type=minecraft:item,tag=w2_goetyrevelation_gr_spectre,limit=1] Item
+
+summon minecraft:item 10 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spider"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_spider_actual"]}
+data get entity @e[type=minecraft:item,tag=w2_spider_actual,limit=1] Item
+```
+
+实际成功回读：
+
+```text
+Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spectre"}, count: 1, id: "minecraft:stone"}
+Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spider"}, count: 1, id: "minecraft:stone"}
+```
+
+## 负向对照
+
+以下 ID 均被拒绝，对应 `minecraft:rarity` 组件被丢弃：
+
+```mcfunction
+summon minecraft:item 0 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goetyrevelation_gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad1"]}
+summon minecraft:item 2 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goetyrevelation_gr_spider"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad2"]}
+summon minecraft:item 4 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goety_revelation:gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad3"]}
+summon minecraft:item 6 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goety_revelation:gr_spider"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad4"]}
+summon minecraft:item 8 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad5"]}
+summon minecraft:item 8 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad6"]}
+summon minecraft:item 8 100 0 {Item:{id:"minecraft:stone",count:1,components:{"minecraft:rarity":"goety_revelation:spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w2_bad7"]}
+```
+
+## 回合回读
+
+```mcfunction
+data get entity @e[type=minecraft:item,tag=w2_goetyrevelation_gr_spectre,limit=1] Item
+data get entity @e[type=minecraft:item,tag=w2_spider_actual,limit=1] Item
+stop
+```
+
+重启同一世界后再次执行上面两条 `data get`，读数不变。
+
+## 枚举数量
+
+```bash
+pid=$(pgrep -f 'net.neoforged.devlaunch.Main' | head -1)
+jcmd "$pid" GC.class_histogram | grep 'net.minecraft.world.item.Rarity'
+```
+
+实测：
+
+```text
+6  net.minecraft.world.item.Rarity (minecraft@1.21.1)
+```
+
+## 日志扫描
+
+```bash
+grep -c "Enum constant name\|must be prefixed with the mod ID" logs/latest.log
+zgrep -c "Enum constant name\|must be prefixed with the mod ID" logs/2026-12-18-1.log.gz
+grep -nE "Mixin apply failed|InvalidInjection|MixinApplyError|MixinTransformerError|NoSuchMethodError|InjectionError" logs/latest.log
+```
+
+初始/重启的枚举前缀错误均为 0；无 Mixin 注入错误。
+
+## 清理
+
+```bash
+tmux send-keys -t grw2 'stop' Enter
+```
+
+服务端正常保存并退出；测试世界 `/home/trae/reprotest/run_w2/` 保留但废弃。
+
+## 约束说明
+
+- 没有使用 `/give` 或 `/setblock` 改玩家生存状态。
+- 没有用 `data modify` / `item replace` 往容器塞物品。
+- 组件探针是临时 item entity，仅用于读取 `minecraft:rarity` 组件的序列化结果；读取后随测试世界废弃。
+- 客户端 tooltip 颜色未执行，见 `w2_20261218T2351_client_pending.md`。

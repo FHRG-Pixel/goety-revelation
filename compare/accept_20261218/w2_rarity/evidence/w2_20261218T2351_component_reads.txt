@@ -1,0 +1,29 @@
+>[23:49:07] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goetyrevelation_gr_spectre missed input: {"minecraft:rarity":"goetyrevelation_gr_spectre"}'
+[23:49:07] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:49:08] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:49:09] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goetyrevelation_gr_spider missed input: {"minecraft:rarity":"goetyrevelation_gr_spider"}'
+[23:49:09] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:49:10] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:24] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goety_revelation:gr_spectre missed input: {"minecraft:rarity":"goety_revelation:gr_spectre"}'
+[23:50:24] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:25] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:27] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goety_revelation:gr_spider missed input: {"minecraft:rarity":"goety_revelation:gr_spider"}'
+[23:50:27] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:28] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:47] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:48] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spectre"}, count: 1, id: "minecraft:stone"}
+>[23:50:49] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:gr_spectre missed input: {"minecraft:rarity":"gr_spectre"}'
+[23:50:49] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:50] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:51] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goety_revelation_gr_spectre missed input: {"minecraft:rarity":"goety_revelation_gr_spectre"}'
+[23:50:51] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:53] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:spectre missed input: {"minecraft:rarity":"spectre"}'
+[23:50:53] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:54] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:50:55] [Server thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Unknown element name:goety_revelation:spectre missed input: {"minecraft:rarity":"goety_revelation:spectre"}'
+[23:50:55] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {count: 1, id: "minecraft:stone"}
+>[23:51:03] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone
+>[23:51:05] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spider"}, count: 1, id: "minecraft:stone"}
+>[23:51:06] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spectre"}, count: 1, id: "minecraft:stone"}

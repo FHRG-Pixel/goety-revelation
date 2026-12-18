@@ -92,14 +92,11 @@ patchouli.BookContentResourceListenerLoaderMixin
 
 ## 对 W2 的影响（重要）
 
-修复后枚举常量名从 `goety_revelation_gr_spectre` / `goety_revelation_gr_spider` 变成了 `goetyrevelation_gr_spectre` / `goetyrevelation_gr_spider`。按 `Rarity` 的 `StringRepresentable` 序列化规则，W2 的组件 ID 预期很可能随之变为：
+W2 实测修正：组件序列化名既不是旧文档的 `goety_revelation:gr_spectre`，也不是枚举常量名 `goetyrevelation_gr_spectre`，而是 **`goetyrevelation:gr_spectre` / `goetyrevelation:gr_spider`**（mod id 命名空间 + 后缀）。
 
-```text
-goetyrevelation_gr_spectre
-goetyrevelation_gr_spider
-```
-
-而不是旧工单写的 `goety_revelation:gr_spectre` / `goety_revelation:gr_spider`。W2 执行时先按实际 `/data get` 读数确认，不要沿用旧文档的 ID；若客户端 tooltip 颜色与序列化 ID 同时正确，再判 W2 通过。
+- `META-INF/enumextensions.json` 的 `name` 只作为枚举常量名（必须满足 `goetyrevelation_` 前缀）。
+- `minecraft:rarity` 组件读数为 `goetyrevelation:gr_spectre` / `goetyrevelation:gr_spider`；已在 W2 做停服/重启回读。
+- W2 执行与证据见 `compare/accept_20261218/w2_rarity/evidence/w2_20261218T2351_summary.md`；后续命令/数据包不要使用旧 ID，也不要把枚举常量名当组件 ID。
 
 ## 残留与清理
 

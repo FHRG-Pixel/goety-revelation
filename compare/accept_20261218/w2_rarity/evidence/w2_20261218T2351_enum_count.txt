@@ -1,0 +1,7 @@
+PID=11816
+2141:             6            240  net.minecraft.world.item.Rarity (minecraft@1.21.1)
+2781:             3            120  [Lnet.minecraft.world.item.Rarity; (minecraft@1.21.1)
+4005:             4             64  net.minecraft.world.item.Rarity$$Lambda/0x00007f5cc86a2000 (minecraft@1.21.1)
+14480:             1             16  net.minecraft.world.item.Rarity$$Lambda/0x00007f5cc86a2b10 (minecraft@1.21.1)
+14481:             1             16  net.minecraft.world.item.Rarity$$Lambda/0x00007f5cc86a3198 (minecraft@1.21.1)
+14482:             1             16  net.minecraft.world.item.Rarity$$Lambda/0x00007f5cc86a33b8 (minecraft@1.21.1)

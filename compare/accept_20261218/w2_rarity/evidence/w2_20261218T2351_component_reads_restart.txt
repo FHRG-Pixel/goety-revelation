@@ -1,0 +1,2 @@
+>[23:51:57] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spectre"}, count: 1, id: "minecraft:stone"}
+>[23:51:58] [Server thread/INFO] [minecraft/MinecraftServer]: Stone has the following entity data: {components: {"minecraft:rarity": "goetyrevelation:gr_spider"}, count: 1, id: "minecraft:stone"}
