@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "goety_revelation_gr_spectre",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/goetyrevelation/item/RevelationRarities",
+        "field": "SPECTRE"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "goety_revelation_gr_spider",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/goetyrevelation/item/RevelationRarities",
+        "field": "SPIDER"
+      }
+    }
+  ]
+}
