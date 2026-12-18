@@ -1,0 +1,14 @@
+备份时间：2026-12-19
+改动前状态（HEAD = 当前分支 trae/agent-ec06da7ec2bafb76）：
+
+1. 修改文件
+   路径：src/main/java/com/goetyrevelation/mixin/ChunkGeneratorProtectionMixin.java
+   SHA-256：715e2be8c2b667ec2a07750b24871e4b35a70de5f7c1651f507e767bc81cae48
+   备份：compare/church-locate-fix-20261219/ChunkGeneratorProtectionMixin.java
+   备份 SHA-256：715e2be8c2b667ec2a07750b24871e4b35a70de5f7c1651f507e767bc81cae48
+
+2. 新增文件
+   路径：src/main/java/com/goetyrevelation/structure/ChurchLocator.java
+   改动前状态：不存在（无备份）
+
+说明：本次只改上述两个 Java 文件；不改 mixins.json、数据文件、mod id 与命名空间。
