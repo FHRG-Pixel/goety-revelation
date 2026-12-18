@@ -1,0 +1,2 @@
+2bc9d1a7b5d4fd88c925e9a888dfadacce06e1b9beffeff5f8a3aaa6b8565cb4  compare/apollyon-heal-fix-20261219/ApostleApollyonMixin.java.bak
+d234db7a94cbba3df69a1080b7ad9840014527fef71edd6d5700ce851c5efc4a  compare/apollyon-heal-fix-20261219/DeathPerformance.java.bak

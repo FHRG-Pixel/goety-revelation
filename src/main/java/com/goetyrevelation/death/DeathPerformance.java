@@ -117,6 +117,7 @@ public final class DeathPerformance {
         apostle.getPersistentData().remove(NBT_FINAL_LOOTED);
         recordSource(apostle, source);
         apostle.setHealth(1.0F);
+        apostle.setRegen(false);
         apostle.deathTime = 0;
         apostle.setInvulnerable(true);
         if (apostle instanceof Mob mob) {
@@ -179,6 +180,11 @@ public final class DeathPerformance {
         apostle.setInvulnerable(true);
         if (apostle instanceof Mob mob) {
             mob.setNoAi(true);
+        }
+        // 演出期间生命必须固定为 1.0：Goety 的下界保底回血会绕过 setRegen，
+        // 这里每 tick 再夹一次，覆盖读档值与其它直接 setHealth 的写入。
+        if (apostle.getHealth() != 1.0F) {
+            apostle.setHealth(1.0F);
         }
         var data = apostle.getPersistentData();
         if (data.contains(NBT_X)) {

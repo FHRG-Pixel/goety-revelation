@@ -1,0 +1,2 @@
+src/main/java/com/goetyrevelation/mixin/ApostleApollyonMixin.java -> compare/apollyon-heal-fix-20261219/ApostleApollyonMixin.java.bak
+src/main/java/com/goetyrevelation/death/DeathPerformance.java -> compare/apollyon-heal-fix-20261219/DeathPerformance.java.bak

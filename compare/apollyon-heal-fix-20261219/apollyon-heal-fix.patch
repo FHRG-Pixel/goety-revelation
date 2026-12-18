@@ -1,0 +1,68 @@
+diff --git a/src/main/java/com/goetyrevelation/death/DeathPerformance.java b/src/main/java/com/goetyrevelation/death/DeathPerformance.java
+index e9e8a19..448115f 100644
+--- a/src/main/java/com/goetyrevelation/death/DeathPerformance.java
++++ b/src/main/java/com/goetyrevelation/death/DeathPerformance.java
+@@ -117,6 +117,7 @@ public final class DeathPerformance {
+         apostle.getPersistentData().remove(NBT_FINAL_LOOTED);
+         recordSource(apostle, source);
+         apostle.setHealth(1.0F);
++        apostle.setRegen(false);
+         apostle.deathTime = 0;
+         apostle.setInvulnerable(true);
+         if (apostle instanceof Mob mob) {
+@@ -180,6 +181,11 @@ public final class DeathPerformance {
+         if (apostle instanceof Mob mob) {
+             mob.setNoAi(true);
+         }
++        // 演出期间生命必须固定为 1.0：Goety 的下界保底回血会绕过 setRegen，
++        // 这里每 tick 再夹一次，覆盖读档值与其它直接 setHealth 的写入。
++        if (apostle.getHealth() != 1.0F) {
++            apostle.setHealth(1.0F);
++        }
+         var data = apostle.getPersistentData();
+         if (data.contains(NBT_X)) {
+             apostle.setPos(data.getDouble(NBT_X), data.getDouble(NBT_Y), data.getDouble(NBT_Z));
+diff --git a/src/main/java/com/goetyrevelation/mixin/ApostleApollyonMixin.java b/src/main/java/com/goetyrevelation/mixin/ApostleApollyonMixin.java
+index 124e804..7dadf76 100644
+--- a/src/main/java/com/goetyrevelation/mixin/ApostleApollyonMixin.java
++++ b/src/main/java/com/goetyrevelation/mixin/ApostleApollyonMixin.java
+@@ -183,6 +183,18 @@ public abstract class ApostleApollyonMixin extends SpellCastingCultist implement
+         }
+     }
+ 
++    /**
++     * 读档发生在演出中时，原版 {@code readAdditionalSaveData} 会用存档里的 Health
++     * 覆盖构造后的生命值；必须在 TAIL 再夹回 1.0，避免把演出期间积累的回血值带入下一段演出。
++     */
++    @Inject(method = "readAdditionalSaveData", at = @At("TAIL"))
++    private void revelation$clampPerformanceHealth(CompoundTag tag, CallbackInfo ci) {
++        if (this.revelation$getDeathTimeLeft() > 0) {
++            this.setHealth(1.0F);
++            this.setRegen(false);
++        }
++    }
++
+     @Inject(method = "defineSynchedData", at = @At("TAIL"))
+     private void revelation$defineData(SynchedEntityData.Builder builder, CallbackInfo ci) {
+         builder.define(APOLLYON, false);
+@@ -291,6 +303,20 @@ public abstract class ApostleApollyonMixin extends SpellCastingCultist implement
+         }
+     }
+ 
++    /**
++     * 演出期间禁止一切治疗（原作 {@code ApollyonMixin#doomNoHealing}）。
++     * <p>
++     * Goety 的 {@code Apostle.aiStep} 在下界即使 {@code Regen()==false} 仍会按固定周期
++     * 调用 {@code heal(1.0)}（另有巨石护盾回血与二阶段切换回血），只靠
++     * {@code setRegen(false)} 无法阻止。这里在 HEAD 直接取消，确保演出期间生命不增长。
++     */
++    @Inject(method = "heal", at = @At("HEAD"), cancellable = true)
++    private void revelation$banHealDuringPerformance(float amount, CallbackInfo ci) {
++        if (com.goetyrevelation.death.DeathPerformance.isPerforming((Apostle) (Object) this)) {
++            ci.cancel();
++        }
++    }
++
+     @Inject(method = "tickDeath", at = @At("HEAD"), cancellable = true)
+     private void revelation$tickDeath(CallbackInfo ci) {
+         Apostle apostle = (Apostle) (Object) this;
