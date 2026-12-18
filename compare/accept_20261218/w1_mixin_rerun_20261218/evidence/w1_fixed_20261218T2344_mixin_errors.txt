@@ -1,0 +1,9 @@
+base run:
+  (none)
+
+tetra run:
+  (none)
+
+enum prefix scan (base / tetra):
+  base must-be-prefixed: 0
+  tetra must-be-prefixed: 0

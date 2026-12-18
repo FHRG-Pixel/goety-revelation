@@ -1,0 +1,86 @@
+# goetyrevelation.mixins.json 应用统计（base 运行）
+
+配置：common=59，client=17，合计=76；日志中 Preparing 行均为 76。
+实际应用：application lines=51，unique common names=50，unique client names=0。
+
+## 已应用（按日志顺序去重）
+- AbstractBeamMixin -> com.Polarice3.Goety.common.entities.projectiles.AbstractBeam
+- AbstractSpellCloudMixin -> com.Polarice3.Goety.common.entities.projectiles.AbstractSpellCloud
+- ApostleApollyonMixin -> com.Polarice3.Goety.common.entities.boss.Apostle
+- BarricadeSpellMixin -> com.Polarice3.Goety.common.magic.spells.geomancy.BarricadeSpell
+- BlazeSpellMixin -> com.Polarice3.Goety.common.magic.spells.nether.BlazeSpell
+- BrewCauldronBlockEntityMixin -> com.Polarice3.Goety.common.blocks.entities.BrewCauldronBlockEntity
+- ChunkGeneratorProtectionMixin -> net.minecraft.world.level.chunk.ChunkGenerator
+- ChunkWriteProtectionMixin -> net.minecraft.world.level.chunk.LevelChunk, net.minecraft.world.level.chunk.ProtoChunk
+- CraftItemRitualMixin -> com.Polarice3.Goety.common.ritual.CraftItemRitual
+- CycloneSpellMixin -> com.Polarice3.Goety.common.magic.spells.wind.CycloneSpell
+- DarkAltarBlockEntityMixin -> com.Polarice3.Goety.common.blocks.entities.DarkAltarBlockEntity
+- DarkWandMixin -> com.Polarice3.Goety.common.items.magic.DarkWand
+- DeathArrowMixin -> com.Polarice3.Goety.common.entities.projectiles.DeathArrow
+- DecoratedPotBlockEntityAccessor -> net.minecraft.world.level.block.entity.DecoratedPotBlockEntity
+- EntityHaloMixin -> net.minecraft.world.entity.Entity
+- FireBlastTrapMixin -> com.Polarice3.Goety.common.entities.util.FireBlastTrap
+- FireballSpellMixin -> com.Polarice3.Goety.common.magic.spells.nether.FireballSpell
+- GhastSpellMixin -> com.Polarice3.Goety.common.magic.spells.nether.GhastSpell
+- GoetyModAttributesMixin -> com.Polarice3.Goety.init.ModAttributes
+- HailSpellMixin -> com.Polarice3.Goety.common.magic.spells.frost.HailSpell
+- HauntedSkullSpellMixin -> com.Polarice3.Goety.common.magic.spells.necromancy.HauntedSkullSpell
+- HellBlastMixin -> com.Polarice3.Goety.common.entities.projectiles.HellBlast
+- HellBoltMixin -> com.Polarice3.Goety.common.entities.projectiles.HellBolt
+- HellCloudMixin -> com.Polarice3.Goety.common.entities.projectiles.HellCloud
+- HellfireMixin -> com.Polarice3.Goety.common.entities.projectiles.Hellfire
+- ISpellOdamaneMixin -> com.Polarice3.Goety.api.magic.ISpell
+- InventoryChangeTriggerMixin -> net.minecraft.advancements.critereon.InventoryChangeTrigger
+- ItemEntityHaloMixin -> net.minecraft.world.entity.item.ItemEntity
+- ItemEntityInvulnerableMixin -> net.minecraft.world.entity.item.ItemEntity
+- ItemStackHurtMixin -> net.minecraft.world.item.ItemStack
+- LavaballSpellMixin -> com.Polarice3.Goety.common.magic.spells.nether.LavaballSpell
+- LivingEntityApollyonMixin -> net.minecraft.world.entity.LivingEntity
+- PlayerApollyonMixin -> net.minecraft.world.entity.player.Player
+- RitualKeepPuzzleIngredientMixin -> com.Polarice3.Goety.common.ritual.Ritual
+- SpellCastingCultistAccessor -> com.Polarice3.Goety.common.entities.hostile.cultists.SpellCastingCultist
+- SpellCastingCultistInvoker -> com.Polarice3.Goety.common.entities.hostile.cultists.SpellCastingCultist
+- StructureManagerAccessor -> net.minecraft.world.level.StructureManager
+- StructureTemplatePalettesAccessor -> net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate
+- SummonApostleMixin -> com.Polarice3.Goety.common.entities.util.SummonApostle
+- SummonRitualMixin -> com.Polarice3.Goety.common.ritual.SummonRitual
+- TargetGoalAccessor -> net.minecraft.world.entity.ai.goal.target.TargetGoal
+- TargetGoalMixin -> net.minecraft.world.entity.ai.goal.target.TargetGoal
+- TeleportRitualMixin -> com.Polarice3.Goety.common.ritual.TeleportRitual
+- UpdraftSpellMixin -> com.Polarice3.Goety.common.magic.spells.wind.UpdraftSpell
+- UseSpellGoalMixin -> com.Polarice3.Goety.common.entities.hostile.cultists.SpellCastingCultist$UseSpellGoal
+- WebBlockMixin -> net.minecraft.world.level.block.WebBlock
+- WitherSkullSpellMixin -> com.Polarice3.Goety.common.magic.spells.nether.WitherSkullSpell
+- WorldGenRegionProtectionMixin -> net.minecraft.server.level.WorldGenRegion
+- ZPiglinServantMixin -> com.Polarice3.Goety.common.entities.neutral.ZPiglinServant
+- ZombieSpellMixin -> com.Polarice3.Goety.common.magic.spells.necromancy.ZombieSpell
+
+## 未应用 common（9）
+- SculkSensorVibrationUserMixin
+- CalibratedSculkSensorVibrationUserMixin
+- SculkShriekerVibrationUserMixin
+- SEHelperMixin
+- BrewEffectsMixin
+- tetra.TetraHammerBaseBlockMixin
+- tetra.TetraHammerBaseBlockEntityMixin
+- tetra.TetraModularItemMixin
+- tetra.TetraItemStackMixin
+
+## client Mixin（17，专用服务器不加载，需客户端实机）
+- BossBarApollyonMixin
+- ApostleRendererMixin
+- HuskServantRendererMixin
+- InfernoRendererMixin
+- MalghastRendererMixin
+- EntityRenderDispatcherMixin
+- ApostleModelMixin
+- ApostleGlowLayerMixin
+- ClientEventsApollyonMixin
+- ApollyonNameFontMixin
+- DisplayItemRendererMixin
+- CompositeRenderTypeStateAccessor
+- CompositeStateTextureAccessor
+- EmptyTextureStateAccessor
+- PostChainAccessor
+- epicfight.WearableItemLayerMixin
+- patchouli.BookContentResourceListenerLoaderMixin

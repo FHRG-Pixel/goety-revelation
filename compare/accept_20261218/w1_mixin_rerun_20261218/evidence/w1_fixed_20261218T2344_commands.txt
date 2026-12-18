@@ -1,0 +1,77 @@
+# W1 修复 jar 复跑命令记录
+
+## 1. 校验共享盘 jar
+
+```bash
+stat -c '%s %n' /trae/shared/agv2_08f65e08dca56abfaa5ac61511b77b84f7330bc3/fix-enumext-20261218/goety-revelation-0.1.0.jar
+sha256sum /trae/shared/agv2_08f65e08dca56abfaa5ac61511b77b84f7330bc3/fix-enumext-20261218/goety-revelation-0.1.0.jar
+unzip -p ... META-INF/enumextensions.json
+unzip -l ... | tail -1
+```
+
+结果：`16,341,836` 字节；SHA-256 `32779cb919fe61c8b7418e1300a01fa46973898e5c6c167987f05dbb00eb363f`；1726 条目。
+
+## 2. 替换测试服务端 jar
+
+```bash
+mkdir -p /home/trae/reprotest/run_fixed/mods
+cp /trae/shared/.../goety-revelation-0.1.0.jar /home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar
+sha256sum /home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar
+```
+
+Tetra 轮：
+
+```bash
+mkdir -p /home/trae/reprotest/run_fixed_tetra/mods
+cp /home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar /home/trae/reprotest/run_fixed_tetra/mods/
+```
+
+## 3. 启动方式（jar-on-classpath）
+
+从 Gradle 生成的服务端命令改写：
+
+- 删除 classpath 中的 `/home/trae/reprotest/build/classes/java/main` 和 `/home/trae/reprotest/build/resources/main`
+- 删除 `-Dfml.modFolders=...`
+- 把 `/home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar` 放到 `-cp` 首位
+- 保留 `--launchTarget forgeserverdev`、`--gameDir .`、`@serverRunVmArgs.txt`
+- 加 `-Dmixin.debug.export=true -Dmixin.debug.verbose=true`
+
+base：
+
+```bash
+cd /home/trae/reprotest/run_fixed
+mapfile -t ARGS < /tmp/grw1_run_jar_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw1_jar_console.log
+```
+
+Tetra 轮在 classpath 追加：
+
+```text
+/home/trae/deps/tetra-1.21.1-6.13.0-port.1.jar
+/home/trae/deps/mutil-1.21.1-7.0.0-pre.0.jar
+```
+
+## 4. 统计命令
+
+```bash
+grep -c "must be prefixed with the mod ID" logs/latest.log
+grep -c "Enum constant name" logs/latest.log
+grep -c "goety_revelation_gr_spectre" logs/latest.log
+grep -c "goety_revelation_gr_spider" logs/latest.log
+grep "Done (" logs/latest.log
+grep "Preparing goetyrevelation.mixins.json" logs/latest.log
+grep -o "Mixing [A-Za-z0-9_.]* from goetyrevelation.mixins.json" logs/latest.log | sort -u | wc -l
+grep -nE "Mixin apply failed|InvalidInjection|MixinApplyError|MixinTransformerError|NoSuchMethodError|InjectionError" logs/latest.log
+```
+
+## 5. 停止
+
+```bash
+tmux send-keys -t grw1 'stop' Enter
+```
+
+两轮均正常保存区块并退出；无残留 Java 进程。
+
+## 6. 游戏内命令
+
+本轮未执行任何 `/give`、`/setblock`、`/summon`、`/damage` 或改存档命令；未用命令强行触发未加载 Mixin。

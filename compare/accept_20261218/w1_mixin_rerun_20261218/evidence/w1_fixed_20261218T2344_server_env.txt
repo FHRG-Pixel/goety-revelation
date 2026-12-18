@@ -1,0 +1,40 @@
+java:
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+
+jar:
+16341836 /home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar
+32779cb919fe61c8b7418e1300a01fa46973898e5c6c167987f05dbb00eb363f  /home/trae/reprotest/run_fixed/mods/goety-revelation-0.1.0.jar
+
+base mod list:
+     Mod List:
+		Name Version (Mod Id)
+
+		Curios API 9.5.1+1.21.1 (curios)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+[1812月2026 23:43:06.181] [main/WARN] [mixin/]: Compatibility level JAVA_21 specified by curios.neoforge.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:43:06.182] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[1812月2026 23:43:06.185] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by goety.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:43:06.187] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:43:06.188] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.compat.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+
+tetra mod list:
+     Mod List:
+		Name Version (Mod Id)
+
+		Curios API 9.5.1+1.21.1 (curios)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+[1812月2026 23:44:21.013] [main/WARN] [mixin/]: Compatibility level JAVA_21 specified by tetra.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:44:21.014] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[1812月2026 23:44:21.018] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by goety.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:44:21.019] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:44:21.020] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.compat.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
