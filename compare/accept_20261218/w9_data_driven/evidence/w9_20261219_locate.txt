@@ -1,0 +1,2 @@
+>=> [01:14:48] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest goety_revelation:church is at [656, ~, 656] (927 blocks away)
+[01:14:48] [Server thread/INFO] [minecraft/LocateCommand]: Locating element goety_revelation:church took 1985 ms

@@ -1,0 +1,100 @@
+# W9 命令记录
+
+## 校验与替换
+
+```bash
+SH=/trae/shared/agv2_08f65e08dca56abfaa5ac61511b77b84f7330bc3/church-locate-fix/goety-revelation-0.1.0.jar
+stat -c '%s %n' "$SH"
+sha256sum "$SH"
+unzip -l "$SH" | tail -1
+cp "$SH" /home/trae/reprotest/run_w9/mods/goety-revelation-0.1.0.jar
+sha256sum /home/trae/reprotest/run_w9/mods/goety-revelation-0.1.0.jar
+```
+
+结果：`16,347,770` B / `c8cdd17cccde093be1e5290152fb46cd0d95faa0bf3da88fc8d3aedbe9e9726b` / 1729 条目。
+
+## 启动
+
+```bash
+cd /home/trae/reprotest/run_w9
+mapfile -t ARGS < /tmp/grw9_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw9_console.log
+```
+
+- classpath 首位为新 jar；不含 `build/classes` / `build/resources` / `-Dfml.modFolders`。
+- `server.properties`：`level-seed=20261218`，`online-mode=false`，无玩家。
+
+Tetra 条件运行：
+
+```bash
+cd /home/trae/reprotest/run_w9_tetra
+mapfile -t ARGS < /tmp/grw9_tetra_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw9_tetra_console.log
+```
+
+## 测试数据包
+
+位置：`/home/trae/reprotest/run_w9/world/datapacks/w9/`
+
+```text
+pack.mcmeta
+data/w9/function/loot_all.mcfunction
+data/w9/function/loot_counts.mcfunction
+```
+
+`loot_counts.mcfunction` 对 36 张无条件表执行：
+
+```mcfunction
+execute store result score #tNN w9_loot run loot spawn 0 100 0 loot <id>
+scoreboard players get #tNN w9_loot
+```
+
+2 张 `farmersdelight` 条件表不写入函数；缺 mod 时它们不会被注册。
+
+## 服务端探针
+
+```mcfunction
+reload
+execute in minecraft:the_nether run locate structure goety_revelation:church
+scoreboard objectives add w9_loot dummy
+function w9:loot_counts
+
+summon minecraft:pig 0 100 0 {NoAI:1b,Silent:1b,NoGravity:1b,PersistenceRequired:1b,Invulnerable:0b,Tags:["w9_fe_power"]}
+damage @e[type=minecraft:pig,tag=w9_fe_power,limit=1] 1 goety_revelation:fe_power
+data get entity @e[type=minecraft:pig,tag=w9_fe_power,limit=1] Health
+# quietus / doom_arrow / spell_bonus 各用一只独立猪，避免 20 tick 无敌帧吞伤害
+kill @e[type=minecraft:pig]
+kill @e[type=minecraft:item]
+```
+
+## 装载扫描
+
+```bash
+grep -nE "Parsing error|Couldn't parse|Failed to load|Unknown recipe|Whilst parsing" logs/latest.log
+grep -nE "Loaded [0-9]+ recipes|Loaded [0-9]+ advancements|Loaded [0-9]+ curio" logs/latest.log
+```
+
+## 条件表说明
+
+第一次把 38 张表全写入函数时，服务端在解析第 36 行报：
+
+```text
+Failed to get element ResourceKey[minecraft:loot_table / goety_revelation:inject/chests/goety_revelation/church_food]
+```
+
+这不是数据损坏，而是该表带 `neoforge:mod_loaded: farmersdelight`，基础运行未装该 mod，表按条件跳过。剔除 2 张条件表后，36 张无条件表函数正常执行。
+
+## 清理
+
+```bash
+tmux send-keys -t grw9 'stop' Enter
+tmux send-keys -t grw9t 'stop' Enter
+```
+
+两个服务端均正常退出；测试猪/item entity 已 kill。
+
+## 约束
+
+- 未使用 `/give`、`/setblock` 改生存状态。
+- `/loot spawn`、`/damage`、临时猪/item entity 是服务端探针；世界结束后废弃。
+- 没有每 tick 轮询；每条命令后等待固定时间再检查。

@@ -1,0 +1,8 @@
+>[01:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: #t01 has 1 [w9_loot]
+>[01:16:54] [Server thread/INFO] [minecraft/MinecraftServer]: #t03 has 13 [w9_loot]
+>[01:16:54] [Server thread/INFO] [minecraft/MinecraftServer]: #t07 has 7 [w9_loot]
+>[01:16:55] [Server thread/INFO] [minecraft/MinecraftServer]: #t12 has 14 [w9_loot]
+>[01:16:55] [Server thread/INFO] [minecraft/MinecraftServer]: #t31 has 1 [w9_loot]
+>[01:16:56] [Server thread/INFO] [minecraft/MinecraftServer]: #t32 has 5 [w9_loot]
+>[01:16:56] [Server thread/INFO] [minecraft/MinecraftServer]: #t33 has 2 [w9_loot]
+>[01:16:57] [Server thread/INFO] [minecraft/MinecraftServer]: #t36 has 0 [w9_loot]

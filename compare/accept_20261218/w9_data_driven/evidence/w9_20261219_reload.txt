@@ -1,0 +1,26 @@
+[01:14:05] [main/INFO] [minecraft/RecipeManager]: Loaded 2995 recipes
+[01:14:06] [main/INFO] [minecraft/AdvancementTree]: Loaded 1829 advancements
+[01:14:06] [main/INFO] [Curios API/]: Loaded 11 curio slots
+[01:14:06] [main/INFO] [Curios API/]: Loaded 2 curio entities
+>[01:14:39] [Server thread/INFO] [minecraft/MinecraftServer]: Reloading!
+=> [01:14:39] [Server thread/INFO] [minecraft/RecipeManager]: Loaded 2995 recipes
+[01:14:40] [Server thread/INFO] [minecraft/AdvancementTree]: Loaded 1829 advancements
+[01:14:40] [Server thread/INFO] [Curios API/]: Loaded 11 curio slots
+[01:14:40] [Server thread/INFO] [Curios API/]: Loaded 2 curio entities
+>[01:15:13] [Server thread/INFO] [minecraft/MinecraftServer]: Reloading!
+=> [01:15:14] [Server thread/INFO] [minecraft/RecipeManager]: Loaded 2995 recipes
+[01:15:14] [Server thread/INFO] [minecraft/AdvancementTree]: Loaded 1829 advancements
+[01:15:14] [Server thread/INFO] [Curios API/]: Loaded 11 curio slots
+[01:15:14] [Server thread/INFO] [Curios API/]: Loaded 2 curio entities
+>[01:15:42] [Server thread/INFO] [minecraft/MinecraftServer]: Reloading!
+=> [01:15:42] [Server thread/INFO] [minecraft/RecipeManager]: Loaded 2995 recipes
+[01:15:43] [Server thread/INFO] [minecraft/AdvancementTree]: Loaded 1829 advancements
+[01:15:43] [Server thread/INFO] [Curios API/]: Loaded 11 curio slots
+[01:15:43] [Server thread/INFO] [Curios API/]: Loaded 2 curio entities
+>[01:16:28] [Server thread/INFO] [minecraft/MinecraftServer]: Created new objective [w9_loot]
+>[01:16:29] [Server thread/INFO] [minecraft/MinecraftServer]: Reloading!
+=> [01:16:29] [Server thread/INFO] [minecraft/RecipeManager]: Loaded 2995 recipes
+[01:16:29] [Server thread/INFO] [minecraft/AdvancementTree]: Loaded 1829 advancements
+[01:16:29] [Server thread/INFO] [Curios API/]: Loaded 11 curio slots
+[01:16:29] [Server thread/INFO] [Curios API/]: Loaded 2 curio entities
+>[01:16:33] [Server thread/INFO] [minecraft/MinecraftServer]: Running function w9:loot_counts

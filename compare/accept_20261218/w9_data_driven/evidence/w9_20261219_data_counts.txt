@@ -1,0 +1,31 @@
+静态数据文件计数（src/main/resources/data/goety_revelation）：
+  advancement: 25
+  curios: 2
+  damage_type: 4
+  enchantment: 1
+  jukebox_song: 4
+  loot_modifiers: 2
+  loot_table: 38
+  recipe: 117
+  structure: 50
+  tags: 20
+  weapon_attributes: 3
+  worldgen: 4
+
+带 neoforge:conditions 的 recipe：29 个文件
+  按条件类型：
+    mod_loaded tetra: 6
+    mod_loaded irons_spellbooks: 10
+    mod_loaded enigmaticlegacyplus: 5
+    mod_loaded farmersdelight: 1
+    mod_loaded witherstormmod: 1
+    item_exists irons_spellbooks:arcane_debris: 1
+    not: 8
+
+条件战利品表（缺 farmersdelight 时跳过）：
+  goety_revelation:inject/chests/goety_revelation/church_food
+  goety_revelation:inject/chests/goety_revelation/church_food_2
+
+服务端运行读数：
+  base: Loaded 2995 recipes / 1829 advancements / 11 curio slots / 2 curio entities
+  tetra+mutil: Loaded 3025 recipes（Tetra 自身也带 26 个 recipe 文件，不能把 +30 全部归因于本模组 6 个 Tetra 条件配方）
