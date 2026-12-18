@@ -1,0 +1,1 @@
+cmd:/curios|cmd:/attribute @s goety_revelation:soul_stealing get|cmd:/attribute @s goety_revelation:soul_decrease_reduction get|shot:curios_help.png

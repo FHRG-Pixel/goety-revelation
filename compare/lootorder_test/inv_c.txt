@@ -1,0 +1,9 @@
+execute if entity @e[type=item,x=102,y=119,z=102,distance=..3,nbt={Item:{id:"goety_revelation:quietus_star"}}] run say LAWA_QSTAR_ALIVE
+execute if entity @e[type=item,x=102,y=119,z=102,distance=..3,nbt={Item:{id:"goety_revelation:halo_of_the_end"}}] run say LAWA_HALO_ALIVE
+execute unless entity @e[type=item,x=102,y=119,z=102,distance=..3,nbt={Item:{id:"minecraft:diamond"}}] run say LAWA_DIAMOND_BURNED
+execute if entity @e[type=item,x=102,y=119,z=102,distance=..3,nbt={Item:{id:"minecraft:diamond"}}] run say LAWA_DIAMOND_ALIVE
+execute if entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"goety_revelation:quietus_star"}}] run say AGE_TEST_ITEM_PRESENT
+execute if entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"minecraft:diamond"}}] run say AGE_CONTROL_PRESENT
+data merge entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"goety_revelation:quietus_star"}},limit=1] {Age:5995}
+data merge entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"minecraft:diamond"}},limit=1] {Age:5995}
+data get entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"goety_revelation:quietus_star"}},limit=1] Lifespan

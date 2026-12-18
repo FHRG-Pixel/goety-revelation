@@ -1,0 +1,8 @@
+tp @s 104 120 104
+fill 100 118 100 108 118 108 minecraft:stone
+fill 101 119 101 103 119 103 minecraft:lava
+summon minecraft:item 102 119 102 {Item:{id:"goety_revelation:quietus_star",count:1}}
+summon minecraft:item 102 119 102 {Item:{id:"goety_revelation:halo_of_the_end",count:1}}
+summon minecraft:item 102 119 102 {Item:{id:"minecraft:diamond",count:1}}
+summon minecraft:item 106 119 106 {Item:{id:"goety_revelation:quietus_star",count:1}}
+summon minecraft:item 106 119 106 {Item:{id:"minecraft:diamond",count:1}}

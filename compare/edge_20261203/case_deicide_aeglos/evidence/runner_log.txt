@@ -1,0 +1,31 @@
+﻿04:38:39 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_deicide_v1
+04:38:40 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\edge_20261203\case_deicide_aeglos\evidence\world_backup_before.zip
+04:38:40 LAUNCH mode=deicide world=edge_deicide_v1
+04:38:53 PID=20848
+04:38:55 HWND=18812990
+04:38:55 WAIT_READY
+04:39:22 READY
+04:39:26 SHOT 00_ready
+04:39:29 SHOT 01_setup
+04:39:33 SHOT 02_plain_1
+04:39:35 SHOT 02_plain_2
+04:39:37 SHOT 02_plain_3
+04:39:39 SHOT 03_aeglos_equip
+04:39:43 SHOT 04_aeglos_1
+04:39:45 SHOT 04_aeglos_2
+04:39:47 SHOT 04_aeglos_3
+04:39:47 SHOT 05_final
+04:39:47 CLEANUP
+04:39:50 SHOT 99_cleanup
+04:39:50 STOP_GRACEFUL
+04:39:56 COPIED latest.log
+04:39:56 COPIED debug.log
+04:39:56 SUMMARY mode=deicide
+04:39:56 SUMMARY world=edge_deicide_v1
+04:39:56 SUMMARY hp_start=500 hp_after_plain=470 hp_before_aeglos=470
+04:39:56 SUMMARY plain_deltas=10,10,10
+04:39:56 SUMMARY aeglos_deltas=60,60,60
+04:39:56 SUMMARY plain_avg=10 aeglos_avg=60 ratio=6
+04:39:56 SUMMARY expected_aeglos_multiplier=6.0 (1 + 50/10)
+04:39:56 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_deicide_v1
+04:39:56 RUNNER_DONE

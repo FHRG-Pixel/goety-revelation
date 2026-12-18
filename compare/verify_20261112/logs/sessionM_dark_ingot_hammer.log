@@ -1,0 +1,26 @@
+﻿[1211月2026 14:28:15.375] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] SERVER STARTED worldPath=C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\probe_verify\. levelName=新的世界
+[1211月2026 14:28:16.667] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] ====== dark ingot hammer probe start ======
+[1211月2026 14:28:16.667] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] dim=minecraft:the_nether player=Dev levelName=新的世界
+[1211月2026 14:28:16.672] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[0]=tetra:pristine_lapis indexOf=0
+[1211月2026 14:28:16.673] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[1]=tetra:pristine_emerald indexOf=1
+[1211月2026 14:28:16.673] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[2]=tetra:pristine_diamond indexOf=2
+[1211月2026 14:28:16.673] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[3]=tetra:pristine_amethyst indexOf=3
+[1211月2026 14:28:16.673] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[4]=minecraft:nether_star indexOf=4
+[1211月2026 14:28:16.674] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[5]=goety_revelation:quietus_star indexOf=5
+[1211月2026 14:28:16.674] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] material[6]=goety:dark_metal_block indexOf=6
+[1211月2026 14:28:16.692] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BASELINE improved=0 isDarkIngot=false jamChance=0.3 hammerLevel=4
+[1211月2026 14:28:16.725] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] mainHand=tetra:modular_double tools=[hammer_dig]
+[1211月2026 14:28:16.732] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=1 mat=tetra:pristine_lapis offIndex=0 before=0 after=1 canceled=true result=CONSUME offLeft=0 hammerDamage=1
+[1211月2026 14:28:16.750] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=2 mat=tetra:pristine_emerald offIndex=1 before=1 after=2 canceled=true result=CONSUME offLeft=0 hammerDamage=2
+[1211月2026 14:28:16.751] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=3 mat=tetra:pristine_diamond offIndex=2 before=2 after=3 canceled=true result=CONSUME offLeft=0 hammerDamage=3
+[1211月2026 14:28:16.751] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=4 mat=tetra:pristine_amethyst offIndex=3 before=3 after=4 canceled=true result=CONSUME offLeft=0 hammerDamage=4
+[1211月2026 14:28:16.751] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=5 mat=minecraft:nether_star offIndex=4 before=4 after=5 canceled=true result=CONSUME offLeft=0 hammerDamage=5
+[1211月2026 14:28:16.752] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=6 mat=goety_revelation:quietus_star offIndex=5 before=5 after=6 canceled=true result=CONSUME offLeft=0 hammerDamage=6
+[1211月2026 14:28:16.759] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] IMPROVE step=7 mat=goety:dark_metal_block offIndex=6 before=6 after=7 canceled=true result=CONSUME offLeft=0 hammerDamage=7
+[1211月2026 14:28:16.760] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DARK improved=7 isDarkIngot=true jamChance=-1.0 hammerLevel=9
+[1211月2026 14:28:16.763] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] CELL item=tetra:thermal_cell put=true/true fuel=128/128
+[1211月2026 14:28:16.767] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] REPLACE target slot=double/head_left module=double/basic_hammer_left before quality=-1 settled=-1 fuelBefore=128/128
+[1211月2026 14:28:16.768] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] REPLACE after quality=2 settled=2 fuelAfter=128/128 newStack=true
+[1211月2026 14:28:16.771] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] CONTROL improved=0 isDarkIngot=false jamChance=0.3 hammerLevel=4 put=true/true fuelBefore=128/128
+[1211月2026 14:28:16.772] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] CONTROL after fuel=123/123
+[1211月2026 14:28:16.783] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] ====== dark ingot hammer probe end ======

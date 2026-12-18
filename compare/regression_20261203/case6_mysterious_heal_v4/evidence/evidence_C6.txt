@@ -1,0 +1,353 @@
+﻿[12:57:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] READY1
+[12:57:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:setup]
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:setup
+[12:57:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_PLAYER_DONE
+[12:57:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] SETUP_DONE
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HP 20.0f
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] MAIN {count:1,id:"minecraft:shield"}
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_PLAYER_DONE
+[12:57:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] SETUP_DONE
+[12:57:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:summon_servant]
+[12:57:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:summon_servant
+[12:57:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] SERVANT_DONE
+[12:57:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] SERVANT_HP_INIT 1.0f OWNER [I;1720058526,-311279042,-2036919946,863152209]
+[12:57:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] SERVANT_DONE
+[12:57:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:build_mysterious]
+[12:57:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] BUILT_MYSTERIOUS
+[12:57:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:build_mysterious
+[12:57:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"1ed7e593-485e-415e-b422-9cd6713f1046","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[12:57:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] BUILT_MYSTERIOUS
+[12:57:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:arm1_40]
+[12:57:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:arm1_40
+[12:57:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] ARMED_40
+[12:57:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] ARMED_40
+[12:58:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:read_servant]
+[12:58:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_SERVANT_DONE
+[12:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:read_servant
+[12:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] SERVANT_HP 1.0f OWNER [I;1720058526,-311279042,-2036919946,863152209]
+[12:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_SERVANT_DONE
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_BEGIN
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] ITEM_COUNT 0
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_END
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_BEGIN
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] ITEM_COUNT 0
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] ITEM_COUNT 0
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] PLAYER_HP 1000.0f
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_END
+[12:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:reset_player]
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:reset_player
+[12:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_PLAYER_DONE
+[12:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] RESET_DONE
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HP 1000.0f
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] MAIN {count:1,id:"minecraft:shield"}
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_PLAYER_DONE
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] RESET_DONE
+[12:58:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:arm1_40]
+[12:58:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:arm1_40
+[12:58:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] ARMED_40
+[12:58:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] ARMED_40
+[12:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:read_servant]
+[12:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_SERVANT_DONE
+[12:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:read_servant
+[12:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] SERVANT_HP 15.0f OWNER [I;1720058526,-311279042,-2036919946,863152209]
+[12:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_SERVANT_DONE
+[12:57:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] BUILT_MYSTERIOUS
+[12:57:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"1ed7e593-485e-415e-b422-9cd6713f1046","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[12:57:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] BUILT_MYSTERIOUS
+[12:57:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] ARMED_40
+[12:57:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] ARMED_40
+[12:57:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SEQ_DONE
+[12:58:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SEQ_DONE
+[12:58:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 1000.0f
+[12:58:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_SERVANT_DONE
+[12:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] SERVANT_HP 1.0f OWNER [I;1720058526,-311279042,-2036919946,863152209]
+[12:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_SERVANT_DONE
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_BEGIN
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] ITEM_COUNT 0
+[12:58:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_END
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_BEGIN
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] ITEM_COUNT 0
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] ITEM_COUNT 0
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] PLAYER_HP 1000.0f
+[12:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_END
+[12:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_PLAYER_DONE
+[12:58:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] RESET_DONE
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HP 1000.0f
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] MAIN {count:1,id:"minecraft:shield"}
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_PLAYER_DONE
+[12:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] RESET_DONE
+[12:58:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] ARMED_40
+[12:58:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] ARMED_40
+[12:58:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 998.8f
+[12:58:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 997.6f
+[12:58:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 996.39996f
+[12:58:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 995.19995f
+[12:58:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 993.99994f
+[12:58:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 992.7999f
+[12:58:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 991.5999f
+[12:58:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 990.3999f
+[12:58:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 989.1999f
+[12:58:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 987.9999f
+[12:58:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 986.79987f
+[12:58:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 985.59985f
+[12:58:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 984.39984f
+[12:58:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 983.1998f
+[12:58:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 981.9998f
+[12:58:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 980.7998f
+[12:58:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 979.5998f
+[12:58:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 978.3998f
+[12:58:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 977.19977f
+[12:58:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 975.99976f
+[12:58:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 974.79974f
+[12:58:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 973.59973f
+[12:58:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 972.3997f
+[12:58:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 971.1997f
+[12:58:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 969.9997f
+[12:58:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 968.7997f
+[12:58:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 967.5997f
+[12:58:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 966.39966f
+[12:58:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 965.19965f
+[12:58:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 963.99963f
+[12:58:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 962.7996f
+[12:58:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 961.5996f
+[12:58:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 960.3996f
+[12:58:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 959.1996f
+[12:58:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 957.9996f
+[12:58:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:58:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 956.79956f
+[12:58:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:59:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 955.59955f
+[12:59:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:59:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 954.39954f
+[12:59:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:59:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 953.1995f
+[12:59:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:59:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SEQ_DONE
+[12:59:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SEQ_DONE
+[12:59:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_HP 951.9995f
+[12:59:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] HIT_EFF 
+[12:59:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] READ_SERVANT_DONE
+[12:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] SERVANT_HP 15.0f OWNER [I;1720058526,-311279042,-2036919946,863152209]
+[12:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] READ_SERVANT_DONE
+[12:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_BEGIN
+[12:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] ITEM_COUNT 0
+[12:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C6] SCAN_END
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_BEGIN
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] ITEM_COUNT 0
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] ITEM_COUNT 0
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C6] PLAYER_HP 951.9995f
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C6] SCAN_END
+[12:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c6:cleanup]
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c6:cleanup
+[12:59:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C6] CLEANUP_DONE
+[12:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C6] CLEANUP_DONE
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/earthpiercer but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/spellstone_table but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/refill_cell but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/all_spellstone but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/guardian_heart but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_howling but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/ichor_droplet but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/percussion_scanner but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/sweeper but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/hammer_fix but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_gild but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_sturdy but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/chthonic_extractor but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_efficiency but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_complete but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:dark_ingot_hammer_improved but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/infernal_cinder but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/heaven_scroll but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_warforge but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/recall_potion but I don't know what that is
+[12:59:06] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements
+[12:59:06] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 52 advancements

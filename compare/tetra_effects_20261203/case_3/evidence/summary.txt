@@ -1,0 +1,9 @@
+﻿case=3
+world=att_c3_v1
+item=[01:31:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":168,"tetra:legacy_tag":{id:"be3491c0-2e7a-43b9-8d40-ecc2767be0b9","sword/basic_blade_material":"basic_blade/gr_venomous_fang","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+max_hits=25 hits_done=9
+proc_pattern=goety:acid_venom
+proc_found=True
+proc_line=[01:32:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:60,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+final_T_EFF=[01:32:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:35,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+final_P_EFF=[01:32:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 

@@ -1,0 +1,4 @@
+execute if block 0 101 3 minecraft:torch run tellraw @a [{"text":"BLOCK_IS_TORCH"}]
+execute if block 0 101 3 minecraft:air run tellraw @a [{"text":"BLOCK_IS_AIR"}]
+execute store result score #gnd skull if entity @e[type=item,nbt={Item:{id:"minecraft:torch"}}]
+tellraw @a [{"text":"TORCH_ITEMS="},{"score":{"name":"#gnd","objective":"skull"}}]

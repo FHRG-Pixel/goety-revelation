@@ -1,0 +1,3 @@
+datapack disable "file/rev_order"
+datapack list enabled
+tellraw @a [{"text":"DISABLED_REV"}]

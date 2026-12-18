@@ -1,0 +1,9 @@
+﻿ver.lambda$spin$2(MinecraftServer.java:267) ~[client-1.21.1-20240808.144430-srg.jar%23202!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalStateException: Requested chunk unavailable during world generation
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.WorldGenRegion.getChunk(WorldGenRegion.java:129) ~[client-1.21.1-20240808.144430-srg.jar%23202!/:?]
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.structure.protection.ChurchGenerationProtection$Context.loadBoxes(ChurchGenerationProtection.java:143) ~[goety-revelation-0.1.0.jar%23211!/:?]
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.structure.protection.ChurchGenerationProtection$Context.lambda$contains$0(ChurchGenerationProtection.java:123) ~[goety-revelation-0.1.0.jar%23211!/:?]
+	at java.base/java.util.HashMap.computeIfAbsent(HashMap.java:1228) ~[?:?]
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.structure.protection.ChurchGenerationProtection$Context.contains(ChurchGenerationProtection.java:123) ~[goety-revelation-0.1.0.jar%23211!/:?]
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.structure.protection.ChurchGenerationPro

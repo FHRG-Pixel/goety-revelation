@@ -1,0 +1,70 @@
+﻿11:51:19 LAUNCH world=at_quietus_20261202
+11:51:34 PID=21876
+11:51:36 HWND=2361006
+11:51:36 WAIT_READY
+11:52:23 READY
+11:52:34 SHOT 01_setup
+11:52:34 STAGE_6_1_PREREAD
+11:52:36 PRE hp=100 souls=100000 quietus=absent
+11:52:36 STAGE_6_1_CAST1
+11:52:42 CAST1A eff=present souls=97500
+11:52:42 STAGE_6_1_COOLDOWN_PRESS
+11:52:47 POST1 hp=80 souls=97500 amp=0 dur=49 maxdrop=20
+11:52:48 POST1_EFF [11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN effects=[{duration:49,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:52:48 POST1_INV [11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:97500}},count:1,id:"goety:totem_of_souls"}]
+11:52:48 CAST1_OK=True
+11:52:48 SHOT 02_cast1
+11:52:48 COOLDOWN_AFTER_2ND_PRESS hp=80 souls=97500 amp=0 dur=49
+11:52:54 STAGE_6_1_STACK_SPAWN
+11:52:56 STACK_CAST_1
+11:53:00 STACK_1 hp=80 souls=95000 amp=0 dur=147
+11:53:00 STACK_1_EFF [11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{duration:147,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:53:05 STACK_CAST_2
+11:53:08 STACK_2 hp=50 souls=92500 amp=1 dur=151
+11:53:08 STACK_2_EFF [11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:1b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:53:13 STACK_CAST_3
+11:53:16 STACK_3 hp=30 souls=90000 amp=2 dur=151
+11:53:16 STACK_3_EFF [11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:2b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:53:21 STACK_CAST_4
+11:53:23 STACK_4 hp=24 souls=87500 amp=3 dur=152
+11:53:23 STACK_4_EFF [11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:152,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:53:28 STACK_CAST_5
+11:53:31 STACK_5 hp=14 souls=85000 amp=3 dur=150
+11:53:31 STACK_5_EFF [11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:150,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+11:53:32 SHOT 04_stack_cap
+11:53:40 STAGE_6_2_SPAWN_KILL
+11:53:43 KILL_BEFORE servants=0 gone=0
+11:53:43 STAGE_6_2_CAST
+11:53:50 KILL_AFTER servants=1 gone=1 life=5931
+11:53:50 KILL_OWNER [11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL owner=[I;0,0,0,0]
+11:53:50 KILL_UUID [11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+11:53:50 KILL_TYPE [11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL type_ok=goety:wither_skeleton_servant
+11:53:50 KILL_HP [11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_health=20.0f
+11:53:51 SHOT 05_servant
+11:53:51 CLEANUP
+11:53:54 SHOT 06_cleanup
+11:53:54 STOP_GRACEFUL
+11:54:01 COPIED latest.log
+11:54:01 COPIED debug.log
+11:54:01 SUMMARY case=6.1/6.2 Wither Quietus
+11:54:01 SUMMARY cast1_ok=True
+11:54:01 SUMMARY hp_pre=100
+11:54:01 SUMMARY maxdrop=20
+11:54:01 SUMMARY hp_post2s=80
+11:54:01 SUMMARY quietus_cast1_amp=0 dur=49
+11:54:01 SUMMARY souls_pre=100000 souls_post=97500
+11:54:01 SUMMARY cooldown_hp=80 souls=97500 amp=0 dur=49
+11:54:01 SUMMARY stack_cast1 amp=0 dur=147 hp=80 souls=95000
+11:54:01 SUMMARY stack_cast2 amp=1 dur=151 hp=50 souls=92500
+11:54:01 SUMMARY stack_cast3 amp=2 dur=151 hp=30 souls=90000
+11:54:01 SUMMARY stack_cast4 amp=3 dur=152 hp=24 souls=87500
+11:54:01 SUMMARY stack_cast5 amp=3 dur=150 hp=14 souls=85000
+11:54:01 SUMMARY kill_servants_before=0
+11:54:01 SUMMARY kill_servants_after=1
+11:54:01 SUMMARY kill_target_gone=1
+11:54:01 SUMMARY kill_life=5931
+11:54:01 SUMMARY kill_owner=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL owner=[I;0,0,0,0]
+11:54:01 SUMMARY player_uuid=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+11:54:01 SUMMARY kill_type=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL type_ok=goety:wither_skeleton_servant
+11:54:01 SUMMARY kill_hp=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_health=20.0f
+11:54:01 RUNNER_DONE

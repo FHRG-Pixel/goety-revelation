@@ -1,0 +1,2 @@
+curios list head @s
+tellraw @a [{"text":"CURIOS_LIST_DONE"}]

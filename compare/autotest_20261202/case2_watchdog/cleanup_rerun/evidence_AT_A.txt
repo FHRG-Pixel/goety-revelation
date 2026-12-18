@@ -1,0 +1,26 @@
+﻿[0212月2026 03:11:24.113] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] LOADED wait_player
+[0212月2026 03:11:31.773] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] PRE_DONE forceload
+[0212月2026 03:11:31.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] PRE_DONE forceload
+[0212月2026 03:11:33.612] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] BUILD_DONE platform_ready
+[0212月2026 03:11:33.742] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] BUILD_DONE platform_ready
+[0212月2026 03:11:33.780] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=0 second=0 hp_x100=56000
+[0212月2026 03:11:35.057] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] SET_HEALTH_280
+[0212月2026 03:11:35.116] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] SET_HEALTH_280
+[0212月2026 03:11:37.857] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=31600
+[0212月2026 03:11:39.067] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=38600
+[0212月2026 03:11:41.013] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=49100
+[0212月2026 03:11:43.989] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] PHASE2_REACHED
+[0212月2026 03:11:44.270] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] PHASE2_RESULT setting=0 second=1 hp_x100=56000
+[0212月2026 03:11:44.272] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] PHASE2_REACHED
+[0212月2026 03:11:45.952] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=0 mono128=1 mono32=0
+[0212月2026 03:11:48.452] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=10 mono128=1 mono32=0
+[0212月2026 03:11:50.970] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=10 mono128=1 mono32=0
+[0212月2026 03:11:52.503] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=10 mono128=1 mono32=0
+[0212月2026 03:11:52.536] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_CLEANUP_INV_NONZERO
+[0212月2026 03:11:52.537] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_CLEANUP_MONO_REMAINS
+[0212月2026 03:11:52.838] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] CLEANUP_DONE
+[0212月2026 03:11:52.948] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_CLEANUP_INV_NONZERO
+[0212月2026 03:11:53.004] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_CLEANUP_MONO_REMAINS
+[0212月2026 03:11:53.009] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] CLEANUP_DONE
+[0212月2026 03:11:53.915] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] DONE
+[0212月2026 03:11:53.936] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] DONE

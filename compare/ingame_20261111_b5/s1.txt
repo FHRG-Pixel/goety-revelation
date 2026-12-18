@@ -1,0 +1,1 @@
+cmd:/give @s goety:totem_of_souls|cmd:/data get entity @s neoforge:attachments."goety:soulenergy"|shot:t1_soul0.png

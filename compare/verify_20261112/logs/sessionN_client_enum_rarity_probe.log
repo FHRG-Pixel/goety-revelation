@@ -1,0 +1,10 @@
+﻿[1211月2026 16:55:41.462] [Worker-Main-5/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[1211月2026 16:55:44.342] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-COUNT values=7
+[1211月2026 16:55:44.344] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=0 name=COMMON serialized=common styleColor=#FFFFFF
+[1211月2026 16:55:44.344] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=1 name=UNCOMMON serialized=uncommon styleColor=#FFFF55
+[1211月2026 16:55:44.345] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=2 name=RARE serialized=rare styleColor=#55FFFF
+[1211月2026 16:55:44.345] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=3 name=EPIC serialized=epic styleColor=#FF55FF
+[1211月2026 16:55:44.346] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=4 name=goetyrevelation_gr_spectre serialized=goetyrevelation:gr_spectre styleColor=#8EC5FC
+[1211月2026 16:55:44.346] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=5 name=goetyrevelation_gr_spider serialized=goetyrevelation:gr_spider styleColor=#6F4853
+[1211月2026 16:55:44.346] [Render thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=6 name=IRONS_SPELLBOOKS_RARITY_CINDEROUS serialized=irons_spellbooks:cinderous styleColor=#F2552E
+[1211月2026 16:55:45.670] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started

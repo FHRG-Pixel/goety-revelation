@@ -1,0 +1,9 @@
+﻿.\gradlew.bat : 注: C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\item\BowOfR
+evelationItem.java使用或覆盖了已过时的 API。
+所在位置 行:15 字符: 1411
++ ... -jre21.0.12.1-win_x64'; .\gradlew.bat build --offline -q 2>&1 | Tee-O ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (注: C:\Users\1\D...使用或覆盖了已过时的 API。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。

@@ -1,0 +1,17 @@
+[2026-11-12 12:42] prepareContainer 持久化对照（存档区域文件直读，等价“重进世界 / data get block”）
+world: saves/probe_verify (独立测试世界), dimension: minecraft:the_nether
+method: RegionFind -> DIM-1/region/*.mca 区块 block_entities NBT（世界已保存并重启后读取）
+
+# 首次填充（模板无数据、位置无数据 -> decision=true -> setChanged + 写战利品表）
+FOUND 66538,104,66523 r.129.129.mca :: {LootTable="goety_revelation:chests/church_materials",LootTableSeed=2427912969815544519,id="minecraft:barrel",keepPacked=0,x=66538,y=104,z=66523}
+FOUND 66589,133,66557 r.130.129.mca :: {LootTable="goety_revelation:chests/church_nether_bridge",LootTableSeed=-8246764146280900194,id="minecraft:chest",keepPacked=0,x=66589,y=133,z=66557}
+FOUND 66540,153,66541 r.129.129.mca :: {LootTable="goety_revelation:chests/church_bastion_treasure",LootTableSeed=2294702764582946452,id="goety:lofty_chest",keepPacked=0,x=66540,y=153,z=66541}
+
+# 已存玩家数据（同位置重放结构，未被覆盖；无 LootTable 写入）
+FOUND 66589,130,66581 r.130.130.mca :: {Items=[{Slot=0,count=1,id="minecraft:diamond_block"},{Slot=3,count=1,id="minecraft:golden_carrot"},{Slot=4,count=1,id="minecraft:pumpkin_pie"},{Slot=5,count=1,id="minecraft:golden_carrot"},{Slot=12,count=1,id="minecraft:cooked_beef"},{Slot=13,count=1,id="minecraft:pumpkin_pie"},{Slot=15,count=1,id="minecraft:bread"},{Slot=17,count=1,id="minecraft:cooked_beef"},{Slot=20,count=1,id="minecraft:cooked_beef"},{Slot=23,count=1,id="minecraft:golden_apple"},{Slot=24,count=1,id="minecraft:bread"}],id="minecraft:barrel",keepPacked=0,x=66589,y=130,z=66581}
+
+# 模板自带数据（decision=false，原样保留）
+FOUND 66537,138,66595 r.129.130.mca :: {LootTable="minecraft:chests/ancient_city",LootTableSeed=-5879382941342790136,id="goety:lofty_chest",keepPacked=0,x=66537,y=138,z=66595}
+
+# 运行时 PREPARE-CONTAINER 统计（sessionA_church_boss.log）
+# 总计 78 条：decision=true 45（首次填充），decision=false 33（模板数据或已存数据，跳过不覆盖）

@@ -1,0 +1,20 @@
+﻿[03:54:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] PHASE2_OK
+[03:54:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] MONO_OWNED_DIST_40
+[03:54:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] DIAG mono_present
+[03:54:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=0 mono128=1 mono32=0
+[03:54:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=0 mono128=1 mono32=0
+[03:54:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=10 mono128=1 mono32=0
+[03:54:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=10 mono128=1 mono32=0
+[03:54:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=0 mono128=0 mono32=0
+[03:54:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=0 mono128=0 mono32=0
+[03:54:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] SHIELD inv=0 mono128=0 mono32=0
+[03:54:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_WD] FINAL inv=0 mono128=0 mono32=0
+[03:54:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] WD_INV_ZERO
+[03:54:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] WD_MONO128_CLEARED
+[03:54:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_WD] DONE
+--- 服务端事件 ---
+[03:54:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_WD] PHASE2_OK
+[03:54:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_WD] MONO_OWNED_DIST_40
+[03:54:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_WD] WD_INV_ZERO
+[03:54:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_WD] WD_MONO128_CLEARED
+[03:54:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_WD] DONE

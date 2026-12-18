@@ -1,0 +1,48 @@
+阿波利昂「本体外观 + 末日形态」维度/状态闭环审计
+日期：2026-11-11  测试实例：1.21.1-NeoForge_21.1.265 quicktest
+截图：_compare\apollyon_audit_20261111\shots
+备份：_compare\apollyon_audit_20261111\backup（backup_paths.txt）
+
+一、逐条对照结论
+1 四套贴图分流：原作 isApollyon → manbaDay / isInNether&&enableNewNetherApollyonTexture / 主世界；移植 ApostleTextures.base 等价，已有。
+2 二阶段第二张：原作按 secondPhase 换 apollyon_second / apollyon2；移植同，已有。
+3 manbaDay：原作 8/14–8/24；移植 LocalDate 计算一致，已有。
+4 发光层：原作 _glow 与基础贴图同套；移植 ApostleTextures.glow 跟随，已有；颜色 alpha 38/255 与原作 0.15 一致。
+5 doom 进入：原作非 modpack 固定 health/max ≤ 1/14；移植固定 1/14（revelation$isDoomed），无 modpack 百分比配置（移植无 modpack 模式），记录。
+6 doom 同步：原作 DOOM synched data + setDoom(true)；移植 ILLUSION 之外的 DOOM 同步/NBT 已在 ApollyonAbilityHelper/ApostleApollyonMixin，已有。
+7 doom 退出：原作从不 setDoom(false)，渲染用实时血量；移植同（渲染用实时血量，offset 在非末日重置），已有。
+8 doom 是否换贴图：原作不影响基础贴图；移植不影响（贴图只按 manba/维度/阶段），一致。
+9 幻影触发：原作 isApollyon && secondPhase && inNether && isDoom && illusionMode；移植同，已有。
+10 偏移：原作 4 组、攻击/1200 tick 刷新、pow(ticks/3,0.25) 插值、bob 系数 0.5/0.75/0.7；移植同（可查 ApostleApollyonMixin 653-720 / ApostleRendererMixin），已有。
+11 本体强制可见：原作 isBodyVisible 覆写；移植在渲染期间临时 setInvisible(false) + finally 复原，等效，记录实现差异。
+12 幻影 hitbox：原作 EntityRenderDispatcherMixin 取消 renderHitbox；移植缺失 → 已补 mixin/EntityRenderDispatcherMixin.java（client），条件同幻影。
+13 退出幻影：本体/偏移在 doom 结束时恢复正常；截图 CLEAN_BEFORE/IN/AFTER_DOOM 对比。
+14 末日箭：原作下界 doom 三连箭（2.4/2.4/3.2 速度）；移植 DeathArrowMixin + ArrowUtil 已有。
+15 死亡表演/死亡结界：原作 isInNether；移植 ClientDeathPerformance/ApollyonDeathEffect 已有。
+16 称号/Boss 条：移植 titleNumber 14 档已有；Boss 条下界底图缺失 → 已补 old/boss_bar_nether.png + isInNether 分支（原作 simple-nether 248px 布局未移植，记录）。
+17 二阶段特效：nether title 4/5/1/8/11/12/7 的 tick 效果移植已有（344-426）。
+18 经验掉落：原作 12000 下界 / 1200000 阿波利昂下界 / 10000 主世界；移植已有（475-484），一致。
+19 玩家 tickrate/doom 免疫：属 RF 时间停止子系统，未移植；不在外观链路，记录。
+20 isNetherApollyonLoaded 客户端上下文：未移植；移植用 bossbar 事件替代，记录。
+
+二、本次修改（均先备份）
+- 新增 mixin/EntityRenderDispatcherMixin.java：幻影期间取消本体 hitbox（首次签名不符导致启动崩溃，已按 1.21.1 的 (PoseStack, VertexConsumer, Entity, float×4) 修正）。
+- BossBarApollyonMixin：isInNether 时改用 old/boss_bar_nether.png；新增资源 assets/goety_revelation/textures/ui/boss_bar/apollyon/old/boss_bar_nether.png。
+- ApostleRendererMixin：补原作 isDeadOrDying/isRemoved 早退。
+- ApostleApollyonMixin 称号修正：
+  · title 10/11 去掉原作没有的 Owned 抗性/速度/力量加成；
+  · title 1 非下界 3 格 12 伤害、title 12 3 格 12 伤害（下界不重置无敌帧）补上；
+  · title 13 非下界 3 格 1 魔法伤害补上，并移除原作没有的 max_health 强改 1。
+
+三、证据截图
+四组合正背面：OW_P1_FRONT/BACK、OW_P2_FRONT/BACK、N_P1_FRONT/BACK、N_P2_FRONT/BACK
+状态切换：CLEAN_BEFORE_DOOM（二阶段正常）、CLEAN_IN_DOOM（doom 血条空、基础贴图不变）、CLEAN_AFTER_DOOM（恢复）、CLEAN_PHASE_DOWN（回一阶段贴图）、CLEAN_PHASE_UP（回二阶段贴图）
+末日幻影：DOOM_ILLUSION_reference_235.png（本轮未能稳定复现活目标：doom 火/落石会秒杀生存玩家，创造玩家不被索敌，铁傀儡未建立目标；复用同日 235 及调试日志：
+  [APO_IL] doom=true mode=true hp=2.0/560.0 second=true
+  off=[(-2.0,0.0,2.0), (-1.0,0.0,-0.5), (-1.5,0.0,-3.0), (1.5,0.0,-3.0)]）
+配置关闭：CFG_OFF_NETHER_P2_reference_198.png（同日、贴图/配置代码本轮未改；配置热重载无效，需重启）
+
+四、限制
+- 部分截图出现品红色缺失贴图粒子（Goety 粒子资源缺失），与维度/状态判断无关。
+- Boss 条下界底图与主世界底图视觉相近，像素差 96.4% 含背景与标题差异，代码分支已确认。
+- 本轮构建 16157706B，已同步两实例；客户端 PID 76744。

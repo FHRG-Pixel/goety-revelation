@@ -1,0 +1,104 @@
+﻿[11:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATQ] READY
+[11:52:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_main]
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_main
+[11:52:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN hp100=10000
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=0
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN effects=
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[11:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:monitor_start]
+[11:52:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] MONITOR_START
+[11:52:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:monitor_start
+[11:52:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] MONITOR_START
+[11:52:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_main]
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_main
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN hp100=8000
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=155
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN effects=[{duration:155,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:52:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:97500}},count:1,id:"goety:totem_of_souls"}]
+[11:52:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:monitor_stop]
+[11:52:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] MONITOR_DONE
+[11:52:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:monitor_stop
+[11:52:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAXDROP hp100=2000
+[11:52:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] MONITOR_DONE
+[11:52:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_main]
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_main
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN hp100=8000
+[11:52:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=49
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] MAIN effects=[{duration:49,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:97500}},count:1,id:"goety:totem_of_souls"}]
+[11:52:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[11:52:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:spawn_stack]
+[11:52:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:spawn_stack
+[11:52:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] STACK_READY
+[11:52:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] STACK_READY
+[11:52:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_heal_stack]
+[11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_heal_stack
+[11:52:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK hp100=8000
+[11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{duration:147,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:95000}},count:1,id:"goety:totem_of_souls"}]
+[11:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_heal_stack]
+[11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_heal_stack
+[11:53:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK hp100=5000
+[11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:1b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:92500}},count:1,id:"goety:totem_of_souls"}]
+[11:53:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_heal_stack]
+[11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_heal_stack
+[11:53:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK hp100=3000
+[11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:2b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:90000}},count:1,id:"goety:totem_of_souls"}]
+[11:53:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_heal_stack]
+[11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_heal_stack
+[11:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK hp100=2400
+[11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:152,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:87500}},count:1,id:"goety:totem_of_souls"}]
+[11:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_heal_stack]
+[11:53:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_heal_stack
+[11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK hp100=1400
+[11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:150,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:85000}},count:1,id:"goety:totem_of_souls"}]
+[11:53:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[11:53:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:spawn_kill]
+[11:53:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:spawn_kill
+[11:53:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] KILL_READY
+[11:53:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] KILL_READY
+[11:53:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_kill]
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_kill
+[11:53:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_KILL_DONE
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL target_gone=0
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servants=0
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL life=0
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL owner=
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_health=
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_type=
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+[11:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_KILL_DONE
+[11:53:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:read_kill]
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:read_kill
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL target_gone=1
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servants=1
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL type_ok=goety:wither_skeleton_servant
+[11:53:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] READ_KILL_DONE
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL life=5931
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL owner=[I;0,0,0,0]
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_health=20.0f
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_type=
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] READ_KILL_DONE
+[11:53:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atq:cleanup]
+[11:53:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atq:cleanup
+[11:53:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATQ] CLEANUP_DONE
+[11:53:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATQ] CLEANUP_DONE

@@ -1,0 +1,33 @@
+﻿Compiled from "ModCreativeTab.java"
+public class com.Polarice3.Goety.init.ModCreativeTab {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.CreativeModeTab> CREATIVE_MODE_TABS;
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> TAB;
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> BLOCK_TAB;
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> FOCUS_TAB;
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> SERVANT_TAB;
+  private static final java.util.Comparator<net.minecraft.core.Holder<net.minecraft.world.entity.decoration.PaintingVariant>> PAINTING_COMPARATOR;
+  public com.Polarice3.Goety.init.ModCreativeTab();
+  private static void generatePresetPaintings(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.core.HolderLookup$RegistryLookup<net.minecraft.world.entity.decoration.PaintingVariant>, java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.decoration.PaintingVariant>>, net.minecraft.world.item.CreativeModeTab$TabVisibility);
+  private static void lambda$generatePresetPaintings$20(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.world.item.CreativeModeTab$TabVisibility, net.minecraft.core.Holder$Reference);
+  private static int lambda$static$19(net.minecraft.world.entity.decoration.PaintingVariant);
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$18();
+  private static void lambda$static$17(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+  private static void lambda$static$16(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+  private static net.minecraft.world.item.ItemStack lambda$static$15();
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$14();
+  private static void lambda$static$13(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+  private static void lambda$static$12(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+  private static net.minecraft.world.item.ItemStack lambda$static$11();
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$10();
+  private static void lambda$static$9(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+  private static void lambda$static$8(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+  private static net.minecraft.world.item.ItemStack lambda$static$7();
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$6();
+  private static void lambda$static$5(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+  private static void lambda$static$4(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+  private static void lambda$static$3(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.core.HolderLookup$RegistryLookup);
+  private static boolean lambda$static$2(net.minecraft.core.Holder);
+  private static void lambda$static$1(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+  private static net.minecraft.world.item.ItemStack lambda$static$0();
+  static {};
+}

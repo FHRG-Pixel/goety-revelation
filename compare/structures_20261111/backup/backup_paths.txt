@@ -1,0 +1,2 @@
+﻿C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\ChurchPieces.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\FrostyardPiece.java

@@ -1,0 +1,26 @@
+﻿[10:02:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] LOADED
+[10:02:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] SETUP_DONE
+[10:02:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] SETUP_DONE
+[10:02:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] OWNER_SUMMONED
+[10:02:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] OWNER_SUMMONED
+[10:02:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] WALL_READY
+[10:02:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] WALL_READY
+[10:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] DIAG_WALL_20
+[10:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] DIAG_OWNER_20
+[10:02:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] DIAG_WALL_20
+[10:02:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] DIAG_OWNER_20
+[10:02:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT2] START blocked_x_x100=5550 free_x_x100=5550
+[10:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] FREE_PASSED
+[10:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] WALL_ALIVE
+[10:02:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] BLOCKED_NEAR_SIDE
+[10:02:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT2] RESULT blocked_x_x100=5969 free_x_x100=9053 wall_pos_x100=6050,-5994,50 wall_hp_x100=101800 wall_ritual=1
+[10:02:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] FREE_PASSED
+[10:02:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] WALL_ALIVE
+[10:02:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] BLOCKED_NEAR_SIDE
+[10:02:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] ARROW_FREE_PASSED
+[10:02:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT2] ARROW_RESULT blocked_x_x100=0 free_x_x100=7652
+[10:02:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] ARROW_FREE_PASSED
+[10:02:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] CLEANUP
+[10:02:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT2] DONE
+[10:02:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] CLEANUP
+[10:02:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT2] DONE

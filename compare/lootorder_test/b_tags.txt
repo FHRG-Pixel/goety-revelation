@@ -1,0 +1,8 @@
+give @s goety_revelation:gungnir
+give @s goety_revelation:spectre_whip
+give @s goety_revelation:venomous_spider_whip
+clear @s #c:tools 0
+give @s goety_revelation:gungnir
+clear @s #c:tools/tridents 0
+clear @s #c:tools/scythes 0
+clear @s #c:tools/melee_weapon 0

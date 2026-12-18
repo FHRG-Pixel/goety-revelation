@@ -1,0 +1,7 @@
+﻿case=11
+world=att_c11_v4
+item=[03:20:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"f4694486-21bf-4f81-ba92-af253414f3fb","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/blade:blade/aeglos":0,"sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+baseline_hp=1000 baseline_attrs=MH=1000 AD=1000 AS=0 AR=30 AT=20 MS=1000 baseline_key=[03:20:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] FADING_KEY_ABSENT
+hit1_hp=930 hit1_attrs=MH=929 AD=929 AS=0 AR=27 AT=18 MS=929 hit1_ticks=1153
+hit2_hp=837 hit2_attrs=MH=837 AD=837 AS=0 AR=25 AT=16 MS=837
+restore_hp=837 restore_attrs=MH=1000 AD=1000 AS=0 AR=30 AT=20 MS=1000 restore_key=[03:21:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] FADING_KEY_ABSENT

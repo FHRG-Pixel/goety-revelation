@@ -1,0 +1,8 @@
+summon minecraft:wither_skeleton 0 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton 1 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton -1 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton 2 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton -2 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton 3 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton -3 101 4 {NoAI:1b}
+summon minecraft:wither_skeleton 0 101 5 {NoAI:1b}

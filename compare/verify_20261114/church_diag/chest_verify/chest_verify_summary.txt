@@ -1,0 +1,86 @@
+霜原箱子开箱验证补完 — 证据说明（2026-11-14）
+================================================
+环境：Minecraft 1.21.1 NeoForge 21.1.265，世界 frostyard_probe2（overworld），玩家 Dev。
+证据目录：_compare/verify_20261114/church_diag/chest_verify/
+
+一、目标箱现状（重要）
+------------------------------------------------
+目标箱 8269 85 11148（LootTable=goety_revelation:chests/frostyard）在本次补验证前，
+已被早前自动化过程中的左键误操作破坏：该坐标现已非方块实体，附近存在掉落的
+minecraft:packed_ice 物品实体（对应原箱 packed_ice 堆）。
+因此原箱「方块本体未被破坏」已客观无法满足，此处如实记录。
+
+原箱真实开箱结果仍有留存：
+  I_03_nbt_before.png —— 8269 85 11148 打开后为 Items（10 堆）：
+    Slot 2 ice_cube / Slot 7 chill_fabric / Slot 9 marble /
+    Slot 11,12 packed_ice(2) / Slot 13,14,15,17 ectoplasm / Slot 20 ice_cube(6)
+  该读数为真实右键开箱后由服务端生成，无 LootTable。
+
+二、用同结构、同 LootTable 的存活兄弟箱补做实机开箱取证
+------------------------------------------------
+选定 8194 85 11229（方块 goety:windswept_chest，BE goety:chest）。
+
+1) 开箱前 NBT（J_06_siblingnbt.png）：
+   {LootTable:"goety_revelation:chests/frostyard", x:8194, y:85, z:11229,
+    id:"goety:chest", LootTableSeed:-790778675924591943L}
+   （同图另见 8222 85 11107 同样带 frostyard LootTable）
+
+2) 站位对准（J_22_sibling_aim.png）：
+   /execute in minecraft:overworld run tp @s 8194.5 86 11230.5 180 55
+   准星正对箱子顶面（视角约定：pitch +90 为俯视）。
+
+3) 右键开箱 GUI（J_23_sibling_open.png、J_41_reopen.png）：
+   标题「箱子」，27 格战利品可见（ice_cube / packed_ice / ectoplasm /
+   chill_fabric / marble 等），证明右键开箱路径正常、战利品已生成。
+
+4) 开箱后 NBT（J_51_final_nbt.png、J_44_nbt.png）：
+   data get block 8194 85 11229 Items →
+   [ {count:2,Slot:1b,id:"goety:ice_cube"}, {count:1,Slot:6b,id:"goety:ectoplasm"},
+     {count:7,Slot:11b,id:"goety:ice_cube"}, {count:1,Slot:13b,id:"minecraft:packed_ice"},
+     {count:1,Slot:14b,id:"minecraft:packed_ice"}, {count:1,Slot:16b,id:"goety:chill_fabric"},
+     {count:1,Slot:17b,id:"minecraft:packed_ice"}, {count:1,Slot:19b,id:"goety:chill_fabric"},
+     {count:1,Slot:20b,id:"goety:ectoplasm"}, {count:1,Slot:23b,id:"goety:ectoplasm"},
+     {count:1,Slot:24b,id:"goety:ectoplasm"}, {count:1,Slot:26b,id:"goety:marble"} ]
+   全部落在 frostyard 池（ice_cube / packed_ice / ectoplasm / chill_fabric / marble）。
+
+5) LootTable / LootTableSeed 消失（J_52_loottable_absent.png、J_46_checks.png）：
+   data get block 8194 85 11229 LootTable     → 没有与LootTable相匹配的元素
+   data get block 8194 85 11229 LootTableSeed → 没有与LootTableSeed相匹配的元素
+
+6) 方块本体完好（J_46_checks.png、J_55_final_state.png）：
+   execute if block 8194 85 11229 goety:windswept_chest → CHEST_INTACT / FINAL_CHEST_OK
+
+三、取物步骤的实测结论（如实记录）
+------------------------------------------------
+尝试多种注入方式点击箱子槽位（PostMessage 左/右键 lclick/rmsg、SendInput smove/sinput/mholdsi、
+mouse_event cl/sc、shift+click），箱子 27 个槽位均无响应；同一 GUI 内玩家物品栏槽位可响应
+（J_48 点击玩家格出现客户端拾起、J_49 恢复）。服务器端箱子 Items 在多次尝试后未变化，
+即容器内容未被实际改动。
+判定：该 goety 霜原箱子在本次自动化条件下槽位不可交互（可能是该宝箱的只读/展示语义或自定义
+菜单拒绝槽位点击），因此「取走一件」未能通过合成点击完成；箱内战利品保持完整。
+如需人工确认取物，可手动右键开箱后直接拖取。
+
+四、结论
+------------------------------------------------
+- 开箱路径：PASS（右键打开 GUI，J_23/J_41）
+- LootTable/LootTableSeed 开箱后消失：PASS（J_52/J_46）
+- 出现 Items 且落在 frostyard 池：PASS（J_51/J_44；原箱 I_03 同样符合）
+- 方块本体完好：PASS（兄弟箱 J_46/J_55；原箱 8269 85 11148 已被早前误操作破坏，无法复原取证）
+- 取走一件：未通过自动化完成（槽位点击不生效，服务器内容未变；物品仍保留在箱内）
+
+五、关键截图索引
+------------------------------------------------
+I_01_shell_before.png       清冰前目标区域
+I_02_shell_after.png        清冰后目标箱露出（填充 7 方块）
+I_03_nbt_before.png         原目标箱开箱后 Items 读数
+J_06_siblingnbt.png         兄弟箱开箱前 LootTable/Seed
+J_22_sibling_aim.png        对准兄弟箱
+J_23_sibling_open.png       兄弟箱 GUI 打开
+J_41_reopen.png             再次打开 GUI
+J_44_nbt.png                开箱后 Items
+J_46_checks.png             LootTableSeed 不存在 + CHEST_INTACT
+J_48/J_49                   玩家物品栏槽位可点击实验
+J_51_final_nbt.png          Items 列表
+J_52_loottable_absent.png   LootTable 不存在
+J_53/J_54                   箱子槽位多格点击实验（无变化）
+J_55_final_state.png        FINAL_CHEST_OK + 临时石块已清除

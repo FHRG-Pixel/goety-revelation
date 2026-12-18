@@ -1,0 +1,1 @@
+cmd:/data get entity @s Health|cmd:/data get entity @s playerGameType|cmd:/execute if entity @e[type=wither_skeleton,distance=..30] run say skels_exist|cmd:/execute if entity @e[type=item,distance=..50] run say items_exist|cmd:/data get entity @e[type=item,limit=1,sort=nearest] Item.id|shot:dbg_state.png

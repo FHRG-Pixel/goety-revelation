@@ -1,0 +1,6 @@
+﻿chunk(0,0) minecraft:barrel -> 6671 113 6667 loot=goety_revelation:chests/church_materials
+chunk(0,2) goety:trapped_chest -> 6668 106 6695 loot=
+chunk(0,2) minecraft:chest -> 6656 114 6691 loot=
+chunk(4,21) minecraft:chest -> 6720 65 6993 loot=minecraft:chests/nether_bridge
+chunk(6,22) minecraft:chest -> 6758 51 7016 loot=minecraft:chests/nether_bridge
+parsedChunks=570 blockEntities=176 errors=6

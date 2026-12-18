@@ -1,0 +1,19 @@
+﻿12:28:22 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c5_fe_power_v3
+12:28:23 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case5_fe_power_v3\evidence\world_backup_before.zip
+12:28:23 LAUNCH case=5 world=reg_c5_fe_power_v3 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case5_fe_power_v3\launch_logs\phaseA
+12:28:38 PID=25468
+12:28:40 HWND=37160026
+12:29:04 READY_A
+12:29:06 SHOT 00_ready
+12:29:12 SHOT 01_setup
+12:29:14 SEQ_ARMED
+12:29:18 READY_FOR_BLOCK
+12:29:19 FOCUS fg=37160026 own=37160026
+12:29:19 BLOCK_ON
+12:29:28 SHOT 02_barrier
+12:29:41 SHOT 03_death_screen
+12:29:42 STOP_GRACEFUL A
+12:29:49 COPIED latest.log A
+12:29:49 COPIED debug.log A
+12:29:49 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c5_fe_power_v3
+12:29:49 RUNNER_DONE

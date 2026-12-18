@@ -1,0 +1,19 @@
+﻿[0212月2026 03:04:58.437] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] LOADED wait_player
+[0212月2026 03:05:05.749] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] PRE_DONE forceload
+[0212月2026 03:05:05.834] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] PRE_DONE forceload
+[0212月2026 03:05:07.572] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] BUILD_DONE boss_ready
+[0212月2026 03:05:07.678] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] BUILD_DONE boss_ready
+[0212月2026 03:05:07.679] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_B] STATE apo=1 hp_x100=2000 adv_kill=0 boss_alive=1 deathflags=0 hits=0
+[0212月2026 03:05:11.683] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_B] STATE apo=-1 hp_x100=-1 adv_kill=1 boss_alive=0 deathflags=-1 hits=1
+[0212月2026 03:05:12.655] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] ADV_KILL_APOLLYON=YES
+[0212月2026 03:05:12.657] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] BOSS_REMOVED=YES
+[0212月2026 03:05:12.658] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] HEALTH_LE_ZERO=YES
+[0212月2026 03:05:12.659] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] DEATHFLAGS_NA=YES
+[0212月2026 03:05:13.058] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] CLEANUP_DONE
+[0212月2026 03:05:13.185] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] ADV_KILL_APOLLYON=YES
+[0212月2026 03:05:13.186] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] BOSS_REMOVED=YES
+[0212月2026 03:05:13.187] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] HEALTH_LE_ZERO=YES
+[0212月2026 03:05:13.188] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] DEATHFLAGS_NA=YES
+[0212月2026 03:05:13.194] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] CLEANUP_DONE
+[0212月2026 03:05:13.611] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] DONE
+[0212月2026 03:05:13.685] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] DONE

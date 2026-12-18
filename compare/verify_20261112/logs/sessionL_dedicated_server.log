@@ -1,0 +1,14 @@
+﻿[1211月2026 13:47:47.458] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (0.686s)! For help, type "help"
+[1211月2026 13:47:47.546] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] SERVER-RARITY count=6 | 0=COMMON/common | 1=UNCOMMON/uncommon | 2=RARE/rare | 3=EPIC/epic | 4=goetyrevelation_gr_spectre/goetyrevelation:gr_spectre | 5=goetyrevelation_gr_spider/goetyrevelation:gr_spider
+[1211月2026 13:52:43.585] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev2[/127.0.0.1:50563] logged in with entity id 1 at (-9.5, -60.0, 9.5)
+[1211月2026 13:52:43.645] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev2 joined the game
+[1211月2026 13:52:47.412] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-COUNT values=6
+[1211月2026 13:52:47.418] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=0 name=COMMON serialized=common styleColor=#FFFFFF
+[1211月2026 13:52:47.419] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=1 name=UNCOMMON serialized=uncommon styleColor=#FFFF55
+[1211月2026 13:52:47.420] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=2 name=RARE serialized=rare styleColor=#55FFFF
+[1211月2026 13:52:47.421] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=3 name=EPIC serialized=epic styleColor=#FF55FF
+[1211月2026 13:52:47.421] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=4 name=goetyrevelation_gr_spectre serialized=goetyrevelation:gr_spectre styleColor=#8EC5FC
+[1211月2026 13:52:47.421] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=5 name=goetyrevelation_gr_spider serialized=goetyrevelation:gr_spider styleColor=#6F4853
+[1211月2026 13:52:47.462] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:venomous_spider_whip rarity=goetyrevelation_gr_spider serialized=goetyrevelation:gr_spider ordinal=5 hoverName=Venomous Spider Whip rgb=#6F4853 tooltipNameRgb=#6F4853 tooltipLines=6
+[1211月2026 13:52:47.465] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:spectre_whip rarity=goetyrevelation_gr_spectre serialized=goetyrevelation:gr_spectre ordinal=4 hoverName=Spectre Whip rgb=#8EC5FC tooltipNameRgb=#8EC5FC tooltipLines=6
+[1211月2026 13:52:47.467] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] READY-FOR-SHOT

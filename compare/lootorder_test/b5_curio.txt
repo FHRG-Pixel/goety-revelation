@@ -1,0 +1,4 @@
+give @s goety_revelation:soul_of_obsidian
+curios replace head 0 @s with goety_revelation:soul_of_obsidian
+curios list @s
+tellraw @a [{"text":"CURIO_TEST_DONE"}]

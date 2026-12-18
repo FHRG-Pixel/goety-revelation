@@ -1,0 +1,29 @@
+枚举运行时复测证据（2026-11-12）
+
+【探针构建】
+- 产物：goety-revelation\build\libs\goety-revelation-0.1.0.jar
+- 字节数：16,225,238
+- SHA1：9400124D101B054CB62CD4040FAF464DC6068A7E
+- 说明：含 com/goetyrevelation/EnumProbe.class；该构建已包含 14 张仆从贴图与三个 renderer mixin（与发布态源码一致，仅多探针类）
+
+【客户端读数】
+- 来源日志：C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\logs\latest.log（2026-11-12 16:55:44）
+- 运行方式：实例 A（NeoForge 21.1.265）装入上述探针构建 jar 启动，主菜单前经 FMLClientSetupEvent 输出
+- 原文节选：见 sessionN_client_enum_rarity_probe.log
+- 结果：RARITY-COUNT values=7；ordinal 4 = goetyrevelation_gr_spectre / goetyrevelation:gr_spectre；ordinal 5 = goetyrevelation_gr_spider / goetyrevelation:gr_spider；ordinal 6 = IRONS_SPELLBOOKS_RARITY_CINDEROUS
+
+【专用服务器读数】
+- 来源日志：C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\run\logs\latest.log（2026-11-12 16:56:48）
+- 运行方式：gradlew runServer（源码构建，含探针），ServerStartedEvent 输出，未进世界
+- 原文节选：见 sessionN_dedicated_enum_rarity_probe.log
+- 结果：RARITY-COUNT values=6；ordinal 4 = goetyrevelation_gr_spectre / goetyrevelation:gr_spectre；ordinal 5 = goetyrevelation_gr_spider / goetyrevelation:gr_spider
+
+【结论】
+客户端 7 / 专用服务器 6，与 2026-11-12 sessionL 两次读数一致；差额 1 来自客户端额外装载 Iron's Spellbooks 的稀有度枚举扩展，本模组两项扩展在两端 ordinal 4/5 映射一致。
+
+【发布态复核（撤探针后重建）】
+- 源码：EnumProbe.java 已删除，GoetyRevelation 中两行监听已移除；src 下 GRPROBE|EnumProbe 命中 0
+- 重建产物：goety-revelation\build\libs\goety-revelation-0.1.0.jar，16,223,558 字节，SHA1 F93F011374D5BC1ED8139823399D18CF4F252050（与撤探针前发布包逐字节一致）
+- 残留检查：jar 内 EnumProbe 条目 0；全部 .class 常量池中 GRPROBE 命中 0
+- 四处 SHA1 一致：build/libs、run/mods、1.21.1-NeoForge_21.1.265/mods、1.21.1-NeoForge-1.0/mods 均为 F93F011374D5BC1ED8139823399D18CF4F252050
+- 备份：_compare\instance_mods_backup_20261112\ 下保留 239CDD 旧包、F93F 包、探针包 9400124D 各实例副本

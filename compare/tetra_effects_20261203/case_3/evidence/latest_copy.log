@@ -1,0 +1,433 @@
+[0312月2026 01:31:22.290] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, att_c3_v1]
+[0312月2026 01:31:22.297] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS
+[0312月2026 01:31:22.300] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[0312月2026 01:31:22.518] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[0312月2026 01:31:22.774] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[0312月2026 01:31:23.110] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[0312月2026 01:31:23.874] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel
+[0312月2026 01:31:23.898] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT
+[0312月2026 01:31:24.377] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
+[0312月2026 01:31:24.444] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[0312月2026 01:31:24.464] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.471] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.480] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.490] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.501] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.511] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.537] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.545] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.552] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.564] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.572] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.581] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.586] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.594] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 01:31:24.784] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[0312月2026 01:31:24.785] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 01:31:24.786] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 01:31:24.788] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 01:31:24.791] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config)
+[0312月2026 01:31:25.618] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[0312月2026 01:31:25.694] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, att_c3_v1]
+[0312月2026 01:31:25.892] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.894] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.899] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.903] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.905] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.906] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.907] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.907] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:25.908] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 01:31:26.381] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu)
+[0312月2026 01:31:26.386] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer)
+[0312月2026 01:31:26.513] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen)
+[0312月2026 01:31:26.631] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[0312月2026 01:31:26.927] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[0312月2026 01:31:29.667] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 515 milliseconds
+[0312月2026 01:31:35.024] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[0312月2026 01:31:35.025] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[0312月2026 01:31:35.058] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[0312月2026 01:31:35.068] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[0312月2026 01:31:35.195] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[0312月2026 01:31:35.735] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[0312月2026 01:31:40.082] [Render thread/INFO] [se.mickelus.tetra.util.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[0312月2026 01:31:40.972] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[0312月2026 01:31:40.993] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[0312月2026 01:31:41.037] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[0312月2026 01:31:41.037] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[0312月2026 01:31:41.038] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[0312月2026 01:31:41.038] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[0312月2026 01:31:41.038] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[0312月2026 01:31:41.039] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[0312月2026 01:31:41.039] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[0312月2026 01:31:41.148] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[0312月2026 01:31:41.151] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[0312月2026 01:31:41.152] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[0312月2026 01:31:41.154] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[0312月2026 01:31:41.157] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[0312月2026 01:31:41.159] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[0312月2026 01:31:41.160] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[0312月2026 01:31:41.162] [Worker-Main-4/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod curios
+[0312月2026 01:31:41.165] [Worker-Main-4/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod patchouli
+[0312月2026 01:31:41.184] [Worker-Main-4/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[0312月2026 01:31:41.185] [Worker-Main-4/INFO] [com.goetyrevelation.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[0312月2026 01:31:41.462] [Worker-Main-5/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[0312月2026 01:31:41.863] [Worker-Main-5/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[0312月2026 01:31:42.093] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[0312月2026 01:31:42.101] [Worker-Main-6/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[0312月2026 01:31:42.129] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[0312月2026 01:31:42.131] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[0312月2026 01:31:42.864] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[0312月2026 01:31:42.871] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[0312月2026 01:31:42.873] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[0312月2026 01:31:42.874] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[0312月2026 01:31:42.876] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[0312月2026 01:31:42.887] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[0312月2026 01:31:42.887] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[0312月2026 01:31:44.067] [Worker-Main-7/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[0312月2026 01:31:44.267] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[0312月2026 01:31:44.268] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[0312月2026 01:31:44.268] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[0312月2026 01:31:44.268] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[0312月2026 01:31:44.757] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[0312月2026 01:31:44.759] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[0312月2026 01:31:44.835] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[0312月2026 01:31:45.005] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[0312月2026 01:31:45.007] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[0312月2026 01:31:45.012] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[0312月2026 01:31:45.017] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[0312月2026 01:31:45.048] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[0312月2026 01:31:45.053] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[0312月2026 01:31:45.056] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[0312月2026 01:31:45.057] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[0312月2026 01:31:45.230] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[0312月2026 01:31:45.277] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[0312月2026 01:31:45.283] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[0312月2026 01:31:45.289] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[0312月2026 01:31:45.291] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[0312月2026 01:31:45.341] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[0312月2026 01:31:45.432] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[0312月2026 01:31:45.432] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[0312月2026 01:31:45.433] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[0312月2026 01:31:45.433] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[0312月2026 01:31:45.433] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[0312月2026 01:31:45.433] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[0312月2026 01:31:45.434] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[0312月2026 01:31:45.457] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatIndicatorStore/]: Loaded 2 stat indicators
+[0312月2026 01:31:45.474] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatBarStore/]: Loaded 17 stat bars
+[0312月2026 01:31:45.477] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatSorterStore/]: Loaded 1 stat sorters
+[0312月2026 01:31:45.480] [Render thread/INFO] [se.mickelus.tetra.items.modular.impl.holo.gui.craft.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[0312月2026 01:31:45.482] [Render thread/INFO] [se.mickelus.tetra.client.ToolActionIconStore/]: Loaded 7 tool action icons
+[0312月2026 01:31:45.544] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[0312月2026 01:31:45.546] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[0312月2026 01:31:45.678] [Render thread/WARN] [net.neoforged.neoforge.common.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[0312月2026 01:31:47.229] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 3393 recipes
+[0312月2026 01:31:47.487] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2181 advancements
+[0312月2026 01:31:47.529] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[0312月2026 01:31:47.533] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[0312月2026 01:31:47.539] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0312月2026 01:31:47.540] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0312月2026 01:31:47.544] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0312月2026 01:31:47.555] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0312月2026 01:31:47.610] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0312月2026 01:31:47.709] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[0312月2026 01:31:47.710] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0312月2026 01:31:47.710] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0312月2026 01:31:47.713] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0312月2026 01:31:47.719] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0312月2026 01:31:47.778] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0312月2026 01:31:47.797] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0312月2026 01:31:47.800] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0312月2026 01:31:47.803] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0312月2026 01:31:47.803] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0312月2026 01:31:47.804] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0312月2026 01:31:47.815] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0312月2026 01:31:48.511] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[0312月2026 01:31:48.512] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[0312月2026 01:31:48.744] [Server thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[0312月2026 01:31:49.272] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[0312月2026 01:31:49.309] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：2%
+[0312月2026 01:31:49.480] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[0312月2026 01:31:49.482] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 191 ms
+[0312月2026 01:31:49.504] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[0312月2026 01:31:49.603] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [ATT] LOADED
+[0312月2026 01:31:49.625] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[0312月2026 01:31:49.626] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[0312月2026 01:31:50.049] [Render thread/INFO] [net.bettercombat.BetterCombatMod/]: Received config sync packet
+[0312月2026 01:31:50.063] [Render thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[0312月2026 01:31:50.350] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:3ed89236] logged in with entity id 1 at (8.5, -60.0, 8.5)
+[0312月2026 01:31:50.449] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev加入了游戏
+[0312月2026 01:31:50.489] [Render thread/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Handling spell config sync 0 files
+[0312月2026 01:31:50.499] [Server thread/INFO] [se.mickelus.tetra.data.DataManager/]: Sending data to client: Dev
+[0312月2026 01:31:50.522] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[0312月2026 01:31:50.618] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[0312月2026 01:31:50.750] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[0312月2026 01:31:50.751] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[0312月2026 01:31:50.751] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[0312月2026 01:31:50.751] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[0312月2026 01:31:50.751] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[0312月2026 01:31:50.752] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[0312月2026 01:31:50.752] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[0312月2026 01:31:50.752] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[0312月2026 01:31:50.752] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[0312月2026 01:31:50.753] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[0312月2026 01:31:50.753] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[0312月2026 01:31:50.753] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[0312月2026 01:31:50.772] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0312月2026 01:31:50.773] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0312月2026 01:31:50.774] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0312月2026 01:31:50.778] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0312月2026 01:31:50.791] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0312月2026 01:31:50.835] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[0312月2026 01:31:50.835] [ForkJoinPool.commonPool-worker-3/INFO] [io.redspace.ironslib.IronsLib/]: Loaded 288
+[0312月2026 01:31:50.836] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0312月2026 01:31:50.836] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0312月2026 01:31:50.837] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0312月2026 01:31:50.840] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0312月2026 01:31:50.861] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0312月2026 01:31:50.868] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0312月2026 01:31:50.870] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0312月2026 01:31:50.870] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0312月2026 01:31:50.870] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0312月2026 01:31:50.870] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0312月2026 01:31:50.871] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0312月2026 01:31:50.877] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 41 advancements
+[0312月2026 01:31:50.892] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.837 ms
+[0312月2026 01:31:50.902] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.902 ms
+[0312月2026 01:31:50.947] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.740 ms
+[0312月2026 01:31:51.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[Long Gone]
+[0312月2026 01:31:51.342] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[风雪纪事]
+[0312月2026 01:31:51.453] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 44.40 μs
+[0312月2026 01:31:51.454] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 31.90 μs
+[0312月2026 01:31:51.455] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 20.60 μs
+[0312月2026 01:31:51.456] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 45.70 μs
+[0312月2026 01:31:51.456] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 37.90 μs
+[0312月2026 01:31:51.457] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 35.40 μs
+[0312月2026 01:31:51.457] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[0312月2026 01:31:51.457] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[0312月2026 01:31:51.457] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 58.00 μs
+[0312月2026 01:31:51.459] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 47.80 μs
+[0312月2026 01:31:51.461] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 68.00 μs
+[0312月2026 01:31:51.743] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[Long Gone]
+[0312月2026 01:31:51.751] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[0312月2026 01:31:51.754] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 68 advancements
+[0312月2026 01:31:54.603] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [ATT] READY
+[0312月2026 01:31:54.635] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [ATT] READY
+[0312月2026 01:31:59.334] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:case3]
+[0312月2026 01:31:59.345] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:case3
+[0312月2026 01:31:59.359] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] READ_ITEM_DONE
+[0312月2026 01:31:59.359] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] CASE3_READY
+[0312月2026 01:31:59.364] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":168,"tetra:legacy_tag":{id:"be3491c0-2e7a-43b9-8d40-ecc2767be0b9","sword/basic_blade_material":"basic_blade/gr_venomous_fang","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+[0312月2026 01:31:59.365] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] READ_ITEM_DONE
+[0312月2026 01:31:59.365] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] CASE3_READY
+[0312月2026 01:32:01.607] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:01.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:01.617] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:01.623] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 999.06f
+[0312月2026 01:32:01.623] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:01.625] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:01.625] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:02.881] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:02.888] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:02.896] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:02.898] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 998.12f
+[0312月2026 01:32:02.898] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:02.898] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:02.898] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:04.250] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:04.255] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:04.255] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:04.255] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 997.18f
+[0312月2026 01:32:04.255] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:04.256] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:04.256] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:05.541] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:05.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:05.545] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:05.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 996.24f
+[0312月2026 01:32:05.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:05.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:05.547] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:06.833] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:06.834] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:06.872] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:06.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 995.3f
+[0312月2026 01:32:06.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:06.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:06.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:08.129] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:08.130] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:08.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:08.141] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 994.36f
+[0312月2026 01:32:08.141] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:08.141] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:08.142] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:09.412] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:09.413] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:09.415] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:09.422] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 993.42f
+[0312月2026 01:32:09.422] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:09.422] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:09.423] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:10.752] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:10.752] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:10.791] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:10.793] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 992.48f
+[0312月2026 01:32:10.794] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF 
+[0312月2026 01:32:10.794] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:10.794] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:12.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:hit_read]
+[0312月2026 01:32:12.046] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:hit_read
+[0312月2026 01:32:12.052] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:12.055] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 991.54f
+[0312月2026 01:32:12.055] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF [{duration:60,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 01:32:12.055] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:12.056] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] HIT_DONE
+[0312月2026 01:32:13.321] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:read_t]
+[0312月2026 01:32:13.323] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:read_t
+[0312月2026 01:32:13.324] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] READ_T_DONE
+[0312月2026 01:32:13.331] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_HP 990.54f
+[0312月2026 01:32:13.332] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] T_EFF [{duration:35,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 01:32:13.332] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATT] P_EFF 
+[0312月2026 01:32:13.332] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] READ_T_DONE
+[0312月2026 01:32:14.928] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数attt:cleanup]
+[0312月2026 01:32:14.937] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数attt:cleanup
+[0312月2026 01:32:14.972] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATT] CLEANUP_DONE
+[0312月2026 01:32:14.978] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATT] CLEANUP_DONE
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_planar
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/stonecutter
+[0312月2026 01:32:14.987] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_latch
+[0312月2026 01:32:14.988] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[0312月2026 01:32:14.989] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/earthpiercer
+[0312月2026 01:32:14.989] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_bolt
+[0312月2026 01:32:14.990] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/containers
+[0312月2026 01:32:14.990] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[0312月2026 01:32:14.990] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[0312月2026 01:32:14.990] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[0312月2026 01:32:14.990] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[0312月2026 01:32:14.990] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[0312月2026 01:32:14.990] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/schematic_complete
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode_open
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode
+[0312月2026 01:32:14.991] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/chthonic_extractor but I don't know what that is
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[0312月2026 01:32:14.991] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[0312月2026 01:32:14.992] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[0312月2026 01:32:14.992] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[0312月2026 01:32:14.992] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/hammer_fix
+[0312月2026 01:32:14.992] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/sweeper
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/percussion_scanner
+[0312月2026 01:32:14.993] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/ichor_droplet but I don't know what that is
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[0312月2026 01:32:14.993] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/guardian_heart but I don't know what that is
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/refill_cell
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[0312月2026 01:32:14.993] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/earthpiercer but I don't know what that is
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[0312月2026 01:32:14.993] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[0312月2026 01:32:14.994] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/root
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_ruins_map
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[0312月2026 01:32:14.995] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[0312月2026 01:32:14.996] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[0312月2026 01:32:14.996] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll
+[0312月2026 01:32:14.996] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode_open
+[0312月2026 01:32:14.997] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode
+[0312月2026 01:32:14.997] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/hammer_fix
+[0312月2026 01:32:14.997] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[0312月2026 01:32:14.997] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/refill_cell
+[0312月2026 01:32:14.997] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_cell
+[0312月2026 01:32:14.998] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/percussion_scanner
+[0312月2026 01:32:14.998] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/schematic_complete
+[0312月2026 01:32:14.998] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/schematic_pry
+[0312月2026 01:32:14.999] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_planar
+[0312月2026 01:32:14.999] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/stonecutter
+[0312月2026 01:32:14.999] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_latch
+[0312月2026 01:32:14.999] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[0312月2026 01:32:14.999] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/earthpiercer
+[0312月2026 01:32:15.000] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_bolt
+[0312月2026 01:32:15.000] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/containers
+[0312月2026 01:32:15.000] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/sweeper
+[0312月2026 01:32:15.001] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/ancient_ruins
+[0312月2026 01:32:15.001] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/root
+[0312月2026 01:32:15.001] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[0312月2026 01:32:15.001] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/forbidden_fruit but I don't know what that is
+[0312月2026 01:32:15.001] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[0312月2026 01:32:15.001] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/recall_potion but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_warforge but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[0312月2026 01:32:15.002] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/heaven_scroll but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[0312月2026 01:32:15.003] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 25 advancements
+[0312月2026 01:32:15.288] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 52 advancements
+[0312月2026 01:32:16.608] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[0312月2026 01:32:16.627] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: 连接中断
+[0312月2026 01:32:16.627] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev退出了游戏
+[0312月2026 01:32:16.649] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[0312月2026 01:32:16.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[0312月2026 01:32:16.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[0312月2026 01:32:16.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[0312月2026 01:32:17.212] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[att_c3_v1]'/minecraft:overworld
+[0312月2026 01:32:17.864] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[att_c3_v1]'/irons_spellbooks:pocket_dimension
+[0312月2026 01:32:17.873] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[att_c3_v1]'/minecraft:the_end
+[0312月2026 01:32:17.884] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[att_c3_v1]'/minecraft:the_nether
+[0312月2026 01:32:17.903] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (att_c3_v1): All chunks are saved
+[0312月2026 01:32:17.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[0312月2026 01:32:17.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[0312月2026 01:32:17.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[0312月2026 01:32:17.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

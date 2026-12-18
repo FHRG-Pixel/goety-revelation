@@ -1,0 +1,27 @@
+﻿03:16:53 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c14_v1
+03:16:54 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_14\evidence\world_backup_before.zip
+03:16:55 LAUNCH case=14 world=att_c14_v1
+03:17:07 PID=7420
+03:17:09 HWND=28970350
+03:17:09 WAIT_READY
+03:17:32 READY
+03:17:35 SHOT 00_ready
+03:17:38 SHOT 01_setup
+03:17:38 ITEM [03:17:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":223,"minecraft:max_damage":447,"tetra:legacy_tag":{id:"34f08d07-842c-4fe5-9582-2fd2bed95842","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_emerald"}},count:1,id:"tetra:modular_sword"}
+03:17:38 BEFORE dur=223 souls=100000
+03:17:49 SHOT 02_after_10s
+03:17:49 CLEANUP
+03:17:52 SHOT 04_cleanup
+03:17:52 STOP_GRACEFUL
+03:17:59 COPIED latest.log
+03:17:59 COPIED debug.log
+03:17:59 SUMMARY case=14
+03:17:59 SUMMARY world=att_c14_v1
+03:17:59 SUMMARY item=[03:17:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":223,"minecraft:max_damage":447,"tetra:legacy_tag":{id:"34f08d07-842c-4fe5-9582-2fd2bed95842","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_emerald"}},count:1,id:"tetra:modular_sword"}
+03:17:59 SUMMARY dur_before=223 dur_after=199
+03:17:59 SUMMARY souls_before=100000 souls_after=99940
+03:17:59 SUMMARY totem_before=[03:17:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] TOTEM {Slot:1b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}
+03:17:59 SUMMARY dur_delta=24
+03:17:59 SUMMARY souls_delta=60
+03:17:59 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c14_v1
+03:17:59 RUNNER_DONE

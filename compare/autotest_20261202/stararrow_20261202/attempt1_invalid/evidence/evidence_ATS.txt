@@ -1,0 +1,45 @@
+﻿[10:41:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] LOADED
+[10:41:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] SETUP_DONE
+[10:41:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] SETUP_DONE
+[10:41:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S0_READY
+[10:41:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S0_READY
+[10:41:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S1_SPAWN life=53 has_owner=1 dissolved=0b owner=[I;0,0,0,0]
+[10:41:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S1_AT_60T alive=1 life=53 dissolved=0b
+[10:41:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S1_AT_101T alive=1 life=52 dissolved=1b
+[10:41:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S1_AT_130T alive=1 life=23 dissolved=1b
+[10:41:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S1_AT_175T alive=0
+[10:41:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S1_DONE
+[10:41:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S1_DONE
+[10:41:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S2_PRE p=0 ix=0 iz=0 inx=0 ox=0 oz=0 onx=0
+[10:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S2_ARROW_FIRED
+[10:41:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S2_ARROW_FIRED
+[10:41:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S2_EFF wither_d=0 wither_a=0 weak_d=0 weak_a=0 blind_d=0 blind_a=0
+[10:41:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S2_EFF_RAW 
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S2_AOE p=0 ix=0 iz=0 inx=0 ox=0 oz=0 onx=0
+[10:41:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S2_DONE
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S2_DONE
+[10:41:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S3_BUILT
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S3_BUILT
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S3_PRE hp_x100=50000
+[10:41:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S3_ARROW_FIRED
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S3_ARROW_FIRED
+[10:41:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S3_HARM pre_x100=50000 post_x100=48350 effects=[{amplifier:1b,duration:100,id:"minecraft:blindness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:150,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:200,id:"minecraft:wither","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:1,id:"minecraft:instant_damage","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:41:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S3_DONE
+[10:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S3_DONE
+[10:41:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S4_BUILT
+[10:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S4_BUILT
+[10:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_REGEN_T0 hp_x100=50000
+[10:41:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_REGEN_T1 hp_x100=50000 t0_x100=50000
+[10:41:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_FIRE n=1
+[10:41:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_CHECK n=1 ban=53 hp_x100=48350
+[10:41:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_BAN_SET n=1 ban=53 hp_x100=48350
+[10:41:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_SUPPRESS before_x100=48350 after_x100=48150 ban=14
+[10:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATS] S4_RESUME hp_x100=47850 suppress_hp_x100=48150
+[10:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] S4_DONE
+[10:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] CLEANUP_START
+[10:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] S4_DONE
+[10:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] CLEANUP_START
+[10:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] CLEANUP_DONE
+[10:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] CLEANUP_DONE
+[10:41:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATS] DONE
+[10:41:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATS] DONE

@@ -1,0 +1,204 @@
+﻿
+path                                                          def                 where                             
+----                                                          ---                 -----                             
+Amulet of Slime.cooldown                                      2.5                 ItemConfig.java                   
+Apocalyptium Armor.Chestplate.displayTitle                    false               ItemConfig.java                   
+Apocalyptium Armor.Spectre Darkmage Armor.MagicShieldCooldown 30                  ItemConfig.java                   
+Apocalyptium Armor.Spectre Darkmage Armor.MagicShieldCost     30                  ItemConfig.java                   
+Apollyon.armorPiercingAttribute                               30                  CommonConfig.java                 
+Apollyon.dynamicDamageReduction                               true                CommonConfig.java                 
+Apollyon.enchantmentPiercingAttribute                         30                  CommonConfig.java                 
+Apollyon.invulnerableTime                                     30                  CommonConfig.java                 
+Apollyon.netherPhaseGenesisDamageMultiplier                   4.0                 CommonConfig.java                 
+Apollyon.netherSecondPhaseDamageMultiplier                    2.0                 CommonConfig.java                 
+Apollyon.permanentDamageReduction                             25.0                CommonConfig.java                 
+Apollyon.PowerfulServants                                     false               CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.attackMultiplier           5.0                 CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.extraArmor                 20.0                CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.extraToughness             10.0                CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.healthMultiplier           5.0                 CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.hurtLimitRatio             0.3333333333333333  CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.knockbackMultiplier        5.0                 CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.protectionLevel            4                   CommonConfig.java                 
+Apollyon.ServantEnhancement.Nether.speedMultiplier            1.5                 CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.attackMultiplier        2.5                 CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.extraArmor              10.0                CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.extraToughness          5.0                 CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.healthMultiplier        2.5                 CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.hurtLimitRatio          0.75                CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.knockbackMultiplier     2.5                 CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.protectionLevel         2                   CommonConfig.java                 
+Apollyon.ServantEnhancement.NonNether.speedMultiplier         1.5                 CommonConfig.java                 
+Apollyon.shootingCooldown                                     1600                CommonConfig.java                 
+apollyon_health                                               (Object)            ModConfig.java                    
+apollyon_hurt_limit                                           (Object)            ModConfig.java                    
+Blessing Scroll.AttackSpeedBoost                              6.0                 ItemConfig.java                   
+Blessing Scroll.DamageBoost                                   4.0                 ItemConfig.java                   
+Blessing Scroll.DodgeBoost                                    2.0                 ItemConfig.java                   
+Blessing Scroll.MaxDodge                                      85.0                ItemConfig.java                   
+Compat.Tetra.MaxFadingEffectDecrease                          0.99999             ServerConfig.java                 
+Dark Anvil.levelLimit                                         (Object)            BlockConfig.java                  
+Dimensional Will.DamageResistance                             70                  ItemConfig.java                   
+Dimensional Will.DeathEscape                                  33                  ItemConfig.java                   
+Eerie Axe.maxDepth                                            32                  ItemConfig.java                   
+Ender Keeper.BrokenDropChance                                 0.35                ItemConfig.java                   
+Entities.Apostle.apostleHellfireModification                  true                GoetyModificationCommonConfig.java
+Eternal Watch.canCooldownsBeReduced                           false               ItemConfig.java                   
+Eternal Watch.Cooldown                                        70                  ItemConfig.java                   
+Eternal Watch.DimensionalDamage                               10.0                ItemConfig.java                   
+Eternal Watch.FreezeSingleChance                              6                   ItemConfig.java                   
+Eternal Watch.FreezingTime                                    9                   ItemConfig.java                   
+Eternal Watch.SingleDamage                                    10.0                ItemConfig.java                   
+Eternal Watch.SingleFreezingTime                              5                   ItemConfig.java                   
+Gold Feather.speedMultiplier                                  3.0                 ItemConfig.java                   
+Halo of Ascension.haloDamageCap                               20.0                CommonConfig.java                 
+Halo of Ascension.haloSoulReduction                           4.0                 CommonConfig.java                 
+Halo of Ascension.haloSpellCastingSpeed                       4.0                 CommonConfig.java                 
+Halo of Ascension.haloSpellCooldownReduction                  2.0                 CommonConfig.java                 
+Halo of Ascension.haloUndeadSuppression                       true                CommonConfig.java                 
+Healing.apollyonArrowHealing                                  0.005               ModpackCommonConfig.java          
+Healing.apollyonModpackMode                                   false               ModpackCommonConfig.java          
+Healing.apollyonSecondPhaseArrowHealing                       0.01                ModpackCommonConfig.java          
+Healing.apollyonSelfHealing                                   0.002               ModpackCommonConfig.java          
+hellcloud_damage_amount                                       (Object)            ModConfig.java                    
+hellfire_damage_amount                                        (Object)            ModConfig.java                    
+Heretic Spell.ghastDuration                                   120                 GRSpellConfig.java                
+Heretic Spell.hereticCoolDown                                 300                 GRSpellConfig.java                
+Heretic Spell.hereticCost                                     60                  GRSpellConfig.java                
+Heretic Spell.hereticLimit                                    8                   GRSpellConfig.java                
+Heretic Spell.hereticSummonDown                               300                 GRSpellConfig.java                
+Ice Spell.iceChargeUp                                         0                   GRSpellConfig.java                
+Ice Spell.iceCoolDown                                         200                 GRSpellConfig.java                
+Ice Spell.iceCost                                             100                 GRSpellConfig.java                
+IceHermit.absoluteChunkInterval                               40.0                EntityConfig.java                 
+IceHermit.absoluteCooldown                                    1800.0              EntityConfig.java                 
+IceHermit.absoluteDuration                                    180.0               EntityConfig.java                 
+IceHermit.absoluteEmpoweredRadius                             48.0                EntityConfig.java                 
+IceHermit.absolutePulseDamage                                 3.0                 EntityConfig.java                 
+IceHermit.absolutePushAcceleration                            0.12                EntityConfig.java                 
+IceHermit.absolutePushFullDistance                            5.0                 EntityConfig.java                 
+IceHermit.absolutePushRadius                                  7.5                 EntityConfig.java                 
+IceHermit.absolutePushSpeed                                   0.5                 EntityConfig.java                 
+IceHermit.absoluteRadius                                      24.0                EntityConfig.java                 
+IceHermit.absoluteSpikeDamage                                 10.0                EntityConfig.java                 
+IceHermit.absoluteWindInterval                                10.0                EntityConfig.java                 
+IceHermit.areaHitInterval                                     20.0                EntityConfig.java                 
+IceHermit.beamDamage                                          10.0                EntityConfig.java                 
+IceHermit.beamInterval                                        40.0                EntityConfig.java                 
+IceHermit.beamRingCount                                       4.0                 EntityConfig.java                 
+IceHermit.beamRingInterval                                    100.0               EntityConfig.java                 
+IceHermit.blizzardCooldown                                    900.0               EntityConfig.java                 
+IceHermit.blizzardDuration                                    160.0               EntityConfig.java                 
+IceHermit.blizzardSpikeDamage                                 8.0                 EntityConfig.java                 
+IceHermit.breathDamage                                        8.0                 EntityConfig.java                 
+IceHermit.breathRecoveryTicks                                 16.0                EntityConfig.java                 
+IceHermit.chunkCooldown                                       300.0               EntityConfig.java                 
+IceHermit.chunkDamage                                         17.0                EntityConfig.java                 
+IceHermit.chunkInterval                                       10.0                EntityConfig.java                 
+IceHermit.chunkRecoveryTicks                                  60.0                EntityConfig.java                 
+IceHermit.cloudCooldown                                       200.0               EntityConfig.java                 
+IceHermit.cloudDamage                                         2.0                 EntityConfig.java                 
+IceHermit.cloudLifetime                                       500.0               EntityConfig.java                 
+IceHermit.continuousPushSpeed                                 0.05                EntityConfig.java                 
+IceHermit.domainAnimationTicks                                249.0               EntityConfig.java                 
+IceHermit.domainChance                                        50                  EntityConfig.java                 
+IceHermit.domainRecoveryTicks                                 100.0               EntityConfig.java                 
+IceHermit.domainWarmupTicks                                   23.0                EntityConfig.java                 
+IceHermit.empoweredChunkDamage                                22.0                EntityConfig.java                 
+IceHermit.empoweredChunkRecoveryTicks                         40.0                EntityConfig.java                 
+IceHermit.empoweredSpikeRecoveryTicks                         15.0                EntityConfig.java                 
+IceHermit.empoweredStormDamage                                12.0                EntityConfig.java                 
+IceHermit.executionDamage                                     100.0               EntityConfig.java                 
+IceHermit.finalAnimationTicks                                 73.0                EntityConfig.java                 
+IceHermit.finalBeamBurstDuration                              160.0               EntityConfig.java                 
+IceHermit.finalBeamBurstInterval                              20.0                EntityConfig.java                 
+IceHermit.finalBeamBurstPeriod                                400.0               EntityConfig.java                 
+IceHermit.finalBeamCold                                       15.0                EntityConfig.java                 
+IceHermit.finalBeamDamage                                     20.0                EntityConfig.java                 
+IceHermit.finalBeamOffset                                     1.5                 EntityConfig.java                 
+IceHermit.finalRadius                                         60.0                EntityConfig.java                 
+IceHermit.freeWindowTicks                                     200.0               EntityConfig.java                 
+IceHermit.hailRecoveryTicks                                   60.0                EntityConfig.java                 
+IceHermit.initialPushRadius                                   40.0                EntityConfig.java                 
+IceHermit.initialPushSpeed                                    1.5                 EntityConfig.java                 
+IceHermit.maximumDamagePerHit                                 20.0                EntityConfig.java                 
+IceHermit.maximumHealth                                       268.0               EntityConfig.java                 
+IceHermit.regenerationPerSecond                               1.0                 EntityConfig.java                 
+IceHermit.ritualDuration                                      600.0               EntityConfig.java                 
+IceHermit.ritualStagger                                       60.0                EntityConfig.java                 
+IceHermit.spikeBounces                                        3.0                 EntityConfig.java                 
+IceHermit.spikeBurstInterval                                  5.0                 EntityConfig.java                 
+IceHermit.spikeCooldown                                       60.0                EntityConfig.java                 
+IceHermit.spikeDamage                                         10.0                EntityConfig.java                 
+IceHermit.spikeLifetime                                       100.0               EntityConfig.java                 
+IceHermit.spikeRecoveryMaxTicks                               8.0                 EntityConfig.java                 
+IceHermit.spikeRecoveryMinTicks                               4.0                 EntityConfig.java                 
+IceHermit.stormBurstInterval                                  10.0                EntityConfig.java                 
+IceHermit.stormChance                                         75                  EntityConfig.java                 
+IceHermit.stormCooldown                                       600.0               EntityConfig.java                 
+IceHermit.stormDamage                                         6.0                 EntityConfig.java                 
+IceHermit.stormLifetime                                       900.0               EntityConfig.java                 
+IceHermit.stormRecoveryTicks                                  40.0                EntityConfig.java                 
+IceHermit.stormSpikeInterval                                  40.0                EntityConfig.java                 
+IceHermit.teleportCooldown                                    100.0               EntityConfig.java                 
+IceHermit.teleportRadius                                      15.0                EntityConfig.java                 
+IceHermit.wallCooldown                                        200.0               EntityConfig.java                 
+IceHermit.wallDamage                                          1.0                 EntityConfig.java                 
+IceHermit.wallLifetime                                        240.0               EntityConfig.java                 
+IceHermit.wallMinimumDistance                                 8.0                 EntityConfig.java                 
+IceHermit.wallRecoveryTicks                                   2.0                 EntityConfig.java                 
+Items.noPersist                                               true                GoetyModificationCommonConfig.java
+Items.wayfarerBeltCharmExtra                                  true                GoetyModificationCommonConfig.java
+level10Capacity                                               10                  BrewConfig.java                   
+level11Capacity                                               12                  BrewConfig.java                   
+level12Capacity                                               12                  BrewConfig.java                   
+level13Capacity                                               16                  BrewConfig.java                   
+level7Capacity                                                8                   BrewConfig.java                   
+level8Capacity                                                8                   BrewConfig.java                   
+level9Capacity                                                8                   BrewConfig.java                   
+Music.enableNewBossMusic                                      true                ClientConfig.java                 
+Particles.wayfarerBeltCharmExtra                              true                GoetyModificationClientConfig.java
+player_ambient_sound                                          true                ModConfig.java                    
+player_invincible                                             true                ModConfig.java                    
+Render.displayApostleServantBossbar                           false               ClientConfig.java                 
+Render.enableDynamicScarletRain                               false               ClientConfig.java                 
+Render.enableNewNetherApollyonTexture                         true                ClientConfig.java                 
+Render.enableScarletRain                                      true                ClientConfig.java                 
+Render.enableSpecialHaloEffect                                true                ClientConfig.java                 
+Render.enableTimeFreezingGrayEffect                           true                ClientConfig.java                 
+Render.enableTrailRenderer                                    true                ClientConfig.java                 
+Render.useOldApollyonBossbar                                  false               ClientConfig.java                 
+Render.useSimpleApollyonBossbar                               false               ClientConfig.java                 
+Revelation Spell.revelationCoolDown                           120                 GRSpellConfig.java                
+Revelation Spell.revelationCost                               4500                GRSpellConfig.java                
+Rune Reactor.normalStructure_AnimationCoreCost                2                   BlockConfig.java                  
+Rune Reactor.normalStructure_AnimationCoreCost                2                   BlockConfig.java                  
+Rune Reactor.normalStructure_HungerCoreCost                   4                   BlockConfig.java                  
+Rune Reactor.normalStructure_HungerCoreCost                   2                   BlockConfig.java                  
+Rune Reactor.normalStructure_MysticCoreCost                   2                   BlockConfig.java                  
+Rune Reactor.normalStructure_MysticCoreCost                   2                   BlockConfig.java                  
+Rune Reactor.normalStructure_WindCoreCost                     2                   BlockConfig.java                  
+Rune Reactor.normalStructure_WindCoreCost                     1                   BlockConfig.java                  
+Rune Reactor.rootTotemDelay                                   4                   BlockConfig.java                  
+Rune Reactor.runeReactor_spellingCostMultiplier               1.0                 BlockConfig.java                  
+Rune Reactor.soulTotemDelay                                   1                   BlockConfig.java                  
+Rune Reactor.transferCoreDelay                                1                   BlockConfig.java                  
+Servants.redirectTargetToServantOption                        false               CommonConfig.java                 
+Soul of Obsidian.soulDecreaseEfficiency                       5.0                 ItemConfig.java                   
+Soul of Obsidian.soulStealing                                 10.0                ItemConfig.java                   
+Soul of Obsidian.specialLootPercentIncrease                   25.0                ItemConfig.java                   
+Spells.summonSpellMaximumBuffLevel                            100000              GoetyModificationCommonConfig.java
+summon_apollyon_random_value                                  100                 ModConfig.java                    
+The Apocalypse.apollyonBarrierPreparation                     3                   CommonConfig.java                 
+The Apocalypse.barrierKillingMobsHealingMode                  true                CommonConfig.java                 
+The Apocalypse.netherTheDoomPercent                           0.07142857142857142 ModpackCommonConfig.java          
+The Needle.needleArmorPenetration                             0.7                 ItemConfig.java                   
+The Needle.needleEnchantmentPiercing                          0.5                 ItemConfig.java                   
+The Needle.needleMaximumAttributeEnhancement                  0.176               ItemConfig.java                   
+The Needle.needleMinimumAttributeEnhancement                  0.0666              ItemConfig.java                   
+Wither Quietus Spell.quietusCoolDown                          140                 GRSpellConfig.java                
+Wither Quietus Spell.quietusCost                              2500                GRSpellConfig.java                
+Wither Quietus Spell.quietusTime                              0                   GRSpellConfig.java                
+
+
+

@@ -1,0 +1,1571 @@
+orig files: 239
+port files: 255
+identical: 113
+missing in port: 93
+extra in port: 109
+content diff: 33
+
+===== MISSING IN PORT =====
+ending_library\tags\item\invulnerable_item.json
+forge\loot_modifiers\global_loot_modifiers.json
+forge\tags\item\armors\boots.json
+forge\tags\item\armors\chestplates.json
+forge\tags\item\armors\helmets.json
+forge\tags\item\armors\leggings.json
+forge\tags\item\tools.json
+forge\tags\item\tools\axes.json
+forge\tags\item\tools\bows.json
+forge\tags\item\tools\scythe.json
+forge\tags\item\tools\swords.json
+forge\tags\item\tools\tridents.json
+forge\tags\item\tools\weapons.json
+forge\tags\item\tools\whips.json
+goety\tags\block\shade_blocks.json
+goety\tags\block\shade_stone.json
+goety\tags\block\tunnel_blacklist.json
+goety\tags\entity_type\bosses.json
+goety\tags\entity_type\unblowable_entities.json
+goety\tags\item\crowns.json
+goety\tags\item\focuses.json
+goety\tags\item\robes.json
+goety\tags\item\staffs.json
+goety_revelation\advancement\apocalyptium_set.json
+goety_revelation\advancement\dark_ingot_hammer_improved.json
+goety_revelation\advancement\quietus.json
+goety_revelation\advancement\the_tip_of_the_longinus.json
+goety_revelation\goety_brew\brew\gr_brew_plugin.json
+goety_revelation\goety_brew\brew\gr_brew_plugin_cracker_wither_strom.json
+goety_revelation\goety_ritual\ritual\master_forge.json
+goety_revelation\goety_ritual\ritual\simple.json
+goety_revelation\loot_modifiers\instant_pick.json
+goety_revelation\loot_modifiers\special_loot_entity.json
+goety_revelation\loot_table\inject\chests\goety_revelation\church_food.json
+goety_revelation\loot_table\inject\chests\goety_revelation\church_food_2.json
+goety_revelation\recipe\aeglos_0.json
+goety_revelation\recipe\aeglos_1.json
+goety_revelation\recipe\aeglos_2.json
+goety_revelation\recipe\apocalyptium_boots_transform.json
+goety_revelation\recipe\apocalyptium_boots_transform_reverse.json
+goety_revelation\recipe\apocalyptium_chestplate_transform.json
+goety_revelation\recipe\apocalyptium_chestplate_transform_reverse.json
+goety_revelation\recipe\apocalyptium_helmet_transform.json
+goety_revelation\recipe\apocalyptium_helmet_transform_reverse.json
+goety_revelation\recipe\apocalyptium_leggings_transform.json
+goety_revelation\recipe\apocalyptium_leggings_transform_reverse.json
+goety_revelation\recipe\frostbloom_staff_el.json
+goety_revelation\recipe\gungnir_transform.json
+goety_revelation\recipe\gungnir_transform_reverse.json
+goety_revelation\recipe\ice_focus_el.json
+goety_revelation\recipe\irons_spellbooks\spectre_darkmage_boots.json
+goety_revelation\recipe\irons_spellbooks\spectre_darkmage_chestplate.json
+goety_revelation\recipe\irons_spellbooks\spectre_darkmage_helmet.json
+goety_revelation\recipe\irons_spellbooks\spectre_darkmage_legging.json
+goety_revelation\recipe\irons_spellbooks\spider_darkmage_boots.json
+goety_revelation\recipe\irons_spellbooks\spider_darkmage_chestplate.json
+goety_revelation\recipe\irons_spellbooks\spider_darkmage_helmet.json
+goety_revelation\recipe\irons_spellbooks\spider_darkmage_legging.json
+goety_revelation\recipe\schematics_aeglos.json
+goety_revelation\recipe\schematics_longinus.json
+goety_revelation\recipe\treatise_apocalyptium_ingot.json
+goety_revelation\recipe\valettein_transform.json
+goety_revelation\recipe\valettein_transform_reverse.json
+goety_revelation\tags\block\pickaxe_blocks.json
+goety_revelation\tags\entity_type\prevent_apollyon_discard.json
+goety_revelation\tags\item\apollyon_ritual_item.json
+goety_revelation\tags\item\armors\boots.json
+goety_revelation\tags\item\armors\chestplates.json
+goety_revelation\tags\item\armors\helmets.json
+goety_revelation\tags\item\armors\leggings.json
+goety_revelation\tags\item\armors\spider_chestplates.json
+goety_revelation\tags\item\spiders.json
+goety_revelation\tags\item\tools\bows.json
+goety_revelation\tags\item\tools\swords.json
+goety_revelation\tags\item\tools\tools.json
+goety_revelation\tags\item\tools\tridents.json
+goety_revelation\tags\item\tools\weapons.json
+goety_revelation\tags\item\tools\whips.json
+goety_revelation\weapon_attributes\spectre_whip.json
+goety_revelation\weapon_attributes\valettein.json
+goety_revelation\weapon_attributes\venomous_spider_whip.json
+l2hostility\tags\item\no_seal.json
+minecraft\tags\block\dragon_immune.json
+minecraft\tags\block\mineable\pickaxe.json
+minecraft\tags\block\needs_stone_tool.json
+minecraft\tags\block\wither_immune.json
+minecraft\tags\item\axes.json
+minecraft\tags\item\chest_armor.json
+minecraft\tags\item\foot_armor.json
+minecraft\tags\item\head_armor.json
+minecraft\tags\item\leg_armor.json
+minecraft\tags\item\swords.json
+minecraft\tags\item\tools.json
+
+===== EXTRA IN PORT =====
+curios\tags\item\body.json
+curios\tags\item\charm.json
+curios\tags\item\scroll.json
+goety_revelation\advancement\apocalyptium.json
+goety_revelation\advancement\darkmage.json
+goety_revelation\advancement\ender_keeper.json
+goety_revelation\advancement\gungnir.json
+goety_revelation\advancement\quietus_star.json
+goety_revelation\advancement\valettein.json
+goety_revelation\curios\entities\player.json
+goety_revelation\curios\slots\scroll.json
+goety_revelation\damage_type\doom_arrow.json
+goety_revelation\damage_type\fe_power.json
+goety_revelation\damage_type\quietus.json
+goety_revelation\enchantment\reality_piercer.json
+goety_revelation\jukebox_song\arch_illager.json
+goety_revelation\jukebox_song\arch_illager_remix.json
+goety_revelation\jukebox_song\decisive_moment.json
+goety_revelation\jukebox_song\ice_hermit.json
+goety_revelation\loot_table\entities\ice_hermit.json
+goety_revelation\recipe\ascension_hard_candy.json
+goety_revelation\recipe\broken_ender_keeper.json
+goety_revelation\recipe\eden_scroll.json
+goety_revelation\tags\entity_type\player.json
+goety_revelation\tags\item\no_stealing.json
+minecraft\tags\damage_type\always_hurts_ender_dragons.json
+minecraft\tags\damage_type\bypasses_armor.json
+minecraft\tags\damage_type\bypasses_cooldown.json
+minecraft\tags\damage_type\bypasses_effects.json
+minecraft\tags\damage_type\bypasses_enchantments.json
+minecraft\tags\damage_type\bypasses_invulnerability.json
+minecraft\tags\damage_type\bypasses_resistance.json
+minecraft\tags\damage_type\bypasses_shield.json
+tetra\crafting_effects\aeglos.json
+tetra\crafting_effects\insert_core.json
+tetra\crafting_effects\insert_empty.json
+tetra\crafting_effects\material\apocalyptium_blade.json
+tetra\crafting_effects\material\apocalyptium_hilt.json
+tetra\crafting_effects\treatise\expertise\apocalyptium_ingot.json
+tetra\improvements\sword\bastard_blade\apocalyptium_blade.json
+tetra\improvements\sword\cataclysm_blade\aeglos.json
+tetra\improvements\sword\cataclysm_blade\longinus.json
+tetra\improvements\sword\crucible_blade\apocalyptium_blade.json
+tetra\improvements\sword\executioner_blade\apocalyptium_blade.json
+tetra\improvements\sword\flamberge_blade\apocalyptium_blade.json
+tetra\improvements\sword\gr_blade\aeglos.json
+tetra\improvements\sword\gr_blade\apocalyptium_blade.json
+tetra\improvements\sword\gr_blade\longinus.json
+tetra\improvements\sword\gr_hilt\apocalyptium_hilt.json
+tetra\improvements\sword\gr_hilt\core\insert_core.json
+tetra\improvements\sword\gr_hilt\gr_empty_focus.json
+tetra\improvements\sword\katana_blade\apocalyptium_blade.json
+tetra\improvements\sword\rapier_blade\apocalyptium_blade.json
+tetra\improvements\sword\saber_blade\apocalyptium_blade.json
+tetra\materials\bone\gr_savage_tooth.json
+tetra\materials\bone\gr_venomous_fang.json
+tetra\materials\core\gr_animation_core.json
+tetra\materials\core\gr_hunger_core.json
+tetra\materials\core\gr_mystic_core.json
+tetra\materials\core\gr_wind_core.json
+tetra\materials\fabric\gr_chill_fabric.json
+tetra\materials\fabric\gr_dark_fabric.json
+tetra\materials\fabric\gr_gale_fabric.json
+tetra\materials\fabric\gr_magic_fabric.json
+tetra\materials\fabric\gr_occult_fabric.json
+tetra\materials\fabric\gr_spirit_fabric.json
+tetra\materials\fabric\gr_unholy_fabric.json
+tetra\materials\fuller\goety_unholy_blood.json
+tetra\materials\gem\gr_ice_cube.json
+tetra\materials\gem\gr_jade.json
+tetra\materials\gem\gr_magic_emerald.json
+tetra\materials\gem\gr_soul_emerald.json
+tetra\materials\metal\goety_revelation_apocalyptium_ingot.json
+tetra\materials\metal\gr_cursed_ingot.json
+tetra\materials\metal\gr_dark_ingot.json
+tetra\materials\metal\gr_pale_steel_ingot.json
+tetra\materials\misc\gr_empty_focus.json
+tetra\materials\misc\gr_shadow_essence.json
+tetra\materials\socket\quietus_star.json
+tetra\materials\socket\socket_goety_revelation_doom_medal.json
+tetra\materials\socket\socket_gr_heart_of_the_night.json
+tetra\materials\socket\socket_gr_ice_heart.json
+tetra\materials\socket\socket_gr_ominous_orb.json
+tetra\materials\socket\socket_gr_soul_emerald.json
+tetra\materials\socket\socket_gr_soul_ruby.json
+tetra\materials\socket\socket_gr_void_echo.json
+tetra\materials\socket\socket_gr_void_shard.json
+tetra\materials\wood\gr_haunted_planks.json
+tetra\materials\wood\gr_pine_planks.json
+tetra\materials\wood\gr_rotten_planks.json
+tetra\materials\wood\gr_sky_wood_planks.json
+tetra\materials\wood\gr_steep_planks.json
+tetra\materials\wood\gr_windswept_planks.json
+tetra\modules\sword\basic_blade.json
+tetra\modules\sword\basic_hilt.json
+tetra\modules\sword\heavy_blade.json
+tetra\modules\sword\machete.json
+tetra\modules\sword\shadow_essence_fuller.json
+tetra\modules\sword\short_blade.json
+tetra\modules\sword\unholy_blood_fuller.json
+tetra\schematics\sword\aeglos.json
+tetra\schematics\sword\hilt_empty_core.json
+tetra\schematics\sword\hilt_insert_core.json
+tetra\schematics\sword\longinus.json
+tetra\schematics\sword\reinforced_fuller.json
+tetra\schematics\sword\shadow_essence_fuller.json
+tetra\synergies\double\quietus_star_perk_socket.json
+tetra\synergies\double\quietus_star_socket.json
+tetra\synergies\sword\gr_spell_synergies.json
+
+===== CONTENT DIFF =====
+## curios\tags\item\head.json
++ PORT:     "goety_revelation:halo_of_the_end",
+- ORIG:     "goety_revelation:apollyon_hat"
++ PORT:     "goety_revelation:apollyon_hat"
+- ORIG:   ]
++ PORT:   ]
+- ORIG: }
++ PORT: }
+
+## goety_revelation\loot_table\chests\church_goety_delight_food.json
++ PORT:   "neoforge:conditions": [
+- ORIG:   "pools": [
++ PORT:       "modid": "goetydelight",
+- ORIG:       "entries": [
++ PORT:       "type": "neoforge:mod_loaded"
+- ORIG:         {
++ PORT:     }
+- ORIG:           "items": [
++ PORT:   ],
+- ORIG:             "goetydelight:rejected_dark_meat_soup",
++ PORT:   "pools": [
+- ORIG:             "goetydelight:poached_nether_wart_egg",
++ PORT:     {
+- ORIG:             "goetydelight:spider_egg_bubble_tea",
++ PORT:       "entries": [
+- ORIG:             "goetydelight:nether_style_fried_egg_sandwich",
++ PORT:         {
+- ORIG:             "goetydelight:cooked_shark_fin",
++ PORT:           "name": "goetydelight:rejected_dark_meat_soup",
+- ORIG:             "goetydelight:cooked_bream",
++ PORT:           "type": "minecraft:item",
+- ORIG:             "goetydelight:obsidian_thick_soup",
++ PORT:           "weight": 1
+- ORIG:             "goetydelight:frenzied_fungus_pop_rocks",
++ PORT:         },
+- ORIG:             "goetydelight:poached_spider_egg",
++ PORT:         {
+- ORIG:             "goetydelight:roast_laowang_block",
++ PORT:           "name": "goetydelight:poached_nether_wart_egg",
+- ORIG:             "goetydelight:possible_holy_representative",
++ PORT:           "type": "minecraft:item",
+- ORIG:             "goetydelight:boiling_blood_brew"
++ PORT:           "weight": 1
+- ORIG:           ],
++ PORT:         },
+- ORIG:           "max_count": 4,
++ PORT:         {
+- ORIG:           "min_count": 1,
++ PORT:           "name": "goetydelight:spider_egg_bubble_tea",
+- ORIG:           "required_mod": "goetydelight",
++ PORT:           "type": "minecraft:item",
+- ORIG:           "type": "goety_revelation:distinct_items"
++ PORT:           "weight": 1
+- ORIG:         }
++ PORT:         },
+- ORIG:       ],
++ PORT:         {
+- ORIG:       "rolls": 1
++ PORT:           "name": "goetydelight:nether_style_fried_egg_sandwich",
+- ORIG:     }
++ PORT:           "type": "minecraft:item",
+- ORIG:   ],
++ PORT:           "weight": 1
+- ORIG:   "type": "minecraft:chest"
++ PORT:         },
+- ORIG: }
++ PORT:         {
++ PORT:           "name": "goetydelight:cooked_shark_fin",
++ PORT:           "type": "minecraft:item",
++ PORT:           "weight": 1
++ PORT:         },
++ PORT:         {
++ PORT:           "name": "goetydelight:cooked_bream",
++ PORT:           "type": "minecraft:item",
++ PORT:           "weight": 1
++ PORT:         },
++ PORT:         {
++ PORT:           "name": "goetydelight:obsidian_thick_soup",
++ PORT:           "type": "minecraft:item",
++ PORT:           "weight": 1
++ PORT:         },
++ PORT:         {
++ PORT:           "name": "goetydelight:frenzied_fungus_pop_rocks",
++ PORT:           "type": "minecraft:item",
++ PORT:           "weight": 1
++ PORT:         },
++ PORT:         {
++ PORT:           "name": "goetydelight:poached_spider_egg",
++ PORT:           "type": "minecraft:item",
++ PORT:           "weight": 1
+- ...more lines omitted
+
+## goety_revelation\recipe\arcane_debris.json
++ PORT:   "cookingTime": 20,
+- ORIG:   "conditions": [
++ PORT:   "ingredient": {
+- ORIG:     {
++ PORT:     "item": "irons_spellbooks:raw_mithril"
+- ORIG:       "modid": "irons_spellbooks",
++ PORT:   },
+- ORIG:       "type": "neoforge:mod_loaded"
++ PORT:   "neoforge:conditions": [
+- ORIG:     }
++ PORT:     {
+- ORIG:   ],
++ PORT:       "modid": "irons_spellbooks",
+- ORIG:   "cookingTime": 20,
++ PORT:       "type": "neoforge:mod_loaded"
+- ORIG:   "ingredient": {
++ PORT:     }
+- ORIG:     "item": "irons_spellbooks:raw_mithril"
++ PORT:   ],
+- ORIG:   },
+
+## goety_revelation\recipe\blessing_scroll.json
++ PORT:   "activation_item": {
+- ORIG:   "conditions": [
++ PORT:     "item": "minecraft:paper"
+- ORIG:     {
++ PORT:   },
+- ORIG:       "modid": "enigmaticlegacy",
++ PORT:   "craftType": "sky",
+- ORIG:       "type": "neoforge:mod_loaded"
++ PORT:   "duration": 10,
+- ORIG:     }
++ PORT:   "ingredients": [
+- ORIG:   ],
++ PORT:     {
+- ORIG:   "key": {
++ PORT:       "item": "minecraft:nautilus_shell"
+- ORIG:     "B": {
++ PORT:     },
+- ORIG:       "item": "minecraft:sunflower"
++ PORT:     {
+- ORIG:     },
++ PORT:       "item": "minecraft:sunflower"
+- ORIG:     "F": {
++ PORT:     },
+- ORIG:       "item": "minecraft:feather"
++ PORT:     {
+- ORIG:     },
++ PORT:       "item": "minecraft:feather"
+- ORIG:     "H": {
++ PORT:     },
+- ORIG:       "item": "enigmaticlegacy:earth_heart"
++ PORT:     {
+- ORIG:     },
++ PORT:       "item": "minecraft:ink_sac"
+- ORIG:     "I": {
++ PORT:     },
+- ORIG:       "item": "minecraft:ink_sac"
++ PORT:     {
+- ORIG:     },
++ PORT:       "item": "minecraft:gold_ingot"
+- ORIG:     "M": {
++ PORT:     },
+- ORIG:       "item": "minecraft:nautilus_shell"
++ PORT:     {
+- ORIG:     },
++ PORT:       "item": "minecraft:heart_of_the_sea"
+- ORIG:     "R": {
++ PORT:     }
+- ORIG:       "item": "minecraft:gold_ingot"
++ PORT:   ],
+- ORIG:     },
++ PORT:   "result": {
+- ORIG:     "X": {
++ PORT:     "id": "goety_revelation:blessing_scroll"
+- ORIG:       "item": "enigmaticlegacy:darkest_scroll"
++ PORT:   },
+- ORIG:     }
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 20,
+- ORIG:   "pattern": [
++ PORT:   "type": "goety:ritual"
+- ORIG:     "MHM",
++ PORT: }
+- ORIG:     "IXF",
+- ORIG:     "RBR"
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:blessing_scroll"
+- ORIG:   },
+- ORIG:   "type": "minecraft:crafting_shaped"
+- ORIG: }
+
+## goety_revelation\recipe\bow_of_revelation.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety:hunters_bow"
++ PORT:       "item": "goety_revelation:apocalyptium_ingot"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "craftType": "master_forge",
++ PORT:     "H": {
+- ORIG:   "duration": 50,
++ PORT:       "item": "goety_revelation:haunted_whip_hilt"
+- ORIG:   "ingredients": [
++ PORT:     },
+- ORIG:     {
++ PORT:     "M": {
+- ORIG:       "item": "goety:dark_ingot"
++ PORT:       "item": "goety_revelation:mystery_fragment"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     "S": {
+- ORIG:       "item": "goety:mystic_core"
++ PORT:       "item": "minecraft:string"
+- ORIG:     },
++ PORT:     }
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "minecraft:dragon_breath"
++ PORT:   "pattern": [
+- ORIG:     },
++ PORT:     " AS",
+- ORIG:     {
++ PORT:     "MHS",
+- ORIG:       "item": "goety_revelation:broken_halo"
++ PORT:     " AS"
+- ORIG:     }
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:   "ritual_type": "goety:craft",
++ PORT: }
+- ORIG:   "soulCost": 20,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\eerie_axe.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "minecraft:iron_axe"
++ PORT:       "item": "goety_revelation:apocalyptium_ingot"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "craftType": "forge",
++ PORT:     "D": {
+- ORIG:   "duration": 10,
++ PORT:       "item": "goety_revelation:doom_icon"
+- ORIG:   "ingredients": [
++ PORT:     },
+- ORIG:     {
++ PORT:     "H": {
+- ORIG:       "item": "goety:ectoplasm"
++ PORT:       "item": "goety_revelation:haunted_whip_hilt"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     "S": {
+- ORIG:       "tag": "forge:ender_pearls"
++ PORT:       "item": "minecraft:stick"
+- ORIG:     },
++ PORT:     }
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "goety:cursed_ingot"
++ PORT:   "pattern": [
+- ORIG:     },
++ PORT:     "AD ",
+- ORIG:     {
++ PORT:     "AS ",
+- ORIG:       "tag": "forge:gems/diamond"
++ PORT:     " HS"
+- ORIG:     },
++ PORT:   ],
+- ORIG:     {
++ PORT:   "result": {
+- ORIG:       "tag": "goety:haunted_logs"
++ PORT:     "id": "goety_revelation:eerie_axe"
+- ORIG:     }
++ PORT:   },
+- ORIG:   ],
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:   "result": {
++ PORT: }
+- ORIG:     "id": "goety_revelation:eerie_axe"
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 1,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\enchant\reality_piercer.json
++ PORT:   "activation_item": {
+- ORIG:   "activation_item": [
++ PORT:     "item": "minecraft:book"
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "minecraft:book"
++ PORT:   "craftType": "magic",
+- ORIG:     },
++ PORT:   "duration": 30,
+- ORIG:     {
++ PORT:   "enchantment": "goety_revelation:reality_piercer",
+- ORIG:       "enchantment": "goety_revelation:reality_piercer",
++ PORT:   "ingredients": [
+- ORIG:       "level": {
++ PORT:     {
+- ORIG:         "max": 2,
++ PORT:       "item": "goety:occult_fabric"
+- ORIG:         "min": 0
++ PORT:     },
+- ORIG:       },
++ PORT:     {
+- ORIG:       "type": "goety_revelation:enchantment"
++ PORT:       "components": {
+- ORIG:     }
++ PORT:         "minecraft:potion_contents": {
+- ORIG:   ],
++ PORT:           "potion": "goety_revelation:strong_counterspell"
+- ORIG:   "craftType": "magic",
++ PORT:         }
+- ORIG:   "duration": 30,
++ PORT:       },
+- ORIG:   "enchant": {
++ PORT:       "items": [
+- ORIG:     "level": {
++ PORT:         "minecraft:potion"
+- ORIG:       "max": 2,
++ PORT:       ],
+- ORIG:       "min": 0
++ PORT:       "type": "neoforge:components"
+- ORIG:     }
++ PORT:     },
+- ORIG:   },
++ PORT:     {
+- ORIG:   "enchantment": "goety_revelation:reality_piercer",
++ PORT:       "item": "goety:fanged_dagger"
+- ORIG:   "ingredients": [
++ PORT:     }
+- ORIG:     {
++ PORT:   ],
+- ORIG:       "item": "goety:occult_fabric"
++ PORT:   "result": {
+- ORIG:     },
++ PORT:     "id": "minecraft:enchanted_book"
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "minecraft:potion",
++ PORT:   "ritual_type": "goety:enchant",
+- ORIG:       "nbt": "{\"Potion\":\"goety_revelation:strong_counterspell\"}",
++ PORT:   "soulCost": 100,
+- ORIG:       "type": "forge:nbt"
++ PORT:   "type": "goety:ritual",
+- ORIG:     },
++ PORT:   "xpLevelCost": 10
+- ORIG:     {
++ PORT: }
+- ORIG:       "item": "goety:fanged_dagger"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "minecraft:enchanted_book"
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:enchant",
+- ORIG:   "soulCost": 100,
+- ORIG:   "type": "goety:ritual",
+- ORIG:   "xpLevelCost": 10
+- ORIG: }
+
+## goety_revelation\recipe\enchant\reality_piercer_lvl4.json
++ PORT:     "components": {
+- ORIG:     "enchantment": "goety_revelation:reality_piercer",
++ PORT:       "minecraft:stored_enchantments": {
+- ORIG:     "level": 3,
++ PORT:         "levels": {
+- ORIG:     "type": "goety_revelation:enchantment"
++ PORT:           "goety_revelation:reality_piercer": 3
+- ORIG:   },
++ PORT:         }
+- ORIG:   "craftType": "magic",
++ PORT:       }
+- ORIG:   "duration": 30,
++ PORT:     },
+- ORIG:   "enchant": {
++ PORT:     "items": [
+- ORIG:     "level": 3
++ PORT:       "minecraft:enchanted_book"
+- ORIG:   },
++ PORT:     ],
+- ORIG:   "enchantment": "goety_revelation:reality_piercer",
++ PORT:     "type": "neoforge:components"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "craftType": "magic",
+- ORIG:       "item": "goety:refuse_bottle"
++ PORT:   "duration": 30,
+- ORIG:     },
++ PORT:   "ingredients": [
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:shadow_essence"
++ PORT:       "item": "goety:refuse_bottle"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:forbidden_piece"
++ PORT:       "item": "goety:shadow_essence"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:forbidden_piece"
++ PORT:       "item": "goety:forbidden_piece"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:forbidden_piece"
++ PORT:       "item": "goety:forbidden_piece"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "minecraft:feather"
++ PORT:       "item": "goety:forbidden_piece"
+- ORIG:     }
++ PORT:     },
+- ORIG:   ],
++ PORT:     {
+- ORIG:   "result": {
++ PORT:       "item": "minecraft:feather"
+- ORIG:     "id": "minecraft:enchanted_book"
++ PORT:     }
+- ORIG:   },
++ PORT:   ],
+- ORIG:   "ritual_type": "goety:enchant",
++ PORT:   "result": {
+- ORIG:   "soulCost": 150,
++ PORT:     "components": {
+- ORIG:   "type": "goety:ritual",
++ PORT:       "minecraft:stored_enchantments": {
+- ORIG:   "xpLevelCost": 10
++ PORT:         "levels": {
+- ORIG: }
++ PORT:           "goety_revelation:reality_piercer": 4
++ PORT:         }
++ PORT:       }
++ PORT:     },
+- ...more lines omitted
+
+## goety_revelation\recipe\enchant\reality_piercer_lvl5.json
++ PORT:     "components": {
+- ORIG:     "enchantment": "goety_revelation:reality_piercer",
++ PORT:       "minecraft:stored_enchantments": {
+- ORIG:     "level": 4,
++ PORT:         "levels": {
+- ORIG:     "type": "goety_revelation:enchantment"
++ PORT:           "goety_revelation:reality_piercer": 4
+- ORIG:   },
++ PORT:         }
+- ORIG:   "craftType": "magic",
++ PORT:       }
+- ORIG:   "duration": 30,
++ PORT:     },
+- ORIG:   "enchant": {
++ PORT:     "items": [
+- ORIG:     "level": 4
++ PORT:       "minecraft:enchanted_book"
+- ORIG:   },
++ PORT:     ],
+- ORIG:   "enchantment": "goety_revelation:reality_piercer",
++ PORT:     "type": "neoforge:components"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "craftType": "magic",
+- ORIG:       "item": "goety:fanged_dagger"
++ PORT:   "duration": 30,
+- ORIG:     },
++ PORT:   "ingredients": [
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:unholy_blood"
++ PORT:       "item": "goety:fanged_dagger"
+- ORIG:     },
++ PORT:     },
+- ORIG:     {
++ PORT:     {
+- ORIG:       "item": "goety:forbidden_fragment"
++ PORT:       "item": "goety:unholy_blood"
+- ORIG:     }
++ PORT:     },
+- ORIG:   ],
++ PORT:     {
+- ORIG:   "result": {
++ PORT:       "item": "goety:forbidden_fragment"
+- ORIG:     "id": "minecraft:enchanted_book"
++ PORT:     }
+- ORIG:   },
++ PORT:   ],
+- ORIG:   "ritual_type": "goety:enchant",
++ PORT:   "result": {
+- ORIG:   "soulCost": 200,
++ PORT:     "components": {
+- ORIG:   "type": "goety:ritual",
++ PORT:       "minecraft:stored_enchantments": {
+- ORIG:   "xpLevelCost": 10
++ PORT:         "levels": {
+- ORIG: }
++ PORT:           "goety_revelation:reality_piercer": 5
++ PORT:         }
++ PORT:       }
++ PORT:     },
++ PORT:     "id": "minecraft:enchanted_book"
++ PORT:   },
++ PORT:   "ritual_type": "goety:craft",
++ PORT:   "soulCost": 200,
++ PORT:   "type": "goety:ritual"
++ PORT: }
+
+## goety_revelation\recipe\ender_keeper_sword.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:broken_ender_keeper"
++ PORT:       "item": "goety_revelation:apocalyptium_ingot"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "craftType": "end",
++ PORT:     "N": {
+- ORIG:   "duration": 32,
++ PORT:       "item": "minecraft:netherite_ingot"
+- ORIG:   "ingredients": [
++ PORT:     },
+- ORIG:     {
++ PORT:     "S": {
+- ORIG:       "item": "goety:void_flash_focus"
++ PORT:       "item": "minecraft:stick"
+- ORIG:     },
++ PORT:     }
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "goety:thunderstorm_focus"
++ PORT:   "pattern": [
+- ORIG:     },
++ PORT:     " A ",
+- ORIG:     {
++ PORT:     "ANA",
+- ORIG:       "item": "goety:blink_focus"
++ PORT:     " S "
+- ORIG:     },
++ PORT:   ],
+- ORIG:     {
++ PORT:   "result": {
+- ORIG:       "item": "goety:end_walk_focus"
++ PORT:     "id": "goety_revelation:ender_keeper_sword"
+- ORIG:     },
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:philosophers_stone"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:razor_wind_focus"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:ender_keeper_sword"
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 50,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\eternal_watch.json
++ PORT:     "item": "goety_revelation:random_display"
+- ORIG:     "type": "goety_revelation:te_craft"
+
+## goety_revelation\recipe\eternal_waystone.json
++ PORT:     "id": "goety_revelation:eternal_waystone"
+- ORIG:     "id": "goety_revelation:eternal_waystone",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 10,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 10,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\gold_crown.json
++ PORT:   "craftType": "forge",
+- ORIG:   "conditions": [
++ PORT:   "duration": 50,
+- ORIG:     {
++ PORT:   "ingredients": [
+- ORIG:       "modid": "irons_spellbooks",
++ PORT:     {
+- ORIG:       "type": "neoforge:mod_loaded"
++ PORT:       "item": "goety:philosophers_stone"
+- ORIG:     }
++ PORT:     },
+- ORIG:   ],
++ PORT:     {
+- ORIG:   "craftType": "forge",
++ PORT:       "item": "goety:soul_ruby"
+- ORIG:   "duration": 50,
++ PORT:     },
+- ORIG:   "ingredients": [
++ PORT:       "item": "minecraft:echo_shard"
+- ORIG:       "item": "goety:philosophers_stone"
++ PORT:       "item": "goety_revelation:broken_halo"
+- ORIG:       "item": "goety:soul_ruby"
++ PORT:       "item": "irons_spellbooks:cooldown_upgrade_orb"
+- ORIG:       "item": "minecraft:echo_shard"
++ PORT:       "item": "irons_spellbooks:mana_upgrade_orb"
+- ORIG:       "item": "goety_revelation:broken_halo"
++ PORT:     }
+- ORIG:     },
++ PORT:   ],
+- ORIG:     {
++ PORT:   "neoforge:conditions": [
+- ORIG:       "item": "irons_spellbooks:cooldown_upgrade_orb"
++ PORT:     {
+- ORIG:     },
++ PORT:       "modid": "irons_spellbooks",
+- ORIG:     {
++ PORT:       "type": "neoforge:mod_loaded"
+- ORIG:       "item": "irons_spellbooks:mana_upgrade_orb"
+
+## goety_revelation\recipe\gungnir.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "minecraft:trident"
++ PORT:       "item": "goety_revelation:apocalyptium_ingot"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "craftType": "master_forge",
++ PORT:     "D": {
+- ORIG:   "duration": 10,
++ PORT:       "item": "goety_revelation:doom_medal"
+- ORIG:   "ingredients": [
++ PORT:     },
+- ORIG:     {
++ PORT:     "L": {
+- ORIG:       "item": "goety_revelation:apocalyptium_ingot"
++ PORT:       "item": "goety_revelation:the_tip_of_the_longinus"
+- ORIG:     },
++ PORT:     }
+- ORIG:     {
++ PORT:   },
+- ORIG:       "item": "goety_revelation:apocalyptium_ingot"
++ PORT:   "pattern": [
+- ORIG:     },
++ PORT:     " L ",
+- ORIG:     {
++ PORT:     " A ",
+- ORIG:       "item": "goety:fire_blast_focus"
++ PORT:     " D "
+- ORIG:     },
++ PORT:   ],
+- ORIG:     {
++ PORT:   "result": {
+- ORIG:       "item": "goety:unholy_blood"
++ PORT:     "id": "goety_revelation:gungnir"
+- ORIG:     },
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:entangling_focus"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "minecraft:blaze_rod"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "minecraft:blaze_rod"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "research": "lord",
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:gungnir"
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 400,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_boots.json
++ PORT:     "id": "goety_revelation:spectre_boots"
+- ORIG:     "id": "goety_revelation:spectre_boots",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_chestplate.json
++ PORT:     "id": "goety_revelation:spectre_chestplate"
+- ORIG:     "id": "goety_revelation:spectre_chestplate",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_darkmage_boots.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spectre_boots"
++ PORT:       "item": "goety_revelation:spectre_boots"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "minecraft:phantom_membrane"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spectre_darkmage_boots"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "minecraft:sculk_shrieker"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:hunger_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spectre_darkmage_boots",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_darkmage_chestplate.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spectre_chestplate"
++ PORT:       "item": "goety_revelation:spectre_chestplate"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "minecraft:phantom_membrane"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spectre_darkmage_chestplate"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "minecraft:sculk_shrieker"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:hunger_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spectre_darkmage_chestplate",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_darkmage_helmet.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spectre_helmet"
++ PORT:       "item": "goety_revelation:spectre_helmet"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "minecraft:phantom_membrane"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spectre_darkmage_helmet"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "minecraft:sculk_shrieker"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:hunger_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spectre_darkmage_helmet",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_darkmage_leggings.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spectre_leggings"
++ PORT:       "item": "goety_revelation:spectre_leggings"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "minecraft:phantom_membrane"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spectre_darkmage_leggings"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "minecraft:sculk_shrieker"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:hunger_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:spirit_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spectre_darkmage_leggings",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_helmet.json
++ PORT:     "id": "goety_revelation:spectre_helmet"
+- ORIG:     "id": "goety_revelation:spectre_helmet",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spectre_leggings.json
++ PORT:     "id": "goety_revelation:spectre_leggings"
+- ORIG:     "id": "goety_revelation:spectre_leggings",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_boots.json
++ PORT:     "id": "goety_revelation:spider_boots"
+- ORIG:     "id": "goety_revelation:spider_boots",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_chestplate.json
++ PORT:     "id": "goety_revelation:spider_chestplate"
+- ORIG:     "id": "goety_revelation:spider_chestplate",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_darkmage_boots.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spider_boots"
++ PORT:       "item": "goety_revelation:spider_boots"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "goety_revelation:spider_fang"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spider_darkmage_boots"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:spider_nest"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:mystic_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spider_darkmage_boots",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_darkmage_chestplate.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spider_chestplate"
++ PORT:       "item": "goety_revelation:spider_chestplate"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "goety_revelation:spider_fang"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spider_darkmage_chestplate"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:spider_nest"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:mystic_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spider_darkmage_chestplate",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_darkmage_helmet.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spider_helmet"
++ PORT:       "item": "goety_revelation:spider_helmet"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "goety_revelation:spider_fang"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spider_darkmage_helmet"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:spider_nest"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:mystic_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spider_darkmage_helmet",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_darkmage_leggings.json
++ PORT:   "key": {
+- ORIG:   "activation_item": {
++ PORT:     "A": {
+- ORIG:     "item": "goety_revelation:spider_leggings"
++ PORT:       "item": "goety_revelation:spider_leggings"
+- ORIG:   },
++ PORT:     },
+- ORIG:   "conditions": [
++ PORT:     "F": {
+- ORIG:     {
++ PORT:       "item": "goety_revelation:spider_fang"
+- ORIG:       "type": "neoforge:not",
++ PORT:     }
+- ORIG:       "value": {
++ PORT:   },
+- ORIG:         "modid": "irons_spellbooks",
++ PORT:   "pattern": [
+- ORIG:         "type": "neoforge:mod_loaded"
++ PORT:     " F ",
+- ORIG:       }
++ PORT:     "FAF",
+- ORIG:     }
++ PORT:     " F "
+- ORIG:   ],
++ PORT:   ],
+- ORIG:   "craftType": "master_forge",
++ PORT:   "result": {
+- ORIG:   "duration": 30,
++ PORT:     "id": "goety_revelation:spider_darkmage_leggings"
+- ORIG:   "ingredients": [
++ PORT:   },
+- ORIG:     {
++ PORT:   "type": "minecraft:crafting_shaped"
+- ORIG:       "item": "goety:spider_nest"
++ PORT: }
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:mystic_core"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:occult_fabric"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     },
+- ORIG:     {
+- ORIG:       "item": "goety:dark_ingot"
+- ORIG:     }
+- ORIG:   ],
+- ORIG:   "result": {
+- ORIG:     "id": "goety_revelation:spider_darkmage_leggings",
+- ORIG:     "keepingNBT": true
+- ORIG:   },
+- ORIG:   "ritual_type": "goety:craft",
+- ORIG:   "soulCost": 25,
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_helmet.json
++ PORT:     "id": "goety_revelation:spider_helmet"
+- ORIG:     "id": "goety_revelation:spider_helmet",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\spider_leggings.json
++ PORT:     "id": "goety_revelation:spider_leggings"
+- ORIG:     "id": "goety_revelation:spider_leggings",
++ PORT:   },
+- ORIG:     "keepingNBT": true
++ PORT:   "ritual_type": "goety:craft",
+- ORIG:   },
++ PORT:   "soulCost": 5,
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:   "type": "goety:ritual"
+- ORIG:   "soulCost": 5,
++ PORT: }
+- ORIG:   "type": "goety:ritual"
+- ORIG: }
+
+## goety_revelation\recipe\summon_apostle_servant.json
++ PORT:       "item": "minecraft:bow"
+- ORIG:       "tag": "forge:tools/bows"
+
+## goety_revelation\recipe\the_end_ritual.json
++ PORT:     "components": {
+- ORIG:     "id": "goety_revelation:halo_of_the_end"
++ PORT:       "minecraft:enchantments": {
+- ORIG:   },
++ PORT:         "levels": {
+- ORIG:   "ritual_type": "goety:craft",
++ PORT:           "minecraft:binding_curse": 1
+- ORIG:   "soulCost": 1000,
++ PORT:         }
+- ORIG:   "type": "goety:ritual"
++ PORT:       }
+- ORIG: }
++ PORT:     },
++ PORT:     "id": "goety_revelation:halo_of_the_end"
++ PORT:   },
++ PORT:   "ritual_type": "goety:craft",
++ PORT:   "soulCost": 1000,
++ PORT:   "type": "goety:ritual"
++ PORT: }
+
+## minecraft\tags\item\music_discs.json
++ PORT:     "goety_revelation:disc_ice_disc",
+- ORIG:     "goety_revelation:disc_arch_illager_remix",
++ PORT:     "goety_revelation:disc_arch_illager_remix",
+- ORIG:     "goety_revelation:disc_decisive_moment_disc",
++ PORT:     "goety_revelation:disc_decisive_moment_disc"
+- ORIG:     "goety_revelation:disc_ice_disc"
+

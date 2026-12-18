@@ -1,0 +1,3 @@
+datapack list enabled
+reload
+tellraw @a [{"text":"RELOADED_REV"}]

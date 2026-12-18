@@ -1,0 +1,127 @@
+﻿### goety_revelation|chests/church_bonus  [data/goety_revelation/loot_tables/chests/church_bonus.json]
+.pools[0].functions[0]#keys : ORIG=function,levels,treasure | PORT=function,levels,options
+.pools[0].functions[0].options : ORIG=<<MISSING>> | PORT=#minecraft:on_random_loot
+.pools[0].functions[0].treasure : ORIG=False | PORT=<<MISSING>>
+.pools[12].entries[0]#keys : ORIG=name,type | PORT=type,value
+.pools[12].entries[0].name : ORIG=goety_revelation:chests/church_pottery_sherds | PORT=<<MISSING>>
+.pools[12].entries[0].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_pottery_sherds
+.pools[14].entries[0]#keys : ORIG=name,type | PORT=type,value
+.pools[14].entries[0].name : ORIG=goety_revelation:chests/church_shade_block | PORT=<<MISSING>>
+.pools[14].entries[0].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_shade_block
+.pools[7].entries[0]#keys : ORIG=name,type | PORT=type,value
+.pools[7].entries[0].name : ORIG=goety_revelation:chests/church_supplies | PORT=<<MISSING>>
+.pools[7].entries[0].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_supplies
+
+### goety_revelation|chests/church_materials  [data/goety_revelation/loot_tables/chests/church_materials.json]
+.pools[0].entries[0]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[0].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core | PORT=<<MISSING>>
+.pools[0].entries[0].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core
+.pools[0].entries[1]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[1].name : ORIG=goety_revelation:chests/church_materials/cores/hunger_core | PORT=<<MISSING>>
+.pools[0].entries[1].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/hunger_core
+.pools[0].entries[10]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[10].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[10].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_mystic_core
+.pools[0].entries[11]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[11].name : ORIG=goety_revelation:chests/church_materials/cores/wind_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[11].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/wind_core_and_mystic_core
+.pools[0].entries[12]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[12].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_wind_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[12].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_wind_core_and_mystic_core
+.pools[0].entries[13]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[13].name : ORIG=goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[13].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core_and_mystic_core
+.pools[0].entries[14]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[14].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[14].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core_and_mystic_core
+.pools[0].entries[2]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[2].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core | PORT=<<MISSING>>
+.pools[0].entries[2].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core
+.pools[0].entries[3]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[3].name : ORIG=goety_revelation:chests/church_materials/cores/wind_core | PORT=<<MISSING>>
+.pools[0].entries[3].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/wind_core
+.pools[0].entries[4]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[4].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_wind_core | PORT=<<MISSING>>
+.pools[0].entries[4].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_wind_core
+.pools[0].entries[5]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[5].name : ORIG=goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core | PORT=<<MISSING>>
+.pools[0].entries[5].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core
+.pools[0].entries[6]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[6].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core | PORT=<<MISSING>>
+.pools[0].entries[6].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core
+.pools[0].entries[7]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[7].name : ORIG=goety_revelation:chests/church_materials/cores/mystic_core | PORT=<<MISSING>>
+.pools[0].entries[7].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/mystic_core
+.pools[0].entries[8]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[8].name : ORIG=goety_revelation:chests/church_materials/cores/animation_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[8].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/animation_core_and_mystic_core
+.pools[0].entries[9]#keys : ORIG=name,type,weight | PORT=type,value,weight
+.pools[0].entries[9].name : ORIG=goety_revelation:chests/church_materials/cores/hunger_core_and_mystic_core | PORT=<<MISSING>>
+.pools[0].entries[9].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_materials/cores/hunger_core_and_mystic_core
+.pools[11].entries[0]#keys : ORIG=name,type | PORT=type,value
+.pools[11].entries[0].name : ORIG=goety_revelation:chests/church_bonus | PORT=<<MISSING>>
+.pools[11].entries[0].value : ORIG=<<MISSING>> | PORT=goety_revelation:chests/church_bonus
+.pools[12].functions[0]#keys : ORIG=function,levels,treasure | PORT=function,levels,options
+.pools[12].functions[0].options : ORIG=<<MISSING>> | PORT=#minecraft:on_random_loot
+.pools[12].functions[0].treasure : ORIG=False | PORT=<<MISSING>>
+.pools[14].functions[0]#keys : ORIG=function,levels,treasure | PORT=function,levels,options
+.pools[14].functions[0].options : ORIG=<<MISSING>> | PORT=#minecraft:on_random_loot
+.pools[14].functions[0].treasure : ORIG=False | PORT=<<MISSING>>
+
+### goety_revelation|chests/frostyard  [data/goety_revelation/loot_tables/chests/frostyard.json]
+.pools[0]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[0].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[0].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[0].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[1]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[1].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[1].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[1].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[2]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[2].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[2].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[2].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[3]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[3].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[3].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[3].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[4]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[4].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[4].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[4].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[5]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[5].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+
+### goety_revelation|entities/ice_hermit  [data/revelationfix/loot_tables/entities/ice_hermit.json]
+.pools[0]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[0].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+.pools[0].entries[0].functions[0]#keys : ORIG=count,function | PORT=add,count,function
+.pools[0].entries[0].functions[0].add : ORIG=<<MISSING>> | PORT=False
+.pools[1]#keys : ORIG=entries,rolls | PORT=bonus_rolls,entries,rolls
+.pools[1].bonus_rolls : ORIG=<<MISSING>> | PORT=0
+
+### goety_revelation|inject/chests/goety_revelation/church_food  [data/goety_revelation/loot_tables/inject/chests/goety_revelation/church_food.json]
+#keys : ORIG=pools,type | PORT=neoforge:conditions,pools,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=farmersdelight
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+
+### goety_revelation|inject/chests/goety_revelation/church_food_2  [data/goety_revelation/loot_tables/inject/chests/goety_revelation/church_food_2.json]
+#keys : ORIG=pools,type | PORT=neoforge:conditions,pools,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=2
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=farmersdelight
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.neoforge:conditions[1]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[1].modid : ORIG=<<MISSING>> | PORT=nethersdelight
+.neoforge:conditions[1].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+
+### goety_revelation|inject/entities/goety/brood_mother  [data/goety_revelation/loot_tables/inject/entities/goety/brood_mother.json]
+.pools[0].entries[0].functions[1]#keys : ORIG=count,function | PORT=count,enchantment,function
+.pools[0].entries[0].functions[1].enchantment : ORIG=<<MISSING>> | PORT=minecraft:looting
+.pools[0].entries[0].functions[1].function : ORIG=minecraft:looting_enchant | PORT=minecraft:enchanted_count_increase
+.pools[1].entries[0].functions[1]#keys : ORIG=count,function | PORT=count,enchantment,function
+.pools[1].entries[0].functions[1].enchantment : ORIG=<<MISSING>> | PORT=minecraft:looting
+.pools[1].entries[0].functions[1].function : ORIG=minecraft:looting_enchant | PORT=minecraft:enchanted_count_increase
+

@@ -1,0 +1,25 @@
+Ice Hermit autotest - post-run cleanup verification
+Time: 2026-12-02 05:10 (Asia/Shanghai)
+
+Test save deleted: YES (saves/at_hermit_20261202 no longer exists)
+Leftover java processes: 0
+
+playerdata readback before deleting the save:
+  playerGameType = 1 (creative)
+  Health = 20.0
+  active_effects = None
+  minecraft:generic.max_health base = 20.0
+
+block at (0,149,0) after cleanup = minecraft:air (test platform removed)
+block at (0,150,0) after cleanup = minecraft:air
+
+cleanup function executed:
+  kill ice_hermit / hermit_glacial_wall / all non-player entities
+  effect clear @a
+  gamemode creative @a
+  max_health base -> 20
+  fill platform area with air
+  forceload remove
+  restore difficulty/time/weather/gamerules
+
+Evidence: evidence_AT_H.txt lines 37 and 40 (CLEANUP_DONE, DONE)

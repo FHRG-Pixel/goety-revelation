@@ -1,0 +1,67 @@
+C10 霜原 BOSS（冰霜隐士）生存战实机验证 — 2026-11-14
+========================================================
+环境
+- 版本：1.21.1-NeoForge_21.1.265，单人世界 frostyard_probe2
+- 进程：java PID 2792（15:00:35 启动，@_tmp_argfile_frost.txt，后台）
+- 画面：854x480 窗口 / 852x480 截图
+- 模组 jar：16,261,170 字节，SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43（本轮未改代码）
+- 存档备份：..\_save_backup_frostyard_probe2_pre_c10_20261114\（546 文件）
+
+操作通道
+- 输入：_tmp_seq.ps1（PostMessage 左键长按 hold:ms；pcmd 走聊天栏）
+- 读数：/data get 的 System CHAT 输出写入
+  C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\logs\latest.log
+  （免截图 OCR；本条为既有结论，本轮继续沿用）
+- 玩法：全程生存模式；玩家用真实近战压血，未使用 /kill，未使用 generic_kill
+
+判据 1：半血触发仪式
+- 触发：真实近战把血量压到半血以下；跨半血那一击由
+  /damage <boss> 20 minecraft:player_attack by @s 交付（命令交付，如实标注；真实近战此击未能稳定命中）
+- 触发后读数：RitualTriggered=1b
+- 仪式进行中读数：HermitPhase=1（与模组内 Goety 同名键区分：此处取 goety_revelation:ice_hermit 实体自身 NBT）
+- RitualTicks 155 → 27：600 tick 倒计时在正常推进（两次间隔读数）
+- 触发前血量：
+  - 128.0f（命令交付跨半血一击之前）
+  - 134.41595f（另一次真实近战后的前值记录）
+
+判据 2：仪式结算
+- 仪式跑满后读数：HermitPhase=2
+- 血量：201.0f = 268.0f(max) × 0.75，符合 endRitual(false) → setHealth(maxHealth*0.75)
+- 旁证：java_console.log 15:56:55、15:57:51 两条 "拥有以下实体数据：201.0f" 可复现
+- 仪式柱未在仪式内被击碎（BrokenPillars=0 语义对应：四柱全部存活才会回血并进入 phase 2）
+
+判据 3：仪式冰柱放大
+- 仪式柱 NBT：HermitRitualPillar=1b，HermitRitualIndex 有值，坐标 [8228.5, 67.0625, 11188.5]
+- 代码：HermitGlacialWall#getPillarScale() 仪式柱返回 1.3F，普通柱 1.0F
+- 实机截图：c10_67_pillars.png、c10_68_pillars2.png、c10_70_pillar_nbt.png、c10_71_ritual_live.png
+- 证据强度说明：仪式柱位于清出的 3×3 竖井内，且模组聊天气泡遮挡了同框区域；
+  未取得“普通柱与仪式柱并排”的干净定量对比截图。结论依据 = 代码 1.3 + 仪式柱 NBT 标记 + 实机可见柱体（非同框并排定量）
+
+过程事故与偏差（照实记录）
+1. 初次 /tp 到高空后坠落死亡（“从高处摔了下来”），重生后重来，不计入战斗结论。
+2. 自然刷新的 BOSS 于 15:12:05 意外死亡（触发 kill_ice_hermit 进度；疑卡入冰结构窒息，非玩家击杀）。
+   改用 /summon goety_revelation:ice_hermit {ArenaCenter:...,ArenaRotation:"CLOCKWISE_180",PersistenceRequired:1b} 替换，特此注明。
+3. 前两次仪式早退：四角仪式柱位置被竞技场结构占据，noCollision 失败 → 全部判 broken → 仪式立即中断（phase 直接 2、无回血）。
+   修复：清理四角 3×3 竖井（/fill 8187 67 11147 8189 80 11149 air 等四组），之后仪式可跑满 600 tick。
+4. 玩家在仪式中被冻死一次（“被寒冰隐士冻死”）：领域半径 48，极寒伤害高。
+   处理：抗性 V（/effect give @s minecraft:resistance 1200 4 true）+ 站到距中心 52+ 格观察，存活通过。
+5. 死亡界面重生按钮位置在 (427,287)，lclick 成功；sinput 因窗口坐标偏移不可靠，未用于关键操作。
+6. 近战命中困难（BOSS 冰墙 + 瞬移）：5 次真实命中 268→134.416、6 次 268→59.09；
+   最后一击为命令交付（见上）。
+
+截图索引
+c10_00_loaded ... c10_13_ritual   进场/装备/BOSS NBT/位置
+c10_14..c10_21                    自然 BOSS 死亡与替换召唤前检查
+c10_22..c10_33                    替换 BOSS、真实近战压血、仪式触发、死亡与重生流程
+c10_40..c10_62                    远距离观察、清角、第三次战斗与压血
+c10_63_ritual_start / c10_64_ritual_done / c10_65_ritual_observe / c10_66_regen_check
+c10_67_pillars / c10_68_pillars2  仪式柱实机
+c10_69_ready / c10_70_pillar_nbt  仪式柱 NBT 回读
+c10_71_ritual_live / c10_72_post_ritual  仪式进行中 / 仪式结束后
+c10_73_flat                       区域平整
+c10_thread_dump.txt               卡顿时刻线程转储（非判据，仅存档）
+
+结论
+- RitualTriggered=1b、HermitPhase=1→2、Health 201.0f（0.75×268）均实机通过。
+- 仪式柱 HermitRitualPillar=1b + 代码 getPillarScale()=1.3 成立；
+  实机“与普通冰柱并排尺寸差”截图未取得，证据强度已在上面如实降级标注。

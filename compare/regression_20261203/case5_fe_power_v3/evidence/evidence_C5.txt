@@ -1,0 +1,81 @@
+﻿[12:29:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] READY1
+[12:29:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c5:setup]
+[12:29:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c5:setup
+[12:29:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C5] READ_PLAYER_DONE
+[12:29:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C5] SETUP_DONE
+[12:29:11] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3595ms or 71 ticks behind
+[12:29:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c5:arm_sequence]
+[12:29:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c5:arm_sequence
+[12:29:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C5] SEQ_ARMED
+[12:29:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C5] SEQ_ARMED
+[12:29:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C5] SEQ_ARMED
+[12:29:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C5] SEQ_ARMED
+[12:29:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] CTRL_ARMOR_DONE
+[12:29:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] CTRL_ARMOR_HP 18.646845f
+[12:29:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] CTRL_ARMOR_DONE
+[12:29:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] CTRL_RES_PREP_DONE
+[12:29:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] CTRL_RES_PREP_HP 20.0f
+[12:29:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] CTRL_RES_PREP_DONE
+[12:29:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] CTRL_RES_DONE
+[12:29:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] CTRL_RES_HP 19.729368f
+[12:29:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] CTRL_RES_DONE
+[12:29:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] HEAL_DONE
+[12:29:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] HEALED_HP 19.729368f
+[12:29:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] HEAL_DONE
+[12:29:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] READY_FOR_BLOCK
+[12:29:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] READY_FOR_BLOCK
+[12:29:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] CTRL_BLOCK_DONE
+[12:29:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] CTRL_BLOCK_HP 20.0f
+[12:29:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] CTRL_BLOCK_MAIN {components:{"minecraft:damage":6},count:1,id:"minecraft:shield"}
+[12:29:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] CTRL_BLOCK_DONE
+[12:29:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_CMD_SUMMONED
+[12:29:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_CMD_DAMAGED
+[12:29:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_CMD_SUMMONED
+[12:29:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_CMD_DAMAGED
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_SCAN_BEGIN
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_EMERALD_PRESENT
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_DIAMOND_PRESENT
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_GOLD_PRESENT
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_IRON_PRESENT
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_CMD_DEAD
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_SCAN_END
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_SCAN_BEGIN
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_EMERALD_PRESENT
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_DIAMOND_PRESENT
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_GOLD_PRESENT
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_IRON_PRESENT
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_CMD_DEAD
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_SCAN_END
+[12:29:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] ITEMS_CLEARED
+[12:29:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] ITEMS_CLEARED
+[12:29:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] SUMMON_HIT_DONE
+[12:29:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] SUMMON_HIT_DONE
+[12:29:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] BARRIER_ACTIVE
+[12:29:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] BARRIER_ACTIVE
+[12:29:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] ARM_HP_S1 11.2f PLAIN_HP_S1 11.2f PLAYER_HP_S1 11.2f
+[12:29:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] ARM_HP_S2 6.8000026f PLAIN_HP_S2 6.8000026f PLAYER_HP_S2 6.8000026f
+[12:29:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_ARM_DIED
+[12:29:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_PLAIN_DIED
+[12:29:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_ARM_DIED
+[12:29:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] PROBE_ARM_DEAD_TICK 107
+[12:29:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_PLAIN_DIED
+[12:29:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] PROBE_PLAIN_DEAD_TICK 107
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] SCAN_BEGIN
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] EMERALD_PRESENT
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] DIAMOND_PRESENT
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] GOLD_PRESENT
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] IRON_PRESENT
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_ARM_DEAD
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] PROBE_PLAIN_DEAD
+[12:29:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C5] SCAN_END
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] SCAN_BEGIN
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] EMERALD_PRESENT
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] DIAMOND_PRESENT
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] GOLD_PRESENT
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] IRON_PRESENT
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_ARM_DEAD
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] PROBE_PLAIN_DEAD
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] ARM_TICK 107 PLAIN_TICK 107 FEHT 131
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] BOSS_HP 303.0f
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C5] PLAYER_HP 0.0f
+[12:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C5] SCAN_END

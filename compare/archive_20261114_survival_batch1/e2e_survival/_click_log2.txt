@@ -1,0 +1,12 @@
+CTX=0x18E9E9C9D30
+FILTER=0
+FG_BEFORE_DOWN=True
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\478_click_pre.png
+SEND_DOWN=1
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\478_click_mid1.png
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\478_click_mid2.png
+SEND_UP=1
+HOLD_MS=4628
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\478_click_after.png
+RESULT=PASS
+CTX_DESTROYED=1

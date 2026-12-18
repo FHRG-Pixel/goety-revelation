@@ -1,0 +1,7 @@
+FG_MATCH=True BUTTON=left MS=3200
+PM_DOWN=True
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\504_log2_mid1.png
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\504_log2_mid2.png
+PM_UP=True
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\504_log2_after.png
+RESULT=PASS

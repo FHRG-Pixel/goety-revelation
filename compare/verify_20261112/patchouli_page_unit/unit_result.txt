@@ -1,0 +1,10 @@
+﻿PASS upstream present: page count 3
+PASS upstream present: counterspell page
+PASS upstream present: wither page
+PASS upstream present: duplicate suppressed
+PASS upstream absent: counterspell still injected
+PASS upstream absent: wither suppressed
+PASS target path match
+PASS non-target namespace mismatch
+PASS upstream absent: no empty recipe id
+RESULT PASS: all 9 checks passed

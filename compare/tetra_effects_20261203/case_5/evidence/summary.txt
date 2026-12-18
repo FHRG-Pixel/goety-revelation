@@ -1,0 +1,6 @@
+﻿case=5
+world=att_c5_v1
+item=[01:49:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"8b4a5732-d286-4f56-bb82-d82368dda586","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_heart_of_the_night"}},count:1,id:"tetra:modular_sword"}
+hp_pre_night=1000 hp_post_night=983.60065 dmg_night=16.39935
+hp_pre_day=983.60065 hp_post_day=977.04034 dmg_day=6.56030999999996
+ratio=2.49978278465501

@@ -1,0 +1,44 @@
+﻿== Interception 重启后自检 ==
+TIME=2026-11-14 00:17:09
+ADMIN=True
+OS=Microsoft Windows NT 10.0.26200.0 BUILD=26200.9711 DISPLAY=25H2
+SECUREBOOT=1
+HVCI=0
+
+-- DRIVER FILES
+   C:\Windows\System32\drivers\mouse.sys EXISTS=0
+   C:\Windows\System32\drivers\keyboard.sys EXISTS=0
+
+-- SERVICES
+   mouse MISSING
+   sc query mouse exit=1060
+      | [SC] EnumQueryServicesStatus:OpenService 失败 1060:
+      | 
+      | 指定的服务未安装。
+      | 
+   keyboard MISSING
+   sc query keyboard exit=1060
+      | [SC] EnumQueryServicesStatus:OpenService 失败 1060:
+      | 
+      | 指定的服务未安装。
+      | 
+
+-- SC START (需要管理员)
+   mouse SKIP=missing
+   keyboard SKIP=missing
+
+-- SERVICE STATE AFTER START: mouse/keyboard running=False
+
+-- KERNEL DRIVER STATE
+   mouse NOT_FOUND_IN_Win32_SystemDriver
+   keyboard NOT_FOUND_IN_Win32_SystemDriver
+
+-- EVENTLOG Service Control Manager (最近 20 分钟)
+   00:16:24 ID=7040 IsolationSession 服务的启动类型从 自动启动 更改为 按需启动。
+   00:15:53 ID=7040 IsolationSession 服务的启动类型从 按需启动 更改为 自动启动。
+   00:15:37 ID=7034 服务 QaxEngManager 意外停止。这发生了 1 次。
+   00:15:36 ID=7000 由于下列错误，QAXDefender.SDK 服务启动失败: 服务没有及时响应启动或控制请求。
+   00:15:36 ID=7009 等待 QAXDefender.SDK 服务的连接超时(90000 毫秒)。
+
+VERDICT=FAIL
+REASONS=驱动文件缺失; 服务不存在; mouse/keyboard 服务未运行

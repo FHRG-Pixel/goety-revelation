@@ -1,0 +1,9 @@
+﻿case=7
+world=att_c7_v2
+item=[02:08:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"57e0b7e8-efc9-4ea4-8db3-eed5942fb49f","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ominous_orb"}},count:1,id:"tetra:modular_sword"}
+hits_done=6 proc_found=True
+vex_life=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_LIFE 100
+vex_hand=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_HAND [{components:{"minecraft:enchantments":{levels:{"minecraft:sharpness":3}}},count:1,id:"minecraft:iron_sword"},{}]
+vex_owner=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_OWNER [I;0,0,0,0]
+vex_hp_spawn=14 vex_hp_7s=10 present_7s=True
+vex_gone_22s=True

@@ -1,0 +1,42 @@
+﻿[14:44:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READY1
+[14:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c12:setup]
+[14:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c12:setup
+[14:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C12] SETUP_DONE
+[14:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] SETUP PHANTOM [I;1364147352,-1931394552,-1406037723,-533929676] PH_OWNER [I;0,0,0,0] PLAYER_UUID [I;0,0,0,0] ZOMBIE [I;-1471080874,1839876391,-1981199804,1479694139] ZPOS [10.5d,100.0d,0.5d] PPOS [0.5d,100.0d,0.5d] PHP 20.0f
+[14:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C12] SETUP_DONE
+[14:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C12] SETUP_DONE
+[14:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] SETUP PHANTOM [I;1364147352,-1931394552,-1406037723,-533929676] PH_OWNER [I;0,0,0,0] PLAYER_UUID [I;0,0,0,0] ZOMBIE [I;-1471080874,1839876391,-1981199804,1479694139] ZPOS [10.5d,100.0d,0.5d] PPOS [0.5d,100.0d,0.5d] PHP 20.0f
+[14:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C12] SETUP_DONE
+[14:44:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:44:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=40 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"a8511656-6daa-4927-89e9-4a445832573b",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[4.525413292273761d,101.91182061777491d,3.5664468577112687d] ANCHOR=10,131,0 OWNER=[I;0,0,0,0] ZHP=20.0f AHP=20.0f PHP=20.0f
+[14:44:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:44:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:44:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=80 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"a8511656-6daa-4927-89e9-4a445832573b",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[10.438472423994133d,103.00236675315205d,1.281794859885032d] ANCHOR=10,120,0 OWNER=[I;0,0,0,0] ZHP=18.08f AHP=20.0f PHP=20.0f
+[14:44:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:44:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:44:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=140 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"a8511656-6daa-4927-89e9-4a445832573b",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[6.065149276881431d,109.75039802478318d,1.3775597411095821d] ANCHOR=10,135,0 OWNER=[I;0,0,0,0] ZHP=18.08f AHP=20.0f PHP=20.0f
+[14:44:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:44:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:44:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=200 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"a8511656-6daa-4927-89e9-4a445832573b",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[7.402486251622859d,102.06759926024942d,2.1021144580802d] ANCHOR=10,135,0 OWNER=[I;0,0,0,0] ZHP=18.08f AHP=20.0f PHP=20.0f
+[14:44:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:44:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] PHASE_B_START
+[14:44:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] PHASE_B_START
+[14:44:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:44:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=260 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[8.08980058036794d,111.47924546801498d,0.7619820934559842d] ANCHOR=10,128,0 OWNER=[I;0,0,0,0] ZHP= AHP=20.0f PHP=20.0f
+[14:44:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:45:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:45:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=320 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[9.29865593897605d,124.53097733398732d,-0.2944401387786157d] ANCHOR=10,128,0 OWNER=[I;0,0,0,0] ZHP= AHP=20.0f PHP=20.0f
+[14:45:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:45:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] PHASE_C_START PHANTOM2 [I;364190928,1144342186,-2060729738,-2078250673] OWNER 
+[14:45:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:45:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=400 NFD={DebugLastHurtBy:"none",DebugOwner:"none"} POS=[3.681611508884518d,100.42472333287174d,5.286557004085705d] ANCHOR=2,102,3 OWNER= ZHP= AHP= PHP=20.0f
+[14:45:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:45:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] READ_DONE
+[14:45:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C12] READ t=460 NFD={DebugLastHurtBy:"none",DebugOwner:"none"} POS=[-0.46298705606362905d,100.16499487559943d,4.131172374353453d] ANCHOR=2,102,3 OWNER= ZHP= AHP= PHP=20.0f
+[14:45:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] READ_DONE
+[14:45:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C12] SCAN_DONE
+[14:45:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C12] SCAN_DONE
+[14:45:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c12:cleanup]
+[14:45:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c12:cleanup
+[14:45:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C12] CLEANUP_DONE
+[14:45:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C12] CLEANUP_DONE

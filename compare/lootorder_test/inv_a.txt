@@ -1,0 +1,10 @@
+clear @s
+give @s goety_revelation:quietus_star
+give @s goety_revelation:halo_of_the_end
+give @s goety_revelation:curios_storage_crystal
+give @s goety_revelation:revelation
+give @s goety_revelation:doom_medal
+give @s goety_revelation:ascension_halo
+give @s goety_revelation:broken_halo
+give @s goety_revelation:apollyon_robe
+clear @s #goety_revelation:invulnerable_item 0

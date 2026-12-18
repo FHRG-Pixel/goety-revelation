@@ -1,0 +1,9 @@
+新增文件（改前不存在，无备份）：
+src\main\java\com\goetyrevelation\compat\tetra\TetraEffects.java
+src\main\java\com\goetyrevelation\compat\tetra\effect\DeicideEffect.java
+src\main\java\com\goetyrevelation\compat\tetra\effect\FadingEffect.java
+src\main\java\com\goetyrevelation\compat\tetra\effect\MysteriousBladeEffect.java
+src\main\java\com\goetyrevelation\compat\tetra\effect\VoidEchoEffect.java
+src\main\java\com\goetyrevelation\compat\tetra\effect\SoulRepairEffect.java
+src\main\java\com\goetyrevelation\mixin\tetra\TetraModularItemMixin.java
+src\main\java\com\goetyrevelation\mixin\tetra\TetraItemStackMixin.java

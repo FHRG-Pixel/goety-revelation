@@ -1,0 +1,2 @@
+curios list
+tellraw @a [{"text":"CURIOS_LIST_PLAIN"}]

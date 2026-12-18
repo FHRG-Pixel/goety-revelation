@@ -1,0 +1,11 @@
+备份时间：2026-11-11
+目的：第 2 项武器数值核对，修改前备份
+
+源文件 -> 备份文件
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\item\GungnirItem.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\item\GungnirItem.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\entity\GungnirSpearEntity.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\entity\GungnirSpearEntity.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\item\EnderKeeperSwordItem.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\item\EnderKeeperSwordItem.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\item\ValetteinItem.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\item\ValetteinItem.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\item\EerieAxeItem.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\item\EerieAxeItem.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\event\WeaponEvents.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\event\WeaponEvents.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\RevelationLegacyItems.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\b6_weapon_stats_20261111\RevelationLegacyItems.java

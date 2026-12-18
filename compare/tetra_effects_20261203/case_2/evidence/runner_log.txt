@@ -1,0 +1,30 @@
+﻿01:30:10 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c2_v1
+01:30:11 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_2\evidence\world_backup_before.zip
+01:30:12 LAUNCH case=2 world=att_c2_v1
+01:30:24 PID=16576
+01:30:26 HWND=23726058
+01:30:26 WAIT_READY
+01:30:48 READY
+01:30:52 SHOT 00_ready
+01:30:54 SHOT 01_setup
+01:30:54 ITEM [01:30:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":71,"tetra:legacy_tag":{id:"ab5abb73-f20f-4e7f-97e8-e2ba85fbf30f","sword/basic_blade_material":"basic_blade/gr_ice_cube","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:30:54 HIT_LOOP case=2 max=15 pattern=goety:freezing
+01:30:56 PROC hit=1
+01:30:56 SHOT 02_proc_1
+01:30:57 SHOT 03_final
+01:30:57 CLEANUP
+01:31:00 SHOT 04_cleanup
+01:31:00 STOP_GRACEFUL
+01:31:07 COPIED latest.log
+01:31:07 COPIED debug.log
+01:31:07 SUMMARY case=2
+01:31:07 SUMMARY world=att_c2_v1
+01:31:07 SUMMARY item=[01:30:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":71,"tetra:legacy_tag":{id:"ab5abb73-f20f-4e7f-97e8-e2ba85fbf30f","sword/basic_blade_material":"basic_blade/gr_ice_cube","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:31:07 SUMMARY max_hits=15 hits_done=1
+01:31:07 SUMMARY proc_pattern=goety:freezing
+01:31:07 SUMMARY proc_found=True
+01:31:07 SUMMARY proc_line=[01:30:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+01:31:07 SUMMARY final_T_EFF=[01:30:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:44,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+01:31:07 SUMMARY final_P_EFF=[01:30:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 
+01:31:07 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c2_v1
+01:31:07 RUNNER_DONE

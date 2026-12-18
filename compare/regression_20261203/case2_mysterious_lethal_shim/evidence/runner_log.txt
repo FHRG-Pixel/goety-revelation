@@ -1,0 +1,15 @@
+﻿10:37:15 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c2_shim_v1
+10:37:17 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case2_mysterious_lethal_shim\evidence\world_backup_before.zip
+10:37:18 LAUNCH case=2 world=reg_c2_shim_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case2_mysterious_lethal_shim\launch_logs\phaseA
+10:37:32 PID=31900
+10:37:35 HWND=29754458
+10:38:21 READY_A
+10:38:25 SHOT 00_ready
+10:38:28 SHOT 01_setup
+10:38:33 SHOT 02_death_screen
+10:38:36 SHOT 03_death_screen_after_scan
+10:38:36 STOP_GRACEFUL A
+10:38:43 COPIED latest.log A
+10:38:43 COPIED debug.log A
+10:38:44 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c2_shim_v1
+10:38:44 RUNNER_DONE

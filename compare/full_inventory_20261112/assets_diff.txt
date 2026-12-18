@@ -1,0 +1,220 @@
+﻿CAT blockstates : orig=2 port=2 missing=0 extra=0
+CAT models : orig=132 port=116 missing=22 extra=6
+  MISSING:
+    orig: assets/goety/models/item/barricade_focus.json
+    orig: assets/goety/models/item/barricade_focus_1.json
+    orig: assets/goety/models/item/cyclone_focus.json
+    orig: assets/goety/models/item/cyclone_focus_1.json
+    orig: assets/goety/models/item/fireball_focus.json
+    orig: assets/goety/models/item/fireball_focus_1.json
+    orig: assets/goety/models/item/hail_focus.json
+    orig: assets/goety/models/item/hail_focus_1.json
+    orig: assets/goety/models/item/skull_focus.json
+    orig: assets/goety/models/item/skull_focus_1.json
+    orig: assets/goety/models/item/updraft_focus.json
+    orig: assets/goety/models/item/updraft_focus_1.json
+    orig: assets/goety/models/item/wither_skull_focus.json
+    orig: assets/goety/models/item/wither_skull_focus_1.json
+    orig: assets/goety_revelation/models/item/bow_of_revelation_pulling_full_icon.json
+    orig: assets/goety_revelation/models/item/ender_keeper_sword_normal.json
+    orig: assets/goety_revelation/models/item/fake_needle.json
+    orig: assets/goety_revelation/models/item/gungir_normal.json
+    orig: assets/goety_revelation/models/item/heretic_servant_spawn_egg.json
+    orig: assets/goety_revelation/models/item/maverick_servant_spawn_egg.json
+    orig: assets/goety_revelation/models/item/mystery_fragment_1.json
+    orig: assets/goety_revelation/models/item/transform/gungnir.json
+  EXTRA:
+    port: assets/goety_revelation/models/item/apollyon_staff.json
+    port: assets/goety_revelation/models/item/bow_of_revelation_held.json
+    port: assets/goety_revelation/models/item/bow_of_revelation_icon.json
+    port: assets/goety_revelation/models/item/gungnir_transformed.json
+    port: assets/goety_revelation/models/item/mystery_fragment_4.json
+    port: assets/goetyrevelation/models/item/apocalypse_crystal.json
+  ---
+CAT textures : orig=306 port=264 missing=75 extra=33
+  MISSING:
+    orig: assets/goety_revelation/textures/entity/apollyon/apostle_aura.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/husk/husk.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/husk/husk2.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/husk/husk3.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/husk/husk4.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno1.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno2.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno3.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno4.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno5.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno6.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/inferno/inferno7.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/malghast/malghast.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/malghast/malghast_scream.png
+    orig: assets/goety_revelation/textures/entity/apollyon/servant/malghast/malghast_shooting.png
+    orig: assets/revelationfix/textures/entity/ice_hermit/glacial_wall/chain.png
+    orig: assets/revelationfix/textures/entity/ice_hermit/glacial_wall/glacial_wall.png
+    orig: assets/goety_revelation/textures/entity/nameless_one/nameless_one.png
+    orig: assets/goety_revelation/textures/entity/nameless_one/nameless_one_eyes.png
+    orig: assets/revelationfix/textures/entity/player/odamane_halo.png
+    orig: assets/revelationfix/textures/entity/player/uom_halo.png
+    orig: assets/goety_revelation/textures/item/apollyon_robe.png
+    orig: assets/goety_revelation/textures/item/armor/spectre_darkmage_hat.png
+    orig: assets/goety_revelation/textures/item/combat/bow_of_revelation_pulling_full_icon.png
+    orig: assets/goety_revelation/textures/item/combat/broken_ender_keeper.png
+    orig: assets/goety_revelation/textures/item/curio/eternal_watch.png
+    orig: assets/goety_revelation/textures/item/curio/eternal_watch.png.mcmeta
+    orig: assets/goety_revelation/textures/item/curio/god_forging_scroll.png
+    orig: assets/goety_revelation/textures/item/curio/needle.png
+    orig: assets/goety_revelation/textures/item/curios_storage_crystal.png.mcmeta
+    orig: assets/goety_revelation/textures/item/doom_icon2.png
+    orig: assets/goety_revelation/textures/item/focus/goety/barricade_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/cyclone_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/hail_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/major_fireball_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/soulskull_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/star_arrow_spell.png
+    orig: assets/goety_revelation/textures/item/focus/goety/updraft_spell.png
+    orig: assets/goety_revelation/textures/item/ice_charm.png
+    orig: assets/goety_revelation/textures/item/stars/snow.mcmeta
+    orig: assets/goety_revelation/textures/item/stars/snow.png
+    orig: assets/goety_revelation/textures/item/tool/eerie_axe.png
+    orig: assets/goety_revelation/textures/models/armor/new_apocalyptium_armor_layer_1.png
+    orig: assets/goety_revelation/textures/models/armor/new_apocalyptium_armor_layer_2.png
+    orig: assets/goety_revelation/textures/models/armor/spectre_darkmage_hat.png
+    orig: assets/revelationfix/textures/particle/rune0.png
+    orig: assets/revelationfix/textures/particle/rune0_layer.png
+    orig: assets/revelationfix/textures/particle/rune1.png
+    orig: assets/revelationfix/textures/particle/rune1_layer.png
+    orig: assets/revelationfix/textures/particle/rune10.png
+    orig: assets/revelationfix/textures/particle/rune10_layer.png
+    orig: assets/revelationfix/textures/particle/rune2.png
+    orig: assets/revelationfix/textures/particle/rune2_layer.png
+    orig: assets/revelationfix/textures/particle/rune3.png
+    orig: assets/revelationfix/textures/particle/rune3_layer.png
+    orig: assets/revelationfix/textures/particle/rune4.png
+    orig: assets/revelationfix/textures/particle/rune4_layer.png
+    orig: assets/revelationfix/textures/particle/rune5.png
+    orig: assets/revelationfix/textures/particle/rune5_layer.png
+    orig: assets/revelationfix/textures/particle/rune6.png
+    orig: assets/revelationfix/textures/particle/rune6_layer.png
+    orig: assets/revelationfix/textures/particle/rune7.png
+    orig: assets/revelationfix/textures/particle/rune7_layer.png
+    orig: assets/revelationfix/textures/particle/rune8.png
+    orig: assets/revelationfix/textures/particle/rune8_layer.png
+    orig: assets/revelationfix/textures/particle/rune9.png
+    orig: assets/revelationfix/textures/particle/rune9_layer.png
+    orig: assets/goety_revelation/textures/particle/snow.png
+    orig: assets/goety_revelation/textures/particle/snow.png.mcmeta
+    orig: assets/goety_revelation/textures/particle/trail.png
+    orig: assets/revelationfix/textures/particle/white.png
+    orig: assets/goety_revelation/textures/ui/boss_bar/apollyon/old/boss_bar.png
+    orig: assets/goety_revelation/textures/ui/icons.png
+    orig: assets/goety_revelation/textures/ui/tab_items.png
+    orig: assets/jei/textures/jei/atlas/gui/icons/dark_ingot_hammer.png
+  EXTRA:
+    port: assets/goety_revelation/textures/item/armor/spectre_darkmage_helmet.png
+    port: assets/goety_revelation/textures/item/bow_of_revelation.png
+    port: assets/goety_revelation/textures/item/bow_of_revelation_pulling_0.png
+    port: assets/goety_revelation/textures/item/bow_of_revelation_pulling_1.png
+    port: assets/goety_revelation/textures/item/bow_of_revelation_pulling_2.png
+    port: assets/goety_revelation/textures/item/broken_ender_keeper.png
+    port: assets/goety_revelation/textures/item/curio/ice_charm.png
+    port: assets/goety_revelation/textures/item/dimensional_will.png
+    port: assets/goety_revelation/textures/item/eerie_axe.png
+    port: assets/goety_revelation/textures/item/ender_keeper_sword.png
+    port: assets/goety_revelation/textures/item/eternal_watch.png
+    port: assets/goety_revelation/textures/item/gungnir.png
+    port: assets/goety_revelation/textures/item/mystery_fragment.png
+    port: assets/goety_revelation/textures/item/research/eden_scroll_glow.png
+    port: assets/goety_revelation/textures/item/the_needle.png
+    port: assets/goety_revelation/textures/item/the_tip_of_the_aeglos.png
+    port: assets/goety_revelation/textures/item/the_tip_of_the_longinus.png
+    port: assets/goety_revelation/textures/item/valettein.png
+    port: assets/goety_revelation/textures/item/wand/apollyon_staff.png
+    port: assets/goety_revelation/textures/models/armor/apocalyptium_armor_layer_1.png
+    port: assets/goety_revelation/textures/models/armor/apocalyptium_armor_layer_2.png
+    port: assets/goety_revelation/textures/models/armor/spider_armor_layer_1.png
+    port: assets/goety_revelation/textures/models/armor/spider_armor_layer_2.png
+    port: assets/goety_revelation/textures/models/armor/spider_darkmage_armor_layer_1.png
+    port: assets/goety_revelation/textures/models/armor/spider_darkmage_armor_layer_2.png
+    port: assets/goety_revelation/textures/particle/halo_end_spark_0.png
+    port: assets/goety_revelation/textures/particle/halo_end_spark_1.png
+    port: assets/goety_revelation/textures/particle/halo_end_spark_2.png
+    port: assets/goety_revelation/textures/particle/spear_trail.png
+    port: assets/goety_revelation/textures/particle/valettein_glow_0.png
+    port: assets/goety_revelation/textures/particle/valettein_glow_1.png
+    port: assets/goety_revelation/textures/particle/valettein_glow_2.png
+    port: assets/goety_revelation/textures/slot/empty_scroll_slot.png
+  ---
+CAT particles : orig=4 port=6 missing=0 extra=2
+  EXTRA:
+    port: assets/goety_revelation/particles/halo_end_spark.json
+    port: assets/goety_revelation/particles/valettein_glow.json
+  ---
+CAT shaders : orig=57 port=35 missing=22 extra=0
+  MISSING:
+    orig: assets/revelationfix/shaders/core/dissolve_2d_position_tex_color.fsh
+    orig: assets/revelationfix/shaders/core/dissolve_2d_position_tex_color.json
+    orig: assets/revelationfix/shaders/core/dissolve_2d_position_tex_color.vsh
+    orig: assets/revelationfix/shaders/core/rendertype_hologram.json
+    orig: assets/goety_revelation/shaders/post/frozen.json
+    orig: assets/revelationfix/shaders/post/hologram.json
+    orig: assets/revelationfix/shaders/post/odamane.json
+    orig: assets/revelationfix/shaders/post/te_color_convolve.json
+    orig: assets/revelationfix/shaders/post/the_end.json
+    orig: assets/revelationfix/shaders/program/aberration_distortion.fsh
+    orig: assets/revelationfix/shaders/program/aberration_distortion.json
+    orig: assets/goety_revelation/shaders/program/frozen.fsh
+    orig: assets/goety_revelation/shaders/program/frozen.json
+    orig: assets/goety_revelation/shaders/program/frozen_copy.json
+    orig: assets/revelationfix/shaders/program/hologram.fsh
+    orig: assets/revelationfix/shaders/program/hologram.json
+    orig: assets/revelationfix/shaders/program/odamane.fsh
+    orig: assets/revelationfix/shaders/program/odamane.json
+    orig: assets/revelationfix/shaders/program/rewind.fsh
+    orig: assets/revelationfix/shaders/program/rewind.json
+    orig: assets/revelationfix/shaders/program/te_color_convolve.fsh
+    orig: assets/revelationfix/shaders/program/te_color_convolve.json
+  ---
+CAT sounds : orig=11 port=35 missing=2 extra=26
+  MISSING:
+    orig: assets/revelationfix/sounds/ender_keeper/back.ogg
+    orig: assets/revelationfix/sounds/quietus_beam.ogg
+  EXTRA:
+    port: assets/goety_revelation/sounds/apocalyptium_deflect.ogg
+    port: assets/goety_revelation/sounds/apocalyptium_equip.ogg
+    port: assets/goety_revelation/sounds/apocalyptium_ward.ogg
+    port: assets/goety_revelation/sounds/bow_of_revelation_hit.ogg
+    port: assets/goety_revelation/sounds/bow_of_revelation_shoot.ogg
+    port: assets/goety_revelation/sounds/broken_ender_keeper_swing.ogg
+    port: assets/goety_revelation/sounds/darkmage_heal.ogg
+    port: assets/goety_revelation/sounds/darkmage_shield.ogg
+    port: assets/goety_revelation/sounds/eerie_axe_swing.ogg
+    port: assets/goety_revelation/sounds/eerie_axe_whisper.ogg
+    port: assets/goety_revelation/sounds/ender_keeper_hit.ogg
+    port: assets/goety_revelation/sounds/ender_keeper_kill.ogg
+    port: assets/goety_revelation/sounds/gungnir_lightning.ogg
+    port: assets/goety_revelation/sounds/gungnir_swing.ogg
+    port: assets/goety_revelation/sounds/halo_of_the_end_activate.ogg
+    port: assets/goety_revelation/sounds/halo_of_the_end_ambient.ogg
+    port: assets/goety_revelation/sounds/halo_of_the_end_revive.ogg
+    port: assets/goety_revelation/sounds/spectre_darkmage_equip.ogg
+    port: assets/goety_revelation/sounds/spider_darkmage_equip.ogg
+    port: assets/goety_revelation/sounds/valettein_dash.ogg
+    port: assets/goety_revelation/sounds/valettein_hit.ogg
+    port: assets/goety_revelation/sounds/valettein_quiescence.ogg
+    port: assets/goety_revelation/sounds/valettein_swing.ogg
+    port: assets/goety_revelation/sounds/wither_quietus_beam.ogg
+    port: assets/goety_revelation/sounds/wither_quietus_charge.ogg
+    port: assets/goety_revelation/sounds/wither_quietus_impact.ogg
+  ---
+CAT lang : orig=3 port=3 missing=3 extra=3
+  MISSING:
+    orig: assets/goety_revelation/lang/en_us.json
+    orig: assets/goety_revelation/lang/ja_jp.json
+    orig: assets/goety_revelation/lang/zh_cn.json
+  EXTRA:
+    port: assets/goetyrevelation/lang/en_us.json
+    port: assets/goetyrevelation/lang/ja_jp.json
+    port: assets/goetyrevelation/lang/zh_cn.json
+  ---
+CAT font : orig=0 port=0 missing=0 extra=0
+CAT atlases : orig=0 port=0 missing=0 extra=0
+CAT post_effect : orig=0 port=0 missing=0 extra=0

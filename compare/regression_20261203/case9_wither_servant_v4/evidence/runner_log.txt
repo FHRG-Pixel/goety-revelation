@@ -1,0 +1,14 @@
+﻿14:09:02 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c9_wither_v4
+14:09:04 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case9_wither_servant_v4\evidence\world_backup_before.zip
+14:09:04 LAUNCH case=9 world=reg_c9_wither_v4 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case9_wither_servant_v4\launch_logs\phaseA
+14:09:19 PID=29340
+14:09:21 HWND=68946706
+14:10:06 READY_A
+14:10:09 SHOT 00_ready
+14:10:12 SHOT 01_setup
+14:10:27 SHOT 02_after_tests
+14:10:29 STOP_GRACEFUL A
+14:10:37 COPIED latest.log A
+14:10:37 COPIED debug.log A
+14:10:37 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c9_wither_v4
+14:10:37 RUNNER_DONE

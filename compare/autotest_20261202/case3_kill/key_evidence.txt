@@ -1,0 +1,17 @@
+﻿[0212月2026 03:05:07.679] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_B] STATE apo=1 hp_x100=2000 adv_kill=0 boss_alive=1 deathflags=0 hits=0
+[0212月2026 03:05:08.718] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev完成了挑战[末日之终]
+[0212月2026 03:05:08.721] [Server thread/INFO] [net.minecraft.world.entity.LivingEntity/]: Named entity Apostle['亚波伦 末日终结'/467, l='ServerLevel[tabcheck]', x=0.50, y=150.00, z=5.50] died: 亚波伦 末日终结被Dev杀死了
+[0212月2026 03:05:08.767] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev完成了挑战[末日之终]
+[0212月2026 03:05:11.683] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_B] STATE apo=-1 hp_x100=-1 adv_kill=1 boss_alive=0 deathflags=-1 hits=1
+[0212月2026 03:05:12.655] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] ADV_KILL_APOLLYON=YES
+[0212月2026 03:05:12.657] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] BOSS_REMOVED=YES
+[0212月2026 03:05:12.658] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] HEALTH_LE_ZERO=YES
+[0212月2026 03:05:12.659] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] DEATHFLAGS_NA=YES
+[0212月2026 03:05:13.058] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] CLEANUP_DONE
+[0212月2026 03:05:13.185] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] ADV_KILL_APOLLYON=YES
+[0212月2026 03:05:13.186] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] BOSS_REMOVED=YES
+[0212月2026 03:05:13.187] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] HEALTH_LE_ZERO=YES
+[0212月2026 03:05:13.188] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] DEATHFLAGS_NA=YES
+[0212月2026 03:05:13.194] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] CLEANUP_DONE
+[0212月2026 03:05:13.611] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_B] DONE
+[0212月2026 03:05:13.685] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_B] DONE

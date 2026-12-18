@@ -1,0 +1,973 @@
+﻿Compiled from "CuriosCommand.java"
+public class top.theillusivec4.curios.server.command.CuriosCommand {
+  public top.theillusivec4.curios.server.command.CuriosCommand();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void register(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack>, net.minecraft.commands.CommandBuildContext);
+    Code:
+       0: ldc           #7                  // String curios
+       2: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+       5: invokedynamic #15,  0             // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+      10: invokevirtual #19                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.requires:(Ljava/util/function/Predicate;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      13: checkcast     #20                 // class com/mojang/brigadier/builder/LiteralArgumentBuilder
+      16: astore_2
+      17: aload_2
+      18: ldc           #25                 // String list
+      20: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      23: invokedynamic #27,  0             // InvokeDynamic #1:run:()Lcom/mojang/brigadier/Command;
+      28: invokevirtual #31                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      31: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      34: pop
+      35: aload_2
+      36: ldc           #39                 // String replace
+      38: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      41: ldc           #41                 // String slot
+      43: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+      46: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      49: ldc           #52                 // String index
+      51: invokestatic  #54                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+      54: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      57: ldc           #60                 // String player
+      59: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+      62: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      65: ldc           #67                 // String with
+      67: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      70: ldc           #69                 // String item
+      72: aload_1
+      73: invokestatic  #71                 // Method net/minecraft/commands/arguments/item/ItemArgument.item:(Lnet/minecraft/commands/CommandBuildContext;)Lnet/minecraft/commands/arguments/item/ItemArgument;
+      76: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      79: invokedynamic #76,  0             // InvokeDynamic #2:run:()Lcom/mojang/brigadier/Command;
+      84: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      87: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+      90: ldc           #80                 // String count
+      92: invokestatic  #54                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+      95: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      98: invokedynamic #82,  0             // InvokeDynamic #3:run:()Lcom/mojang/brigadier/Command;
+     103: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     106: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     109: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     112: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     115: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     118: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     121: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     124: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     127: pop
+     128: aload_2
+     129: ldc           #84                 // String set
+     131: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     134: ldc           #41                 // String slot
+     136: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+     139: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     142: ldc           #60                 // String player
+     144: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     147: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     150: invokedynamic #86,  0             // InvokeDynamic #4:run:()Lcom/mojang/brigadier/Command;
+     155: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     158: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     161: ldc           #87                 // String amount
+     163: invokestatic  #54                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+     166: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     169: invokedynamic #89,  0             // InvokeDynamic #5:run:()Lcom/mojang/brigadier/Command;
+     174: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     177: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     180: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     183: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     186: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     189: pop
+     190: aload_2
+     191: ldc           #90                 // String add
+     193: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     196: ldc           #41                 // String slot
+     198: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+     201: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     204: ldc           #60                 // String player
+     206: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     209: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     212: invokedynamic #92,  0             // InvokeDynamic #6:run:()Lcom/mojang/brigadier/Command;
+     217: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     220: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     223: ldc           #87                 // String amount
+     225: invokestatic  #54                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+     228: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     231: invokedynamic #93,  0             // InvokeDynamic #7:run:()Lcom/mojang/brigadier/Command;
+     236: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     239: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     242: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     245: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     248: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     251: pop
+     252: aload_2
+     253: ldc           #94                 // String remove
+     255: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     258: ldc           #41                 // String slot
+     260: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+     263: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     266: ldc           #60                 // String player
+     268: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     271: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     274: invokedynamic #96,  0             // InvokeDynamic #8:run:()Lcom/mojang/brigadier/Command;
+     279: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     282: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     285: ldc           #87                 // String amount
+     287: invokestatic  #54                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+     290: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     293: invokedynamic #97,  0             // InvokeDynamic #9:run:()Lcom/mojang/brigadier/Command;
+     298: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     301: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     304: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     307: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     310: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     313: pop
+     314: aload_2
+     315: ldc           #98                 // String clear
+     317: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     320: ldc           #60                 // String player
+     322: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     325: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     328: invokedynamic #100,  0            // InvokeDynamic #10:run:()Lcom/mojang/brigadier/Command;
+     333: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     336: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     339: ldc           #41                 // String slot
+     341: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+     344: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     347: invokedynamic #101,  0            // InvokeDynamic #11:run:()Lcom/mojang/brigadier/Command;
+     352: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     355: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     358: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     361: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     364: pop
+     365: aload_2
+     366: ldc           #102                // String drop
+     368: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     371: ldc           #60                 // String player
+     373: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     376: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     379: invokedynamic #104,  0            // InvokeDynamic #12:run:()Lcom/mojang/brigadier/Command;
+     384: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     387: checkcast     #78                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     390: ldc           #41                 // String slot
+     392: invokestatic  #43                 // Method top/theillusivec4/curios/server/command/CurioArgumentType.slot:()Ltop/theillusivec4/curios/server/command/CurioArgumentType;
+     395: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     398: invokedynamic #105,  0            // InvokeDynamic #13:run:()Lcom/mojang/brigadier/Command;
+     403: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     406: invokevirtual #83                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     409: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     412: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     415: pop
+     416: aload_2
+     417: ldc           #106                // String reset
+     419: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     422: ldc           #60                 // String player
+     424: invokestatic  #62                 // Method net/minecraft/commands/arguments/EntityArgument.player:()Lnet/minecraft/commands/arguments/EntityArgument;
+     427: invokestatic  #48                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     430: invokedynamic #108,  0            // InvokeDynamic #14:run:()Lcom/mojang/brigadier/Command;
+     435: invokevirtual #77                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     438: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     441: invokevirtual #35                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     444: pop
+     445: aload_0
+     446: aload_2
+     447: invokevirtual #109                // Method com/mojang/brigadier/CommandDispatcher.register:(Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;)Lcom/mojang/brigadier/tree/LiteralCommandNode;
+     450: pop
+     451: return
+
+  private static int replaceItemForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String, int, net.minecraft.commands.arguments.item.ItemInput) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: aload         4
+       6: iconst_1
+       7: invokestatic  #115                // Method replaceItemForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;ILnet/minecraft/commands/arguments/item/ItemInput;I)I
+      10: ireturn
+
+  private static int replaceItemForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String, int, net.minecraft.commands.arguments.item.ItemInput, int) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload         4
+       2: iload         5
+       4: iconst_0
+       5: invokevirtual #121                // Method net/minecraft/commands/arguments/item/ItemInput.createItemStack:(IZ)Lnet/minecraft/world/item/ItemStack;
+       8: astore        6
+      10: invokestatic  #127                // Method top/theillusivec4/curios/api/CuriosApi.getCuriosHelper:()Ltop/theillusivec4/curios/api/type/util/ICuriosHelper;
+      13: aload_1
+      14: aload_2
+      15: iload_3
+      16: aload         6
+      18: invokeinterface #133,  5          // InterfaceMethod top/theillusivec4/curios/api/type/util/ICuriosHelper.setEquippedCurio:(Lnet/minecraft/world/entity/LivingEntity;Ljava/lang/String;ILnet/minecraft/world/item/ItemStack;)V
+      23: aload_0
+      24: aload_2
+      25: aload_1
+      26: aload         6
+      28: invokedynamic #139,  0            // InvokeDynamic #15:get:(Ljava/lang/String;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+      33: iconst_1
+      34: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      37: iconst_1
+      38: ireturn
+
+  private static int setSlotsForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String, int);
+    Code:
+       0: invokestatic  #151                // Method top/theillusivec4/curios/api/CuriosApi.getSlotHelper:()Ltop/theillusivec4/curios/api/type/util/ISlotHelper;
+       3: aload_2
+       4: aload_1
+       5: iload_3
+       6: invokeinterface #155,  4          // InterfaceMethod top/theillusivec4/curios/api/type/util/ISlotHelper.setSlotsForType:(Ljava/lang/String;Lnet/minecraft/world/entity/LivingEntity;I)V
+      11: aload_0
+      12: aload_2
+      13: aload_1
+      14: invokedynamic #161,  0            // InvokeDynamic #16:get:(Ljava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      19: iconst_1
+      20: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      23: iconst_1
+      24: ireturn
+
+  private static int growSlotForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String, int);
+    Code:
+       0: invokestatic  #151                // Method top/theillusivec4/curios/api/CuriosApi.getSlotHelper:()Ltop/theillusivec4/curios/api/type/util/ISlotHelper;
+       3: aload_2
+       4: iload_3
+       5: aload_1
+       6: invokeinterface #164,  4          // InterfaceMethod top/theillusivec4/curios/api/type/util/ISlotHelper.growSlotType:(Ljava/lang/String;ILnet/minecraft/world/entity/LivingEntity;)V
+      11: aload_0
+      12: iload_3
+      13: aload_2
+      14: aload_1
+      15: invokedynamic #168,  0            // InvokeDynamic #17:get:(ILjava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      20: iconst_1
+      21: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      24: iconst_1
+      25: ireturn
+
+  private static int shrinkSlotForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String, int);
+    Code:
+       0: invokestatic  #151                // Method top/theillusivec4/curios/api/CuriosApi.getSlotHelper:()Ltop/theillusivec4/curios/api/type/util/ISlotHelper;
+       3: aload_2
+       4: iload_3
+       5: aload_1
+       6: invokeinterface #171,  4          // InterfaceMethod top/theillusivec4/curios/api/type/util/ISlotHelper.shrinkSlotType:(Ljava/lang/String;ILnet/minecraft/world/entity/LivingEntity;)V
+      11: aload_0
+      12: iload_3
+      13: aload_2
+      14: aload_1
+      15: invokedynamic #174,  0            // InvokeDynamic #18:get:(ILjava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      20: iconst_1
+      21: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      24: iconst_1
+      25: ireturn
+
+  private static int dropSlotsForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String);
+    Code:
+       0: invokestatic  #127                // Method top/theillusivec4/curios/api/CuriosApi.getCuriosHelper:()Ltop/theillusivec4/curios/api/type/util/ICuriosHelper;
+       3: aload_1
+       4: invokeinterface #175,  2          // InterfaceMethod top/theillusivec4/curios/api/type/util/ICuriosHelper.getCuriosHandler:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/Optional;
+       9: aload_2
+      10: aload_1
+      11: invokedynamic #179,  0            // InvokeDynamic #19:accept:(Ljava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Consumer;
+      16: invokevirtual #183                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+      19: aload_2
+      20: invokevirtual #189                // Method java/lang/String.isEmpty:()Z
+      23: ifeq          40
+      26: aload_0
+      27: aload_1
+      28: invokedynamic #195,  0            // InvokeDynamic #20:get:(Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      33: iconst_1
+      34: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      37: goto          52
+      40: aload_0
+      41: aload_2
+      42: aload_1
+      43: invokedynamic #198,  0            // InvokeDynamic #21:get:(Ljava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      48: iconst_1
+      49: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      52: iconst_1
+      53: ireturn
+
+  private static void drop(top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: iconst_0
+       1: istore_2
+       2: iload_2
+       3: aload_0
+       4: invokeinterface #199,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getSlots:()I
+       9: if_icmpge     107
+      12: aload_0
+      13: invokeinterface #205,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      18: iload_2
+      19: invokeinterface #209,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+      24: astore_3
+      25: aload_0
+      26: invokeinterface #205,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      31: iload_2
+      32: getstatic     #215                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+      35: invokeinterface #221,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+      40: aload_0
+      41: invokeinterface #225,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      46: iload_2
+      47: invokeinterface #209,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+      52: astore        4
+      54: aload_0
+      55: invokeinterface #225,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      60: iload_2
+      61: getstatic     #215                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+      64: invokeinterface #221,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+      69: aload_3
+      70: invokevirtual #228                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+      73: ifne          84
+      76: aload_1
+      77: aload_3
+      78: iconst_1
+      79: iconst_0
+      80: invokevirtual #229                // Method net/minecraft/server/level/ServerPlayer.drop:(Lnet/minecraft/world/item/ItemStack;ZZ)Lnet/minecraft/world/entity/item/ItemEntity;
+      83: pop
+      84: aload         4
+      86: invokevirtual #228                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+      89: ifne          101
+      92: aload_1
+      93: aload         4
+      95: iconst_1
+      96: iconst_0
+      97: invokevirtual #229                // Method net/minecraft/server/level/ServerPlayer.drop:(Lnet/minecraft/world/item/ItemStack;ZZ)Lnet/minecraft/world/entity/item/ItemEntity;
+     100: pop
+     101: iinc          2, 1
+     104: goto          2
+     107: return
+
+  private static int clearSlotsForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer, java.lang.String);
+    Code:
+       0: invokestatic  #127                // Method top/theillusivec4/curios/api/CuriosApi.getCuriosHelper:()Ltop/theillusivec4/curios/api/type/util/ICuriosHelper;
+       3: aload_1
+       4: invokeinterface #175,  2          // InterfaceMethod top/theillusivec4/curios/api/type/util/ICuriosHelper.getCuriosHandler:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/Optional;
+       9: aload_2
+      10: invokedynamic #234,  0            // InvokeDynamic #22:accept:(Ljava/lang/String;)Ljava/util/function/Consumer;
+      15: invokevirtual #183                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+      18: aload_2
+      19: invokevirtual #189                // Method java/lang/String.isEmpty:()Z
+      22: ifeq          39
+      25: aload_0
+      26: aload_1
+      27: invokedynamic #237,  0            // InvokeDynamic #23:get:(Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      32: iconst_1
+      33: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      36: goto          51
+      39: aload_0
+      40: aload_2
+      41: aload_1
+      42: invokedynamic #238,  0            // InvokeDynamic #24:get:(Ljava/lang/String;Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      47: iconst_1
+      48: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      51: iconst_1
+      52: ireturn
+
+  private static int resetSlotsForPlayer(net.minecraft.commands.CommandSourceStack, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: invokestatic  #127                // Method top/theillusivec4/curios/api/CuriosApi.getCuriosHelper:()Ltop/theillusivec4/curios/api/type/util/ICuriosHelper;
+       3: aload_1
+       4: invokeinterface #175,  2          // InterfaceMethod top/theillusivec4/curios/api/type/util/ICuriosHelper.getCuriosHandler:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/Optional;
+       9: aload_1
+      10: invokedynamic #239,  0            // InvokeDynamic #25:accept:(Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Consumer;
+      15: invokevirtual #183                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+      18: aload_0
+      19: aload_1
+      20: invokedynamic #242,  0            // InvokeDynamic #26:get:(Lnet/minecraft/server/level/ServerPlayer;)Ljava/util/function/Supplier;
+      25: iconst_1
+      26: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      29: iconst_1
+      30: ireturn
+
+  private static void clear(top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler);
+    Code:
+       0: iconst_0
+       1: istore_1
+       2: iload_1
+       3: aload_0
+       4: invokeinterface #199,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getSlots:()I
+       9: if_icmpge     48
+      12: aload_0
+      13: invokeinterface #205,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      18: iload_1
+      19: getstatic     #215                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+      22: invokeinterface #221,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+      27: aload_0
+      28: invokeinterface #225,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+      33: iload_1
+      34: getstatic     #215                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+      37: invokeinterface #221,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+      42: iinc          1, 1
+      45: goto          2
+      48: return
+
+  private static net.minecraft.network.chat.Component lambda$resetSlotsForPlayer$29(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc           #243                // String commands.curios.reset.success
+       2: iconst_1
+       3: anewarray     #2                  // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: aload_0
+       9: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      12: aastore
+      13: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      16: areturn
+
+  private static void lambda$resetSlotsForPlayer$28(net.minecraft.server.level.ServerPlayer, top.theillusivec4.curios.api.type.capability.ICuriosItemHandler);
+    Code:
+       0: aload_1
+       1: invokeinterface #255,  1          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICuriosItemHandler.reset:()V
+       6: aload_0
+       7: new           #259                // class top/theillusivec4/curios/common/network/server/sync/SPacketSyncCurios
+      10: dup
+      11: aload_0
+      12: invokevirtual #261                // Method net/minecraft/server/level/ServerPlayer.getId:()I
+      15: aload_1
+      16: invokeinterface #264,  1          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICuriosItemHandler.getCurios:()Ljava/util/Map;
+      21: invokespecial #268                // Method top/theillusivec4/curios/common/network/server/sync/SPacketSyncCurios."<init>":(ILjava/util/Map;)V
+      24: iconst_0
+      25: anewarray     #271                // class net/minecraft/network/protocol/common/custom/CustomPacketPayload
+      28: invokestatic  #273                // Method net/neoforged/neoforge/network/PacketDistributor.sendToPlayersTrackingEntityAndSelf:(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;[Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;)V
+      31: return
+
+  private static net.minecraft.network.chat.Component lambda$clearSlotsForPlayer$27(java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #279                // String commands.curios.clear.success
+       3: iconst_2
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: aload_1
+      14: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      17: aastore
+      18: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      21: areturn
+
+  private static net.minecraft.network.chat.Component lambda$clearSlotsForPlayer$26(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #281                // String commands.curios.clearAll.success
+       3: iconst_1
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      13: aastore
+      14: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      17: areturn
+
+  private static void lambda$clearSlotsForPlayer$25(java.lang.String, top.theillusivec4.curios.api.type.capability.ICuriosItemHandler);
+    Code:
+       0: aload_1
+       1: invokeinterface #264,  1          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICuriosItemHandler.getCurios:()Ljava/util/Map;
+       6: astore_2
+       7: aload_0
+       8: invokevirtual #189                // Method java/lang/String.isEmpty:()Z
+      11: ifne          40
+      14: aload_2
+      15: aload_0
+      16: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      21: ifnull        40
+      24: aload_2
+      25: aload_0
+      26: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #200                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+      34: invokestatic  #288                // Method clear:(Ltop/theillusivec4/curios/api/type/inventory/ICurioStacksHandler;)V
+      37: goto          89
+      40: aload_2
+      41: invokeinterface #291,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      46: invokeinterface #295,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      51: astore_3
+      52: aload_3
+      53: invokeinterface #301,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      58: ifeq          89
+      61: aload_3
+      62: invokeinterface #306,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      67: checkcast     #190                // class java/lang/String
+      70: astore        4
+      72: aload_2
+      73: aload         4
+      75: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      80: checkcast     #200                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+      83: invokestatic  #288                // Method clear:(Ltop/theillusivec4/curios/api/type/inventory/ICurioStacksHandler;)V
+      86: goto          52
+      89: return
+
+  private static net.minecraft.network.chat.Component lambda$dropSlotsForPlayer$24(java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #310                // String commands.curios.drop.success
+       3: iconst_2
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: aload_1
+      14: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      17: aastore
+      18: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      21: areturn
+
+  private static net.minecraft.network.chat.Component lambda$dropSlotsForPlayer$23(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #312                // String commands.curios.dropAll.success
+       3: iconst_1
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      13: aastore
+      14: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      17: areturn
+
+  private static void lambda$dropSlotsForPlayer$22(java.lang.String, net.minecraft.server.level.ServerPlayer, top.theillusivec4.curios.api.type.capability.ICuriosItemHandler);
+    Code:
+       0: aload_2
+       1: invokeinterface #264,  1          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICuriosItemHandler.getCurios:()Ljava/util/Map;
+       6: astore_3
+       7: aload_0
+       8: invokevirtual #189                // Method java/lang/String.isEmpty:()Z
+      11: ifne          41
+      14: aload_3
+      15: aload_0
+      16: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      21: ifnull        41
+      24: aload_3
+      25: aload_0
+      26: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #200                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+      34: aload_1
+      35: invokestatic  #314                // Method drop:(Ltop/theillusivec4/curios/api/type/inventory/ICurioStacksHandler;Lnet/minecraft/server/level/ServerPlayer;)V
+      38: goto          94
+      41: aload_3
+      42: invokeinterface #291,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      47: invokeinterface #295,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      52: astore        4
+      54: aload         4
+      56: invokeinterface #301,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      61: ifeq          94
+      64: aload         4
+      66: invokeinterface #306,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      71: checkcast     #190                // class java/lang/String
+      74: astore        5
+      76: aload_3
+      77: aload         5
+      79: invokeinterface #283,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      84: checkcast     #200                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+      87: aload_1
+      88: invokestatic  #314                // Method drop:(Ltop/theillusivec4/curios/api/type/inventory/ICurioStacksHandler;Lnet/minecraft/server/level/ServerPlayer;)V
+      91: goto          54
+      94: return
+
+  private static net.minecraft.network.chat.Component lambda$shrinkSlotForPlayer$21(int, java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #317                // String commands.curios.remove.success
+       3: iconst_3
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: iload_0
+      10: invokestatic  #319                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      13: aastore
+      14: dup
+      15: iconst_1
+      16: aload_1
+      17: aastore
+      18: dup
+      19: iconst_2
+      20: aload_2
+      21: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      24: aastore
+      25: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      28: areturn
+
+  private static net.minecraft.network.chat.Component lambda$growSlotForPlayer$20(int, java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #325                // String commands.curios.add.success
+       3: iconst_3
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: iload_0
+      10: invokestatic  #319                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      13: aastore
+      14: dup
+      15: iconst_1
+      16: aload_1
+      17: aastore
+      18: dup
+      19: iconst_2
+      20: aload_2
+      21: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      24: aastore
+      25: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      28: areturn
+
+  private static net.minecraft.network.chat.Component lambda$setSlotsForPlayer$19(java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: ldc_w         #327                // String commands.curios.set.success
+       3: iconst_3
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: invokestatic  #151                // Method top/theillusivec4/curios/api/CuriosApi.getSlotHelper:()Ltop/theillusivec4/curios/api/type/util/ISlotHelper;
+      16: aload_1
+      17: aload_0
+      18: invokeinterface #329,  3          // InterfaceMethod top/theillusivec4/curios/api/type/util/ISlotHelper.getSlotsForType:(Lnet/minecraft/world/entity/LivingEntity;Ljava/lang/String;)I
+      23: invokestatic  #319                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      26: aastore
+      27: dup
+      28: iconst_2
+      29: aload_1
+      30: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      33: aastore
+      34: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      37: areturn
+
+  private static net.minecraft.network.chat.Component lambda$replaceItemForPlayer$18(java.lang.String, net.minecraft.server.level.ServerPlayer, net.minecraft.world.item.ItemStack);
+    Code:
+       0: ldc_w         #333                // String commands.curios.replace.success
+       3: iconst_3
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: aload_1
+      14: invokevirtual #245                // Method net/minecraft/server/level/ServerPlayer.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      17: aastore
+      18: dup
+      19: iconst_2
+      20: aload_2
+      21: invokevirtual #335                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      24: aastore
+      25: invokestatic  #249                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      28: areturn
+
+  private static int lambda$register$17(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: invokestatic  #345                // Method resetSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;)I
+      16: ireturn
+
+  private static int lambda$register$16(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: invokestatic  #353                // Method dropSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)I
+      22: ireturn
+
+  private static int lambda$register$15(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: ldc_w         #357                // String
+      16: invokestatic  #353                // Method dropSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)I
+      19: ireturn
+
+  private static int lambda$register$14(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: invokestatic  #359                // Method clearSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)I
+      22: ireturn
+
+  private static int lambda$register$13(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: ldc_w         #357                // String
+      16: invokestatic  #359                // Method clearSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)I
+      19: ireturn
+
+  private static int lambda$register$12(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: aload_0
+      20: ldc           #87                 // String amount
+      22: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      25: invokestatic  #366                // Method shrinkSlotForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      28: ireturn
+
+  private static int lambda$register$11(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: iconst_1
+      20: invokestatic  #366                // Method shrinkSlotForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      23: ireturn
+
+  private static int lambda$register$10(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: aload_0
+      20: ldc           #87                 // String amount
+      22: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      25: invokestatic  #370                // Method growSlotForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      28: ireturn
+
+  private static int lambda$register$9(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: iconst_1
+      20: invokestatic  #370                // Method growSlotForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      23: ireturn
+
+  private static int lambda$register$8(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: aload_0
+      20: ldc           #87                 // String amount
+      22: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      25: invokestatic  #373                // Method setSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      28: ireturn
+
+  private static int lambda$register$7(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: iconst_1
+      20: invokestatic  #373                // Method setSlotsForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)I
+      23: ireturn
+
+  private static int lambda$register$6(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: aload_0
+      20: ldc           #52                 // String index
+      22: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      25: aload_0
+      26: ldc           #69                 // String item
+      28: invokestatic  #376                // Method net/minecraft/commands/arguments/item/ItemArgument.getItem:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/commands/arguments/item/ItemInput;
+      31: aload_0
+      32: ldc           #80                 // String count
+      34: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      37: invokestatic  #115                // Method replaceItemForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;ILnet/minecraft/commands/arguments/item/ItemInput;I)I
+      40: ireturn
+
+  private static int lambda$register$5(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #60                 // String player
+      10: invokestatic  #341                // Method net/minecraft/commands/arguments/EntityArgument.getPlayer:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/server/level/ServerPlayer;
+      13: aload_0
+      14: ldc           #41                 // String slot
+      16: invokestatic  #349                // Method top/theillusivec4/curios/server/command/CurioArgumentType.getSlot:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: aload_0
+      20: ldc           #52                 // String index
+      22: invokestatic  #362                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      25: aload_0
+      26: ldc           #69                 // String item
+      28: invokestatic  #376                // Method net/minecraft/commands/arguments/item/ItemArgument.getItem:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/commands/arguments/item/ItemInput;
+      31: invokestatic  #380                // Method replaceItemForPlayer:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;ILnet/minecraft/commands/arguments/item/ItemInput;)I
+      34: ireturn
+
+  private static int lambda$register$4(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: new           #383                // class java/util/HashMap
+       3: dup
+       4: invokespecial #385                // Method java/util/HashMap."<init>":()V
+       7: astore_1
+       8: getstatic     #386                // Field top/theillusivec4/curios/common/data/CuriosSlotManager.SERVER:Ltop/theillusivec4/curios/common/data/CuriosSlotManager;
+      11: invokevirtual #392                // Method top/theillusivec4/curios/common/data/CuriosSlotManager.getModsFromSlots:()Ljava/util/Map;
+      14: invokeinterface #395,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+      19: invokeinterface #295,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      24: astore_2
+      25: aload_2
+      26: invokeinterface #301,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      31: ifeq          85
+      34: aload_2
+      35: invokeinterface #306,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      40: checkcast     #398                // class java/util/Map$Entry
+      43: astore_3
+      44: aload_1
+      45: aload_3
+      46: invokeinterface #400,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      51: checkcast     #190                // class java/lang/String
+      54: invokedynamic #403,  0            // InvokeDynamic #27:apply:()Ljava/util/function/Function;
+      59: invokeinterface #407,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+      64: checkcast     #296                // class java/util/Set
+      67: aload_3
+      68: invokeinterface #411,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      73: checkcast     #414                // class java/util/Collection
+      76: invokeinterface #416,  2          // InterfaceMethod java/util/Set.addAll:(Ljava/util/Collection;)Z
+      81: pop
+      82: goto          25
+      85: getstatic     #420                // Field top/theillusivec4/curios/common/data/CuriosEntityManager.SERVER:Ltop/theillusivec4/curios/common/data/CuriosEntityManager;
+      88: invokevirtual #425                // Method top/theillusivec4/curios/common/data/CuriosEntityManager.getModsFromSlots:()Ljava/util/Map;
+      91: invokeinterface #395,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+      96: invokeinterface #295,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     101: astore_2
+     102: aload_2
+     103: invokeinterface #301,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     108: ifeq          162
+     111: aload_2
+     112: invokeinterface #306,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     117: checkcast     #398                // class java/util/Map$Entry
+     120: astore_3
+     121: aload_1
+     122: aload_3
+     123: invokeinterface #400,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     128: checkcast     #190                // class java/lang/String
+     131: invokedynamic #426,  0            // InvokeDynamic #28:apply:()Ljava/util/function/Function;
+     136: invokeinterface #407,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+     141: checkcast     #296                // class java/util/Set
+     144: aload_3
+     145: invokeinterface #411,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     150: checkcast     #414                // class java/util/Collection
+     153: invokeinterface #416,  2          // InterfaceMethod java/util/Set.addAll:(Ljava/util/Collection;)Z
+     158: pop
+     159: goto          102
+     162: aload_1
+     163: invokeinterface #395,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+     168: invokeinterface #295,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     173: astore_2
+     174: aload_2
+     175: invokeinterface #301,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     180: ifeq          213
+     183: aload_2
+     184: invokeinterface #306,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     189: checkcast     #398                // class java/util/Map$Entry
+     192: astore_3
+     193: aload_0
+     194: invokevirtual #336                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     197: checkcast     #144                // class net/minecraft/commands/CommandSourceStack
+     200: aload_3
+     201: invokedynamic #427,  0            // InvokeDynamic #29:get:(Ljava/util/Map$Entry;)Ljava/util/function/Supplier;
+     206: iconst_0
+     207: invokevirtual #143                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     210: goto          174
+     213: iconst_1
+     214: ireturn
+
+  private static net.minecraft.network.chat.Component lambda$register$3(java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: invokeinterface #400,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+       6: checkcast     #190                // class java/lang/String
+       9: ldc_w         #430                // String ,
+      12: aload_0
+      13: invokeinterface #411,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      18: checkcast     #432                // class java/lang/Iterable
+      21: invokestatic  #434                // Method java/lang/String.join:(Ljava/lang/CharSequence;Ljava/lang/Iterable;)Ljava/lang/String;
+      24: invokedynamic #438,  0            // InvokeDynamic #30:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      29: invokestatic  #442                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      32: areturn
+
+  private static java.util.Set lambda$register$2(java.lang.String);
+    Code:
+       0: new           #445                // class java/util/HashSet
+       3: dup
+       4: invokespecial #447                // Method java/util/HashSet."<init>":()V
+       7: areturn
+
+  private static java.util.Set lambda$register$1(java.lang.String);
+    Code:
+       0: new           #445                // class java/util/HashSet
+       3: dup
+       4: invokespecial #447                // Method java/util/HashSet."<init>":()V
+       7: areturn
+
+  private static boolean lambda$register$0(net.minecraft.commands.CommandSourceStack);
+    Code:
+       0: aload_0
+       1: iconst_2
+       2: invokevirtual #448                // Method net/minecraft/commands/CommandSourceStack.hasPermission:(I)Z
+       5: ireturn
+}

@@ -1,0 +1,29 @@
+﻿
+path                                            key                                def     where                 
+----                                            ---                                ---     -----                 
+apollyon_health                                 apollyon_health                    560.0D  ApollyonConfig.java   
+apollyon_hurt_limit                             apollyon_hurt_limit                20.0D   ApollyonConfig.java   
+barrier_killing_mobs_healing_mode               barrier_killing_mobs_healing_mode  true    ApollyonConfig.java   
+enable_dynamic_scarlet_rain                     enable_dynamic_scarlet_rain        true    ApollyonConfig.java   
+enable_new_nether_apollyon_texture              enable_new_nether_apollyon_texture true    ClientConfig.java     
+enable_scarlet_rain                             enable_scarlet_rain                true    ApollyonConfig.java   
+hellcloud_damage_amount                         hellcloud_damage_amount            0.001D  ApollyonConfig.java   
+hellfire_damage_amount                          hellfire_damage_amount             0.0444D ApollyonConfig.java   
+player_ambient_sound                            player_ambient_sound               true    ApollyonConfig.java   
+player_invincible                               player_invincible                  true    ApollyonConfig.java   
+Rune Reactor.focusStructure_AnimationCoreCost   focusStructure_AnimationCoreCost   2       RuneReactorConfig.java
+Rune Reactor.focusStructure_HungerCoreCost      focusStructure_HungerCoreCost      2       RuneReactorConfig.java
+Rune Reactor.focusStructure_MysticCoreCost      focusStructure_MysticCoreCost      2       RuneReactorConfig.java
+Rune Reactor.focusStructure_WindCoreCost        focusStructure_WindCoreCost        2       RuneReactorConfig.java
+Rune Reactor.normalStructure_AnimationCoreCost  normalStructure_AnimationCoreCost  2       RuneReactorConfig.java
+Rune Reactor.normalStructure_HungerCoreCost     normalStructure_HungerCoreCost     4       RuneReactorConfig.java
+Rune Reactor.normalStructure_MysticCoreCost     normalStructure_MysticCoreCost     2       RuneReactorConfig.java
+Rune Reactor.normalStructure_WindCoreCost       normalStructure_WindCoreCost       1       RuneReactorConfig.java
+Rune Reactor.rootTotemDelay                     rootTotemDelay                     4       RuneReactorConfig.java
+Rune Reactor.runeReactor_spellingCostMultiplier runeReactor_spellingCostMultiplier 1.0D    RuneReactorConfig.java
+Rune Reactor.soulTotemDelay                     soulTotemDelay                     1       RuneReactorConfig.java
+Rune Reactor.transferCoreDelay                  transferCoreDelay                  1       RuneReactorConfig.java
+summon_apollyon_random_value                    summon_apollyon_random_value       100     ApollyonConfig.java   
+
+
+

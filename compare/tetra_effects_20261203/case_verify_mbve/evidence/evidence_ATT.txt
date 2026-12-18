@@ -1,0 +1,259 @@
+﻿[03:55:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATT] READY
+[03:55:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATT] READY
+[03:55:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:case12]
+[03:55:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:case12
+[03:55:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] READ_ITEM_DONE
+[03:55:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] CASE12_READY
+[03:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"f8d26439-14f9-463c-8f60-1a2446179ac0","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+[03:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] READ_ITEM_DONE
+[03:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] CASE12_READY
+[03:55:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:read12]
+[03:55:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:read12
+[03:55:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] READ12_DONE
+[03:55:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_HP 1024.0f
+[03:55:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] S_HP 10.0f
+[03:55:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] READ12_DONE
+[03:55:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:hit12]
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:hit12
+[03:55:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] HIT12_DONE
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_HP 1012.16f
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] S_HP 10.0f
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] S_OWNER [I;0,0,0,0]
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+[03:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] HIT12_DONE
+[03:55:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:diag13b]
+[03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:diag13b
+[03:55:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] READ_ITEM_DONE
+[03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"f31d37a3-88f1-4599-848e-84670876e137","sword/basic_blade_material":"basic_blade/att_void_test","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+[03:55:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] DIAG13B_READY
+[03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] READ_ITEM_DONE
+[03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] DIAG13B_READY
+[03:55:44] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 111 advancements
+[03:55:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:hit13]
+[03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:hit13
+[03:55:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] HIT13_DONE
+[03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_HP 999.06f
+[03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b},{duration:100,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+[03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] HIT13_DONE
+[03:55:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:read_t]
+[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:read_t
+[03:55:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] READ_T_DONE
+[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_HP 999.06f
+[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 
+[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] READ_T_DONE
+[03:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数attt:cleanup]
+[03:55:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数attt:cleanup
+[03:55:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATT] CLEANUP_DONE
+[03:55:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATT] CLEANUP_DONE
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/crafters_crafting_crafters
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:ender_keeper
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/bullseye
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_all_mobs
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sleep_in_bed
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sniper_duel
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/earthpiercer but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/spellstone_table but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/brush_armadillo
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/ichor_droplet but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/very_very_frightening
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/chthonic_extractor but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/overoverkill
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/bullseye
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sniper_duel
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/play_jukebox_in_meadows but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_ghast
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_parrot
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:dark_ingot_hammer_improved but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/spyglass_at_ghast but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/adventuring_time but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/totem_of_undying
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/very_very_frightening
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/throw_trident
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sleep_in_bed
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/crafters_crafting_crafters
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/salvage_sherd
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_mob_near_sculk_catalyst
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/very_very_frightening
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/throw_trident
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_all_mobs
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/totem_of_undying
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/bullseye
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sniper_duel
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_a_mob
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/honey_block_slide
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:ender_keeper
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_any_armor_pattern
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lighten_up
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/who_needs_rockets
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/overoverkill
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/minecraft_trials_edition
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_ghast
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_parrot
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:darkmage
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:gungnir
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/fall_from_world_height
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/brush_armadillo
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lightning_rod_with_villager_no_fire
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/ol_betsy
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/root
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/minecraft_trials_edition but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/lighten_up but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_mob_near_sculk_catalyst but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/fall_from_world_height but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/ol_betsy but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/honey_block_slide but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/salvage_sherd but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_a_mob but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/recall_potion but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/who_needs_rockets but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:gungnir but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trim_with_any_armor_pattern but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/all_spellstone but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/refill_cell but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_howling but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/guardian_heart but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/percussion_scanner but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:darkmage but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trade but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/lightning_rod_with_villager_no_fire but I don't know what that is
+[03:55:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/hammer_fix but I don't know what that is
+[03:55:53] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements

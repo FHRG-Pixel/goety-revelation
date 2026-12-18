@@ -1,0 +1,49 @@
+C2 灵魂自然获取（机制验证） — probe_verify
+=========================================
+时间：2026-11-14 17:33–17:35（游戏内）；probe_verify；生存模式
+环境：1.21.1-NeoForge_21.1.265；jar 16,261,170 B / SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43（跑前跑后一致）
+方法：/summon 生成目标 → 读图腾 Souls 前值 → /damage <target> 1000 minecraft:player_attack by @s
+      （玩家归属最后一击）→ 立即截图“+N”飘字 → 再读 Souls 后值；HUD 右下角魂条同步截图
+配置口径：soulTakenMultiplier=2（亡灵/动物 5→10、灾厄 25→50、村民 100→200）
+
+读数（图腾 Slot 102b / Curios 槽，Max Souls=10000）
+---------------------------------------------------
+1) 僵尸（undead）：  940→950   （+10）；Health 20.0；飘字 +10；HUD 950/10000  ✓
+2) 牛（animal）：    950→960   （+10）；Health 10.0；飘字 +10；HUD 960/10000  ✓
+3) 掠夺者（illager）：960→1010  （+50）；Health 24.0；飘字 +50；HUD 1010/10000 ✓
+4) 村民（villager）：1010→1210 （+200）；Health 20.0；飘字 +200；HUD 1210/10000 ✓
+
+判据结论
+--------
+- 四只增量均与 floor(base×2) 吻合（10/10/50/200），HUD 数字条与图腾 NBT 双向一致
+- 图腾由命令给予、目标由命令生成、最后一击为命令玩家攻击 → 属“机制验证”，不是完整自然获取链路；
+  自然链路瓶颈（无容器时增量被丢弃）见上轮定性
+- 起始基线 940 为 C8 滞留使用状态释放后的残余值（1000→…→946→940），不是本项获取结果
+
+异常与标注
+----------
+- 17:37:47 玩家死亡瞬间 Souls 1202→1402（+200），日志无其它实体死亡记录，原因未定性；与 C2 四组增量无关
+- /clear 不覆盖 Curios 槽；完整清场需 /curios clear @s（或 /item replace 对应槽位）
+
+清场
+----
+- /kill @e[tag=c8c] → “杀死了牛”；/kill @e[tag=c8z]、/kill @e[type=minecraft:zombie] → “未找到实体”
+- /kill @e[type=item] → 首次“杀死了2个实体”（牛掉落），复跑“未找到实体”
+- /clear → “已移除玩家Dev的8个物品”；/curios clear @s → “已清除Dev的所有栏位”；
+  回读 Inventory=[]、SelectedItem 无匹配
+- 玩家位置 [-7.5, 100.0, 3.5]；经暂停菜单“保存并退出到标题屏幕”回标题，再“退出游戏”关闭客户端；无 java 残留
+
+截图索引
+--------
+c2b_00_baseline.png               基线（Souls 940/10000）
+c2b_01_zombie_kill.png            僵尸击杀瞬间（+10、HUD 950）
+c2b_01_zombie_after.png           僵尸后读数（Souls 950）
+c2b_02_cow_kill.png               牛击杀瞬间（+10、HUD 960）
+c2b_02_cow_after.png              牛后读数（Souls 960）
+c2b_03_pillager_kill.png          掠夺者击杀瞬间（+50、HUD 1010）
+c2b_03_pillager_after.png         掠夺者后读数（Souls 1010）
+c2b_04_villager_kill.png          村民击杀瞬间（+200、HUD 1210）
+c2b_04_villager_after.png         村民后读数（Souls 1210）
+c2b_10_inventory.png              背包界面（Curios 槽不在原版界面显示）
+c2b_21_clean3.png                 清场后（仅泥土）
+c2b_22_verified_empty.png         最终回读（Inventory=[]）

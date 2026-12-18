@@ -1,0 +1,148 @@
+﻿[14:54:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C13] READY1
+[14:54:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:setup_c1]
+[14:54:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:setup_c1
+[14:54:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SETUP_DONE
+[14:54:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SETUP_DONE
+[14:54:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:54:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:54:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:54:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=335 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"a8761361-739e-4e12-9489-a5a11bd664f9",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[1.9510245531939345d,101.6221650836368d,3.095503119888838d] ANCHOR=0,132,2 OWNER=[I;0,0,0,0] NEAR_HP=20.0f FAR_HP=20.0f SIDE_HP= ATT_HP= PHP=20.0f
+[14:54:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:54:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:cleanup_actors]
+[14:54:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:cleanup_actors
+[14:54:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] CLEANED
+[14:54:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] CLEANED
+[14:54:51] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 111 advancements
+[14:54:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:setup_c2]
+[14:54:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:setup_c2
+[14:54:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SETUP_DONE
+[14:54:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SETUP_DONE
+[14:54:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:54:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:54:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:54:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=483 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"30ec901f-3e90-4c70-a8d0-1b65e78af5be",DebugTargetName:"骷髅",DebugTargetType:"minecraft:skeleton"} POS=[3.4234033608492185d,101.72256474435227d,3.4941265792731957d] ANCHOR=0,122,2 OWNER=[I;0,0,0,0] NEAR_HP=20.0f FAR_HP=20.0f SIDE_HP= ATT_HP= PHP=20.0f
+[14:54:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:54:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:cleanup_actors]
+[14:54:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:cleanup_actors
+[14:54:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] CLEANED
+[14:54:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] CLEANED
+[14:54:59] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 111 advancements
+[14:55:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:setup_a]
+[14:55:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:setup_a
+[14:55:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SETUP_DONE
+[14:55:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SETUP_DONE
+[14:55:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=574 NFD= POS= ANCHOR=,, OWNER= NEAR_HP=20.0f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=683 NFD= POS= ANCHOR=,, OWNER= NEAR_HP=18.119999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:summon_phantom_a]
+[14:55:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:summon_phantom_a
+[14:55:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SUMMONED
+[14:55:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SUMMONED
+[14:55:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=759 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"666e35f7-2957-40d3-ad64-29d8bfcaf42f",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[7.433590239775654d,101.77505157940743d,4.198751573457255d] ANCHOR=0,134,3 OWNER=[I;0,0,0,0] NEAR_HP=18.119999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=795 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"666e35f7-2957-40d3-ad64-29d8bfcaf42f",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[5.209681276115476d,101.77571757016221d,4.818844965500299d] ANCHOR=0,134,3 OWNER=[I;0,0,0,0] NEAR_HP=18.119999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=830 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[0.767666051870481d,104.78568306458212d,4.117258659336385d] ANCHOR=0,128,3 OWNER=[I;0,0,0,0] NEAR_HP=16.199999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=865 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"666e35f7-2957-40d3-ad64-29d8bfcaf42f",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[0.39196288431829907d,114.3244158897034d,4.451259866515129d] ANCHOR=0,138,3 OWNER=[I;0,0,0,0] NEAR_HP=16.199999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=905 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"666e35f7-2957-40d3-ad64-29d8bfcaf42f",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[0.2301028896929684d,107.66064825667463d,7.318470920246771d] ANCHOR=0,138,3 OWNER=[I;0,0,0,0] NEAR_HP=16.199999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=938 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"666e35f7-2957-40d3-ad64-29d8bfcaf42f",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[0.1772232899650357d,102.3904198998752d,9.036533290266977d] ANCHOR=0,138,3 OWNER=[I;0,0,0,0] NEAR_HP=16.199999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=974 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[-0.37464193419215663d,101.49804264429125d,2.7116281719632203d] ANCHOR=0,121,3 OWNER=[I;0,0,0,0] NEAR_HP=14.279999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1007 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[-1.8385351428059058d,105.72397494890996d,1.5540265357555145d] ANCHOR=0,121,3 OWNER=[I;0,0,0,0] NEAR_HP=14.279999f FAR_HP= SIDE_HP=20.0f ATT_HP= PHP=20.0f
+[14:55:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:cleanup_actors]
+[14:55:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:cleanup_actors
+[14:55:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] CLEANED
+[14:55:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] CLEANED
+[14:55:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:setup_b]
+[14:55:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:setup_b
+[14:55:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SETUP_DONE
+[14:55:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SETUP_DONE
+[14:55:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1277 NFD= POS= ANCHOR=,, OWNER= NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=14.599997f
+[14:55:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:summon_phantom_b]
+[14:55:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] SUMMONED
+[14:55:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:summon_phantom_b
+[14:55:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] SUMMONED
+[14:55:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1354 NFD={DebugLastHurtBy:"minecraft:zombie",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[4.191055438536768d,101.99483456010798d,14.184819412026537d] ANCHOR=-1,120,-8 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1405 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[2.4234704947948584d,101.83150182776185d,1.594634783143933d] ANCHOR=-1,120,-8 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1458 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[3.4053256758689963d,118.7623444278717d,-5.909980830805965d] ANCHOR=1,127,0 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1510 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[5.147349984300394d,102.9514063228195d,-12.708077770497361d] ANCHOR=1,121,-1 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1594 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[4.252212964269279d,112.29793706373201d,-4.207388166411076d] ANCHOR=4,121,-7 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:55:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:55:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:55:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:55:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1666 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[2.206493270967505d,100.91904928674634d,1.239639678298147d] ANCHOR=4,121,-7 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:55:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:56:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:56:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:56:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:56:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1749 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000",DebugTarget:"2d456ba9-1019-4b87-8c52-b2e76e9ec77d",DebugTargetName:"僵尸",DebugTargetType:"minecraft:zombie"} POS=[2.3109490954780227d,106.10512800185235d,-12.075395890837799d] ANCHOR=1,129,-2 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:56:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:56:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:read_all]
+[14:56:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:read_all
+[14:56:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] READ_DONE
+[14:56:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C13] READ t=1821 NFD={DebugLastHurtBy:"none",DebugOwner:"00000000-0000-0000-0000-000000000000"} POS=[2.776794018775509d,105.2811612475058d,-8.664833886914261d] ANCHOR=1,121,-2 OWNER=[I;0,0,0,0] NEAR_HP= FAR_HP= SIDE_HP=20.0f ATT_HP=20.0f PHP=13.999996f
+[14:56:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] READ_DONE
+[14:56:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c13:cleanup]
+[14:56:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c13:cleanup
+[14:56:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C13] CLEANUP_DONE
+[14:56:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C13] CLEANUP_DONE

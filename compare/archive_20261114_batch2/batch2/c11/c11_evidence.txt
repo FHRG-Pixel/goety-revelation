@@ -1,0 +1,80 @@
+C11 亚波伦复活分支（死亡演出）实机验证 — 2026-11-14
+========================================================
+环境
+- 版本：1.21.1-NeoForge_21.1.265，单人世界 frostyard_probe2（下界）
+- 进程：java PID 2792；画面 852x480 截图
+- 模组 jar：16,261,170 字节，SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43（本轮未改代码）
+- 场景：下界石平台 y=100（fill 78 100 -25 122 100 30 stone），上方 y=140 观察台
+- 观察者：创造模式（见“偏差与理由”第 1 条）；BOSS 侧读数为服务端实体 NBT
+
+读数通道
+- /data get 的 System CHAT 输出落 latest.log，直接读取，不做 OCR
+- 只采信 ApollyonDeathFlags 与 Health；deathPerformance（deathTimeLeft）键读数不作判据
+
+准备
+- 召唤：/execute in minecraft:the_nether run summon goety:apostle 100.5 101 6.5 {isApollyon:1b,PersistenceRequired:1b,NoAI:1b}
+- 最大生命：/attribute <boss> minecraft:generic.max_health modifier add apollyon_test:boost 312 add_value
+  （1.21.1 属性 id 仍是 minecraft:generic.max_health；operation 是 add_value）
+  实测：560 + 312 = 872.0（16:37:37 读数 “最大生命值的值为872.0”）
+- 收尾：/data merge {Health:1.0f} 后紧接单次 /damage <boss> 20 minecraft:mob_attack by @s
+  （player_attack 对该目标免疫，按既定结论用 mob_attack；该 20 点伤害为命令交付，非玩家近战）
+- 结界击杀：演出开始后 execute at @e[type=goety:apostle,limit=1] run summon minecraft:chicken ~ ~ ~
+  → 结界杀鸡 → ApollyonDeathFlags 置 FLAG_BARRIER_KILLED=2b
+- 演出期间未叠加任何额外伤害
+
+主证据：第五次受控演出（16:38:58–16:41:20，单实体）
+- 16:38:58 /data merge {Health:1.0f}
+- 16:39:01 前后 单次 /damage ... 20 minecraft:mob_attack by @s → 进入死亡演出（start 将 Health 置 1、无敌、NoAI、锁位）
+- 16:39:23 Health=11.0f（演出中自身回血，未外部加伤）
+- 结界期间 ApollyonDeathFlags=2b（本轮及多次复现：16:24:38、16:35:52 等）
+- 复活结算：finish() 复活分支 setHealth(max(1, maxHealth*0.07)) = 872 × 0.07 = 61.04
+  并清 FLAG_BARRIER_KILLED、置 FLAG_REVIVED=1
+- 16:39:48 Health=76.04f（首次采样；此时已按 1 HP/s 回血约 15 s）
+- 16:39:58 Health=86.04f
+- 16:40:05 Health=93.04f
+- 16:40:13 Health=100.04f
+- 16:40:20 ApollyonDeathFlags=1b  ← 判据命中
+- 16:40:40 Health=128.04001f     ← 判据命中（61 → 128 的回血段跨越 128）
+- 16:41:00 Health=148.04f
+- 16:41:20 Health=168.04f
+- 截图：c11_36_run5_final.png（复活后 BOSS 在场，聊天栏读数 168.04001f）
+
+独立复现（第四次演出，16:36:xx）
+- 16:36:25 全量 NBT 回读：ApollyonDeathFlags: 1b，Health: 89.04f，Pos [100.54, 101.0, 5.46]
+- 后续 Health：89.04（16:36:25）→ 95.04 → 101.04 → 113.04 → 119.04（16:36:56）→ 140.04（16:37:17）→ 150.04（16:37:27）
+- 16:36:43 ApollyonDeathFlags=1b
+- 16:37:37 max_health=872.0
+- 截图：c11_34_boss.png（复活后 BOSS 本体与 Boss 血条“亚波伦 不灭重生”）、c11_35_boss2.png
+
+判据结论
+- ApollyonDeathFlags=1（FLAG_REVIVED）：通过（两次独立演出均读到 1b）
+- 血量：复活结算值 61.04（872×0.07，代码+配置推导），实测回血序列 76.04→…→128.04→168.04，跨越 128：通过
+- 采样说明：pcmd 单条约 2 s 开销，首次采样落在收尾后约 15 s（已回血到 76.04），
+  未能直接采到 61.04 本身；61.04 由 finish() 代码与实测 max_health=872 推得，这里如实标注证据强度。
+- 只采用 ApollyonDeathFlags 与 Health 作判据；deathPerformance 键未参与判断。
+
+偏差与失败记录（失败即停、原地记录，不反复重试同一动作）
+1. 观察者改为创造模式：生存玩家在下界观察位多次被 BOSS 远程击杀（不洁之火/爆炸/箭），
+   导致读数中断。创造玩家仍满足 finish() 的 hasPlayers 条件（仅排除旁观），
+   且会被结界目标过滤（不影响 noNearbyEnemies），故只影响观察者生存性，不影响 BOSS 侧判定。
+2. 第一次演出（16:12–16:13）：玩家站在 (100.5,101,26)，处于 BOSS blockPos(105,101,9) 的
+   17 格 AABB（z 上限 27）内 → 倒计时暂停且被结界打死；BOSS 复活分支未在窗口内完成读数。
+3. 第二次（16:29）：/data merge 与 /damage 相隔约 20 s，BOSS 自然回血超过 20 点，
+   20 点伤害未致死 → 未触发演出；boss 反杀玩家。修正：压血与伤害相邻执行（间隔 ≤1 s）。
+4. 第三次（16:31–16:33）：演出期间玩家已离开/死亡，finish() 时下界无玩家 → revive=false →
+   BOSS 最终死亡（16:33:55 实体死亡日志）。修正：观察者必须留在下界 512 格内。
+5. 早期两次 C11 尝试：召唤点位于熔岩区被烧死；平台附近被远程射杀。均已记录后重来。
+6. 场景清理：为恢复倒计时，曾对 BOSS 周围 18 格执行
+   /kill @e[type=!player,type=!goety:apostle,distance=..18]（清理残留实体，非 BOSS 伤害）。
+
+截图索引
+c11_00..c11_12   首次搭建/远程击杀/演出准备与中途
+c11_13..c11_15   第二次布置/触发/重生界面
+c11_16..c11_25   重生、旧 BOSS 状态、清理、第一次演出结束
+c11_26..c11_29   失败复现（未触发 / 玩家离开导致真死）
+c11_30..c11_35   第四次演出：开始、收尾前、复活后、BOSS 本体近景
+c11_36_run5_final.png  第五次受控演出结束（168.04f 读数）
+
+备注
+- 本轮未改代码；jar 大小与 SHA1 复核见退场记录。
+- forceload 用于让 BOSS 区块在观察者离开时仍加载（下界区块 [5,0]-[7,1]）。

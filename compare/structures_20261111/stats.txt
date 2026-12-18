@@ -1,0 +1,30 @@
+﻿dump_files=48
+church_slices=12 frostyard_slices=36
+total_block_entries=2467484
+distinct_block_ids=718
+blocks_with_nbt=2296
+spawners=33
+spawner_ids:
+  10 x minecraft:piglin_brute
+  6 x goety:heretic
+  4 x goety:maverick
+  3 x goety:sorcerer
+  3 x minecraft:zombified_piglin
+  3 x goety:warlock
+  3 x minecraft:wither_skeleton
+  1 x goety:web_spider
+entity_placeholders=111
+entity_ids:
+  48 x minecraft:glow_item_frame
+  18 x minecraft:item_frame
+  16 x goety:haunted_painting
+  14 x goety:sorcerer
+  7 x minecraft:block_display
+  5 x minecraft:armor_stand
+  1 x goety:haunted_armor_stand
+  1 x goety:wither_necromancer
+  1 x goety:redstone_golem
+loot_refs:
+  24 x goety_revelation:chests/frostyard
+  3 x minecraft:chests/ancient_city
+  3 x minecraft:chests/bastion_bridge

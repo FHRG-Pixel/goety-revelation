@@ -1,0 +1,16 @@
+﻿case=7.1/7.2 Ice Focus (absolute zero)
+boot_ok=1 method=mouse_right
+base_in_hp=20000 base_in_frost=0 base_out_hp=20000 base_souls=100000
+cast1_in_hp=18229 cast1_in_frost=4600 cast1_out_hp=20000 cast1_out_frost=0
+cast1_maxdropA=295 cast1_maxdropC=295 cast1_maxspear=37 cast1_souls=100000
+cast1_effects=[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:156,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:19,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+cast1_out_effects=[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+reset_in_hp=20000 reset_in_frost=3400 reset_in_rem=0
+cast2_in_hp=13136 cast2_in_frost=10000 cast2_in_rem=132 cast2_out_hp=20000 cast2_out_frost=0
+cast2_probe_frost=10000 cast2_probe_rem=112
+cast2_maxdropA=885 cast2_maxdropC=886 cast2_maxspear=38 cast2_souls=100000
+cast2_effects=[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:152,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:15,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:15,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+cast2_out_effects=[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+cast2_frozen=[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+cast2b_in_hp=12716 cast2b_in_frost=10000 cast2b_in_rem=36 cast2b_probe_frost=10000
+drop_events=0 snap_events=8 spike_seen_events=0

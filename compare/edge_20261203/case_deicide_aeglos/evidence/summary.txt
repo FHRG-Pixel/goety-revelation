@@ -1,0 +1,7 @@
+﻿mode=deicide
+world=edge_deicide_v1
+hp_start=500 hp_after_plain=470 hp_before_aeglos=470
+plain_deltas=10,10,10
+aeglos_deltas=60,60,60
+plain_avg=10 aeglos_avg=60 ratio=6
+expected_aeglos_multiplier=6.0 (1 + 50/10)

@@ -1,0 +1,2 @@
+execute store result score #c skull run clear @s goety_revelation:soul_of_obsidian 0
+tellraw @a [{"text":"CURIO_IN_INV="},{"score":{"name":"#c","objective":"skull"}}]

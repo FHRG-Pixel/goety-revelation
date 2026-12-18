@@ -1,0 +1,51 @@
+﻿[14:26:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C11] READY1
+[14:26:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:setup]
+[14:26:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:setup
+[14:26:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] SETUP_DONE
+[14:26:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] SETUP_DONE
+[14:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:read_live]
+[14:26:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:read_live
+[14:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_LIVE_DONE
+[14:26:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] LIVE CASTING 0 SKILL 0 STAGGER 0 NOVA 90 WALL 0 STORM 0 CLOUD 0 BEAM 0 CHUNK 0 ATK 0 TP 99 EXEC 212
+[14:26:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] LIVE_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-1.4217551842416898d,-60.0d,1.4857916299043714d]
+[14:26:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_LIVE_DONE
+[14:26:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:inject]
+[14:26:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:inject
+[14:26:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] INJECT_DONE
+[14:26:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] INJECT_READBACK CASTING 200 SKILL 6 STAGGER 200 NOVA 180 WALL 250 STORM 300 CLOUD 320 BEAM 200 CHUNK 260 ATK 120 TP 150 EXEC 280
+[14:26:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] INJECT_DONE
+[14:27:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C11] READY2
+[14:27:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:read_reload]
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:read_reload
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 41 SKILL 6 STAGGER 41 NOVA 21 WALL 91 STORM 141 CLOUD 161 BEAM 41 CHUNK 101 ATK 0 TP 0 EXEC 121
+[14:27:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-3.903751905645269d,-60.0d,0.9839757365146921d]
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:read_reload]
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:read_reload
+[14:27:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 8 SKILL 1 STAGGER 0 NOVA 192 WALL 21 STORM 71 CLOUD 91 BEAM 284 CHUNK 31 ATK 88 TP 192 EXEC 51
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-2.4085650609401066d,-60.0d,2.500050102901968d]
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:read_reload]
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:read_reload
+[14:27:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 2 SKILL 7 STAGGER 0 NOVA 123 WALL 0 STORM 2 CLOUD 22 BEAM 215 CHUNK 0 ATK 19 TP 123 EXEC 302
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-8.535186459494245d,-60.0d,2.500038593252421d]
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 41 SKILL 6 STAGGER 41 NOVA 21 WALL 91 STORM 141 CLOUD 161 BEAM 41 CHUNK 101 ATK 0 TP 0 EXEC 121
+[14:27:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-3.903751905645269d,-60.0d,0.9839757365146921d]
+[14:27:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 8 SKILL 1 STAGGER 0 NOVA 192 WALL 21 STORM 71 CLOUD 91 BEAM 284 CHUNK 31 ATK 88 TP 192 EXEC 51
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-2.4085650609401066d,-60.0d,2.500050102901968d]
+[14:27:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] READ_RELOAD_DONE
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD CASTING 2 SKILL 7 STAGGER 0 NOVA 123 WALL 0 STORM 2 CLOUD 22 BEAM 215 CHUNK 0 ATK 19 TP 123 EXEC 302
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C11] RELOAD_EXTRA PHASE 0 RITUAL 0 FINAL 0b HP 268.0f POS [-8.535186459494245d,-60.0d,2.500038593252421d]
+[14:27:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] READ_RELOAD_DONE
+[14:27:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c11:cleanup]
+[14:27:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c11:cleanup
+[14:27:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C11] CLEANUP_DONE
+[14:27:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C11] CLEANUP_DONE

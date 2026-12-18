@@ -1,0 +1,240 @@
+﻿[10:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C4] READY1
+[10:50:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:setup]
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:setup
+[10:50:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:50:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] SETUP_DONE
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 20.0f
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {count:1,id:"minecraft:shield"}
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] SETUP_DONE
+[10:51:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:build_cursed]
+[10:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:build_cursed
+[10:51:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] BUILT_CURSED
+[10:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"d5726678-4d59-40d4-8919-0ff1d1bc0116","sword/basic_blade_material":"basic_blade/gr_dark_ingot","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"},{}]
+[10:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] BUILT_CURSED
+[10:51:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] ARMED_40
+[10:51:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] ARMED_40
+[10:51:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C4] SEQ_DONE
+[10:51:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C4] SEQ_DONE
+[10:51:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 1000.0f
+[10:51:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:read_player]
+[10:51:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:read_player
+[10:51:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:51:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 1000.0f
+[10:51:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF 
+[10:51:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {count:1,id:"minecraft:shield"}
+[10:51:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:51:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:reset_player]
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:reset_player
+[10:51:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:51:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] RESET_DONE
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 1000.0f
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {count:1,id:"minecraft:shield"}
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:51:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] RESET_DONE
+[10:51:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] ARMED_40
+[10:51:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] ARMED_40
+[10:51:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 999.0f
+[10:51:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:51:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 998.0f
+[10:51:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 997.0f
+[10:52:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 996.0f
+[10:52:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 995.0f
+[10:52:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 994.0f
+[10:52:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 993.0f
+[10:52:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 992.0f
+[10:52:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 991.0f
+[10:52:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 990.0f
+[10:52:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 989.0f
+[10:52:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 988.0f
+[10:52:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 987.0f
+[10:52:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 986.0f
+[10:52:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 985.0f
+[10:52:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 984.0f
+[10:52:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 983.0f
+[10:52:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:6,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 982.0f
+[10:52:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 981.0f
+[10:52:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 980.0f
+[10:52:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 979.0f
+[10:52:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 978.0f
+[10:52:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 977.0f
+[10:52:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 976.0f
+[10:52:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 975.0f
+[10:52:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 974.0f
+[10:52:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 973.0f
+[10:52:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:6,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 972.0f
+[10:52:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 971.0f
+[10:52:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 970.0f
+[10:52:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 969.0f
+[10:52:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 968.0f
+[10:52:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 967.0f
+[10:52:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 966.0f
+[10:52:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 965.0f
+[10:52:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 964.0f
+[10:52:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 963.0f
+[10:52:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:6,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 962.0f
+[10:52:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 961.0f
+[10:52:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C4] SEQ_DONE
+[10:52:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C4] SEQ_DONE
+[10:52:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 960.0f
+[10:52:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[10:52:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:read_player]
+[10:52:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:52:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:read_player
+[10:52:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 960.0f
+[10:52:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF 
+[10:52:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {count:1,id:"minecraft:shield"}
+[10:52:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:52:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:build_mysterious]
+[10:52:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:build_mysterious
+[10:52:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] BUILT_MYSTERIOUS
+[10:52:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"d2d4c306-4316-4947-977e-b0d8a84c6dea","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[10:52:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] BUILT_MYSTERIOUS
+[10:52:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] ARMED_10
+[10:52:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] ARMED_10
+[10:52:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C4] SEQ_DONE
+[10:52:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C4] SEQ_DONE
+[10:52:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 960.0f
+[10:52:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 
+[10:52:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:read_player]
+[10:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:read_player
+[10:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 960.0f
+[10:52:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF 
+[10:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {components:{"minecraft:damage":11},count:1,id:"minecraft:shield"}
+[10:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:52:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c4:set_lethal]
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c4:set_lethal
+[10:52:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] READ_PLAYER_DONE
+[10:52:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] LETHAL_ARMED
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HP 960.0f
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["milk","protected_by_totem"],show_icon:0b,show_particles:0b}]
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] MAIN {count:5,id:"minecraft:diamond"}
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] READ_PLAYER_DONE
+[10:52:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] LETHAL_ARMED
+[10:52:55] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 87 advancements
+[10:52:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C4] ARMED_10
+[10:52:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C4] ARMED_10
+[10:53:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C4] SEQ_DONE
+[10:53:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C4] SEQ_DONE
+[10:53:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_HP 0.0f
+[10:53:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C4] HIT_EFF 

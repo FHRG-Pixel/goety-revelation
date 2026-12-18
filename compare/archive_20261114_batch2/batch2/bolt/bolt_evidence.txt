@@ -1,0 +1,29 @@
+#bolt 聊天噪声来源取证（2026-11-14）
+
+来源：世界内的重复命令方块（repeating command block），位于主世界 x=13 y=-60 z=9（区块 0,0，region/r.0.0.mca）。
+NBT（区块解析）：id=minecraft:command_block，block_entities[x=13,y=-60,z=9]，字段：
+  Command = "execute if entity @e[type=minecraft:lightning_bolt] run scoreboard players add #bolt bolt 1"
+  auto/powered=true，TrackOutput=true
+
+机制：只要世界内存在任意 lightning_bolt 实体，该命令方块每 tick 给假玩家 #bolt 加 1，输出经 commandBlockOutput 广播到聊天栏，所以呈「爆发式」（一次落雷持续若干 tick → 连刷数条），频率 = 落雷 tick 数。
+
+时间线（logs）：
+  2026-11-12 21:32~21:45  Dev 手动执行 "scoreboard players set #bolt bolt 0"（调试重置）
+  2026-11-13 23:22:20     首次出现 "[@: 将#bolt的[bolt]增加了1（现在是483）]"（2026-11-13-1.log.gz / debug-1.log.gz）
+  2026-11-14 00:49 起     本会话继续刷屏（latest.log:478 起）
+
+是否与移植/模组有关：否。13 个模组 jar 全量检索（class/json/mcfunction）均不含 "#bolt"；该计分板/命令方块属于测试存档 probe_verify 的遗留测试装置，非模组代码或依赖生成。
+
+证据：bolt_entity.png（附近无命令方块矿车）；logs 摘录见上；NBT 解析输出见本次会话记录。
+
+清理记录（2026-11-14 03:01，probe_verify，只动该方块）
+  回读 03:01:00：{conditionMet:1b, auto:1b, powered:0b, Command:"execute if entity @e[type=minecraft:lightning_bolt] run scoreboard players add #bolt bolt 1", LastExecution:1410269L, x:13, y:-60, z:9, id:"minecraft:command_block", SuccessCount:0, TrackOutput:1b, UpdateLastExecution:1b}
+  清理前 #bolt = 775（03:01:22）
+  /setblock 13 -60 9 minecraft:air → “已更改位于13, -60, 9的方块”（03:01:27）
+  回读 03:01:32：“目标方块不是方块实体”（已非命令方块/无 BE）
+  正向对照：03:02:08 /summon minecraft:lightning_bolt 10 -40 20 成功（[Dev: 召唤了新的闪电束]），
+    03:01:32 之后无任何 #bolt 自增行；03:02:50 复查 #bolt 仍为 775（该行是查询本身，非刷屏）。
+  03:02:45 /execute if block 13 -60 9 minecraft:air run say BLOCK_IS_AIR → 聊天出现 BLOCK_IS_AIR
+  截图：bolt_clean_01_before.png、bolt_clean_02_f3.png、bolt_clean_03_score_before.png、
+        bolt_clean_04_setblock.png、bolt_clean_05_after.png、bolt_clean_06_positive1.png、
+        bolt_clean_07_positive2.png、bolt_clean_08_final.png

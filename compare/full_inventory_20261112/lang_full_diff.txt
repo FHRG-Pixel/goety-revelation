@@ -1,0 +1,363 @@
+﻿=== LANG en_us : orig=787 port=886 missing=0 extra=99 valueDiff=53
+  --- EXTRA (namespace/prefix breakdown) ---
+    [advancement.goety_revelation] count=12  :: advancement.goety_revelation.apocalyptium, advancement.goety_revelation.apocalyptium.desc, advancement.goety_revelation.darkmage, advancement.goety_revelation.darkmage.desc, advancement.goety_revelation.ender_keeper, advancement.goety_revelation.ender_keeper.desc, advancement.goety_revelation.gungnir, advancement.goety_revelation.gungnir.desc, advancement.goety_revelation.quietus_star, advancement.goety_revelation.quietus_star.desc, advancement.goety_revelation.valettein, advancement.goety_revelation.valettein.desc
+    [effect.goety_revelation] count=2  :: effect.goety_revelation.counterspell, effect.goety_revelation.quietus
+    [entity.goety_revelation] count=19  :: entity.goety_revelation.apostle_servant, entity.goety_revelation.block_shaking_entity, entity.goety_revelation.fake_item_entity, entity.goety_revelation.gungnir_spear, entity.goety_revelation.hermit_glacial_wall, entity.goety_revelation.hermit_hail_cloud, entity.goety_revelation.hermit_ice_beam, entity.goety_revelation.hermit_ice_beam_warning, entity.goety_revelation.hermit_ice_chunk, entity.goety_revelation.hermit_ice_spike, entity.goety_revelation.hermit_ice_storm, entity.goety_revelation.ice_hermit, entity.goety_revelation.quietus_virtual_entity, entity.goety_revelation.reactor_caster, entity.goety_revelation.revelation_cage, entity.goety_revelation.shadow_player, entity.goety_revelation.star_arrow, entity.goety_revelation.teleport_entity, entity.goety_revelation.the_end_hellfire
+    [info.goety_revelation] count=2  :: info.goety_revelation.ritual.the_end.dimension, info.goety_revelation.ritual.the_end.seals
+    [item.goety_revelation] count=13  :: item.goety_revelation.apocalyptium_upgrade_smithing_template, item.goety_revelation.apollyon_staff, item.goety_revelation.apollyon_staff.desc, item.goety_revelation.dimensional_will.desc, item.goety_revelation.doom_icon, item.goety_revelation.eternal_watch.desc, item.goety_revelation.gungnir_transformed, item.goety_revelation.halo_of_the_end.default_3, item.goety_revelation.halo_of_the_end.default_4, item.goety_revelation.ice_charm.desc, item.goety_revelation.the_needle.desc, item.goety_revelation.valettein.desc1, item.goety_revelation.valettein.desc2
+    [item.goetyrevelation] count=1  :: item.goetyrevelation.apocalypse_crystal
+    [itemGroup.goety_revelation] count=1  :: itemGroup.goety_revelation.revelation
+    [jukebox_song.goety_revelation] count=4  :: jukebox_song.goety_revelation.arch_illager, jukebox_song.goety_revelation.arch_illager_remix, jukebox_song.goety_revelation.decisive_moment, jukebox_song.goety_revelation.ice_hermit
+    [key.categories] count=1  :: key.categories.goetyrevelation
+    [key.goetyrevelation] count=2  :: key.goetyrevelation.armor_skill, key.goetyrevelation.time_stop
+    [message.goetyrevelation] count=3  :: message.goetyrevelation.crystal_withdraw, message.goetyrevelation.time_stop_end, message.goetyrevelation.time_stop_ready
+    [subtitles.goety_revelation] count=28  :: subtitles.goety_revelation.apocalyptium_deflect, subtitles.goety_revelation.apocalyptium_equip, subtitles.goety_revelation.apocalyptium_ward, subtitles.goety_revelation.bow_of_revelation_hit, subtitles.goety_revelation.bow_of_revelation_shoot, subtitles.goety_revelation.broken_ender_keeper_swing, subtitles.goety_revelation.darkmage_heal, subtitles.goety_revelation.darkmage_shield, subtitles.goety_revelation.eerie_axe_swing, subtitles.goety_revelation.eerie_axe_whisper, subtitles.goety_revelation.ender_keeper_hit, subtitles.goety_revelation.ender_keeper_kill, subtitles.goety_revelation.gungnir_lightning, subtitles.goety_revelation.gungnir_swing, subtitles.goety_revelation.halo_of_the_end_activate, subtitles.goety_revelation.halo_of_the_end_ambient, subtitles.goety_revelation.halo_of_the_end_revive, subtitles.goety_revelation.spectre_darkmage_equip, subtitles.goety_revelation.spider_darkmage_equip, subtitles.goety_revelation.star_arrow_cast, subtitles.goety_revelation.star_arrow_explode, subtitles.goety_revelation.valettein_dash, subtitles.goety_revelation.valettein_hit, subtitles.goety_revelation.valettein_quiescence, subtitles.goety_revelation.valettein_swing, subtitles.goety_revelation.wither_quietus_beam, subtitles.goety_revelation.wither_quietus_charge, subtitles.goety_revelation.wither_quietus_impact
+    [tooltip.goety_revelation] count=9  :: tooltip.goety_revelation.apocalyptium_piece, tooltip.goety_revelation.apocalyptium_set, tooltip.goety_revelation.broken_ender_keeper, tooltip.goety_revelation.damage_limit, tooltip.goety_revelation.darkmage_set_immunity, tooltip.goety_revelation.ender_keeper_sword, tooltip.goety_revelation.spectre_darkmage_set, tooltip.goety_revelation.spider_darkmage_set, tooltip.goety_revelation.t_e_crafting
+    [tooltip.goetyrevelation] count=2  :: tooltip.goetyrevelation.owner, tooltip.goetyrevelation.remaining
+  --- VALUE DIFF ---
+  DIFF  advancements.goety_revelation.apocalyptium_ingot.description
+      orig: Obtain the Apocalyptium Ingot,the ultimate upgraded version of the dark metal ingot.
+      port: Obtain the Apocalyptium Ingot, the ultimate upgraded version of the dark metal ingot.
+  DIFF  advancements.goety_revelation.apocalyptium_ingot.title
+      orig: Ingots of Divinity Forging.
+      port: Ingots of Divinity Forging
+  DIFF  advancements.goety_revelation.spectre_set.description
+      orig: Craft the Specter Armor。
+      port: Craft the Spectre Armor.
+  DIFF  advancements.goety_revelation.spider_set.description
+      orig: Craft the Spider Armor。
+      port: Craft the Spider Armor.
+  DIFF  death.attack.revelationfix.fe_power.0
+      orig: Under the influence of %2$s, %1$s fade away.
+      port: %1$s was erased by %2$s's final power
+  DIFF  entity.goety_revelation.summon_apollyon
+      orig: ? ? ?
+      port: Apollyon Avatar
+  DIFF  info.goety.items.eden
+      orig: §-Eden
+      port: §6Eden
+  DIFF  info.goety.research.eden
+      orig: §-Thou hast pierced the veil of rebirth oblivion
+      port: §eThou hast pierced the veil of rebirth oblivion
+  DIFF  item.goety_revelation.apollyon_hat
+      orig: Apollyon Hat
+      port: Apollyon's Hat
+  DIFF  item.goety_revelation.apollyon_hat.desc
+      orig: When the full set is worn, the chance for the Wither to drop a Star of Quietus is increased to 6.66%, and it also changes the player's name.
+      port: Piglins treat you as an ally and Nether heat is weakened
+  DIFF  item.goety_revelation.apollyon_robe
+      orig: Apollyon Robe
+      port: Apollyon's Robe
+  DIFF  item.goety_revelation.apollyon_robe.desc
+      orig: When the full set is worn, the chance for the Wither to drop a Star of Quietus is increased to 6.66%, and it also changes the player's name.
+      port: Reduces the soul cost of spells
+  DIFF  item.goety_revelation.bow_of_revelation
+      orig: Apocalyptic Longbow
+      port: Bow of Revelation
+  DIFF  item.goety_revelation.curios_storage_crystal.desc
+      orig: §55Hold §6Shift§5 right click on the ground to extract te curios.
+      port: §5Shift+Right-click the ground to withdraw stored curios
+  DIFF  item.goety_revelation.dementor_focus.info
+      orig: Nothing.
+      port: Deals 30% of max health to lesser creatures; halved against greater beings.
+  DIFF  item.goety_revelation.dragon_nirvana_focus
+      orig: Nirvana Focus
+      port: Dragon Nirvana Focus
+  DIFF  item.goety_revelation.dragon_nirvana_focus.info
+      orig: Nothing.
+      port: Revive like a dragon, reborn like a phoenix.
+  DIFF  item.goety_revelation.dragon_skyrocket_focus.info
+      orig: Nothing.
+      port: Fly and damage creatures you crash into, scaling with your momentum.
+  DIFF  item.goety_revelation.ender_keeper_sword
+      orig: Ender Keeper(WIP)
+      port: Ender Keeper Sword
+  DIFF  item.goety_revelation.frostbloom_staff
+      orig: Frostbloom
+      port: Frostbloom Staff
+  DIFF  item.goety_revelation.ice_charm
+      orig: Cryogenic Core
+      port: Ice Charm
+  DIFF  item.goety_revelation.nether_meteor_focus.info
+      orig: Nothing.
+      port: Show the unselected the wrath of the Nether.
+  DIFF  item.goety_revelation.puzzle.0
+      orig: The flower at the end of the road that has not yet bloomed.(Mincraft)
+      port: The flower at the end of the road that has not yet bloomed.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.11
+      orig: The resting place of the living.(Mincraft)
+      port: The resting place of the living.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.14
+      orig: The bright light in the gloom.(Mincraft)
+      port: The bright light in the gloom.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.16
+      orig: The guide to go home.(Mincraft)
+      port: The guide to go home.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.19
+      orig: The eternal companion at the end.(Mincraft)
+      port: The eternal companion at the end.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.20
+      orig: The beloved thing of the first best friend.(Mincraft)
+      port: The beloved thing of the first best friend.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.21
+      orig: Acquire Hardware.(Mincraft)
+      port: Acquire Hardware.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.22
+      orig: The loyalty of the guardian.(Mincraft)
+      port: The loyalty of the guardian.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.26
+      orig: The strange treasures buried deep under the mountains.(Mincraft)
+      port: The strange treasures buried deep under the mountains.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.27
+      orig: Mountain exist in nothingness, I will let the way open.(Goety)
+      port: Mountains exist in nothingness, I will let the way open.(Goety)
+  DIFF  item.goety_revelation.puzzle.31
+      orig: The relics of the barren vitality.(Mincraft)
+      port: The relics of the barren vitality.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.32
+      orig: Follow death.(Mincraft)
+      port: Follow death.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.39
+      orig: The solidified power of the Blaze God.(L_Ender 's Cataclysm)
+      port: The solidified power of the Blaze God.(L_Ender's Cataclysm)
+  DIFF  item.goety_revelation.puzzle.4
+      orig: The creatures extinct in ancient times.(Mincraft) 
+      port: The creatures extinct in ancient times.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.40
+      orig: The miserable white head of the Cursed Guard.(L_Ender 's Cataclysm)
+      port: The miserable white head of the Cursed Guard.(L_Ender's Cataclysm)
+  DIFF  item.goety_revelation.puzzle.41
+      orig: The bright lamp of the End Fortress.(L_Ender 's Cataclysm)
+      port: The bright lamp of the End Fortress.(L_Ender's Cataclysm)
+  DIFF  item.goety_revelation.puzzle.5
+      orig: The thing that deceives the God of Death.(Mincraft)
+      port: The thing that deceives the God of Death.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.7
+      orig: The foundation of the sky island.(Mincraft)
+      port: The foundation of the sky island.(Minecraft)
+  DIFF  item.goety_revelation.puzzle.9
+      orig: The sleeping place of the crupt owner.(Goety)
+      port: The sleeping place of the crypt owner.(Goety)
+  DIFF  item.goety_revelation.puzzle_display.desc
+      orig: Randomly select from all items in all the Puzzles as this item
+      port: Randomly picked from all puzzle items
+  DIFF  item.goety_revelation.quietus_star.guide
+      orig: Quietus star, the origin of the withering of life.
+2.5% chance to drop this item by killing the WitherBoss.
+When wearing the Apollyon set, killing the Wither gives a 6.66% chance to drop it.
+      port: §7The origin of life's withering.
+§7Drops from the Wither with a 2.5% chance.
+§7Increased to 6.66% when wearing the Apollyon hat and robe.
+  DIFF  item.goety_revelation.random_display.desc
+      orig: Randomly select from all items in the vanilla version as this item
+      port: Randomly picked from all vanilla items
+  DIFF  item.goety_revelation.revelation_focus
+      orig: Revelation Focus
+      port: Ender Revelation Focus
+  DIFF  item.goety_revelation.revelation_focus.info
+      orig: Use the power of Seven Seals, unfold the purgatory barrier, and burn the souls that dare to usurp the lord.
+      port: Generate a Purgatory Field around yourself.
+  DIFF  item.goety_revelation.shadow_clone_focus.info
+      orig: Nothing.
+      port: A clone like the Vizier's - it draws all aggro and is invulnerable.
+  DIFF  item.goety_revelation.smithing_template.apocalyptium_upgrade.base_slot_description
+      orig: Add dark armor
+      port: Add dark equipment
+  DIFF  item.goety_revelation.the_tip_of_the_aeglos
+      orig: Tip of the Spear of Aeglos
+      port: The Tip of Aeglos
+  DIFF  item.goety_revelation.the_tip_of_the_longinus
+      orig: Tip of the Spear of Longinus
+      port: The Tip of the Spear of Longinus
+  DIFF  item.minecraft.tipped_arrow.effect.counterspell
+      orig: Arrow of Magic Disruption
+      port: Arrow of Counterspell
+  DIFF  item.minecraft.tipped_arrow.effect.long_counterspell
+      orig: Arrow of Magic Disruption
+      port: Arrow of Counterspell
+  DIFF  item.minecraft.tipped_arrow.effect.strong_counterspell
+      orig: Arrow of Magic Disruption
+      port: Arrow of Counterspell
+
+=== LANG zh_cn : orig=787 port=886 missing=0 extra=99 valueDiff=52
+  --- EXTRA (namespace/prefix breakdown) ---
+    [advancement.goety_revelation] count=12  :: advancement.goety_revelation.apocalyptium, advancement.goety_revelation.apocalyptium.desc, advancement.goety_revelation.darkmage, advancement.goety_revelation.darkmage.desc, advancement.goety_revelation.ender_keeper, advancement.goety_revelation.ender_keeper.desc, advancement.goety_revelation.gungnir, advancement.goety_revelation.gungnir.desc, advancement.goety_revelation.quietus_star, advancement.goety_revelation.quietus_star.desc, advancement.goety_revelation.valettein, advancement.goety_revelation.valettein.desc
+    [effect.goety_revelation] count=2  :: effect.goety_revelation.counterspell, effect.goety_revelation.quietus
+    [entity.goety_revelation] count=19  :: entity.goety_revelation.apostle_servant, entity.goety_revelation.block_shaking_entity, entity.goety_revelation.fake_item_entity, entity.goety_revelation.gungnir_spear, entity.goety_revelation.hermit_glacial_wall, entity.goety_revelation.hermit_hail_cloud, entity.goety_revelation.hermit_ice_beam, entity.goety_revelation.hermit_ice_beam_warning, entity.goety_revelation.hermit_ice_chunk, entity.goety_revelation.hermit_ice_spike, entity.goety_revelation.hermit_ice_storm, entity.goety_revelation.ice_hermit, entity.goety_revelation.quietus_virtual_entity, entity.goety_revelation.reactor_caster, entity.goety_revelation.revelation_cage, entity.goety_revelation.shadow_player, entity.goety_revelation.star_arrow, entity.goety_revelation.teleport_entity, entity.goety_revelation.the_end_hellfire
+    [info.goety_revelation] count=2  :: info.goety_revelation.ritual.the_end.dimension, info.goety_revelation.ritual.the_end.seals
+    [item.goety_revelation] count=13  :: item.goety_revelation.apocalyptium_upgrade_smithing_template, item.goety_revelation.apollyon_staff, item.goety_revelation.apollyon_staff.desc, item.goety_revelation.dimensional_will.desc, item.goety_revelation.doom_icon, item.goety_revelation.eternal_watch.desc, item.goety_revelation.gungnir_transformed, item.goety_revelation.halo_of_the_end.default_3, item.goety_revelation.halo_of_the_end.default_4, item.goety_revelation.ice_charm.desc, item.goety_revelation.the_needle.desc, item.goety_revelation.valettein.desc1, item.goety_revelation.valettein.desc2
+    [item.goetyrevelation] count=1  :: item.goetyrevelation.apocalypse_crystal
+    [itemGroup.goety_revelation] count=1  :: itemGroup.goety_revelation.revelation
+    [jukebox_song.goety_revelation] count=4  :: jukebox_song.goety_revelation.arch_illager, jukebox_song.goety_revelation.arch_illager_remix, jukebox_song.goety_revelation.decisive_moment, jukebox_song.goety_revelation.ice_hermit
+    [key.categories] count=1  :: key.categories.goetyrevelation
+    [key.goetyrevelation] count=2  :: key.goetyrevelation.armor_skill, key.goetyrevelation.time_stop
+    [message.goetyrevelation] count=3  :: message.goetyrevelation.crystal_withdraw, message.goetyrevelation.time_stop_end, message.goetyrevelation.time_stop_ready
+    [subtitles.goety_revelation] count=28  :: subtitles.goety_revelation.apocalyptium_deflect, subtitles.goety_revelation.apocalyptium_equip, subtitles.goety_revelation.apocalyptium_ward, subtitles.goety_revelation.bow_of_revelation_hit, subtitles.goety_revelation.bow_of_revelation_shoot, subtitles.goety_revelation.broken_ender_keeper_swing, subtitles.goety_revelation.darkmage_heal, subtitles.goety_revelation.darkmage_shield, subtitles.goety_revelation.eerie_axe_swing, subtitles.goety_revelation.eerie_axe_whisper, subtitles.goety_revelation.ender_keeper_hit, subtitles.goety_revelation.ender_keeper_kill, subtitles.goety_revelation.gungnir_lightning, subtitles.goety_revelation.gungnir_swing, subtitles.goety_revelation.halo_of_the_end_activate, subtitles.goety_revelation.halo_of_the_end_ambient, subtitles.goety_revelation.halo_of_the_end_revive, subtitles.goety_revelation.spectre_darkmage_equip, subtitles.goety_revelation.spider_darkmage_equip, subtitles.goety_revelation.star_arrow_cast, subtitles.goety_revelation.star_arrow_explode, subtitles.goety_revelation.valettein_dash, subtitles.goety_revelation.valettein_hit, subtitles.goety_revelation.valettein_quiescence, subtitles.goety_revelation.valettein_swing, subtitles.goety_revelation.wither_quietus_beam, subtitles.goety_revelation.wither_quietus_charge, subtitles.goety_revelation.wither_quietus_impact
+    [tooltip.goety_revelation] count=9  :: tooltip.goety_revelation.apocalyptium_piece, tooltip.goety_revelation.apocalyptium_set, tooltip.goety_revelation.broken_ender_keeper, tooltip.goety_revelation.damage_limit, tooltip.goety_revelation.darkmage_set_immunity, tooltip.goety_revelation.ender_keeper_sword, tooltip.goety_revelation.spectre_darkmage_set, tooltip.goety_revelation.spider_darkmage_set, tooltip.goety_revelation.t_e_crafting
+    [tooltip.goetyrevelation] count=2  :: tooltip.goetyrevelation.owner, tooltip.goetyrevelation.remaining
+  --- VALUE DIFF ---
+  DIFF  block.goety_revelation.rune_reactor
+      orig: 巫术反应台
+      port: 符文反应堆
+  DIFF  block.goety_revelation.runestone_engraved_table
+      orig: 符文镶嵌台
+      port: 符文雕刻台
+  DIFF  death.attack.revelationfix.fe_power.0
+      orig: 在%2$s的影响下, %1$s化作了泡影
+      port: %1$s 被 %2$s 的终末之力抹除
+  DIFF  entity.goety_revelation.phantom_servant
+      orig: 幻翼仆从
+      port: 幻影仆从
+  DIFF  entity.goety_revelation.summon_apollyon
+      orig: ? ? ?
+      port: 亚波伦化身
+  DIFF  info.goety.items.eden
+      orig: §-伊甸
+      port: §6伊甸
+  DIFF  info.goety.research.eden
+      orig: §-你已参破胎中之谜
+      port: §e你已参破胎中之谜
+  DIFF  item.goety_revelation.apocalyptium_boots
+      orig: 神灵金靴子
+      port: 天启靴子
+  DIFF  item.goety_revelation.apocalyptium_chestplate
+      orig: 神灵金胸甲
+      port: 天启胸甲
+  DIFF  item.goety_revelation.apocalyptium_helmet
+      orig: 神灵金头盔
+      port: 天启头盔
+  DIFF  item.goety_revelation.apocalyptium_ingot
+      orig: 神灵金属锭
+      port: 天启锭
+  DIFF  item.goety_revelation.apocalyptium_leggings
+      orig: 神灵金护腿
+      port: 天启护腿
+  DIFF  item.goety_revelation.apollyon_hat
+      orig: 教主圣冠
+      port: 阿波利昂之帽
+  DIFF  item.goety_revelation.apollyon_hat.desc
+      orig: 与教主长袍搭配可以提高凋灵掉落寂灭之星的概率，同时会改变玩家名称。
+      port: 猪灵视你为友，并削弱下界灼热
+  DIFF  item.goety_revelation.apollyon_robe
+      orig: 教主长袍
+      port: 阿波利昂长袍
+  DIFF  item.goety_revelation.apollyon_robe.desc
+      orig: 与教主圣冠搭配可以提高凋灵掉落寂灭之星的概率，同时会改变玩家名称。
+      port: 降低法术的灵魂消耗
+  DIFF  item.goety_revelation.ascension_hard_candy
+      orig: 晋升硬糖
+      port: 升天硬糖
+  DIFF  item.goety_revelation.broken_ender_keeper
+      orig: 破损的末影守望者
+      port: 破碎的末影守卫
+  DIFF  item.goety_revelation.dimensional_will
+      orig: 维度意志
+      port: 次元意志
+  DIFF  item.goety_revelation.eden_scroll
+      orig: 伊甸之卷
+      port: 伊甸卷轴
+  DIFF  item.goety_revelation.eerie_axe
+      orig: 诡异之斧
+      port: 怪异斧
+  DIFF  item.goety_revelation.ender_keeper_sword
+      orig: 末影守望者(WIP)
+      port: 末影守卫剑
+  DIFF  item.goety_revelation.frostbloom_staff
+      orig: 寒寂之花
+      port: 霜花法杖
+  DIFF  item.goety_revelation.haunted_whip_hilt
+      orig: 缠魂质长鞭手柄
+      port: 幽灵鞭柄
+  DIFF  item.goety_revelation.ice_charm
+      orig: 至冷晶核
+      port: 冰符咒
+  DIFF  item.goety_revelation.quietus_star.guide
+      orig: 寂灭之星，生命凋谢的源头。
+击杀凋灵有2.5%的概率掉落。
+在穿戴教主套的情况下击杀凋灵有6.66%的概率掉落。
+      port: §7生命凋谢的源头。
+§7击杀凋灵有 2.5% 概率掉落。
+§7佩戴亚波伦之帽与长袍时概率提升至 6.66%。
+  DIFF  item.goety_revelation.revelation_focus
+      orig: 炼狱聚晶
+      port: 末影启示法器
+  DIFF  item.goety_revelation.revelation_focus.info
+      orig: 利用七印的力量，展开炼狱的结界，焚烧敢于僭越神明的灵魂。
+      port: 在自身周围生成炼狱结界
+  DIFF  item.goety_revelation.smithing_template.apocalyptium_upgrade.base_slot_description
+      orig: 放入黑暗金属盔甲
+      port: 放入黑暗金属装备
+  DIFF  item.goety_revelation.spectre_darkmage_boots
+      orig: 渊魄黑魔法师靴子
+      port: 幽魂暗法师靴子
+  DIFF  item.goety_revelation.spectre_darkmage_chestplate
+      orig: 渊魄黑魔法师胸甲
+      port: 幽魂暗法师胸甲
+  DIFF  item.goety_revelation.spectre_darkmage_helmet
+      orig: 渊魄黑魔法师法帽
+      port: 幽魂暗法师头盔
+  DIFF  item.goety_revelation.spectre_darkmage_leggings
+      orig: 渊魄黑魔法师绑腿
+      port: 幽魂暗法师护腿
+  DIFF  item.goety_revelation.spider_darkmage_boots
+      orig: 神经蚀刻者黑魔法师靴子
+      port: 蜘蛛暗法师靴子
+  DIFF  item.goety_revelation.spider_darkmage_chestplate
+      orig: 神经蚀刻者黑魔法师胸甲
+      port: 蜘蛛暗法师胸甲
+  DIFF  item.goety_revelation.spider_darkmage_helmet
+      orig: 神经蚀刻者黑魔法师头盔
+      port: 蜘蛛暗法师头盔
+  DIFF  item.goety_revelation.spider_darkmage_leggings
+      orig: 神经蚀刻者黑魔法师绑腿
+      port: 蜘蛛暗法师护腿
+  DIFF  item.goety_revelation.the_needle
+      orig: 恶蝗蛰针
+      port: 针
+  DIFF  item.goety_revelation.the_tip_of_the_aeglos
+      orig: 恶意
+      port: 埃格洛斯之尖
+  DIFF  item.goety_revelation.the_tip_of_the_longinus
+      orig: 命运之矛头
+      port: 朗基努斯之枪尖
+  DIFF  item.minecraft.lingering_potion.effect.counterspell
+      orig: 滞留型法术反制药水
+      port: 滞留型反制法术药水
+  DIFF  item.minecraft.lingering_potion.effect.long_counterspell
+      orig: 长效滞留型法术反制药水
+      port: 滞留型长效反制法术药水
+  DIFF  item.minecraft.lingering_potion.effect.strong_counterspell
+      orig: 强化滞留型法术反制药水
+      port: 滞留型强效反制法术药水
+  DIFF  item.minecraft.potion.effect.counterspell
+      orig: 法术反制药水
+      port: 反制法术药水
+  DIFF  item.minecraft.potion.effect.long_counterspell
+      orig: 长效法术反制药水
+      port: 长效反制法术药水
+  DIFF  item.minecraft.potion.effect.strong_counterspell
+      orig: 强化法术反制药水
+      port: 强效反制法术药水
+  DIFF  item.minecraft.splash_potion.effect.counterspell
+      orig: 喷溅型法术反制药水
+      port: 喷溅型反制法术药水
+  DIFF  item.minecraft.splash_potion.effect.long_counterspell
+      orig: 长效喷溅型法术反制药水
+      port: 喷溅型长效反制法术药水
+  DIFF  item.minecraft.splash_potion.effect.strong_counterspell
+      orig: 强化喷溅型法术反制药水
+      port: 喷溅型强效反制法术药水
+  DIFF  item.minecraft.tipped_arrow.effect.counterspell
+      orig: 魔寂之箭
+      port: 反制法术之箭
+  DIFF  item.minecraft.tipped_arrow.effect.long_counterspell
+      orig: 魔寂之箭
+      port: 长效反制法术之箭
+  DIFF  item.minecraft.tipped_arrow.effect.strong_counterspell
+      orig: 魔寂之箭
+      port: 强效反制法术之箭
+
+=== LANG ja_jp : orig=243 port=243 missing=0 extra=0 valueDiff=0
+  --- EXTRA (namespace/prefix breakdown) ---
+  --- VALUE DIFF ---
+

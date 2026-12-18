@@ -1,0 +1,151 @@
+﻿[00:57:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] READY
+[00:57:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATIC] READY
+[00:57:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:57:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=20000 frost100=0 rem100=0
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={}
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=102400 frost100=0 rem100=0
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=0 maxdropC100=0 maxspear=0 nowspear=0
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:0,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:57:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:57:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_start]
+[00:57:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_START
+[00:57:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_start
+[00:57:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_START
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18129 in_frost100=4600 probe_hp100=100529 in_eff=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:155,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=18129 frost100=4600 rem100=0
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:145,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:15,goetyrevelation_frost_value:46.0f}
+[00:57:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=298
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100529 frost100=4600 rem100=0
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:145,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=37 nowspear=9
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:112,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17929 in_frost100=4400 probe_hp100=100329 in_eff=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:55,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:57:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=17929 frost100=4400 rem100=0
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:47,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:53,goetyrevelation_frost_value:44.0f}
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=494
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100329 frost100=4400 rem100=0
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:47,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=37 nowspear=0
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:112,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:57:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17829 in_frost100=4200 probe_hp100=100229 in_eff=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:15,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:57:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_stop]
+[00:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_stop
+[00:57:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_STOP
+[00:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_STOP
+[00:57:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:cleanup]
+[00:57:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:cleanup
+[00:57:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] CLEANUP_DONE
+[00:57:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] CLEANUP_DONE
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_totem
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/ichor_droplet but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/infernal_cinder but I don't know what that is
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/sweeper but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_efficiency but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/all_spellstone but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_howling but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/spellstone_table but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/refill_cell but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[00:57:49] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[00:57:49] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements

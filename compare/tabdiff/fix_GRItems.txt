@@ -1,0 +1,1590 @@
+﻿Compiled from "GRItems.java"
+public class com.mega.revelationfix.common.init.GRItems {
+  public static final java.util.List<net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item>> CREATIVE_TAB_ITEMS;
+
+  public static final net.minecraft.world.item.Item ATONEMENT_VOUCHER_ITEM;
+
+  public static final net.minecraft.world.item.Item CURIOS_STORAGE_CRYSTAL_ITEM;
+
+  public static final net.minecraft.world.item.Item HALO_OF_THE_END;
+
+  public static final net.minecraft.world.item.Item RANDOM_DISPLAY_ITEM;
+
+  public static final net.minecraft.world.item.Item PUZZLE_DISPLAY_ITEM;
+
+  public static final net.minecraft.world.item.Item BOW_OF_REVELATION_ITEM;
+
+  public static final java.lang.String NBT_PUZZLES = "isTERitualPuzzle1";
+
+  public static final java.lang.String NBT_PUZZLES2 = "isTERitualPuzzle2";
+
+  public static final java.lang.String NBT_PUZZLES3 = "isTERitualPuzzle3";
+
+  public static final java.lang.String NBT_PUZZLES4 = "isTERitualPuzzle4";
+
+  public static final java.lang.String NBT_CRAFTING = "isTERitualCraft";
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> THE_END_PUZZLES;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> THE_END_PUZZLES2;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> THE_END_PUZZLES3;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> THE_END_PUZZLES4;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> THE_END_CRAFTING;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> MYSTERY_0;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> MYSTERY_1;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> MYSTERY_2;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> MYSTERY_3;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> VANISHING_CB;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> NO_STEALING;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> WHIPS;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> SPIDERS;
+
+  public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> SPIDER_CHESPLATES;
+
+  public static final net.minecraft.world.item.Item A_HELMET;
+
+  public static final net.minecraft.world.item.Item A_CHESTPLATE;
+
+  public static final net.minecraft.world.item.Item A_LEGGINGS;
+
+  public static final net.minecraft.world.item.Item A_BOOTS;
+
+  public static final net.minecraft.world.item.Item APOCALYPTIUM_INGOT_ITEM;
+
+  public static final net.minecraft.world.item.Item TIP_OF_THE_SPEAR_OF_LONGINUS_ITEM;
+
+  public static java.util.Map<net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item>, java.util.function.Supplier<java.util.List<net.minecraft.world.item.ItemStack>>> insertAfterTabMap;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ASCENSION_HARD_CANDY;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> THE_NEEDLE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DIMENSIONAL_WILL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ETERNAL_WATCH;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOLLYON_HAT;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOLLYON_ROBE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SOUL_OF_OBSIDIAN;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> AMULET_OF_SLIME;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> GOLD_FEATHER;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> GOD_FORGING_SCROLL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_INGOT;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_TEMPLATE_ITEM;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BOW_OF_REVELATION;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BROKEN_ENDER_KEEPER_SWORD;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ENDER_KEEPER_SWORD;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> VALETTEIN;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> GUNGNIR;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_HELMET;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_CHESTPLATE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_LEGGINGS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOCALYPTIUM_BOOTS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> PUZZLE_ITEM;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> MYSTERY_FRAGMENT;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ATONEMENT_VOUCHER;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> CURIOS_STORAGE_CRYSTAL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> QUIETUS_STAR;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ODAMANE_HALO;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> APOSTLE_SERVANT_SPAWN_EGG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ETERNAL_WAYSTONE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_FANG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> HAUNTED_WHIP_HILT;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> VENOMOUS_SPIDER_WHIP;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_HELMET;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_CHESTPLATE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_LEGGINGS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_BOOTS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_WHIP;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_HELMET;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_CHESTPLATE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_LEGGINGS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_BOOTS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> EERIE_AXE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_DARKMAGE_HELMET;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_DARKMAGE_CHESTPLATE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_DARKMAGE_LEGGINGS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPIDER_DARKMAGE_BOOTS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_HELMET;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_CHESTPLATE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_LEGGINGS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_BOOTS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> REVELATION_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> WITHER_QUIETUS_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> HERETIC_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DEMENTOR_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DRAGON_NIRVANA_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DRAGON_SKYROCKET_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ICE_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHADOW_CLONE_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> NETHER_METEOR_FOCUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ICE_HEART;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> ICE_CHARM;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> STAFF_FROSTBLOOM;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> RANDOM_DISPLAY;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> PUZZLE_DISPLAY;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> TIP_OF_THE_SPEAR_OF_LONGINUS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> TIP_OF_THE_SPEAR_OF_AEGLOS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DISC_1;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DISC_2;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DISC_3;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> DISC_ICE_DISC;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.BlockItem> BI_RUNE_REACTOR;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.BlockItem> BI_RUNESTONE_ENGRAVED_TABLE;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> EDEN_SCROLL;
+
+  public static net.minecraftforge.registries.RegistryObject<com.Polarice3.Goety.common.items.ModSpawnEggItem> ICE_HERMIT_SPAWN_EGG;
+
+  public com.mega.revelationfix.common.init.GRItems();
+    Code:
+       0: aload_0
+       1: invokespecial #178                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void init(net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.Item>);
+    Code:
+       0: aload_0
+       1: ldc           #185                // String halo_of_the_end
+       3: invokedynamic #204,  0            // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+       8: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      11: putstatic     #212                // Field ODAMANE_HALO:Lnet/minecraftforge/registries/RegistryObject;
+      14: aload_0
+      15: ldc           #214                // String quietus_star
+      17: invokedynamic #219,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+      22: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      25: putstatic     #221                // Field QUIETUS_STAR:Lnet/minecraftforge/registries/RegistryObject;
+      28: aload_0
+      29: ldc           #223                // String revelation_focus
+      31: invokedynamic #228,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      36: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      39: putstatic     #230                // Field REVELATION_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+      42: aload_0
+      43: ldc           #232                // String heretic_focus
+      45: invokedynamic #237,  0            // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+      50: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      53: putstatic     #239                // Field HERETIC_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+      56: aload_0
+      57: ldc           #241                // String wither_quietus_focus
+      59: invokedynamic #246,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+      64: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      67: putstatic     #248                // Field WITHER_QUIETUS_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+      70: aload_0
+      71: ldc           #250                // String dementor_focus
+      73: invokedynamic #255,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+      78: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      81: putstatic     #257                // Field DEMENTOR_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+      84: aload_0
+      85: ldc_w         #259                // String dragon_nirvana_focus
+      88: invokedynamic #264,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+      93: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      96: putstatic     #266                // Field DRAGON_NIRVANA_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+      99: aload_0
+     100: ldc_w         #268                // String dragon_skyrocket_focus
+     103: invokedynamic #273,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+     108: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     111: putstatic     #275                // Field DRAGON_SKYROCKET_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+     114: aload_0
+     115: ldc_w         #277                // String ice_focus
+     118: invokedynamic #282,  0            // InvokeDynamic #8:get:()Ljava/util/function/Supplier;
+     123: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     126: putstatic     #284                // Field ICE_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+     129: aload_0
+     130: ldc_w         #286                // String shadow_clone_focus
+     133: invokedynamic #291,  0            // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+     138: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     141: putstatic     #293                // Field SHADOW_CLONE_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+     144: aload_0
+     145: ldc_w         #295                // String nether_meteor_focus
+     148: invokedynamic #300,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+     153: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     156: putstatic     #302                // Field NETHER_METEOR_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+     159: aload_0
+     160: ldc_w         #304                // String random_display
+     163: invokedynamic #309,  0            // InvokeDynamic #11:get:()Ljava/util/function/Supplier;
+     168: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     171: putstatic     #311                // Field RANDOM_DISPLAY:Lnet/minecraftforge/registries/RegistryObject;
+     174: aload_0
+     175: ldc_w         #313                // String puzzle_display
+     178: invokedynamic #318,  0            // InvokeDynamic #12:get:()Ljava/util/function/Supplier;
+     183: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     186: putstatic     #320                // Field PUZZLE_DISPLAY:Lnet/minecraftforge/registries/RegistryObject;
+     189: aload_0
+     190: ldc_w         #322                // String puzzle_item
+     193: invokedynamic #327,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+     198: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     201: putstatic     #329                // Field PUZZLE_ITEM:Lnet/minecraftforge/registries/RegistryObject;
+     204: aload_0
+     205: ldc_w         #331                // String atonement_voucher
+     208: invokedynamic #336,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+     213: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     216: putstatic     #338                // Field ATONEMENT_VOUCHER:Lnet/minecraftforge/registries/RegistryObject;
+     219: aload_0
+     220: ldc_w         #340                // String curios_storage_crystal
+     223: invokedynamic #345,  0            // InvokeDynamic #15:get:()Ljava/util/function/Supplier;
+     228: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     231: putstatic     #347                // Field CURIOS_STORAGE_CRYSTAL:Lnet/minecraftforge/registries/RegistryObject;
+     234: aload_0
+     235: ldc_w         #349                // String apostle_servant_spawn_egg
+     238: invokedynamic #354,  0            // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+     243: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     246: putstatic     #356                // Field APOSTLE_SERVANT_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     249: aload_0
+     250: ldc_w         #358                // String ascension_hard_candy
+     253: invokedynamic #363,  0            // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+     258: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     261: putstatic     #365                // Field ASCENSION_HARD_CANDY:Lnet/minecraftforge/registries/RegistryObject;
+     264: aload_0
+     265: ldc_w         #367                // String bow_of_revelation
+     268: invokedynamic #372,  0            // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+     273: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     276: putstatic     #374                // Field BOW_OF_REVELATION:Lnet/minecraftforge/registries/RegistryObject;
+     279: aload_0
+     280: ldc_w         #376                // String the_needle
+     283: invokedynamic #381,  0            // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+     288: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     291: putstatic     #383                // Field THE_NEEDLE:Lnet/minecraftforge/registries/RegistryObject;
+     294: aload_0
+     295: ldc_w         #385                // String apocalyptium_ingot
+     298: invokedynamic #390,  0            // InvokeDynamic #20:get:()Ljava/util/function/Supplier;
+     303: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     306: putstatic     #392                // Field APOCALYPTIUM_INGOT:Lnet/minecraftforge/registries/RegistryObject;
+     309: aload_0
+     310: ldc_w         #394                // String the_tip_of_the_longinus
+     313: invokedynamic #399,  0            // InvokeDynamic #21:get:()Ljava/util/function/Supplier;
+     318: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     321: putstatic     #401                // Field TIP_OF_THE_SPEAR_OF_LONGINUS:Lnet/minecraftforge/registries/RegistryObject;
+     324: aload_0
+     325: ldc_w         #403                // String dimensional_will
+     328: invokedynamic #408,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+     333: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     336: putstatic     #410                // Field DIMENSIONAL_WILL:Lnet/minecraftforge/registries/RegistryObject;
+     339: aload_0
+     340: ldc_w         #412                // String eternal_watch
+     343: invokedynamic #417,  0            // InvokeDynamic #23:get:()Ljava/util/function/Supplier;
+     348: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     351: putstatic     #419                // Field ETERNAL_WATCH:Lnet/minecraftforge/registries/RegistryObject;
+     354: aload_0
+     355: ldc_w         #421                // String apocalyptium_helmet
+     358: invokedynamic #426,  0            // InvokeDynamic #24:get:()Ljava/util/function/Supplier;
+     363: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     366: putstatic     #428                // Field APOCALYPTIUM_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+     369: aload_0
+     370: ldc_w         #430                // String apocalyptium_chestplate
+     373: invokedynamic #435,  0            // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+     378: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     381: putstatic     #437                // Field APOCALYPTIUM_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     384: aload_0
+     385: ldc_w         #439                // String apocalyptium_leggings
+     388: invokedynamic #444,  0            // InvokeDynamic #26:get:()Ljava/util/function/Supplier;
+     393: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     396: putstatic     #446                // Field APOCALYPTIUM_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     399: aload_0
+     400: ldc_w         #448                // String apocalyptium_boots
+     403: invokedynamic #453,  0            // InvokeDynamic #27:get:()Ljava/util/function/Supplier;
+     408: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     411: putstatic     #455                // Field APOCALYPTIUM_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     414: aload_0
+     415: ldc_w         #457                // String apocalyptium_upgrade_smithing_template
+     418: invokedynamic #462,  0            // InvokeDynamic #28:get:()Ljava/util/function/Supplier;
+     423: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     426: putstatic     #464                // Field APOCALYPTIUM_TEMPLATE_ITEM:Lnet/minecraftforge/registries/RegistryObject;
+     429: aload_0
+     430: ldc_w         #466                // String mystery_fragment
+     433: invokedynamic #471,  0            // InvokeDynamic #29:get:()Ljava/util/function/Supplier;
+     438: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     441: putstatic     #473                // Field MYSTERY_FRAGMENT:Lnet/minecraftforge/registries/RegistryObject;
+     444: aload_0
+     445: ldc_w         #475                // String the_tip_of_the_aeglos
+     448: invokedynamic #480,  0            // InvokeDynamic #30:get:()Ljava/util/function/Supplier;
+     453: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     456: putstatic     #482                // Field TIP_OF_THE_SPEAR_OF_AEGLOS:Lnet/minecraftforge/registries/RegistryObject;
+     459: aload_0
+     460: ldc_w         #484                // String valettein
+     463: invokedynamic #489,  0            // InvokeDynamic #31:get:()Ljava/util/function/Supplier;
+     468: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     471: putstatic     #491                // Field VALETTEIN:Lnet/minecraftforge/registries/RegistryObject;
+     474: aload_0
+     475: ldc_w         #493                // String gungnir
+     478: invokedynamic #498,  0            // InvokeDynamic #32:get:()Ljava/util/function/Supplier;
+     483: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     486: putstatic     #500                // Field GUNGNIR:Lnet/minecraftforge/registries/RegistryObject;
+     489: aload_0
+     490: ldc_w         #502                // String disc_arch_illager
+     493: invokedynamic #507,  0            // InvokeDynamic #33:get:()Ljava/util/function/Supplier;
+     498: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     501: putstatic     #509                // Field DISC_1:Lnet/minecraftforge/registries/RegistryObject;
+     504: aload_0
+     505: ldc_w         #511                // String disc_arch_illager_remix
+     508: invokedynamic #516,  0            // InvokeDynamic #34:get:()Ljava/util/function/Supplier;
+     513: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     516: putstatic     #518                // Field DISC_2:Lnet/minecraftforge/registries/RegistryObject;
+     519: aload_0
+     520: ldc_w         #520                // String disc_decisive_moment_disc
+     523: invokedynamic #525,  0            // InvokeDynamic #35:get:()Ljava/util/function/Supplier;
+     528: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     531: putstatic     #527                // Field DISC_3:Lnet/minecraftforge/registries/RegistryObject;
+     534: aload_0
+     535: ldc_w         #529                // String frostbloom_staff
+     538: invokedynamic #534,  0            // InvokeDynamic #36:get:()Ljava/util/function/Supplier;
+     543: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     546: putstatic     #536                // Field STAFF_FROSTBLOOM:Lnet/minecraftforge/registries/RegistryObject;
+     549: aload_0
+     550: ldc_w         #538                // String ice_heart
+     553: invokedynamic #543,  0            // InvokeDynamic #37:get:()Ljava/util/function/Supplier;
+     558: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     561: putstatic     #545                // Field ICE_HEART:Lnet/minecraftforge/registries/RegistryObject;
+     564: aload_0
+     565: ldc_w         #547                // String ice_charm
+     568: invokedynamic #552,  0            // InvokeDynamic #38:get:()Ljava/util/function/Supplier;
+     573: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     576: putstatic     #554                // Field ICE_CHARM:Lnet/minecraftforge/registries/RegistryObject;
+     579: aload_0
+     580: ldc_w         #556                // String disc_ice_disc
+     583: invokedynamic #561,  0            // InvokeDynamic #39:get:()Ljava/util/function/Supplier;
+     588: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     591: putstatic     #563                // Field DISC_ICE_DISC:Lnet/minecraftforge/registries/RegistryObject;
+     594: aload_0
+     595: getstatic     #568                // Field com/mega/revelationfix/common/init/ModBlocks.RUNE_REACTOR:Lnet/minecraftforge/registries/RegistryObject;
+     598: invokestatic  #572                // Method com/mega/revelationfix/common/init/ModBlocks.asBLockItem:(Lnet/minecraftforge/registries/DeferredRegister;Lnet/minecraftforge/registries/RegistryObject;)Lnet/minecraftforge/registries/RegistryObject;
+     601: putstatic     #574                // Field BI_RUNE_REACTOR:Lnet/minecraftforge/registries/RegistryObject;
+     604: aload_0
+     605: getstatic     #577                // Field com/mega/revelationfix/common/init/ModBlocks.RUNESTONE_ENGRAVED_TABLE:Lnet/minecraftforge/registries/RegistryObject;
+     608: invokestatic  #572                // Method com/mega/revelationfix/common/init/ModBlocks.asBLockItem:(Lnet/minecraftforge/registries/DeferredRegister;Lnet/minecraftforge/registries/RegistryObject;)Lnet/minecraftforge/registries/RegistryObject;
+     611: putstatic     #579                // Field BI_RUNESTONE_ENGRAVED_TABLE:Lnet/minecraftforge/registries/RegistryObject;
+     614: aload_0
+     615: ldc_w         #581                // String spider_fang
+     618: invokedynamic #586,  0            // InvokeDynamic #40:get:()Ljava/util/function/Supplier;
+     623: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     626: putstatic     #588                // Field SPIDER_FANG:Lnet/minecraftforge/registries/RegistryObject;
+     629: aload_0
+     630: ldc_w         #590                // String venomous_spider_whip
+     633: invokedynamic #595,  0            // InvokeDynamic #41:get:()Ljava/util/function/Supplier;
+     638: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     641: putstatic     #597                // Field VENOMOUS_SPIDER_WHIP:Lnet/minecraftforge/registries/RegistryObject;
+     644: aload_0
+     645: ldc_w         #599                // String spectre_whip
+     648: invokedynamic #604,  0            // InvokeDynamic #42:get:()Ljava/util/function/Supplier;
+     653: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     656: putstatic     #606                // Field SPECTRE_WHIP:Lnet/minecraftforge/registries/RegistryObject;
+     659: aload_0
+     660: ldc_w         #608                // String haunted_whip_hilt
+     663: invokedynamic #613,  0            // InvokeDynamic #43:get:()Ljava/util/function/Supplier;
+     668: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     671: putstatic     #615                // Field HAUNTED_WHIP_HILT:Lnet/minecraftforge/registries/RegistryObject;
+     674: aload_0
+     675: ldc_w         #617                // String spider_helmet
+     678: invokedynamic #622,  0            // InvokeDynamic #44:get:()Ljava/util/function/Supplier;
+     683: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     686: putstatic     #624                // Field SPIDER_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+     689: aload_0
+     690: ldc_w         #626                // String spider_chestplate
+     693: invokedynamic #631,  0            // InvokeDynamic #45:get:()Ljava/util/function/Supplier;
+     698: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     701: putstatic     #633                // Field SPIDER_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     704: aload_0
+     705: ldc_w         #635                // String spider_leggings
+     708: invokedynamic #640,  0            // InvokeDynamic #46:get:()Ljava/util/function/Supplier;
+     713: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     716: putstatic     #642                // Field SPIDER_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     719: aload_0
+     720: ldc_w         #644                // String spider_boots
+     723: invokedynamic #649,  0            // InvokeDynamic #47:get:()Ljava/util/function/Supplier;
+     728: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     731: putstatic     #651                // Field SPIDER_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     734: aload_0
+     735: ldc_w         #653                // String spectre_helmet
+     738: invokedynamic #658,  0            // InvokeDynamic #48:get:()Ljava/util/function/Supplier;
+     743: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     746: putstatic     #660                // Field SPECTRE_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+     749: aload_0
+     750: ldc_w         #662                // String spectre_chestplate
+     753: invokedynamic #667,  0            // InvokeDynamic #49:get:()Ljava/util/function/Supplier;
+     758: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     761: putstatic     #669                // Field SPECTRE_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     764: aload_0
+     765: ldc_w         #671                // String spectre_leggings
+     768: invokedynamic #676,  0            // InvokeDynamic #50:get:()Ljava/util/function/Supplier;
+     773: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     776: putstatic     #678                // Field SPECTRE_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     779: aload_0
+     780: ldc_w         #680                // String spectre_boots
+     783: invokedynamic #685,  0            // InvokeDynamic #51:get:()Ljava/util/function/Supplier;
+     788: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     791: putstatic     #687                // Field SPECTRE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     794: aload_0
+     795: ldc_w         #689                // String spider_darkmage_helmet
+     798: invokedynamic #694,  0            // InvokeDynamic #52:get:()Ljava/util/function/Supplier;
+     803: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     806: putstatic     #696                // Field SPIDER_DARKMAGE_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+     809: aload_0
+     810: ldc_w         #698                // String spider_darkmage_chestplate
+     813: invokedynamic #703,  0            // InvokeDynamic #53:get:()Ljava/util/function/Supplier;
+     818: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     821: putstatic     #705                // Field SPIDER_DARKMAGE_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     824: aload_0
+     825: ldc_w         #707                // String spider_darkmage_leggings
+     828: invokedynamic #712,  0            // InvokeDynamic #54:get:()Ljava/util/function/Supplier;
+     833: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     836: putstatic     #714                // Field SPIDER_DARKMAGE_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     839: aload_0
+     840: ldc_w         #716                // String spider_darkmage_boots
+     843: invokedynamic #721,  0            // InvokeDynamic #55:get:()Ljava/util/function/Supplier;
+     848: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     851: putstatic     #723                // Field SPIDER_DARKMAGE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     854: aload_0
+     855: ldc_w         #725                // String spectre_darkmage_helmet
+     858: invokedynamic #730,  0            // InvokeDynamic #56:get:()Ljava/util/function/Supplier;
+     863: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     866: putstatic     #732                // Field SPECTRE_DARKMAGE_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+     869: aload_0
+     870: ldc_w         #734                // String spectre_darkmage_chestplate
+     873: invokedynamic #739,  0            // InvokeDynamic #57:get:()Ljava/util/function/Supplier;
+     878: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     881: putstatic     #741                // Field SPECTRE_DARKMAGE_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     884: aload_0
+     885: ldc_w         #743                // String spectre_darkmage_leggings
+     888: invokedynamic #748,  0            // InvokeDynamic #58:get:()Ljava/util/function/Supplier;
+     893: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     896: putstatic     #750                // Field SPECTRE_DARKMAGE_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     899: aload_0
+     900: ldc_w         #752                // String spectre_darkmage_boots
+     903: invokedynamic #757,  0            // InvokeDynamic #59:get:()Ljava/util/function/Supplier;
+     908: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     911: putstatic     #759                // Field SPECTRE_DARKMAGE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     914: aload_0
+     915: ldc_w         #761                // String god_forging_scroll
+     918: invokedynamic #766,  0            // InvokeDynamic #60:get:()Ljava/util/function/Supplier;
+     923: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     926: putstatic     #768                // Field GOD_FORGING_SCROLL:Lnet/minecraftforge/registries/RegistryObject;
+     929: aload_0
+     930: ldc_w         #770                // String eden_scroll
+     933: invokedynamic #775,  0            // InvokeDynamic #61:get:()Ljava/util/function/Supplier;
+     938: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     941: putstatic     #777                // Field EDEN_SCROLL:Lnet/minecraftforge/registries/RegistryObject;
+     944: aload_0
+     945: ldc_w         #779                // String apollyon_hat
+     948: invokedynamic #784,  0            // InvokeDynamic #62:get:()Ljava/util/function/Supplier;
+     953: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     956: putstatic     #786                // Field APOLLYON_HAT:Lnet/minecraftforge/registries/RegistryObject;
+     959: aload_0
+     960: ldc_w         #788                // String apollyon_robe
+     963: invokedynamic #793,  0            // InvokeDynamic #63:get:()Ljava/util/function/Supplier;
+     968: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     971: putstatic     #795                // Field APOLLYON_ROBE:Lnet/minecraftforge/registries/RegistryObject;
+     974: aload_0
+     975: ldc_w         #797                // String soul_of_obsidian
+     978: invokedynamic #802,  0            // InvokeDynamic #64:get:()Ljava/util/function/Supplier;
+     983: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     986: putstatic     #804                // Field SOUL_OF_OBSIDIAN:Lnet/minecraftforge/registries/RegistryObject;
+     989: aload_0
+     990: ldc_w         #806                // String amulet_of_slime
+     993: invokedynamic #811,  0            // InvokeDynamic #65:get:()Ljava/util/function/Supplier;
+     998: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1001: putstatic     #813                // Field AMULET_OF_SLIME:Lnet/minecraftforge/registries/RegistryObject;
+    1004: aload_0
+    1005: ldc_w         #815                // String gold_feather
+    1008: invokedynamic #820,  0            // InvokeDynamic #66:get:()Ljava/util/function/Supplier;
+    1013: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1016: putstatic     #822                // Field GOLD_FEATHER:Lnet/minecraftforge/registries/RegistryObject;
+    1019: aload_0
+    1020: ldc_w         #824                // String eerie_axe
+    1023: invokedynamic #829,  0            // InvokeDynamic #67:get:()Ljava/util/function/Supplier;
+    1028: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1031: putstatic     #831                // Field EERIE_AXE:Lnet/minecraftforge/registries/RegistryObject;
+    1034: aload_0
+    1035: ldc_w         #833                // String ice_hermit_spawn_egg
+    1038: invokedynamic #840,  0            // InvokeDynamic #68:get:()Ljava/util/function/Supplier;
+    1043: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1046: putstatic     #842                // Field ICE_HERMIT_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+    1049: aload_0
+    1050: ldc_w         #844                // String broken_ender_keeper
+    1053: invokedynamic #849,  0            // InvokeDynamic #69:get:()Ljava/util/function/Supplier;
+    1058: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1061: putstatic     #851                // Field BROKEN_ENDER_KEEPER_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+    1064: aload_0
+    1065: ldc_w         #853                // String ender_keeper_sword
+    1068: invokedynamic #858,  0            // InvokeDynamic #70:get:()Ljava/util/function/Supplier;
+    1073: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1076: putstatic     #860                // Field ENDER_KEEPER_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+    1079: aload_0
+    1080: ldc_w         #862                // String eternal_waystone
+    1083: invokedynamic #867,  0            // InvokeDynamic #71:get:()Ljava/util/function/Supplier;
+    1088: invokevirtual #210                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+    1091: putstatic     #869                // Field ETERNAL_WAYSTONE:Lnet/minecraftforge/registries/RegistryObject;
+    1094: invokestatic  #875                // Method com/mega/revelationfix/common/compat/SafeClass.isEnigmaticLegacyLoaded:()Z
+    1097: ifeq          1103
+    1100: invokestatic  #879                // Method com/mega/revelationfix/common/item/curios/enigmtic_legacy/EnigmaticLegacyItemInit.init:()V
+    1103: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1106: getstatic     #365                // Field ASCENSION_HARD_CANDY:Lnet/minecraftforge/registries/RegistryObject;
+    1109: invokedynamic #888,  0            // InvokeDynamic #72:get:()Ljava/util/function/Supplier;
+    1114: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1119: pop
+    1120: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1123: getstatic     #383                // Field THE_NEEDLE:Lnet/minecraftforge/registries/RegistryObject;
+    1126: invokedynamic #899,  0            // InvokeDynamic #73:get:()Ljava/util/function/Supplier;
+    1131: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1136: pop
+    1137: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1140: getstatic     #455                // Field APOCALYPTIUM_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+    1143: invokedynamic #904,  0            // InvokeDynamic #74:get:()Ljava/util/function/Supplier;
+    1148: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1153: pop
+    1154: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1157: getstatic     #221                // Field QUIETUS_STAR:Lnet/minecraftforge/registries/RegistryObject;
+    1160: invokedynamic #909,  0            // InvokeDynamic #75:get:()Ljava/util/function/Supplier;
+    1165: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1170: pop
+    1171: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1174: getstatic     #302                // Field NETHER_METEOR_FOCUS:Lnet/minecraftforge/registries/RegistryObject;
+    1177: invokedynamic #914,  0            // InvokeDynamic #76:get:()Ljava/util/function/Supplier;
+    1182: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1187: pop
+    1188: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1191: getstatic     #651                // Field SPIDER_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+    1194: invokedynamic #919,  0            // InvokeDynamic #77:get:()Ljava/util/function/Supplier;
+    1199: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1204: pop
+    1205: getstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+    1208: getstatic     #687                // Field SPECTRE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+    1211: invokedynamic #924,  0            // InvokeDynamic #78:get:()Ljava/util/function/Supplier;
+    1216: invokeinterface #894,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1221: pop
+    1222: return
+
+  public static net.minecraft.world.item.ItemStack createFragment(int);
+    Code:
+       0: getstatic     #473                // Field MYSTERY_FRAGMENT:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #12                 // class net/minecraft/world/item/Item
+       9: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: astore_1
+      13: aload_1
+      14: invokevirtual #943                // Method net/minecraft/world/item/ItemStack.m_41784_:()Lnet/minecraft/nbt/CompoundTag;
+      17: ldc_w         #945                // String fragment
+      20: iload_0
+      21: invokevirtual #951                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      24: aload_1
+      25: areturn
+
+  private static java.util.List lambda$init$57();
+    Code:
+       0: new           #939                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #732                // Field SPECTRE_DARKMAGE_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: new           #939                // class net/minecraft/world/item/ItemStack
+      19: dup
+      20: getstatic     #741                // Field SPECTRE_DARKMAGE_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+      23: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      26: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      29: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      32: new           #939                // class net/minecraft/world/item/ItemStack
+      35: dup
+      36: getstatic     #750                // Field SPECTRE_DARKMAGE_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+      39: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      42: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      45: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      48: new           #939                // class net/minecraft/world/item/ItemStack
+      51: dup
+      52: getstatic     #759                // Field SPECTRE_DARKMAGE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+      55: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      58: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      61: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      64: invokestatic  #966                // InterfaceMethod java/util/List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+      67: areturn
+
+  private static java.util.List lambda$init$56();
+    Code:
+       0: new           #939                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #696                // Field SPIDER_DARKMAGE_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: new           #939                // class net/minecraft/world/item/ItemStack
+      19: dup
+      20: getstatic     #705                // Field SPIDER_DARKMAGE_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+      23: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      26: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      29: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      32: new           #939                // class net/minecraft/world/item/ItemStack
+      35: dup
+      36: getstatic     #714                // Field SPIDER_DARKMAGE_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+      39: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      42: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      45: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      48: new           #939                // class net/minecraft/world/item/ItemStack
+      51: dup
+      52: getstatic     #723                // Field SPIDER_DARKMAGE_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+      55: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      58: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      61: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      64: invokestatic  #966                // InterfaceMethod java/util/List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+      67: areturn
+
+  private static java.util.List lambda$init$55();
+    Code:
+       0: bipush        12
+       2: anewarray     #939                // class net/minecraft/world/item/ItemStack
+       5: dup
+       6: iconst_0
+       7: new           #939                // class net/minecraft/world/item/ItemStack
+      10: dup
+      11: getstatic     #971                // Field com/Polarice3/Goety/common/items/ModItems.DARK_WAND:Lnet/minecraftforge/registries/RegistryObject;
+      14: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      17: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      20: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      23: aastore
+      24: dup
+      25: iconst_1
+      26: new           #939                // class net/minecraft/world/item/ItemStack
+      29: dup
+      30: getstatic     #974                // Field com/Polarice3/Goety/common/items/ModItems.OMINOUS_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+      33: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      36: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      39: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      42: aastore
+      43: dup
+      44: iconst_2
+      45: new           #939                // class net/minecraft/world/item/ItemStack
+      48: dup
+      49: getstatic     #977                // Field com/Polarice3/Goety/common/items/ModItems.NECRO_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+      52: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      55: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      58: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      61: aastore
+      62: dup
+      63: iconst_3
+      64: new           #939                // class net/minecraft/world/item/ItemStack
+      67: dup
+      68: getstatic     #980                // Field com/Polarice3/Goety/common/items/ModItems.GEO_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+      71: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      74: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      77: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      80: aastore
+      81: dup
+      82: iconst_4
+      83: new           #939                // class net/minecraft/world/item/ItemStack
+      86: dup
+      87: getstatic     #983                // Field com/Polarice3/Goety/common/items/ModItems.WIND_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+      90: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      93: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      96: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      99: aastore
+     100: dup
+     101: iconst_5
+     102: new           #939                // class net/minecraft/world/item/ItemStack
+     105: dup
+     106: getstatic     #986                // Field com/Polarice3/Goety/common/items/ModItems.STORM_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     109: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     112: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     115: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     118: aastore
+     119: dup
+     120: bipush        6
+     122: new           #939                // class net/minecraft/world/item/ItemStack
+     125: dup
+     126: getstatic     #989                // Field com/Polarice3/Goety/common/items/ModItems.FROST_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     129: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     132: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     135: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     138: aastore
+     139: dup
+     140: bipush        7
+     142: new           #939                // class net/minecraft/world/item/ItemStack
+     145: dup
+     146: getstatic     #992                // Field com/Polarice3/Goety/common/items/ModItems.WILD_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     149: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     152: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     155: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     158: aastore
+     159: dup
+     160: bipush        8
+     162: new           #939                // class net/minecraft/world/item/ItemStack
+     165: dup
+     166: getstatic     #995                // Field com/Polarice3/Goety/common/items/ModItems.ABYSS_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     169: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     172: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     175: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     178: aastore
+     179: dup
+     180: bipush        9
+     182: new           #939                // class net/minecraft/world/item/ItemStack
+     185: dup
+     186: getstatic     #998                // Field com/Polarice3/Goety/common/items/ModItems.VOID_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     189: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     192: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     195: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     198: aastore
+     199: dup
+     200: bipush        10
+     202: new           #939                // class net/minecraft/world/item/ItemStack
+     205: dup
+     206: getstatic     #1001               // Field com/Polarice3/Goety/common/items/ModItems.NETHER_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     209: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     212: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     215: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     218: aastore
+     219: dup
+     220: bipush        11
+     222: new           #939                // class net/minecraft/world/item/ItemStack
+     225: dup
+     226: getstatic     #1004               // Field com/Polarice3/Goety/common/items/ModItems.NAMELESS_STAFF:Lnet/minecraftforge/registries/RegistryObject;
+     229: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     232: checkcast     #957                // class net/minecraft/world/level/ItemLike
+     235: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     238: aastore
+     239: invokestatic  #1007               // InterfaceMethod java/util/List.of:([Ljava/lang/Object;)Ljava/util/List;
+     242: areturn
+
+  private static java.util.List lambda$init$54();
+    Code:
+       0: new           #939                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #1012               // Field z1gned/goetyrevelation/item/ModItems.DOOM_MEDAL:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: new           #939                // class net/minecraft/world/item/ItemStack
+      19: dup
+      20: getstatic     #1015               // Field z1gned/goetyrevelation/item/ModItems.WITHER_QUIETUS:Lnet/minecraftforge/registries/RegistryObject;
+      23: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      26: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      29: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      32: invokestatic  #1018               // InterfaceMethod java/util/List.of:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+      35: areturn
+
+  private static java.util.List lambda$init$53();
+    Code:
+       0: new           #1020               // class it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: bipush        8
+       6: invokespecial #1023               // Method it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(I)V
+       9: astore_0
+      10: getstatic     #1026               // Field com/mega/revelationfix/common/init/GRItems$TransformedEquipment.STACKS:Ljava/util/List;
+      13: aload_0
+      14: invokedynamic #1039,  0           // InvokeDynamic #79:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+      19: invokeinterface #1043,  2         // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+      24: invokestatic  #1046               // Method com/mega/revelationfix/common/compat/SafeClass.isTetraLoaded:()Z
+      27: ifeq          70
+      30: aload_0
+      31: new           #939                // class net/minecraft/world/item/ItemStack
+      34: dup
+      35: getstatic     #1048               // Field TIP_OF_THE_SPEAR_OF_LONGINUS_ITEM:Lnet/minecraft/world/item/Item;
+      38: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      41: invokeinterface #1052,  2         // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      46: pop
+      47: aload_0
+      48: new           #939                // class net/minecraft/world/item/ItemStack
+      51: dup
+      52: getstatic     #482                // Field TIP_OF_THE_SPEAR_OF_AEGLOS:Lnet/minecraftforge/registries/RegistryObject;
+      55: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      58: checkcast     #957                // class net/minecraft/world/level/ItemLike
+      61: invokespecial #960                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      64: invokeinterface #1052,  2         // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      69: pop
+      70: aload_0
+      71: areturn
+
+  private static void lambda$init$52(java.util.List, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #1057               // Method net/minecraft/world/item/ItemStack.m_41777_:()Lnet/minecraft/world/item/ItemStack;
+       5: invokeinterface #1052,  2         // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      10: pop
+      11: return
+
+  private static java.util.List lambda$init$51();
+    Code:
+       0: getstatic     #383                // Field THE_NEEDLE:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #12                 // class net/minecraft/world/item/Item
+       9: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: astore_0
+      13: aload_0
+      14: invokevirtual #943                // Method net/minecraft/world/item/ItemStack.m_41784_:()Lnet/minecraft/nbt/CompoundTag;
+      17: ldc_w         #1059               // String isRealNeedle
+      20: iconst_1
+      21: invokevirtual #1063               // Method net/minecraft/nbt/CompoundTag.m_128379_:(Ljava/lang/String;Z)V
+      24: aload_0
+      25: invokestatic  #1066               // InterfaceMethod java/util/List.of:(Ljava/lang/Object;)Ljava/util/List;
+      28: areturn
+
+  private static java.util.List lambda$init$50();
+    Code:
+       0: getstatic     #509                // Field DISC_1:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #12                 // class net/minecraft/world/item/Item
+       9: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: getstatic     #518                // Field DISC_2:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #12                 // class net/minecraft/world/item/Item
+      21: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      24: getstatic     #527                // Field DISC_3:Lnet/minecraftforge/registries/RegistryObject;
+      27: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      30: checkcast     #12                 // class net/minecraft/world/item/Item
+      33: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      36: getstatic     #563                // Field DISC_ICE_DISC:Lnet/minecraftforge/registries/RegistryObject;
+      39: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      42: checkcast     #12                 // class net/minecraft/world/item/Item
+      45: invokevirtual #937                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      48: invokestatic  #966                // InterfaceMethod java/util/List.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+      51: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$49();
+    Code:
+       0: new           #1068               // class net/minecraft/world/item/SwordItem
+       3: dup
+       4: getstatic     #1074               // Field net/minecraft/world/item/Tiers.WOOD:Lnet/minecraft/world/item/Tiers;
+       7: iconst_1
+       8: ldc_w         #1075               // float -3.5f
+      11: new           #10                 // class net/minecraft/world/item/Item$Properties
+      14: dup
+      15: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      18: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      24: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      27: invokespecial #1093               // Method net/minecraft/world/item/SwordItem."<init>":(Lnet/minecraft/world/item/Tier;IFLnet/minecraft/world/item/Item$Properties;)V
+      30: areturn
+
+  private static com.Polarice3.Goety.common.items.ModSpawnEggItem lambda$init$48();
+    Code:
+       0: new           #1095               // class com/Polarice3/Goety/common/items/ModSpawnEggItem
+       3: dup
+       4: getstatic     #1100               // Field com/mega/revelationfix/common/init/ModEntities.ICE_HERMIT:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #1101               // int 13759231
+      10: ldc_w         #1102               // int 6861043
+      13: invokestatic  #1107               // Method com/Polarice3/Goety/common/items/ModSpawnEggs.egg:()Lnet/minecraft/world/item/Item$Properties;
+      16: invokespecial #1110               // Method com/Polarice3/Goety/common/items/ModSpawnEggItem."<init>":(Lnet/minecraftforge/registries/RegistryObject;IILnet/minecraft/world/item/Item$Properties;)V
+      19: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$47();
+    Code:
+       0: new           #1112               // class com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor
+       3: dup
+       4: getstatic     #1116               // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1119               // Method com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$46();
+    Code:
+       0: new           #1112               // class com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor
+       3: dup
+       4: getstatic     #1122               // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1119               // Method com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$45();
+    Code:
+       0: new           #1112               // class com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor
+       3: dup
+       4: getstatic     #1125               // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1119               // Method com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$44();
+    Code:
+       0: new           #1112               // class com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor
+       3: dup
+       4: getstatic     #1128               // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1119               // Method com/mega/revelationfix/common/item/armor/SpectreDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$43();
+    Code:
+       0: new           #1130               // class com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor
+       3: dup
+       4: getstatic     #1116               // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1131               // Method com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$42();
+    Code:
+       0: new           #1130               // class com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor
+       3: dup
+       4: getstatic     #1122               // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1131               // Method com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$41();
+    Code:
+       0: new           #1130               // class com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor
+       3: dup
+       4: getstatic     #1125               // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1131               // Method com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$40();
+    Code:
+       0: new           #1130               // class com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor
+       3: dup
+       4: getstatic     #1128               // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1131               // Method com/mega/revelationfix/common/item/armor/SpiderDarkmageArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$39();
+    Code:
+       0: new           #1133               // class com/mega/revelationfix/common/item/armor/SpectreArmor
+       3: dup
+       4: getstatic     #1116               // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1134               // Method com/mega/revelationfix/common/item/armor/SpectreArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$38();
+    Code:
+       0: new           #1133               // class com/mega/revelationfix/common/item/armor/SpectreArmor
+       3: dup
+       4: getstatic     #1122               // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1134               // Method com/mega/revelationfix/common/item/armor/SpectreArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$37();
+    Code:
+       0: new           #1133               // class com/mega/revelationfix/common/item/armor/SpectreArmor
+       3: dup
+       4: getstatic     #1125               // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1134               // Method com/mega/revelationfix/common/item/armor/SpectreArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$36();
+    Code:
+       0: new           #1133               // class com/mega/revelationfix/common/item/armor/SpectreArmor
+       3: dup
+       4: getstatic     #1128               // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1134               // Method com/mega/revelationfix/common/item/armor/SpectreArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$35();
+    Code:
+       0: new           #1136               // class com/mega/revelationfix/common/item/armor/SpiderArmor
+       3: dup
+       4: getstatic     #1116               // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1137               // Method com/mega/revelationfix/common/item/armor/SpiderArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$34();
+    Code:
+       0: new           #1136               // class com/mega/revelationfix/common/item/armor/SpiderArmor
+       3: dup
+       4: getstatic     #1122               // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1137               // Method com/mega/revelationfix/common/item/armor/SpiderArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$33();
+    Code:
+       0: new           #1136               // class com/mega/revelationfix/common/item/armor/SpiderArmor
+       3: dup
+       4: getstatic     #1125               // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1137               // Method com/mega/revelationfix/common/item/armor/SpiderArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$32();
+    Code:
+       0: new           #1136               // class com/mega/revelationfix/common/item/armor/SpiderArmor
+       3: dup
+       4: getstatic     #1128               // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1137               // Method com/mega/revelationfix/common/item/armor/SpiderArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$31();
+    Code:
+       0: new           #12                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokespecial #1144               // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      18: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$30();
+    Code:
+       0: new           #1146               // class com/mega/revelationfix/common/item/tool/combat/whip/SpectreWhipItem
+       3: dup
+       4: fconst_2
+       5: ldc_w         #1147               // float -2.2f
+       8: invokespecial #1150               // Method com/mega/revelationfix/common/item/tool/combat/whip/SpectreWhipItem."<init>":(FF)V
+      11: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$29();
+    Code:
+       0: new           #1152               // class com/mega/revelationfix/common/item/tool/combat/whip/VenomousSpiderWhipItem
+       3: dup
+       4: ldc_w         #1153               // float 1.5f
+       7: ldc_w         #1147               // float -2.2f
+      10: invokespecial #1154               // Method com/mega/revelationfix/common/item/tool/combat/whip/VenomousSpiderWhipItem."<init>":(FF)V
+      13: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$28();
+    Code:
+       0: new           #12                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        64
+      13: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: new           #20                 // class net/minecraft/world/food/FoodProperties$Builder
+      19: dup
+      20: invokespecial #1155               // Method net/minecraft/world/food/FoodProperties$Builder."<init>":()V
+      23: invokevirtual #1159               // Method net/minecraft/world/food/FoodProperties$Builder.m_38766_:()Lnet/minecraft/world/food/FoodProperties$Builder;
+      26: iconst_3
+      27: invokevirtual #1163               // Method net/minecraft/world/food/FoodProperties$Builder.m_38760_:(I)Lnet/minecraft/world/food/FoodProperties$Builder;
+      30: ldc_w         #1164               // float 0.6f
+      33: invokevirtual #1168               // Method net/minecraft/world/food/FoodProperties$Builder.m_38758_:(F)Lnet/minecraft/world/food/FoodProperties$Builder;
+      36: invokedynamic #1175,  0           // InvokeDynamic #80:get:()Ljava/util/function/Supplier;
+      41: fconst_1
+      42: invokevirtual #1179               // Method net/minecraft/world/food/FoodProperties$Builder.effect:(Ljava/util/function/Supplier;F)Lnet/minecraft/world/food/FoodProperties$Builder;
+      45: invokevirtual #1183               // Method net/minecraft/world/food/FoodProperties$Builder.m_38767_:()Lnet/minecraft/world/food/FoodProperties;
+      48: invokevirtual #1187               // Method net/minecraft/world/item/Item$Properties.m_41489_:(Lnet/minecraft/world/food/FoodProperties;)Lnet/minecraft/world/item/Item$Properties;
+      51: invokespecial #1144               // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      54: areturn
+
+  private static net.minecraft.world.effect.MobEffectInstance lambda$init$27();
+    Code:
+       0: new           #1189               // class net/minecraft/world/effect/MobEffectInstance
+       3: dup
+       4: getstatic     #1194               // Field com/Polarice3/Goety/common/effects/GoetyEffects.ACID_VENOM:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #933                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #1196               // class net/minecraft/world/effect/MobEffect
+      13: bipush        40
+      15: iconst_2
+      16: invokespecial #1199               // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;II)V
+      19: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$26();
+    Code:
+       0: new           #12                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #1204               // Field com/mega/revelationfix/common/apollyon/common/RevelationRarity.SPECTRE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #1144               // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$25();
+    Code:
+       0: new           #1206               // class com/mega/endinglib/api/item/NameCenteredItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #1209               // Field com/mega/revelationfix/common/apollyon/common/RevelationRarity.EDEN_NAME:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1210               // Method com/mega/endinglib/api/item/NameCenteredItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$24();
+    Code:
+       0: new           #1212               // class com/mega/revelationfix/common/item/other/MysteryFragment
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      14: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      17: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      20: iconst_1
+      21: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1213               // Method com/mega/revelationfix/common/item/other/MysteryFragment."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$23();
+    Code:
+       0: new           #1215               // class com/mega/revelationfix/common/item/armor/ApocalyptiumArmor
+       3: dup
+       4: getstatic     #1116               // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1216               // Method com/mega/revelationfix/common/item/armor/ApocalyptiumArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$22();
+    Code:
+       0: new           #1215               // class com/mega/revelationfix/common/item/armor/ApocalyptiumArmor
+       3: dup
+       4: getstatic     #1122               // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1216               // Method com/mega/revelationfix/common/item/armor/ApocalyptiumArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$21();
+    Code:
+       0: new           #1215               // class com/mega/revelationfix/common/item/armor/ApocalyptiumArmor
+       3: dup
+       4: getstatic     #1125               // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1216               // Method com/mega/revelationfix/common/item/armor/ApocalyptiumArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$20();
+    Code:
+       0: new           #1215               // class com/mega/revelationfix/common/item/armor/ApocalyptiumArmor
+       3: dup
+       4: getstatic     #1128               // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+       7: invokespecial #1216               // Method com/mega/revelationfix/common/item/armor/ApocalyptiumArmor."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+      10: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$19();
+    Code:
+       0: new           #12                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #1219               // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1144               // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$18();
+    Code:
+       0: new           #1221               // class com/mega/revelationfix/common/item/other/ApocalyptiumIngotItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #1219               // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      20: invokespecial #1222               // Method com/mega/revelationfix/common/item/other/ApocalyptiumIngotItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$17();
+    Code:
+       0: new           #1224               // class com/mega/revelationfix/common/item/curios/TheNeedleItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      18: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      21: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1225               // Method com/mega/revelationfix/common/item/curios/TheNeedleItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$16();
+    Code:
+       0: new           #1227               // class com/mega/revelationfix/common/item/tool/combat/bow/BowOfRevelationItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: sipush        9001
+      14: invokevirtual #1230               // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      17: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      20: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      23: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      26: invokespecial #1231               // Method com/mega/revelationfix/common/item/tool/combat/bow/BowOfRevelationItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      29: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$15();
+    Code:
+       0: new           #1233               // class com/mega/revelationfix/common/item/AllRightsServantEgg
+       3: dup
+       4: getstatic     #1236               // Field com/mega/revelationfix/common/init/ModEntities.APOSTLE_SERVANT:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #1237               // int 526344
+      10: ldc_w         #1238               // int 16112170
+      13: new           #10                 // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: invokespecial #1239               // Method com/mega/revelationfix/common/item/AllRightsServantEgg."<init>":(Lnet/minecraftforge/registries/RegistryObject;IILnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$14();
+    Code:
+       0: new           #1241               // class com/mega/revelationfix/common/item/other/CuriosStorageCrystal
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      18: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      21: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1242               // Method com/mega/revelationfix/common/item/other/CuriosStorageCrystal."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$13();
+    Code:
+       0: new           #1244               // class com/mega/revelationfix/common/item/other/AtonementVoucher
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      19: getstatic     #1219               // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      22: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      25: invokespecial #1245               // Method com/mega/revelationfix/common/item/other/AtonementVoucher."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      28: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$12();
+    Code:
+       0: new           #1247               // class com/mega/revelationfix/common/item/other/PuzzleItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      18: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      21: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      24: invokespecial #1248               // Method com/mega/revelationfix/common/item/other/PuzzleItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$11();
+    Code:
+       0: new           #1250               // class com/mega/revelationfix/common/item/other/PuzzleDisplayItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      18: invokespecial #1251               // Method com/mega/revelationfix/common/item/other/PuzzleDisplayItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      21: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$10();
+    Code:
+       0: new           #1253               // class com/mega/revelationfix/common/item/other/RandomDisplayItem
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #1141               // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      18: invokespecial #1254               // Method com/mega/revelationfix/common/item/other/RandomDisplayItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      21: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$9();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1258               // class com/mega/revelationfix/common/spell/EmptySpell
+       7: dup
+       8: invokespecial #1259               // Method com/mega/revelationfix/common/spell/EmptySpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$8();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1258               // class com/mega/revelationfix/common/spell/EmptySpell
+       7: dup
+       8: invokespecial #1259               // Method com/mega/revelationfix/common/spell/EmptySpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$7();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1264               // class com/mega/revelationfix/common/spell/frost/IceSpell
+       7: dup
+       8: invokespecial #1265               // Method com/mega/revelationfix/common/spell/frost/IceSpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$6();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1258               // class com/mega/revelationfix/common/spell/EmptySpell
+       7: dup
+       8: invokespecial #1259               // Method com/mega/revelationfix/common/spell/EmptySpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$5();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1258               // class com/mega/revelationfix/common/spell/EmptySpell
+       7: dup
+       8: invokespecial #1259               // Method com/mega/revelationfix/common/spell/EmptySpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$4();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1258               // class com/mega/revelationfix/common/spell/EmptySpell
+       7: dup
+       8: invokespecial #1259               // Method com/mega/revelationfix/common/spell/EmptySpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$3();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1267               // class com/mega/revelationfix/common/spell/nether/WitherQuietusSpell
+       7: dup
+       8: invokespecial #1268               // Method com/mega/revelationfix/common/spell/nether/WitherQuietusSpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$2();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1270               // class com/mega/revelationfix/common/spell/nether/HereticSpell
+       7: dup
+       8: invokespecial #1271               // Method com/mega/revelationfix/common/spell/nether/HereticSpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$1();
+    Code:
+       0: new           #1256               // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #1273               // class com/mega/revelationfix/common/spell/nether/RevelationSpell
+       7: dup
+       8: invokespecial #1274               // Method com/mega/revelationfix/common/spell/nether/RevelationSpell."<init>":()V
+      11: invokespecial #1262               // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$init$0();
+    Code:
+       0: new           #12                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #10                 // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #1076               // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #1086               // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #1090               // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokevirtual #1080               // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      20: invokespecial #1144               // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  static {};
+    Code:
+       0: new           #1020               // class it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #1276               // Method it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: invokestatic  #1282               // Method java/util/Collections.synchronizedList:(Ljava/util/List;)Ljava/util/List;
+      10: putstatic     #1284               // Field CREATIVE_TAB_ITEMS:Ljava/util/List;
+      13: aconst_null
+      14: putstatic     #1286               // Field ATONEMENT_VOUCHER_ITEM:Lnet/minecraft/world/item/Item;
+      17: aconst_null
+      18: putstatic     #1288               // Field CURIOS_STORAGE_CRYSTAL_ITEM:Lnet/minecraft/world/item/Item;
+      21: aconst_null
+      22: putstatic     #1290               // Field HALO_OF_THE_END:Lnet/minecraft/world/item/Item;
+      25: aconst_null
+      26: putstatic     #1292               // Field RANDOM_DISPLAY_ITEM:Lnet/minecraft/world/item/Item;
+      29: aconst_null
+      30: putstatic     #1294               // Field PUZZLE_DISPLAY_ITEM:Lnet/minecraft/world/item/Item;
+      33: aconst_null
+      34: putstatic     #1296               // Field BOW_OF_REVELATION_ITEM:Lnet/minecraft/world/item/Item;
+      37: new           #1298               // class net/minecraft/resources/ResourceLocation
+      40: dup
+      41: ldc_w         #1300               // String revelationfix
+      44: ldc_w         #1302               // String te_puzzles
+      47: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      50: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+      53: putstatic     #1313               // Field THE_END_PUZZLES:Lnet/minecraft/tags/TagKey;
+      56: new           #1298               // class net/minecraft/resources/ResourceLocation
+      59: dup
+      60: ldc_w         #1300               // String revelationfix
+      63: ldc_w         #1315               // String te_puzzles2
+      66: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      69: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+      72: putstatic     #1317               // Field THE_END_PUZZLES2:Lnet/minecraft/tags/TagKey;
+      75: new           #1298               // class net/minecraft/resources/ResourceLocation
+      78: dup
+      79: ldc_w         #1300               // String revelationfix
+      82: ldc_w         #1319               // String te_puzzles3
+      85: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      88: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+      91: putstatic     #1321               // Field THE_END_PUZZLES3:Lnet/minecraft/tags/TagKey;
+      94: new           #1298               // class net/minecraft/resources/ResourceLocation
+      97: dup
+      98: ldc_w         #1300               // String revelationfix
+     101: ldc_w         #1323               // String te_puzzles4
+     104: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     107: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     110: putstatic     #1325               // Field THE_END_PUZZLES4:Lnet/minecraft/tags/TagKey;
+     113: new           #1298               // class net/minecraft/resources/ResourceLocation
+     116: dup
+     117: ldc_w         #1300               // String revelationfix
+     120: ldc_w         #1327               // String te_craft
+     123: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     126: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     129: putstatic     #1329               // Field THE_END_CRAFTING:Lnet/minecraft/tags/TagKey;
+     132: new           #1298               // class net/minecraft/resources/ResourceLocation
+     135: dup
+     136: ldc_w         #1300               // String revelationfix
+     139: ldc_w         #1331               // String mystery_0
+     142: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     145: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     148: putstatic     #1333               // Field MYSTERY_0:Lnet/minecraft/tags/TagKey;
+     151: new           #1298               // class net/minecraft/resources/ResourceLocation
+     154: dup
+     155: ldc_w         #1300               // String revelationfix
+     158: ldc_w         #1335               // String mystery_1
+     161: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     164: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     167: putstatic     #1337               // Field MYSTERY_1:Lnet/minecraft/tags/TagKey;
+     170: new           #1298               // class net/minecraft/resources/ResourceLocation
+     173: dup
+     174: ldc_w         #1300               // String revelationfix
+     177: ldc_w         #1339               // String mystery_2
+     180: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     183: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     186: putstatic     #1341               // Field MYSTERY_2:Lnet/minecraft/tags/TagKey;
+     189: new           #1298               // class net/minecraft/resources/ResourceLocation
+     192: dup
+     193: ldc_w         #1300               // String revelationfix
+     196: ldc_w         #1343               // String mystery_3
+     199: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     202: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     205: putstatic     #1345               // Field MYSTERY_3:Lnet/minecraft/tags/TagKey;
+     208: new           #1298               // class net/minecraft/resources/ResourceLocation
+     211: dup
+     212: ldc_w         #1300               // String revelationfix
+     215: ldc_w         #1347               // String vanishing_enchantment_book
+     218: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     221: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     224: putstatic     #1349               // Field VANISHING_CB:Lnet/minecraft/tags/TagKey;
+     227: new           #1298               // class net/minecraft/resources/ResourceLocation
+     230: dup
+     231: ldc_w         #1300               // String revelationfix
+     234: ldc_w         #1351               // String no_stealing
+     237: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     240: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     243: putstatic     #1353               // Field NO_STEALING:Lnet/minecraft/tags/TagKey;
+     246: new           #1298               // class net/minecraft/resources/ResourceLocation
+     249: dup
+     250: ldc_w         #1355               // String forge:tools/whips
+     253: invokespecial #1358               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;)V
+     256: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     259: putstatic     #1360               // Field WHIPS:Lnet/minecraft/tags/TagKey;
+     262: new           #1298               // class net/minecraft/resources/ResourceLocation
+     265: dup
+     266: ldc_w         #1362               // String goety_revelation
+     269: ldc_w         #1364               // String spiders
+     272: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     275: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     278: putstatic     #1366               // Field SPIDERS:Lnet/minecraft/tags/TagKey;
+     281: new           #1298               // class net/minecraft/resources/ResourceLocation
+     284: dup
+     285: ldc_w         #1362               // String goety_revelation
+     288: ldc_w         #1368               // String armors/spider_chestplates
+     291: invokespecial #1305               // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     294: invokestatic  #1311               // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+     297: putstatic     #1370               // Field SPIDER_CHESPLATES:Lnet/minecraft/tags/TagKey;
+     300: aconst_null
+     301: putstatic     #1372               // Field A_HELMET:Lnet/minecraft/world/item/Item;
+     304: aconst_null
+     305: putstatic     #1374               // Field A_CHESTPLATE:Lnet/minecraft/world/item/Item;
+     308: aconst_null
+     309: putstatic     #1376               // Field A_LEGGINGS:Lnet/minecraft/world/item/Item;
+     312: aconst_null
+     313: putstatic     #1378               // Field A_BOOTS:Lnet/minecraft/world/item/Item;
+     316: aconst_null
+     317: putstatic     #1380               // Field APOCALYPTIUM_INGOT_ITEM:Lnet/minecraft/world/item/Item;
+     320: aconst_null
+     321: putstatic     #1048               // Field TIP_OF_THE_SPEAR_OF_LONGINUS_ITEM:Lnet/minecraft/world/item/Item;
+     324: new           #1382               // class java/util/HashMap
+     327: dup
+     328: invokespecial #1383               // Method java/util/HashMap."<init>":()V
+     331: putstatic     #881                // Field insertAfterTabMap:Ljava/util/Map;
+     334: return
+}

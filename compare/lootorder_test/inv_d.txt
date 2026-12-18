@@ -1,0 +1,3 @@
+execute if entity @e[type=item,x=106,y=119,z=106,distance=..3,nbt={Item:{id:"goety_revelation:quietus_star"}}] run say AGE_QSTAR_STILL_ALIVE
+execute unless entity @e[type=item,x=106,y=119,z=106,distance=..3,nbt={Item:{id:"minecraft:diamond"}}] run say AGE_DIAMOND_DESPAWNED
+data get entity @e[type=item,x=106,y=119,z=106,distance=..3,nbt={Item:{id:"goety_revelation:quietus_star"}},limit=1] Age

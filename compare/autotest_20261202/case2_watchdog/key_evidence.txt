@@ -1,0 +1,30 @@
+﻿[0212月2026 03:00:39.295] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=0 second=0 hp_x100=56000
+[0212月2026 03:00:41.480] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=31600
+[0212月2026 03:00:43.564] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=38600
+[0212月2026 03:00:46.479] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] STATE apo=1 setting=1 second=0 hp_x100=49100
+[0212月2026 03:00:49.431] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] PHASE2_REACHED
+[0212月2026 03:00:49.768] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] PHASE2_RESULT setting=0 second=1 hp_x100=56000
+[0212月2026 03:00:49.769] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] PHASE2_REACHED
+[0212月2026 03:00:49.773] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=0 mono128=0 mono32=0
+[0212月2026 03:00:51.415] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=0 mono128=1 mono32=1
+[0212月2026 03:00:52.005] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] MONOLITH_MOVED_40
+[0212月2026 03:00:52.021] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] MONOLITH_MOVED_40
+[0212月2026 03:00:53.990] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=10 mono128=1 mono32=1
+[0212月2026 03:00:57.011] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=10 mono128=1 mono32=1
+[0212月2026 03:00:57.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_PRIMARY_INV_NONZERO
+[0212月2026 03:00:57.994] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_PRIMARY_MONO_REMAINS
+[0212月2026 03:00:58.041] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_PRIMARY_INV_NONZERO
+[0212月2026 03:00:58.043] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_PRIMARY_MONO_REMAINS
+[0212月2026 03:00:58.429] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_FALLBACK_START inv800
+[0212月2026 03:00:58.458] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_FALLBACK_START inv800
+[0212月2026 03:01:00.943] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=750 mono128=0 mono32=0
+[0212月2026 03:01:03.457] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=700 mono128=0 mono32=0
+[0212月2026 03:01:04.469] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_A] SHIELD inv=0 mono128=0 mono32=0
+[0212月2026 03:01:04.528] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_FALLBACK_INV_ZERO
+[0212月2026 03:01:04.531] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] WD_FALLBACK_MONO_CLEARED
+[0212月2026 03:01:04.735] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] CLEANUP_DONE
+[0212月2026 03:01:04.770] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_FALLBACK_INV_ZERO
+[0212月2026 03:01:04.771] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] WD_FALLBACK_MONO_CLEARED
+[0212月2026 03:01:04.774] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] CLEANUP_DONE
+[0212月2026 03:01:05.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_A] DONE
+[0212月2026 03:01:05.501] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_A] DONE

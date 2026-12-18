@@ -1,0 +1,18 @@
+﻿13:20:37 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c8_odamane_v3
+13:20:38 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case8_odamane_v3\evidence\world_backup_before.zip
+13:20:39 LAUNCH case=8 world=reg_c8_odamane_v3 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case8_odamane_v3\launch_logs\phaseA
+13:20:53 PID=25788
+13:20:55 HWND=30740076
+13:21:24 READY_A
+13:21:27 SHOT 00_ready
+13:21:35 SHOT 01_setup
+13:21:39 DIRECT_DONE
+13:21:40 SHOT 02_direct
+13:21:41 PLAYER_ENTERED
+13:21:41 BARRIER_SAMPLED
+13:21:42 SHOT 03_barrier
+13:21:46 STOP_GRACEFUL A
+13:21:54 COPIED latest.log A
+13:21:54 COPIED debug.log A
+13:21:54 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c8_odamane_v3
+13:21:54 RUNNER_DONE

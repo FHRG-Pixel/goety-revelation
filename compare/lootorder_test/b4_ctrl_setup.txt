@@ -1,0 +1,5 @@
+clear @s
+setblock 0 101 3 minecraft:torch
+tp @s 0 101 0 0 26
+kill @e[type=item]
+tellraw @a [{"text":"READY_CTRL"}]

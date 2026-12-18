@@ -1,0 +1,111 @@
+﻿[14:03:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C9] READY1
+[14:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:setup]
+[14:03:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:setup
+[14:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] SETUP_DONE
+[14:03:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] SETUP_WITHER_HP 300.0f INVUL 0 ALLY_HP 20.0f
+[14:03:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] SETUP_DONE
+[14:03:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:read_wither]
+[14:03:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:read_wither
+[14:03:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:03:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] W_HP 300.0f INVUL 0 INVULNERABLE 0b NOAI 1b ALLY_HP 20.0f
+[14:03:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:03:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:diag_magic]
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:diag_magic
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GAMEMODE 0
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MAGIC_BEFORE 300.0f
+[14:03:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_MAGIC_DONE
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MAGIC_AFTER 290.0f
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_MAGIC_DONE
+[14:03:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:diag_generic]
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:diag_generic
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GENERIC_BEFORE 290.0f
+[14:03:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_GENERIC_DONE
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GENERIC_AFTER 280.0f
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_GENERIC_DONE
+[14:03:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:diag_mobplayer]
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:diag_mobplayer
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MOBP_BEFORE 280.0f
+[14:03:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_MOBP_DONE
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MOBP_AFTER 280.0f
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_MOBP_DONE
+[14:03:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:diag_spider]
+[14:03:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_SPIDER_DONE
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:diag_spider
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_SPIDER_BEFORE 280.0f
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_SPIDER_AFTER 280.0f
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_SPIDER_DONE
+[14:03:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_fall]
+[14:03:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FALL_DONE
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_fall
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_BEFORE 280.0f
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_AFTER 280.0f
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FALL_DONE
+[14:03:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_normal]
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_normal
+[14:03:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] NORMAL_DONE
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_BEFORE 280.0f
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_AFTER 280.0f
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] NORMAL_DONE
+[14:03:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_invul]
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_invul
+[14:03:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] INVUL_DONE
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_BEFORE 280.0f INVULNERABLE 1b
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_AFTER 280.0f
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] INVUL_DONE
+[14:03:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_friendly]
+[14:03:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FRIENDLY_DONE
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_friendly
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_BEFORE 280.0f
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_AFTER 280.0f
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FRIENDLY_DONE
+[14:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:read_wither]
+[14:03:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:read_wither
+[14:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:03:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] W_HP 280.0f INVUL 0 INVULNERABLE 0b NOAI 1b ALLY_HP 20.0f
+[14:03:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:03:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] SETUP_DONE
+[14:03:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] SETUP_WITHER_HP 300.0f INVUL 0 ALLY_HP 20.0f
+[14:03:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] SETUP_DONE
+[14:03:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:03:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] W_HP 300.0f INVUL 0 INVULNERABLE 0b NOAI 1b ALLY_HP 20.0f
+[14:03:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GAMEMODE 0
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MAGIC_BEFORE 300.0f
+[14:03:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_MAGIC_DONE
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MAGIC_AFTER 290.0f
+[14:03:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_MAGIC_DONE
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GENERIC_BEFORE 290.0f
+[14:03:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_GENERIC_DONE
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_GENERIC_AFTER 280.0f
+[14:03:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_GENERIC_DONE
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MOBP_BEFORE 280.0f
+[14:03:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_MOBP_DONE
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_MOBP_AFTER 280.0f
+[14:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_MOBP_DONE
+[14:03:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] DIAG_SPIDER_DONE
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_SPIDER_BEFORE 280.0f
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] DIAG_SPIDER_AFTER 280.0f
+[14:03:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] DIAG_SPIDER_DONE
+[14:03:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FALL_DONE
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_BEFORE 280.0f
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_AFTER 280.0f
+[14:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FALL_DONE
+[14:03:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] NORMAL_DONE
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_BEFORE 280.0f
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_AFTER 280.0f
+[14:03:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] NORMAL_DONE
+[14:03:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] INVUL_DONE
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_BEFORE 280.0f INVULNERABLE 1b
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_AFTER 280.0f
+[14:03:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] INVUL_DONE
+[14:03:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FRIENDLY_DONE
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_BEFORE 280.0f
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_AFTER 280.0f
+[14:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FRIENDLY_DONE
+[14:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:03:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] W_HP 280.0f INVUL 0 INVULNERABLE 0b NOAI 1b ALLY_HP 20.0f
+[14:03:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:03:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:cleanup]
+[14:03:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:cleanup
+[14:03:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] CLEANUP_DONE
+[14:03:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] CLEANUP_DONE

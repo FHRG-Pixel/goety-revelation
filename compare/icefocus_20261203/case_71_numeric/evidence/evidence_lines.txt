@@ -1,0 +1,72 @@
+﻿[00:53:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] LOADED
+[00:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] SETUP_DONE
+[00:53:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] READY
+[00:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DIAG slot=0
+[00:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DIAG inv=[{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}]},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATIC] SETUP_DONE
+[00:53:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATIC] READY
+[00:53:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=20000 frost100=0 rem100=0
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={}
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=102400 frost100=0 rem100=0
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=0 maxdropC100=0 maxspear=0 nowspear=0
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:0,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:53:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:53:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_START
+[00:53:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_START
+[00:53:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:53:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:53:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SPIKE_SEEN type=goety:ice_spear pos=[-9.833498875913858d,-25.81704536817898d,-13.790688327090724d]
+[00:53:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:53:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FROST in frost100=1000
+[00:53:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_SLOW in effects=[{amplifier:2b,duration:200,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19605 in_frost100=1000 probe_hp100=102005 in_eff=[{amplifier:2b,duration:191,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19311 in_frost100=2000 probe_hp100=101711 in_eff=[{amplifier:2b,duration:191,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18917 in_frost100=3000 probe_hp100=101317 in_eff=[{amplifier:2b,duration:191,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18623 in_frost100=3800 probe_hp100=101023 in_eff=[{amplifier:2b,duration:191,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FREEZING in effects=[{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:196,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18229 in_frost100=4800 probe_hp100=100629 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:191,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18229 in_frost100=4800 probe_hp100=100629 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:171,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18129 in_frost100=4600 probe_hp100=100529 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:151,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=18129 frost100=4600 rem100=0
+[00:53:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:14,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:150,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:10,goetyrevelation_frost_value:46.0f}
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=284
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100529 frost100=4600 rem100=0
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{duration:14,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:150,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=31 nowspear=4
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:106,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:53:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:53:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18129 in_frost100=4600 probe_hp100=100529 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:131,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18029 in_frost100=4600 probe_hp100=100429 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:111,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18029 in_frost100=4400 probe_hp100=100429 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:91,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17929 in_frost100=4400 probe_hp100=100329 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:71,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=17929 frost100=4400 rem100=0
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:16,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:62,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:38,goetyrevelation_frost_value:44.0f}
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=460
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100329 frost100=4400 rem100=0
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{duration:16,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:62,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=31 nowspear=0
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:106,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:53:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17929 in_frost100=4400 probe_hp100=100329 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:51,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17829 in_frost100=4200 probe_hp100=100229 in_eff=[{duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:31,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:53:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_STOP
+[00:53:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_STOP
+[00:53:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] CLEANUP_DONE
+[00:53:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] CLEANUP_DONE

@@ -1,0 +1,6 @@
+FG_MATCH=True
+PM_DOWN=True
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\498_pm_mid1.png
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\498_pm_mid2.png
+PM_UP=True
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\498_pm_after.png

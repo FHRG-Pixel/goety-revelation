@@ -1,0 +1,26 @@
+﻿10:32:18 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c3_shield_v5
+10:32:20 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case3_shield_block\evidence\world_backup_before.zip
+10:32:20 LAUNCH case=3 world=reg_c3_shield_v5 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case3_shield_block\launch_logs\phaseA
+10:32:34 PID=21228
+10:32:37 HWND=9899708
+10:33:23 READY_A
+10:33:28 SHOT 00_ready
+10:33:31 SHOT 01_setup
+10:33:31 BLOCK_WARMUP_START
+10:33:32 FOCUS fg=9899708 own=9899708
+10:33:34 BLOCK_WARMUP_DONE
+10:33:41 FOCUS fg=9899708 own=9899708
+10:34:24 SHOT 02_cursed_blocked
+10:35:14 SHOT 03_cursed_unblocked
+10:35:32 FOCUS fg=9899708 own=9899708
+10:35:36 SHOT 04_deicide_blocked
+10:35:46 SHOT 05_deicide_unblocked
+10:36:00 FOCUS fg=9899708 own=9899708
+10:36:07 SHOT 06_mysterious_blocked
+10:36:17 SHOT 07_mysterious_unblocked
+10:36:30 SHOT 08_plain_unblocked
+10:36:39 STOP_GRACEFUL A
+10:36:48 COPIED latest.log A
+10:36:48 COPIED debug.log A
+10:36:48 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c3_shield_v5
+10:36:48 RUNNER_DONE

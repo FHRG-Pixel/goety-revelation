@@ -1,0 +1,31 @@
+﻿[10:20:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] LOADED
+[10:20:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] SETUP_DONE
+[10:20:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] SETUP_DONE
+[10:20:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] BOSS_SUMMONED
+[10:20:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] BOSS_SUMMONED
+[10:20:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] READY hp_x100=15000 active=0 phase=2
+[10:20:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] A_BEFORE hp_x100=15000 active=32 phase=2
+[10:20:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] A_POS boss=[3.121989551633894d,-60.0d,19.37043578554416d] player=[0.5d,-60.0d,10.5d]
+[10:20:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15100 active=52 ritual=0 phase=2
+[10:20:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15200 active=72 ritual=0 phase=2
+[10:20:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15300 active=92 ritual=0 phase=2
+[10:20:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15400 active=112 ritual=0 phase=2
+[10:20:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] A_AFTER hp_x100=15500 active=132 phase=2
+[10:20:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] PLAYER_LEFT
+[10:20:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] PLAYER_LEFT
+[10:20:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] B_BEFORE hp_x100=15000 active=142 phase=2
+[10:20:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] B_POS boss=[4.063557420124641d,-60.0d,5.909000992438989d] player=[150.5d,-60.0d,20.5d]
+[10:20:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] B_AFTER hp_x100=15000 active=142 phase=2
+[10:20:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] PLAYER_RETURN
+[10:20:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] PLAYER_RETURN
+[10:20:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] C_BEFORE hp_x100=15000 active=144 phase=2
+[10:20:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] C_POS boss=[0.5d,-60.0d,0.5d] player=[0.5d,-60.0d,10.5d]
+[10:20:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15100 active=164 ritual=0 phase=2
+[10:20:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=15200 active=184 ritual=0 phase=2
+[10:20:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=20300 active=204 ritual=0 phase=2
+[10:20:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] MID hp_x100=20400 active=224 ritual=0 phase=2
+[10:20:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] CLEANUP
+[10:20:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT3] DONE
+[10:20:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT3] C_AFTER hp_x100=20500 active=244 phase=2
+[10:20:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] CLEANUP
+[10:20:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT3] DONE

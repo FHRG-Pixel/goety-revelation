@@ -1,0 +1,9 @@
+﻿mode=stun
+world=edge_stun_v1
+hits=123 max_hits=150
+stun_hits=3 freeze_hits=115
+expected_stun_chance=3.0% (level 60 * 0.05)
+stun_proc hit=47 [04:42:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+stun_proc hit=89 [04:43:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+stun_proc hit=123 [04:43:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+final_effects=[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:40,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]

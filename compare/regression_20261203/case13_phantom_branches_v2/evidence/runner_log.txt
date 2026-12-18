@@ -1,0 +1,17 @@
+﻿14:53:31 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c13_phantom_v2
+14:53:33 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case13_phantom_branches_v2\evidence\world_backup_before.zip
+14:53:34 LAUNCH case=13 world=reg_c13_phantom_v2 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case13_phantom_branches_v2\launch_logs\phaseA
+14:53:50 PID=13576
+14:53:52 HWND=34409444
+14:54:38 READY_A
+14:54:43 SHOT 00_ready
+14:54:50 SHOT 01_c1_near_zombie
+14:54:57 SHOT 02_c2_near_skeleton
+14:55:03 SHOT 03_a_aim
+14:55:23 SHOT 04_a_after
+14:56:04 SHOT 05_b_after
+14:56:06 STOP_GRACEFUL A
+14:56:15 COPIED latest.log A
+14:56:15 COPIED debug.log A
+14:56:15 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c13_phantom_v2
+14:56:15 RUNNER_DONE

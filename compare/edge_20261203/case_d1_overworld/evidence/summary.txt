@@ -1,0 +1,48 @@
+﻿mode=ow
+world=edge_ow_v2
+control [04:32:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_BEGIN
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_BEGIN
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:slime_ball"}
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:2,id:"minecraft:slime_ball"}
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:rotten_flesh"}
+control [04:32:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_rotten_flesh
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] INV []
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_rotten_flesh
+control [04:32:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_END
+control [04:32:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_END
+afterhit [04:32:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] AFTER_HIT GONE
+afterhit [04:32:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] AFTER_HIT GONE
+t1 [04:32:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_BEGIN
+t1 [04:32:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_ascension_halo
+t1 [04:32:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_disc_normal
+t1 [04:32:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_END
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_BEGIN
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:2,id:"minecraft:book"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:8,id:"minecraft:paper"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:book"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety:treasure_pouch"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety:unholy_blood"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:ascension_halo"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:disc_arch_illager"}
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] INV []
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_ascension_halo
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_disc_normal
+t1 [04:32:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_END
+t35 [04:33:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_BEGIN
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_BEGIN
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:2,id:"minecraft:book"}
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:8,id:"minecraft:paper"}
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:book"}
+t35 [04:33:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_ascension_halo
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety:treasure_pouch"}
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety:unholy_blood"}
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:ascension_halo"}
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:disc_arch_illager"}
+t35 [04:33:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_disc_normal
+t35 [04:33:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] BOSS_GONE
+t35 [04:33:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_END
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] INV []
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_ascension_halo
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_disc_normal
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] BOSS_GONE
+t35 [04:33:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_END

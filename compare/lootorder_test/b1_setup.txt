@@ -1,0 +1,13 @@
+scoreboard objectives add skull dummy
+gamemode survival
+clear @s
+effect give @s minecraft:resistance 600 4 true
+effect give @s minecraft:regeneration 600 2 true
+tp @s 0 101 0 0 36
+fill -4 100 -4 4 100 6 minecraft:stone
+fill -4 101 -4 4 106 6 minecraft:air
+time set noon
+kill @e[type=!player]
+give @s goety_revelation:eerie_axe
+setblock 0 101 2 minecraft:torch
+tellraw @a [{"text":"SETUP_OK"}]

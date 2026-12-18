@@ -1,0 +1,1 @@
+cmd:/curios list|shot:curios_list2.png

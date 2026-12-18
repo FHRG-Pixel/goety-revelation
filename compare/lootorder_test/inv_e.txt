@@ -1,0 +1,3 @@
+summon minecraft:item 106 119 106 {Item:{id:"goety_revelation:doom_medal",count:1}}
+kill @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"goety_revelation:doom_medal"}}]
+execute unless entity @e[type=item,x=106,y=119,z=106,distance=..2,nbt={Item:{id:"goety_revelation:doom_medal"}}] run say KILL_BOUNDARY_DESTROYED

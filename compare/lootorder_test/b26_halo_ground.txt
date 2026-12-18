@@ -1,0 +1,2 @@
+execute if entity @e[type=item,nbt={Item:{id:"goety_revelation:halo_of_the_end"}}] run tellraw @a [{"text":"HALO_ON_GROUND_YES"}]
+execute unless entity @e[type=item,nbt={Item:{id:"goety_revelation:halo_of_the_end"}}] run tellraw @a [{"text":"HALO_ON_GROUND_NO"}]

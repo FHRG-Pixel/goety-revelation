@@ -1,0 +1,31 @@
+C5b soulRepair 控制变量重测（2026-11-14，世界 probe_verify，主世界 -9.5,-60,-3.5）
+配置原文 config/goety/goety-items.toml [General]：
+  soulRepair = true
+  soulRepairEnchant = true          # "the cost of Soul Energy multiplies per item's enchantments"
+  itemsRepairSouls = 5              # 注释原文："Amount of Souls needed to repair certain Equipments per second"
+
+测试物：goety:philosophers_stone（ISoulRepair），固定放主手；魂容器为背包内 totem_of_souls（Souls 由 /goety soul set 置 3000）。
+每轮采样 = /data get entity @s Inventory 同一帧读取 slot0 石头 damage 与 slot1 图腾 Souls。
+
+A 组（无附魔，damage=30）
+ A1 t0 damage25 Souls2975 | t10 damage9 Souls2880 | t20 damage0 Souls2850  => 总 150 魂 / 30 点 = 5.00
+ A2 t0 damage20 Souls2955 | t10 damage8 Souls2890 | t20 damage0 Souls2850  => 总 150 魂 / 30 点 = 5.00
+ 平均斜率：魂/点 = 5.00；魂/秒 ≈ (3000-2850)/20.4s ≈ 7.35
+
+B 组（附魔，damage=30，同一窗口）
+ B1 unbreaking 3        t0 25/2950 | t10 10/2790 | t20 0/2700 => 300/30 = 10.00
+ B2 unbreaking 1        t0 25/2930 | t10  9/2810 | t20 0/2700 => 300/30 = 10.00（等级不影响）
+ B3 unbreaking3+prot1   t0 20/2910 | t20 0/2550               => 450/30 = 15.00
+ 结论：倍率 = 1 + 附魔条目数（0/1/2 → 5/10/15 魂每点），与等级无关。
+
+C 组（无附魔，损伤量线性）
+ C1 damage=10  t0 6/2970 | t10 0/2950  => 50/10  = 5.00
+ C2 damage=60  t0 54/2970 | t20 30/2845 | t40 0/2720，稳态 2700 => 300/60 = 5.00
+ 结论：完全线性。
+
+口径结论：
+ - 实测计费口径是「每修复 1 点耐久 = itemsRepairSouls(5) 魂」，不是「每秒 5 魂」；配置注释 "per second" 与实现不一致。
+ - 每秒魂耗 = 5 × 修复速率(≈1.4~1.5 点/秒) ≈ 7.0~7.5 魂/秒；上一轮记的「7.3 魂/点」是错误基线（旧石头在重置魂值后仍继续修复）导致，本轮修正为 5.0 魂/点。
+ - 修复完成后立即停止扣魂（C2 稳态 2700 保持不变）。
+
+证据截图：A1r_*.png A2_*.png B1_*.png B2_*.png B3_*.png C1_*.png C2_*.png C2_settle*.png

@@ -1,0 +1,11 @@
+﻿case=13
+world=att_c13_v4
+item=[03:13:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":171,"tetra:legacy_tag":{id:"e265fbc0-6e26-4eab-9abf-00b500b96c95","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_void_echo"}},count:1,id:"tetra:modular_sword"}
+diag_slow=[03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_SLOW [{duration:200,id:"minecraft:slowness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+diag_void=[03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_VOID [{duration:200,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+hit_deltas=1.88,0.94,1.88,0.94,1.88,0.94,0.94,0.94,1.88,0.94,0.94,0.94,0.94,0.94,1.88,1.88,0.94,1.88,1.88,1.88,1.88,1.88,1.88
+proc_hit=0
+proc_line=
+diag_blade_100pct_void_proc_hit=0
+diag_blade_100pct_cursed_proc_hit=6
+diag_shard_30pct_proc_hit=0

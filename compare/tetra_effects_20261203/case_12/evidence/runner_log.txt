@@ -1,0 +1,37 @@
+﻿02:45:08 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c12_v1
+02:45:11 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_12\evidence\world_backup_before.zip
+02:45:11 LAUNCH case=12 world=att_c12_v1
+02:45:28 PID=9492
+02:45:30 HWND=20123782
+02:45:30 WAIT_READY
+02:46:15 READY
+02:46:19 SHOT 00_ready
+02:46:21 SHOT 01_setup
+02:46:21 ITEM [02:46:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"083f9f96-8afc-43a8-a639-5a63eedb15e8","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+02:46:33 HEAL hit=4 10->12
+02:46:33 SHOT 02_heal_4
+02:46:35 HEAL hit=5 12->14
+02:46:35 SHOT 02_heal_5
+02:46:38 HEAL hit=6 14->16
+02:46:38 SHOT 02_heal_6
+02:46:41 HEAL hit=7 16->18
+02:46:41 SHOT 02_heal_7
+02:46:54 SHOT 03_final
+02:46:54 CLEANUP
+02:46:57 SHOT 04_cleanup
+02:46:57 STOP_GRACEFUL
+02:47:05 COPIED latest.log
+02:47:05 COPIED debug.log
+02:47:05 SUMMARY case=12
+02:47:05 SUMMARY world=att_c12_v1
+02:47:05 SUMMARY item=[02:46:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"083f9f96-8afc-43a8-a639-5a63eedb15e8","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+02:47:05 SUMMARY socket_hits=8
+02:47:05 SUMMARY socket_deltas=9.872,9.872,9.872,9.872,9.872,9.872,9.872,9.872
+02:47:05 SUMMARY socket_avg=9.872
+02:47:05 SUMMARY control_deltas=9.84,9.84,9.84
+02:47:05 SUMMARY control_avg=9.84
+02:47:05 SUMMARY extra_damage_vs_control=0.032
+02:47:05 SUMMARY servant_owner=[02:46:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] S_OWNER [I;0,0,0,0]
+02:47:05 SUMMARY servant_heal_observed=True hit=7 16->18
+02:47:05 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c12_v1
+02:47:05 RUNNER_DONE

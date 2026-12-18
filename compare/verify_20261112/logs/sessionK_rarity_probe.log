@@ -1,0 +1,17 @@
+﻿[1211月2026 13:31:24.836] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:venomous_spider_whip rarity=COMMON hoverName=毒蛛长鞭 rgb=#6F4853 italic=false tooltipLines=7
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 0 text=毒蛛长鞭 rgb=#FFFFFF
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 1 text= rgb=#FFFFFFFF
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 2 text=双手武器 rgb=#AAAAAA
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 3 text=在主手时： rgb=#AAAAAA
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 4 text= 5.5 攻击伤害 rgb=#00AA00
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 5 text= 1.8 攻击速度 rgb=#00AA00
+[1211月2026 13:31:24.838] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 6 text=+1 实体交互距离 rgb=#5555FF
+[1211月2026 13:31:24.839] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:spectre_whip rarity=COMMON hoverName=幽魂长鞭 rgb=#8EC5FC italic=false tooltipLines=7
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 0 text=幽魂长鞭 rgb=#FFFFFF
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 1 text= rgb=#FFFFFFFF
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 2 text=双手武器 rgb=#AAAAAA
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 3 text=在主手时： rgb=#AAAAAA
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 4 text= 6 攻击伤害 rgb=#00AA00
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 5 text= 1.8 攻击速度 rgb=#00AA00
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP-LINE 6 text=+1 实体交互距离 rgb=#5555FF
+[1211月2026 13:31:24.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] READY-FOR-SHOT

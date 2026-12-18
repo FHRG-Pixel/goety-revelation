@@ -1,0 +1,355 @@
+[09:39:01.795] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, reg_c2_mysterious_v1] 
+[09:39:01.810] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS 
+[09:39:01.814] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0 
+[09:39:02.517] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[09:39:03.159] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[09:39:04.056] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[09:39:04.798] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel 
+[09:39:04.811] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT 
+[09:39:05.208] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client] 
+[09:39:05.243] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest] 
+[09:39:05.260] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.266] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.275] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.283] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.292] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.301] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.327] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.335] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.344] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.354] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.361] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.368] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.373] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.381] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[09:39:05.522] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection 
+[09:39:05.523] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[09:39:05.525] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[09:39:05.525] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[09:39:05.529] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config) 
+[09:39:06.141] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[09:39:06.215] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, reg_c2_mysterious_v1] 
+[09:39:06.377] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.378] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.381] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.384] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.385] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.385] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.386] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.386] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.388] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[09:39:06.865] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu) 
+[09:39:06.904] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer) 
+[09:39:07.024] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen) 
+[09:39:07.111] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment) 
+[09:39:07.379] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[09:39:09] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 501 milliseconds
+[09:39:14] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[09:39:14] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[09:39:14] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[09:39:14] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[09:39:14] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[09:39:15] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[09:39:19] [Render thread/INFO] [se.mi.te.ut.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[09:39:20] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[09:39:20] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[09:39:20] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[09:39:20] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[09:39:20] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[09:39:20] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[09:39:21] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[09:39:20] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[09:39:21] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[09:39:21] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[09:39:21] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[09:39:21] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod patchouli
+[09:39:21] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[09:39:21] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[09:39:21] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[09:39:21] [Worker-Main-2/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[09:39:21] [Worker-Main-2/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[09:39:21] [Worker-Main-6/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[09:39:21] [Worker-Main-3/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[09:39:21] [Worker-Main-3/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[09:39:22] [Worker-Main-2/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[09:39:23] [Worker-Main-2/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[09:39:24] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[09:39:24] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[09:39:24] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[09:39:24] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[09:39:24] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[09:39:24] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[09:39:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[09:39:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[09:39:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[09:39:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[09:39:24] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[09:39:25] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[09:39:25] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[09:39:25] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[09:39:25] [Render thread/INFO] [se.mi.te.gu.st.da.StatIndicatorStore/]: Loaded 2 stat indicators
+[09:39:25] [Render thread/INFO] [se.mi.te.gu.st.da.StatBarStore/]: Loaded 17 stat bars
+[09:39:25] [Render thread/INFO] [se.mi.te.gu.st.da.StatSorterStore/]: Loaded 1 stat sorters
+[09:39:25] [Render thread/INFO] [se.mi.te.it.mo.im.ho.gu.cr.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[09:39:25] [Render thread/INFO] [se.mi.te.cl.ToolActionIconStore/]: Loaded 7 tool action icons
+[09:39:25] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[09:39:25] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[09:39:25] [Render thread/WARN] [ne.ne.ne.co.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[09:39:27] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3393 recipes
+[09:39:27] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2181 advancements
+[09:39:27] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[09:39:27] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[09:39:27] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[09:39:27] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[09:39:28] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[09:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[09:39:28] [Server thread/INFO] [ne.be.lo.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[09:39:29] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[09:39:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: 准备生成区域中：2%
+[09:39:29] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[09:39:29] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 174 ms
+[09:39:29] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[09:39:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] LOADED
+[09:39:29] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[09:39:29] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[09:39:30] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[09:39:30] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[09:39:30] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:c99045c8] logged in with entity id 1 at (0.5, -60.0, 1.5)
+[09:39:30] [Server thread/INFO] [minecraft/MinecraftServer]: Dev加入了游戏
+[09:39:30] [Render thread/INFO] [io.re.ir.IronsSpellbooks/]: Handling spell config sync 0 files
+[09:39:30] [Server thread/INFO] [se.mi.te.da.DataManager/]: Sending data to client: Dev
+[09:39:30] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[09:39:30] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[09:39:30] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[09:39:30] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[09:39:30] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 41 advancements
+[09:39:30] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.629 ms
+[09:39:30] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 3.207 ms
+[09:39:30] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.814 ms
+[09:39:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[风雪纪事]
+[09:39:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[Long Gone]
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 65.50 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 32.90 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 20.30 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 41.60 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 37.70 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 33.40 μs
+[09:39:31] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[09:39:31] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 65.90 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 57.50 μs
+[09:39:31] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 63.50 μs
+[09:39:31] [ForkJoinPool.commonPool-worker-2/INFO] [io.re.ir.IronsLib/]: Loaded 289
+[09:39:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[09:39:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[Long Gone]
+[09:39:31] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 68 advancements
+[09:39:31] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[09:39:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] READY1
+[09:39:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] READY2
+[09:39:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] READY1
+[09:39:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] READY2
+[09:39:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:setup]
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:setup
+[09:39:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] READ_PLAYER_DONE
+[09:39:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] SETUP_DONE
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] HP 20.0f | INV [{Slot:0b,count:5,id:"minecraft:diamond"}]
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["protected_by_totem","milk"],show_icon:0b,show_particles:0b}]
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"c051570c-e3d2-4d69-88c0-10e95c5d0675","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] READ_PLAYER_DONE
+[09:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] SETUP_DONE
+[09:39:40] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 87 advancements
+[09:39:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:read_player]
+[09:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:read_player
+[09:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] HP 11.5f | INV [{Slot:0b,count:5,id:"minecraft:diamond"}]
+[09:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] EFF 
+[09:39:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] READ_PLAYER_DONE
+[09:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"c051570c-e3d2-4d69-88c0-10e95c5d0675","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[09:39:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] READ_PLAYER_DONE
+[09:39:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:hit]
+[09:39:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:hit
+[09:39:44] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Missing key in ResourceKey[minecraft:root / minecraft:damage_type]: ResourceKey[minecraft:damage_type / goetyrevelation:spell_bonus]
+	Index: 20
+	Listeners:
+		0: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b5841fd000@16a81041
+		1: net.neoforged.bus.EventListenerFactory$onLivingDamage/0x000002b584131800@218de258
+		2: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b5841ed800@75f4f072
+		3: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584216c00@599e7dce
+		4: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b58421d800@fe244a4
+		5: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b58421e800@41b3f822
+		6: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584224800@1396f706
+		7: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584230c00@394c98b7
+		8: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b58423c000@24963c5e
+		9: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584241c00@7abaa206
+		10: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584243800@5eb04490
+		11: net.neoforged.bus.EventListenerFactory$onDamage/0x000002b584276800@364e6d1
+		12: net.neoforged.bus.EventListenerFactory$onAttack/0x000002b584285000@16855e2f
+		13: net.neoforged.bus.EventListenerFactory$onDamage/0x000002b584287400@3980746b
+		14: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584294000@65c8230f
+		15: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b5842a0400@41be0309
+		16: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b5842b0000@7d764937
+		17: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b5842b2000@476f49de
+		18: net.neoforged.bus.EventListenerFactory$createEcho/0x000002b584302000@631bca67
+		19: net.neoforged.bus.EventListenerFactory$postHitEffects/0x000002b584303000@528c3b46
+		20: net.neoforged.bus.EventListenerFactory$onLivingDamaged/0x000002b5847a9000@1d7cefd1
+		21: net.neoforged.bus.EventListenerFactory$onLivingAttack/0x000002b5847aac00@20607419
+		22: net.neoforged.bus.EventListenerFactory$onPostHurt/0x000002b5847ab400@1d15ca80
+		23: net.neoforged.bus.EventListenerFactory$onDamagePost/0x000002b5847b6400@2ef0946f
+		24: net.neoforged.bus.EventListenerFactory$onDamagePost/0x000002b5847b9000@5408e407
+		25: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584226800@77eb9223
+		26: net.neoforged.bus.EventListenerFactory$onDamaged/0x000002b584240000@44191794
+		27: net.neoforged.bus.EventListenerFactory$onHurtEntity/0x000002b5847aa400@6e60b094
+java.lang.IllegalStateException: Missing key in ResourceKey[minecraft:root / minecraft:damage_type]: ResourceKey[minecraft:damage_type / goetyrevelation:spell_bonus]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.core.Registry.lambda$getHolderOrThrow$9(Registry.java:148)
+	at java.base/java.util.Optional.orElseThrow(Unknown Source)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.core.Registry.getHolderOrThrow(Registry.java:148)
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.util.RevelationDamageSources.source(RevelationDamageSources.java:48)
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.util.RevelationDamageSources.spellBonus(RevelationDamageSources.java:41)
+	at TRANSFORMER/goetyrevelation@0.1.0/com.goetyrevelation.compat.tetra.effect.MysteriousBladeEffect.onLivingDamaged(MysteriousBladeEffect.java:65)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328)
+	at TRANSFORMER/neoforge@21.1.265/net.neoforged.neoforge.common.CommonHooks.onLivingDamagePost(CommonHooks.java:333)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.entity.player.Player.actuallyHurt(Player.java:1014)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.entity.LivingEntity.hurt(LivingEntity.java:1175)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.entity.player.Player.hurt(Player.java:919)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerPlayer.hurt(ServerPlayer.java:785)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.commands.DamageCommand.damage(DamageCommand.java:68)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.commands.DamageCommand.lambda$register$4(DamageCommand.java:51)
+	at MC-BOOTSTRAP/brigadier@1.3.10/com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:29)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:8)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:107)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.Commands.executeCommandInContext(Commands.java:363)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.commands.Commands.performCommand(Commands.java:284)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.network.ServerGamePacketListenerImpl.performUnsignedChatCommand(ServerGamePacketListenerImpl.java:1282)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.network.ServerGamePacketListenerImpl.lambda$handleChatCommand$7(ServerGamePacketListenerImpl.java:1269)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.TickTask.run(TickTask.java:18)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:872)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:170)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:855)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:849)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:132)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:821)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:826)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:712)
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267)
+	at java.base/java.lang.Thread.run(Unknown Source)
+
+[09:39:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 试图执行该命令时出现意外错误
+[09:39:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] SCAN_BEGIN
+[09:39:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] SCAN_END
+[09:39:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] SCAN_BEGIN
+[09:39:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ITEM_COUNT 0
+[09:39:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] PLAYER_HP 1.5f
+[09:39:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] PLAYER_EFF 
+[09:39:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] SCAN_END
+[09:39:55] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[09:39:55] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: 连接中断
+[09:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Dev退出了游戏
+[09:39:55] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[09:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[09:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[09:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[09:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c2_mysterious_v1]'/minecraft:overworld
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c2_mysterious_v1]'/irons_spellbooks:pocket_dimension
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c2_mysterious_v1]'/minecraft:the_nether
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c2_mysterious_v1]'/minecraft:the_end
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (reg_c2_mysterious_v1): All chunks are saved
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[09:39:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,899 @@
+﻿Compiled from "RevelationLegacyItems.java"
+public final class com.goetyrevelation.RevelationLegacyItems {
+  public static final net.neoforged.neoforge.registries.DeferredRegister$Items ITEMS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> AMULET_OF_SLIME;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> GOLD_FEATHER;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SOUL_OF_OBSIDIAN;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ICE_CHARM;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_HELMET;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_CHESTPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_LEGGINGS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_BOOTS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_WHIP;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_HELMET;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_CHESTPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_LEGGINGS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_BOOTS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_FANG;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> VENOMOUS_SPIDER_WHIP;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_DARKMAGE_HELMET;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_DARKMAGE_CHESTPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_DARKMAGE_LEGGINGS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPIDER_DARKMAGE_BOOTS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_HELMET;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_CHESTPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_LEGGINGS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SPECTRE_DARKMAGE_BOOTS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ENDER_KEEPER_SWORD;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> BROKEN_ENDER_KEEPER;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> GUNGNIR;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> GUNGNIR_TRANSFORMED;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> EERIE_AXE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> BOW_OF_REVELATION;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> VALETTEIN;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_UPGRADE_SMITHING_TEMPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> QUIETUS_STAR;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ATONEMENT_VOUCHER;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ETERNAL_WAYSTONE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> REVELATION_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DIMENSIONAL_WILL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ETERNAL_WATCH;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> THE_NEEDLE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ASCENSION_HARD_CANDY;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> MYSTERY_FRAGMENT;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> HAUNTED_WHIP_HILT;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> THE_TIP_OF_THE_LONGINUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> THE_TIP_OF_THE_AEGLOS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_HELMET;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_CHESTPLATE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_LEGGINGS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_BOOTS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> CURIOS_STORAGE_CRYSTAL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> GOD_FORGING_SCROLL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> HERETIC_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> PUZZLE_ITEM;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> BLESSING_SCROLL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> EDEN_SCROLL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ASCENSION_HALO;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> HALO_OF_THE_END;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOLLYON_HAT;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOLLYON_ROBE;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPTIUM_INGOT;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOLLYON_STAFF;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> BROKEN_HALO;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DOOM_ICON;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DOOM_MEDAL;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> REVELATION;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> WITHER_QUIETUS_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> FROSTBLOOM_STAFF;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ICE_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DEMENTOR_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DRAGON_NIRVANA_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DRAGON_SKYROCKET_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> SHADOW_CLONE_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> NETHER_METEOR_FOCUS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> RANDOM_DISPLAY;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> PUZZLE_DISPLAY;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ICE_HEART;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> ICE_HERMIT_SPAWN_EGG;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOSTLE_SERVANT_SPAWN_EGG;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DISC_ICE_DISC;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DISC_ARCH_ILLAGER;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DISC_ARCH_ILLAGER_REMIX;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> DISC_DECISIVE_MOMENT;
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> simple(java.lang.String);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      14: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> spectre(java.lang.String, net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #19,  0             // InvokeDynamic #0:get:(Lnet/minecraft/world/item/ArmorItem$Type;)Ljava/util/function/Supplier;
+      10: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> spider(java.lang.String, net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #27,  0             // InvokeDynamic #1:get:(Lnet/minecraft/world/item/ArmorItem$Type;)Ljava/util/function/Supplier;
+      10: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> apocalyptium(java.lang.String, net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #28,  0             // InvokeDynamic #2:get:(Lnet/minecraft/world/item/ArmorItem$Type;)Ljava/util/function/Supplier;
+      10: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> spiderDarkmage(java.lang.String, net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #29,  0             // InvokeDynamic #3:get:(Lnet/minecraft/world/item/ArmorItem$Type;)Ljava/util/function/Supplier;
+      10: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> spectreDarkmage(java.lang.String, net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #30,  0             // InvokeDynamic #4:get:(Lnet/minecraft/world/item/ArmorItem$Type;)Ljava/util/function/Supplier;
+      10: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: areturn
+
+  private static net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> unique(java.lang.String);
+    Code:
+       0: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       3: aload_0
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #35                 // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      24: areturn
+
+  private com.goetyrevelation.RevelationLegacyItems();
+    Code:
+       0: aload_0
+       1: invokespecial #45                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static net.minecraft.world.item.Item lambda$spectreDarkmage$21(net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: new           #48                 // class com/goetyrevelation/item/DarkmageArmorItem
+       3: dup
+       4: getstatic     #50                 // Field com/goetyrevelation/item/ModArmorMaterials.SPECTRE_DARKMAGE:Lnet/neoforged/neoforge/registries/DeferredHolder;
+       7: aload_0
+       8: aload_0
+       9: iconst_1
+      10: invokestatic  #56                 // Method com/goetyrevelation/item/ModArmorMaterials.darkmageDurability:(Lnet/minecraft/world/item/ArmorItem$Type;Z)I
+      13: iconst_5
+      14: invokespecial #60                 // Method com/goetyrevelation/item/DarkmageArmorItem."<init>":(Lnet/minecraft/core/Holder;Lnet/minecraft/world/item/ArmorItem$Type;II)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$spiderDarkmage$20(net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: new           #48                 // class com/goetyrevelation/item/DarkmageArmorItem
+       3: dup
+       4: getstatic     #63                 // Field com/goetyrevelation/item/ModArmorMaterials.SPIDER_DARKMAGE:Lnet/neoforged/neoforge/registries/DeferredHolder;
+       7: aload_0
+       8: aload_0
+       9: iconst_0
+      10: invokestatic  #56                 // Method com/goetyrevelation/item/ModArmorMaterials.darkmageDurability:(Lnet/minecraft/world/item/ArmorItem$Type;Z)I
+      13: bipush        6
+      15: invokespecial #60                 // Method com/goetyrevelation/item/DarkmageArmorItem."<init>":(Lnet/minecraft/core/Holder;Lnet/minecraft/world/item/ArmorItem$Type;II)V
+      18: areturn
+
+  private static net.minecraft.world.item.Item lambda$apocalyptium$19(net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: new           #66                 // class com/goetyrevelation/item/ApocalyptiumArmorItem
+       3: dup
+       4: aload_0
+       5: invokespecial #68                 // Method com/goetyrevelation/item/ApocalyptiumArmorItem."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+       8: areturn
+
+  private static net.minecraft.world.item.Item lambda$spider$18(net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: new           #71                 // class com/goetyrevelation/item/SpiderArmorItem
+       3: dup
+       4: aload_0
+       5: invokespecial #73                 // Method com/goetyrevelation/item/SpiderArmorItem."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+       8: areturn
+
+  private static net.minecraft.world.item.Item lambda$spectre$17(net.minecraft.world.item.ArmorItem$Type);
+    Code:
+       0: new           #74                 // class com/goetyrevelation/item/SpectreArmorItem
+       3: dup
+       4: aload_0
+       5: invokespecial #76                 // Method com/goetyrevelation/item/SpectreArmorItem."<init>":(Lnet/minecraft/world/item/ArmorItem$Type;)V
+       8: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$16();
+    Code:
+       0: new           #77                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #35                 // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #79                 // Field com/goetyrevelation/sound/ModJukeboxSongs.DECISIVE_MOMENT:Lnet/minecraft/resources/ResourceKey;
+      24: invokevirtual #85                 // Method net/minecraft/world/item/Item$Properties.jukeboxPlayable:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/world/item/Item$Properties;
+      27: invokespecial #89                 // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$15();
+    Code:
+       0: new           #77                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #35                 // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #92                 // Field com/goetyrevelation/sound/ModJukeboxSongs.ARCH_ILLAGER_REMIX:Lnet/minecraft/resources/ResourceKey;
+      24: invokevirtual #85                 // Method net/minecraft/world/item/Item$Properties.jukeboxPlayable:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/world/item/Item$Properties;
+      27: invokespecial #89                 // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$14();
+    Code:
+       0: new           #77                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #35                 // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #95                 // Field com/goetyrevelation/sound/ModJukeboxSongs.ARCH_ILLAGER:Lnet/minecraft/resources/ResourceKey;
+      24: invokevirtual #85                 // Method net/minecraft/world/item/Item$Properties.jukeboxPlayable:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/world/item/Item$Properties;
+      27: invokespecial #89                 // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$13();
+    Code:
+       0: new           #77                 // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #98                 // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #101                // Field com/goetyrevelation/sound/ModJukeboxSongs.ICE_HERMIT:Lnet/minecraft/resources/ResourceKey;
+      24: invokevirtual #85                 // Method net/minecraft/world/item/Item$Properties.jukeboxPlayable:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/world/item/Item$Properties;
+      27: invokespecial #89                 // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$12();
+    Code:
+       0: new           #104                // class com/Polarice3/Goety/common/items/ModSpawnEggItem
+       3: dup
+       4: getstatic     #106                // Field com/goetyrevelation/entity/ModEntityTypes.APOSTLE_SERVANT:Lnet/neoforged/neoforge/registries/DeferredHolder;
+       7: ldc           #111                // int 526344
+       9: ldc           #112                // int 16112170
+      11: new           #7                  // class net/minecraft/world/item/Item$Properties
+      14: dup
+      15: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      18: invokespecial #113                // Method com/Polarice3/Goety/common/items/ModSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      21: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$11();
+    Code:
+       0: new           #104                // class com/Polarice3/Goety/common/items/ModSpawnEggItem
+       3: dup
+       4: getstatic     #116                // Field com/goetyrevelation/entity/ModEntityTypes.ICE_HERMIT:Lnet/neoforged/neoforge/registries/DeferredHolder;
+       7: ldc           #118                // int 13759231
+       9: ldc           #119                // int 6861043
+      11: new           #7                  // class net/minecraft/world/item/Item$Properties
+      14: dup
+      15: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      18: invokespecial #113                // Method com/Polarice3/Goety/common/items/ModSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      21: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$10();
+    Code:
+       0: new           #120                // class com/goetyrevelation/item/DisplayItem
+       3: dup
+       4: ldc           #122                // String item.goety_revelation.puzzle_display.desc
+       6: invokespecial #124                // Method com/goetyrevelation/item/DisplayItem."<init>":(Ljava/lang/String;)V
+       9: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$9();
+    Code:
+       0: new           #120                // class com/goetyrevelation/item/DisplayItem
+       3: dup
+       4: ldc           #127                // String item.goety_revelation.random_display.desc
+       6: invokespecial #124                // Method com/goetyrevelation/item/DisplayItem."<init>":(Ljava/lang/String;)V
+       9: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$8();
+    Code:
+       0: new           #129                // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #131                // class com/goetyrevelation/item/spell/EmptySpell
+       7: dup
+       8: invokespecial #133                // Method com/goetyrevelation/item/spell/EmptySpell."<init>":()V
+      11: invokespecial #134                // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$7();
+    Code:
+       0: new           #129                // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #131                // class com/goetyrevelation/item/spell/EmptySpell
+       7: dup
+       8: invokespecial #133                // Method com/goetyrevelation/item/spell/EmptySpell."<init>":()V
+      11: invokespecial #134                // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$6();
+    Code:
+       0: new           #129                // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #131                // class com/goetyrevelation/item/spell/EmptySpell
+       7: dup
+       8: invokespecial #133                // Method com/goetyrevelation/item/spell/EmptySpell."<init>":()V
+      11: invokespecial #134                // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$5();
+    Code:
+       0: new           #129                // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #131                // class com/goetyrevelation/item/spell/EmptySpell
+       7: dup
+       8: invokespecial #133                // Method com/goetyrevelation/item/spell/EmptySpell."<init>":()V
+      11: invokespecial #134                // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$4();
+    Code:
+       0: new           #129                // class com/Polarice3/Goety/common/items/magic/MagicFocus
+       3: dup
+       4: new           #131                // class com/goetyrevelation/item/spell/EmptySpell
+       7: dup
+       8: invokespecial #133                // Method com/goetyrevelation/item/spell/EmptySpell."<init>":()V
+      11: invokespecial #134                // Method com/Polarice3/Goety/common/items/magic/MagicFocus."<init>":(Lcom/Polarice3/Goety/api/magic/ISpell;)V
+      14: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$3();
+    Code:
+       0: new           #137                // class com/goetyrevelation/item/AtonementVoucherItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #139                // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: invokespecial #142                // Method com/goetyrevelation/item/AtonementVoucherItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      25: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$2();
+    Code:
+       0: new           #143                // class com/goetyrevelation/item/EnderKeeperSwordItem
+       3: dup
+       4: getstatic     #145                // Field net/minecraft/world/item/Tiers.WOOD:Lnet/minecraft/world/item/Tiers;
+       7: fconst_1
+       8: iconst_1
+       9: invokespecial #151                // Method com/goetyrevelation/item/EnderKeeperSwordItem."<init>":(Lnet/minecraft/world/item/Tier;FZ)V
+      12: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$1();
+    Code:
+       0: new           #143                // class com/goetyrevelation/item/EnderKeeperSwordItem
+       3: dup
+       4: getstatic     #154                // Field net/minecraft/world/item/Tiers.NETHERITE:Lnet/minecraft/world/item/Tiers;
+       7: ldc           #157                // float 20.0f
+       9: iconst_0
+      10: invokespecial #151                // Method com/goetyrevelation/item/EnderKeeperSwordItem."<init>":(Lnet/minecraft/world/item/Tier;FZ)V
+      13: areturn
+
+  private static net.minecraft.world.effect.MobEffectInstance lambda$static$0();
+    Code:
+       0: new           #158                // class net/minecraft/world/effect/MobEffectInstance
+       3: dup
+       4: getstatic     #160                // Field com/Polarice3/Goety/common/effects/GoetyEffects.ACID_VENOM:Lnet/neoforged/neoforge/registries/DeferredHolder;
+       7: bipush        40
+       9: iconst_2
+      10: invokespecial #165                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+      13: areturn
+
+  static {};
+    Code:
+       0: ldc           #170                // String goety_revelation
+       2: invokestatic  #172                // Method net/neoforged/neoforge/registries/DeferredRegister.createItems:(Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       5: putstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       8: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+      11: ldc           #178                // String amulet_of_slime
+      13: invokedynamic #180,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+      18: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      21: putstatic     #183                // Field AMULET_OF_SLIME:Lnet/neoforged/neoforge/registries/DeferredItem;
+      24: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+      27: ldc           #187                // String gold_feather
+      29: invokedynamic #189,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+      34: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      37: putstatic     #190                // Field GOLD_FEATHER:Lnet/neoforged/neoforge/registries/DeferredItem;
+      40: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+      43: ldc           #193                // String soul_of_obsidian
+      45: invokedynamic #195,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+      50: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      53: putstatic     #196                // Field SOUL_OF_OBSIDIAN:Lnet/neoforged/neoforge/registries/DeferredItem;
+      56: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+      59: ldc           #199                // String ice_charm
+      61: invokedynamic #201,  0            // InvokeDynamic #8:get:()Ljava/util/function/Supplier;
+      66: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      69: putstatic     #202                // Field ICE_CHARM:Lnet/neoforged/neoforge/registries/DeferredItem;
+      72: ldc           #205                // String spectre_helmet
+      74: getstatic     #207                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      77: invokestatic  #213                // Method spectre:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      80: putstatic     #217                // Field SPECTRE_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+      83: ldc           #220                // String spectre_chestplate
+      85: getstatic     #222                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+      88: invokestatic  #213                // Method spectre:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      91: putstatic     #225                // Field SPECTRE_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+      94: ldc           #228                // String spectre_leggings
+      96: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+      99: invokestatic  #213                // Method spectre:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     102: putstatic     #233                // Field SPECTRE_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     105: ldc           #236                // String spectre_boots
+     107: getstatic     #238                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+     110: invokestatic  #213                // Method spectre:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     113: putstatic     #241                // Field SPECTRE_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     116: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     119: ldc           #244                // String spectre_whip
+     121: invokedynamic #246,  0            // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+     126: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     129: putstatic     #247                // Field SPECTRE_WHIP:Lnet/neoforged/neoforge/registries/DeferredItem;
+     132: ldc           #250                // String spider_helmet
+     134: getstatic     #207                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+     137: invokestatic  #252                // Method spider:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     140: putstatic     #255                // Field SPIDER_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     143: ldc_w         #258                // String spider_chestplate
+     146: getstatic     #222                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+     149: invokestatic  #252                // Method spider:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     152: putstatic     #260                // Field SPIDER_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     155: ldc_w         #263                // String spider_leggings
+     158: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+     161: invokestatic  #252                // Method spider:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     164: putstatic     #265                // Field SPIDER_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     167: ldc_w         #268                // String spider_boots
+     170: getstatic     #238                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+     173: invokestatic  #252                // Method spider:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     176: putstatic     #270                // Field SPIDER_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     179: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     182: ldc_w         #273                // String spider_fang
+     185: new           #7                  // class net/minecraft/world/item/Item$Properties
+     188: dup
+     189: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+     192: bipush        64
+     194: invokevirtual #31                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+     197: new           #275                // class net/minecraft/world/food/FoodProperties$Builder
+     200: dup
+     201: invokespecial #277                // Method net/minecraft/world/food/FoodProperties$Builder."<init>":()V
+     204: invokevirtual #278                // Method net/minecraft/world/food/FoodProperties$Builder.alwaysEdible:()Lnet/minecraft/world/food/FoodProperties$Builder;
+     207: iconst_3
+     208: invokevirtual #282                // Method net/minecraft/world/food/FoodProperties$Builder.nutrition:(I)Lnet/minecraft/world/food/FoodProperties$Builder;
+     211: ldc_w         #286                // float 0.6f
+     214: invokevirtual #287                // Method net/minecraft/world/food/FoodProperties$Builder.saturationModifier:(F)Lnet/minecraft/world/food/FoodProperties$Builder;
+     217: invokedynamic #291,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+     222: fconst_1
+     223: invokevirtual #292                // Method net/minecraft/world/food/FoodProperties$Builder.effect:(Ljava/util/function/Supplier;F)Lnet/minecraft/world/food/FoodProperties$Builder;
+     226: invokevirtual #296                // Method net/minecraft/world/food/FoodProperties$Builder.build:()Lnet/minecraft/world/food/FoodProperties;
+     229: invokevirtual #300                // Method net/minecraft/world/item/Item$Properties.food:(Lnet/minecraft/world/food/FoodProperties;)Lnet/minecraft/world/item/Item$Properties;
+     232: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     235: putstatic     #304                // Field SPIDER_FANG:Lnet/neoforged/neoforge/registries/DeferredItem;
+     238: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     241: ldc_w         #307                // String venomous_spider_whip
+     244: invokedynamic #309,  0            // InvokeDynamic #11:get:()Ljava/util/function/Supplier;
+     249: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     252: putstatic     #310                // Field VENOMOUS_SPIDER_WHIP:Lnet/neoforged/neoforge/registries/DeferredItem;
+     255: ldc_w         #313                // String spider_darkmage_helmet
+     258: getstatic     #207                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+     261: invokestatic  #315                // Method spiderDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     264: putstatic     #318                // Field SPIDER_DARKMAGE_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     267: ldc_w         #321                // String spider_darkmage_chestplate
+     270: getstatic     #222                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+     273: invokestatic  #315                // Method spiderDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     276: putstatic     #323                // Field SPIDER_DARKMAGE_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     279: ldc_w         #326                // String spider_darkmage_leggings
+     282: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+     285: invokestatic  #315                // Method spiderDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     288: putstatic     #328                // Field SPIDER_DARKMAGE_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     291: ldc_w         #331                // String spider_darkmage_boots
+     294: getstatic     #238                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+     297: invokestatic  #315                // Method spiderDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     300: putstatic     #333                // Field SPIDER_DARKMAGE_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     303: ldc_w         #336                // String spectre_darkmage_helmet
+     306: getstatic     #207                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+     309: invokestatic  #338                // Method spectreDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     312: putstatic     #341                // Field SPECTRE_DARKMAGE_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     315: ldc_w         #344                // String spectre_darkmage_chestplate
+     318: getstatic     #222                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+     321: invokestatic  #338                // Method spectreDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     324: putstatic     #346                // Field SPECTRE_DARKMAGE_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     327: ldc_w         #349                // String spectre_darkmage_leggings
+     330: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+     333: invokestatic  #338                // Method spectreDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     336: putstatic     #351                // Field SPECTRE_DARKMAGE_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     339: ldc_w         #354                // String spectre_darkmage_boots
+     342: getstatic     #238                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+     345: invokestatic  #338                // Method spectreDarkmage:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     348: putstatic     #356                // Field SPECTRE_DARKMAGE_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     351: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     354: ldc_w         #359                // String ender_keeper_sword
+     357: invokedynamic #361,  0            // InvokeDynamic #12:get:()Ljava/util/function/Supplier;
+     362: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     365: putstatic     #362                // Field ENDER_KEEPER_SWORD:Lnet/neoforged/neoforge/registries/DeferredItem;
+     368: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     371: ldc_w         #365                // String broken_ender_keeper
+     374: invokedynamic #367,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+     379: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     382: putstatic     #368                // Field BROKEN_ENDER_KEEPER:Lnet/neoforged/neoforge/registries/DeferredItem;
+     385: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     388: ldc_w         #371                // String gungnir
+     391: invokedynamic #373,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+     396: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     399: putstatic     #374                // Field GUNGNIR:Lnet/neoforged/neoforge/registries/DeferredItem;
+     402: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     405: ldc_w         #377                // String gungnir_transformed
+     408: invokedynamic #373,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+     413: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     416: putstatic     #379                // Field GUNGNIR_TRANSFORMED:Lnet/neoforged/neoforge/registries/DeferredItem;
+     419: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     422: ldc_w         #382                // String eerie_axe
+     425: invokedynamic #384,  0            // InvokeDynamic #15:get:()Ljava/util/function/Supplier;
+     430: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     433: putstatic     #385                // Field EERIE_AXE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     436: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     439: ldc_w         #388                // String bow_of_revelation
+     442: invokedynamic #390,  0            // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+     447: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     450: putstatic     #391                // Field BOW_OF_REVELATION:Lnet/neoforged/neoforge/registries/DeferredItem;
+     453: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     456: ldc_w         #394                // String valettein
+     459: invokedynamic #396,  0            // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+     464: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     467: putstatic     #397                // Field VALETTEIN:Lnet/neoforged/neoforge/registries/DeferredItem;
+     470: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     473: ldc_w         #400                // String apocalyptium_upgrade_smithing_template
+     476: invokedynamic #402,  0            // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+     481: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     484: putstatic     #403                // Field APOCALYPTIUM_UPGRADE_SMITHING_TEMPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     487: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     490: ldc_w         #406                // String quietus_star
+     493: invokedynamic #408,  0            // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+     498: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     501: putstatic     #409                // Field QUIETUS_STAR:Lnet/neoforged/neoforge/registries/DeferredItem;
+     504: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     507: ldc_w         #412                // String atonement_voucher
+     510: invokedynamic #414,  0            // InvokeDynamic #20:get:()Ljava/util/function/Supplier;
+     515: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     518: putstatic     #415                // Field ATONEMENT_VOUCHER:Lnet/neoforged/neoforge/registries/DeferredItem;
+     521: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     524: ldc_w         #418                // String eternal_waystone
+     527: invokedynamic #420,  0            // InvokeDynamic #21:get:()Ljava/util/function/Supplier;
+     532: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     535: putstatic     #421                // Field ETERNAL_WAYSTONE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     538: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     541: ldc_w         #424                // String revelation_focus
+     544: invokedynamic #426,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+     549: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     552: putstatic     #427                // Field REVELATION_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     555: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     558: ldc_w         #430                // String dimensional_will
+     561: invokedynamic #432,  0            // InvokeDynamic #23:get:()Ljava/util/function/Supplier;
+     566: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     569: putstatic     #433                // Field DIMENSIONAL_WILL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     572: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     575: ldc_w         #436                // String eternal_watch
+     578: invokedynamic #438,  0            // InvokeDynamic #24:get:()Ljava/util/function/Supplier;
+     583: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     586: putstatic     #439                // Field ETERNAL_WATCH:Lnet/neoforged/neoforge/registries/DeferredItem;
+     589: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     592: ldc_w         #442                // String the_needle
+     595: invokedynamic #444,  0            // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+     600: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     603: putstatic     #445                // Field THE_NEEDLE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     606: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     609: ldc_w         #448                // String ascension_hard_candy
+     612: invokedynamic #450,  0            // InvokeDynamic #26:get:()Ljava/util/function/Supplier;
+     617: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     620: putstatic     #451                // Field ASCENSION_HARD_CANDY:Lnet/neoforged/neoforge/registries/DeferredItem;
+     623: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     626: ldc_w         #454                // String mystery_fragment
+     629: invokedynamic #456,  0            // InvokeDynamic #27:get:()Ljava/util/function/Supplier;
+     634: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     637: putstatic     #457                // Field MYSTERY_FRAGMENT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     640: ldc_w         #460                // String haunted_whip_hilt
+     643: invokestatic  #462                // Method unique:(Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     646: putstatic     #466                // Field HAUNTED_WHIP_HILT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     649: ldc_w         #469                // String the_tip_of_the_longinus
+     652: invokestatic  #462                // Method unique:(Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     655: putstatic     #471                // Field THE_TIP_OF_THE_LONGINUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     658: ldc_w         #474                // String the_tip_of_the_aeglos
+     661: invokestatic  #462                // Method unique:(Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     664: putstatic     #476                // Field THE_TIP_OF_THE_AEGLOS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     667: ldc_w         #479                // String apocalyptium_helmet
+     670: getstatic     #207                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+     673: invokestatic  #481                // Method apocalyptium:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     676: putstatic     #484                // Field APOCALYPTIUM_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     679: ldc_w         #487                // String apocalyptium_chestplate
+     682: getstatic     #222                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+     685: invokestatic  #481                // Method apocalyptium:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     688: putstatic     #489                // Field APOCALYPTIUM_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     691: ldc_w         #492                // String apocalyptium_leggings
+     694: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+     697: invokestatic  #481                // Method apocalyptium:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     700: putstatic     #494                // Field APOCALYPTIUM_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     703: ldc_w         #497                // String apocalyptium_boots
+     706: getstatic     #238                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+     709: invokestatic  #481                // Method apocalyptium:(Ljava/lang/String;Lnet/minecraft/world/item/ArmorItem$Type;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     712: putstatic     #499                // Field APOCALYPTIUM_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     715: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     718: ldc_w         #502                // String curios_storage_crystal
+     721: invokedynamic #504,  0            // InvokeDynamic #28:get:()Ljava/util/function/Supplier;
+     726: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     729: putstatic     #505                // Field CURIOS_STORAGE_CRYSTAL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     732: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     735: ldc_w         #508                // String god_forging_scroll
+     738: invokedynamic #510,  0            // InvokeDynamic #29:get:()Ljava/util/function/Supplier;
+     743: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     746: putstatic     #511                // Field GOD_FORGING_SCROLL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     749: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     752: ldc_w         #514                // String heretic_focus
+     755: invokedynamic #516,  0            // InvokeDynamic #30:get:()Ljava/util/function/Supplier;
+     760: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     763: putstatic     #517                // Field HERETIC_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     766: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     769: ldc_w         #520                // String puzzle_item
+     772: invokedynamic #522,  0            // InvokeDynamic #31:get:()Ljava/util/function/Supplier;
+     777: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     780: putstatic     #523                // Field PUZZLE_ITEM:Lnet/neoforged/neoforge/registries/DeferredItem;
+     783: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     786: ldc_w         #526                // String blessing_scroll
+     789: invokedynamic #528,  0            // InvokeDynamic #32:get:()Ljava/util/function/Supplier;
+     794: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     797: putstatic     #529                // Field BLESSING_SCROLL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     800: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     803: ldc_w         #532                // String eden_scroll
+     806: invokedynamic #534,  0            // InvokeDynamic #33:get:()Ljava/util/function/Supplier;
+     811: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     814: putstatic     #535                // Field EDEN_SCROLL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     817: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     820: ldc_w         #538                // String ascension_halo
+     823: invokedynamic #540,  0            // InvokeDynamic #34:get:()Ljava/util/function/Supplier;
+     828: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     831: putstatic     #541                // Field ASCENSION_HALO:Lnet/neoforged/neoforge/registries/DeferredItem;
+     834: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     837: ldc_w         #544                // String halo_of_the_end
+     840: invokedynamic #546,  0            // InvokeDynamic #35:get:()Ljava/util/function/Supplier;
+     845: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     848: putstatic     #547                // Field HALO_OF_THE_END:Lnet/neoforged/neoforge/registries/DeferredItem;
+     851: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     854: ldc_w         #550                // String apollyon_hat
+     857: invokedynamic #552,  0            // InvokeDynamic #36:get:()Ljava/util/function/Supplier;
+     862: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     865: putstatic     #553                // Field APOLLYON_HAT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     868: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     871: ldc_w         #556                // String apollyon_robe
+     874: invokedynamic #558,  0            // InvokeDynamic #37:get:()Ljava/util/function/Supplier;
+     879: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     882: putstatic     #559                // Field APOLLYON_ROBE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     885: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     888: ldc_w         #562                // String apocalyptium_ingot
+     891: invokedynamic #564,  0            // InvokeDynamic #38:get:()Ljava/util/function/Supplier;
+     896: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     899: putstatic     #565                // Field APOCALYPTIUM_INGOT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     902: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     905: ldc_w         #568                // String apollyon_staff
+     908: invokedynamic #570,  0            // InvokeDynamic #39:get:()Ljava/util/function/Supplier;
+     913: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     916: putstatic     #571                // Field APOLLYON_STAFF:Lnet/neoforged/neoforge/registries/DeferredItem;
+     919: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     922: ldc_w         #574                // String broken_halo
+     925: invokedynamic #576,  0            // InvokeDynamic #40:get:()Ljava/util/function/Supplier;
+     930: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     933: putstatic     #577                // Field BROKEN_HALO:Lnet/neoforged/neoforge/registries/DeferredItem;
+     936: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     939: ldc_w         #580                // String doom_icon
+     942: new           #7                  // class net/minecraft/world/item/Item$Properties
+     945: dup
+     946: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+     949: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     952: putstatic     #582                // Field DOOM_ICON:Lnet/neoforged/neoforge/registries/DeferredItem;
+     955: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     958: ldc_w         #585                // String doom_medal
+     961: new           #7                  // class net/minecraft/world/item/Item$Properties
+     964: dup
+     965: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+     968: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     971: putstatic     #587                // Field DOOM_MEDAL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     974: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+     977: ldc_w         #590                // String revelation
+     980: new           #7                  // class net/minecraft/world/item/Item$Properties
+     983: dup
+     984: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+     987: getstatic     #98                 // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+     990: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+     993: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+     996: putstatic     #592                // Field REVELATION:Lnet/neoforged/neoforge/registries/DeferredItem;
+     999: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1002: ldc_w         #595                // String wither_quietus_focus
+    1005: invokedynamic #597,  0            // InvokeDynamic #41:get:()Ljava/util/function/Supplier;
+    1010: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1013: putstatic     #598                // Field WITHER_QUIETUS_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1016: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1019: ldc_w         #601                // String frostbloom_staff
+    1022: invokedynamic #603,  0            // InvokeDynamic #42:get:()Ljava/util/function/Supplier;
+    1027: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1030: putstatic     #604                // Field FROSTBLOOM_STAFF:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1033: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1036: ldc_w         #607                // String ice_focus
+    1039: invokedynamic #609,  0            // InvokeDynamic #43:get:()Ljava/util/function/Supplier;
+    1044: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1047: putstatic     #610                // Field ICE_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1050: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1053: ldc_w         #613                // String dementor_focus
+    1056: invokedynamic #615,  0            // InvokeDynamic #44:get:()Ljava/util/function/Supplier;
+    1061: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1064: putstatic     #616                // Field DEMENTOR_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1067: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1070: ldc_w         #619                // String dragon_nirvana_focus
+    1073: invokedynamic #621,  0            // InvokeDynamic #45:get:()Ljava/util/function/Supplier;
+    1078: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1081: putstatic     #622                // Field DRAGON_NIRVANA_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1084: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1087: ldc_w         #625                // String dragon_skyrocket_focus
+    1090: invokedynamic #627,  0            // InvokeDynamic #46:get:()Ljava/util/function/Supplier;
+    1095: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1098: putstatic     #628                // Field DRAGON_SKYROCKET_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1101: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1104: ldc_w         #631                // String shadow_clone_focus
+    1107: invokedynamic #633,  0            // InvokeDynamic #47:get:()Ljava/util/function/Supplier;
+    1112: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1115: putstatic     #634                // Field SHADOW_CLONE_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1118: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1121: ldc_w         #637                // String nether_meteor_focus
+    1124: invokedynamic #639,  0            // InvokeDynamic #48:get:()Ljava/util/function/Supplier;
+    1129: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1132: putstatic     #640                // Field NETHER_METEOR_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1135: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1138: ldc_w         #643                // String random_display
+    1141: invokedynamic #645,  0            // InvokeDynamic #49:get:()Ljava/util/function/Supplier;
+    1146: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1149: putstatic     #646                // Field RANDOM_DISPLAY:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1152: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1155: ldc_w         #649                // String puzzle_display
+    1158: invokedynamic #651,  0            // InvokeDynamic #50:get:()Ljava/util/function/Supplier;
+    1163: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1166: putstatic     #652                // Field PUZZLE_DISPLAY:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1169: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1172: ldc_w         #655                // String ice_heart
+    1175: new           #7                  // class net/minecraft/world/item/Item$Properties
+    1178: dup
+    1179: invokespecial #9                  // Method net/minecraft/world/item/Item$Properties."<init>":()V
+    1182: getstatic     #35                 // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+    1185: invokevirtual #41                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+    1188: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1191: putstatic     #657                // Field ICE_HEART:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1194: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1197: ldc_w         #660                // String ice_hermit_spawn_egg
+    1200: invokedynamic #662,  0            // InvokeDynamic #51:get:()Ljava/util/function/Supplier;
+    1205: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1208: putstatic     #663                // Field ICE_HERMIT_SPAWN_EGG:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1211: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1214: ldc_w         #666                // String apostle_servant_spawn_egg
+    1217: invokedynamic #668,  0            // InvokeDynamic #52:get:()Ljava/util/function/Supplier;
+    1222: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1225: putstatic     #669                // Field APOSTLE_SERVANT_SPAWN_EGG:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1228: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1231: ldc_w         #672                // String disc_ice_disc
+    1234: invokedynamic #674,  0            // InvokeDynamic #53:get:()Ljava/util/function/Supplier;
+    1239: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1242: putstatic     #675                // Field DISC_ICE_DISC:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1245: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1248: ldc_w         #678                // String disc_arch_illager
+    1251: invokedynamic #680,  0            // InvokeDynamic #54:get:()Ljava/util/function/Supplier;
+    1256: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1259: putstatic     #681                // Field DISC_ARCH_ILLAGER:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1262: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1265: ldc_w         #684                // String disc_arch_illager_remix
+    1268: invokedynamic #686,  0            // InvokeDynamic #55:get:()Ljava/util/function/Supplier;
+    1273: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1276: putstatic     #687                // Field DISC_ARCH_ILLAGER_REMIX:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1279: getstatic     #1                  // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+    1282: ldc_w         #690                // String disc_decisive_moment_disc
+    1285: invokedynamic #692,  0            // InvokeDynamic #56:get:()Ljava/util/function/Supplier;
+    1290: invokevirtual #23                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredItem;
+    1293: putstatic     #693                // Field DISC_DECISIVE_MOMENT:Lnet/neoforged/neoforge/registries/DeferredItem;
+    1296: return
+}

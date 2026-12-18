@@ -1,0 +1,30 @@
+﻿01:29:03 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c1_v4
+01:29:04 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_1\evidence\world_backup_before.zip
+01:29:05 LAUNCH case=1 world=att_c1_v4
+01:29:17 PID=29716
+01:29:19 HWND=6424808
+01:29:19 WAIT_READY
+01:29:42 READY
+01:29:46 SHOT 00_ready
+01:29:48 SHOT 01_setup
+01:29:48 ITEM [01:29:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"1c2204c4-ba05-4fcb-ae03-a70530c8f244","sword/basic_blade_material":"basic_blade/gr_dark_ingot","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:29:48 HIT_LOOP case=1 max=40 pattern=goety:cursed
+01:29:49 PROC hit=1
+01:29:49 SHOT 02_proc_1
+01:29:51 SHOT 03_final
+01:29:51 CLEANUP
+01:29:54 SHOT 04_cleanup
+01:29:54 STOP_GRACEFUL
+01:30:01 COPIED latest.log
+01:30:01 COPIED debug.log
+01:30:01 SUMMARY case=1
+01:30:01 SUMMARY world=att_c1_v4
+01:30:01 SUMMARY item=[01:29:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"1c2204c4-ba05-4fcb-ae03-a70530c8f244","sword/basic_blade_material":"basic_blade/gr_dark_ingot","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:30:01 SUMMARY max_hits=40 hits_done=1
+01:30:01 SUMMARY proc_pattern=goety:cursed
+01:30:01 SUMMARY proc_found=True
+01:30:01 SUMMARY proc_line=[01:29:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+01:30:01 SUMMARY final_T_EFF=[01:29:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+01:30:01 SUMMARY final_P_EFF=[01:29:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 
+01:30:01 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c1_v4
+01:30:01 RUNNER_DONE

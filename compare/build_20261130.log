@@ -1,0 +1,90 @@
+﻿.\gradlew.bat : C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\ClientS
+etup.java:21: 警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+所在位置 行:15 字符: 1411
++ ... -jre21.0.12.1-win_x64'; .\gradlew.bat build --offline -q 2>&1 | Tee-O ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\1\Docu...() 已过时, 且标记为待删除:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                    ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\ClientSetup.java:21: 警告
+: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                            ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\CoreShaders.java
+:29: 警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                    ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\CoreShaders.java
+:29: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                            ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\NetherStarShader
+s.java:21: 警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                    ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\NetherStarShader
+s.java:21: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+@EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                            ^
+C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\item\BowOfRevelationItem.java:
+160: 错误: 找不到符号
+                ((net.minecraft.world.entity.projectile.Arrow) arrow).setKnockback(punchLevel);
+                                                                     ^
+  符号:   方法 setKnockback(int)
+  位置: 类 Arrow
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+1 个错误
+6 个警告
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\ClientSetup.java:21: 
+警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                      ^
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\ClientSetup.java:21: 
+警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                              ^
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\CoreShaders.ja
+va:29: 警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                      ^
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\CoreShaders.ja
+va:29: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                              ^
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\NetherStarShad
+ers.java:21: 警告: [removal] EventBusSubscriber 中的 bus() 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                      ^
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\client\shader\NetherStarShad
+ers.java:21: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+  @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                              ^
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  C:\Users\1\Documents\Goety-Revelation\goety-revelation\src\main\java\com\goetyrevelation\item\BowOfRevelationItem.jav
+a:160: 错误: 找不到符号
+                  ((net.minecraft.world.entity.projectile.Arrow) arrow).setKnockback(punchLevel);
+                                                                       ^
+    符号:   方法 setKnockback(int)
+    位置: 类 Arrow
+  1 个错误
+  6 个警告
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 22s

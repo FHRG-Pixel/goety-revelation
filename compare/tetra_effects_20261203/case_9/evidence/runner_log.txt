@@ -1,0 +1,25 @@
+﻿02:17:39 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c9_v3
+02:17:40 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_9\evidence\world_backup_before.zip
+02:17:40 LAUNCH case=9 world=att_c9_v3
+02:17:52 PID=32268
+02:17:54 HWND=46270298
+02:17:54 WAIT_READY
+02:18:17 READY
+02:18:21 SHOT 00_ready
+02:18:23 SHOT 01_setup
+02:18:23 ITEM [02:18:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"3bc18afb-5721-4f18-9665-bbcb7583301e","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ice_heart"}},count:1,id:"tetra:modular_sword"}
+02:18:26 CLICK_POST rect=854x480 at 1440,900
+02:18:28 ATTEMPT 1 hp=994.096 frost=20
+02:18:28 SHOT 02_attempt_1
+02:18:28 SHOT 03_final
+02:18:28 CLEANUP
+02:18:31 SHOT 04_cleanup
+02:18:31 STOP_GRACEFUL
+02:18:38 COPIED latest.log
+02:18:38 COPIED debug.log
+02:18:38 SUMMARY case=9
+02:18:38 SUMMARY world=att_c9_v3
+02:18:38 SUMMARY item=[02:18:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"3bc18afb-5721-4f18-9665-bbcb7583301e","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ice_heart"}},count:1,id:"tetra:modular_sword"}
+02:18:38 SUMMARY attempts=1 frost_value=20 target_hp=994.096
+02:18:38 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c9_v3
+02:18:38 RUNNER_DONE

@@ -1,0 +1,4 @@
+﻿case=9
+world=att_c9_v3
+item=[02:18:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"3bc18afb-5721-4f18-9665-bbcb7583301e","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ice_heart"}},count:1,id:"tetra:modular_sword"}
+attempts=1 frost_value=20 target_hp=994.096

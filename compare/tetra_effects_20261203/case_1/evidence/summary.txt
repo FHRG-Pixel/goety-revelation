@@ -1,0 +1,9 @@
+﻿case=1
+world=att_c1_v4
+item=[01:29:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"1c2204c4-ba05-4fcb-ae03-a70530c8f244","sword/basic_blade_material":"basic_blade/gr_dark_ingot","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+max_hits=40 hits_done=1
+proc_pattern=goety:cursed
+proc_found=True
+proc_line=[01:29:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:26,id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+final_T_EFF=[01:29:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+final_P_EFF=[01:29:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 

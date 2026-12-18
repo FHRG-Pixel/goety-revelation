@@ -1,0 +1,11 @@
+FOCUS=True pid=11524 title='Minecraft NeoForge* 1.21.1 - µ•»À”Œœ∑'
+CTX=0x1353BE87570
+FILTER=0
+SEND_DOWN=1
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\473_click_mid1.png
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\473_click_mid2.png
+SEND_UP=1
+HOLD_MS=4679
+SHOT=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261113\e2e_survival\473_click_after.png
+RESULT=PASS
+CTX_DESTROYED=1

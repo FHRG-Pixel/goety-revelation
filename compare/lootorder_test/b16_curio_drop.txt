@@ -1,0 +1,3 @@
+curios drop @s head
+execute if entity @e[type=item,nbt={Item:{id:"goety_revelation:soul_of_obsidian"}}] run tellraw @a [{"text":"CURIO_PRESENT_ON_GROUND"}]
+execute unless entity @e[type=item,nbt={Item:{id:"goety_revelation:soul_of_obsidian"}}] run tellraw @a [{"text":"CURIO_ABSENT"}]

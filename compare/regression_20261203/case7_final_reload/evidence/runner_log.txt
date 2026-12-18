@@ -1,0 +1,33 @@
+﻿12:59:41 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c7_final_reload_v1
+12:59:42 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case7_final_reload\evidence\world_backup_before.zip
+12:59:42 LAUNCH case=7 world=reg_c7_final_reload_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case7_final_reload\launch_logs\phaseA
+12:59:56 PID=21880
+12:59:58 HWND=88672878
+13:00:22 READY_A
+13:00:24 SHOT 00_ready
+13:00:30 SHOT 01_setup
+13:00:34 SHOT 02_performance
+13:00:37 STOP_GRACEFUL A
+13:00:45 COPIED latest.log A
+13:00:45 COPIED debug.log A
+13:00:45 LAUNCH case=7 world=reg_c7_final_reload_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case7_final_reload\launch_logs\phaseB
+13:00:58 PID=21592
+13:01:00 HWND=62982930
+13:01:22 READY_B
+13:01:23 SHOT 03_reload
+13:01:28 SHOT 04_before_final
+13:02:02 SHOT 05_final_drops
+13:02:02 STOP_GRACEFUL B
+13:02:10 COPIED latest.log B
+13:02:10 COPIED debug.log B
+13:02:10 LAUNCH case=7 world=reg_c7_final_reload_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case7_final_reload\launch_logs\phaseC
+13:02:22 PID=16428
+13:02:24 HWND=102043232
+13:02:46 READY_C
+13:02:47 SHOT 06_reload_after_final
+13:02:51 SHOT 07_counts_after_reload
+13:02:54 STOP_GRACEFUL C
+13:03:01 COPIED latest.log C
+13:03:01 COPIED debug.log C
+13:03:01 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c7_final_reload_v1
+13:03:01 RUNNER_DONE

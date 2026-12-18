@@ -1,0 +1,7 @@
+﻿03:36:01 START tag=AT_WD world=at_wd_20261202
+03:36:14 LAUNCH_OUT RUNNING
+03:36:14 LAUNCH_OUT PID=20684 world=at_wd_20261202 cpEntries=107 args=59
+03:36:14 LAUNCH_OUT stdout=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\launch_logs\1.21.1-NeoForge_21.1.265_at_wd_20261202_stdout.txt
+03:36:14 LAUNCH_OUT stderr=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\launch_logs\1.21.1-NeoForge_21.1.265_at_wd_20261202_stderr.txt
+03:44:07 PID=20684
+03:44:07 SHOT 04_done

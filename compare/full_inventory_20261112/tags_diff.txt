@@ -1,0 +1,89 @@
+﻿TAGS: orig=69 port=59 same=37 diff=13 missing=19 extra=9
+--- MISSING ---
+curios|item|back
+curios|item|hands
+curios|item|necklace
+ending_library|item|invulnerable_item
+fantasy_ending|damage_type|uom_weakness
+minecraft|item|tools
+revelationfix|damage_type|uom_weakness
+revelationfix|entity_type|player
+revelationfix|item|mystery_0
+revelationfix|item|mystery_1
+revelationfix|item|mystery_2
+revelationfix|item|mystery_3
+revelationfix|item|no_stealing
+revelationfix|item|te_craft
+revelationfix|item|te_puzzles
+revelationfix|item|te_puzzles2
+revelationfix|item|te_puzzles3
+revelationfix|item|te_puzzles4
+revelationfix|item|vanishing_enchantment_book
+--- EXTRA ---
+c|item|tools/bow
+c|item|tools/melee_weapon
+c|item|tools/scythes
+c|item|tools/tridents
+goety_revelation|entity_type|player
+goety_revelation|item|invulnerable_item
+goety_revelation|item|no_stealing
+minecraft|item|enchantable/bow
+minecraft|item|enchantable/trident
+--- DIFF (value) ---
+  goety|entity_type|unblowable_entities
+    orig: revelationfix:gungnir_spear,revelationfix:star_arrow
+    port: goety_revelation:gungnir_spear,goety_revelation:star_arrow
+  minecraft|damage_type|bypasses_invulnerability
+    orig: revelationfix:fe_power
+    port: goety_revelation:fe_power
+  minecraft|damage_type|bypasses_armor
+    orig: revelationfix:fe_power,revelationfix:quietus
+    port: goety_revelation:fe_power,goety_revelation:quietus
+  minecraft|damage_type|bypasses_cooldown
+    orig: revelationfix:fe_power
+    port: goety_revelation:fe_power
+  minecraft|damage_type|always_hurts_ender_dragons
+    orig: revelationfix:doom_arrow,revelationfix:fe_power
+    port: goety_revelation:doom_arrow,goety_revelation:fe_power
+  minecraft|damage_type|bypasses_effects
+    orig: revelationfix:fe_power,revelationfix:quietus
+    port: goety_revelation:fe_power,goety_revelation:quietus
+  minecraft|damage_type|bypasses_enchantments
+    orig: revelationfix:fe_power,revelationfix:quietus
+    port: goety_revelation:fe_power,goety_revelation:quietus
+  minecraft|damage_type|bypasses_shield
+    orig: revelationfix:doom_arrow,revelationfix:fe_power,revelationfix:quietus
+    port: goety_revelation:doom_arrow,goety_revelation:fe_power,goety_revelation:quietus
+  goety|entity_type|bosses
+    orig: revelationfix:ice_hermit
+    port: goety_revelation:ice_hermit
+  curios|item|head
+    orig: goety_revelation:apollyon_hat,goety_revelation:halo_of_the_end
+    port: goety_revelation:apollyon_hat,goety_revelation:ascension_halo,goety_revelation:broken_halo
+  minecraft|damage_type|bypasses_resistance
+    orig: revelationfix:fe_power,revelationfix:quietus
+    port: goety_revelation:fe_power,goety_revelation:quietus
+  minecraft|item|music_discs
+    orig: goety_revelation:disc_ice_disc
+    port: goety_revelation:disc_arch_illager,goety_revelation:disc_arch_illager_remix,goety_revelation:disc_decisive_moment_disc,goety_revelation:disc_ice_disc
+  curios|item|charm
+    orig: goety_revelation:amulet_of_slime,goety_revelation:gold_feather,goety_revelation:ice_charm,goety_revelation:soul_of_obsidian
+    port: goety_revelation:amulet_of_slime,goety_revelation:dimensional_will,goety_revelation:eternal_watch,goety_revelation:gold_feather,goety_revelation:ice_charm,goety_revelation:soul_of_obsidian,goety_revelation:the_needle
+--- ORIG forge/neoforge tags ---
+  orig: data/forge/tags/items/tools/swords.json
+  orig: data/forge/tags/items/armors/helmets.json
+  orig: data/forge/tags/items/tools/tridents.json
+  orig: data/forge/tags/items/armors/leggings.json
+  orig: data/forge/tags/entity_types/bosses.json
+  orig: data/forge/tags/items/tools.json
+  orig: data/forge/tags/items/tools/bows.json
+  orig: data/forge/tags/items/tools/weapons.json
+  orig: data/forge/tags/items/armors/chestplates.json
+  orig: data/forge/tags/items/tools/scythe.json
+  orig: data/forge/tags/items/tools/axes.json
+  orig: data/forge/tags/items/armors/boots.json
+  orig: data/forge/tags/items/tools/whips.json
+  port: data/c/tags/item/tools/scythes.json
+  port: data/c/tags/item/tools/tridents.json
+  port: data/c/tags/item/tools/bow.json
+  port: data/c/tags/item/tools/melee_weapon.json

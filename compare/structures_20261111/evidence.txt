@@ -1,0 +1,65 @@
+结构核对证据（2026-11-11）
+=====================================
+原作：GoetyRevelation-2.3.5.jar + 内置 RevelationFix-1.20.1-4.8.jar（结构代码在 RF）
+移植：goety-revelation（1.21.1 / NeoForge 21.1.265）
+
+一、文件级
+- 原作结构 NBT：48 个（church 12 + frostyard 36）
+  C:\Users\1\Desktop\.minecraft\versions\1.20.1-Forge_47.4.28\mods\GoetyRevelation-2.3.5.jar
+- 移植结构 NBT：48 个（data/goety_revelation/structure/...）
+- SHA256 逐文件比对：48/48 字节完全一致（0 差异、0 缺失）
+- worldgen JSON：structure/church.json、structure/frostyard.json、structure_set/church.json、
+  structure_set/frostyard.json —— 去空白后内容 100% 相同
+- 生物群系标签 worldgen/biome/has_structure/frostyard.json —— 与原作相同
+  （1.21.1 目录改名 tags/items->item 等，非内容差异）
+- 统计（dumps_port/stats.txt）：方块条目 2,467,484；方块 id 718 种；
+  带 NBT 的方块 2,296；刷怪笼 33；实体占位 111
+- 刷怪笼实体：goety:heretic x6、goety:maverick x4、goety:sorcerer x3、goety:warlock x3、
+  goety:web_spider x1、minecraft:piglin_brute x10、minecraft:wither_skeleton x3、
+  minecraft:zombified_piglin x3 —— 均在 goety 3.2.1(1.21.1) 注册表存在
+- 实体占位 id：goety:haunted_painting x16、goety:sorcerer x14、minecraft:glow_item_frame x48、
+  minecraft:item_frame x18、minecraft:block_display x7、minecraft:armor_stand x5、
+  goety:haunted_armor_stand x1、goety:redstone_golem x1、goety:wither_necromancer x1
+  —— 均在 1.21.1 存在
+- 结构内 LootTable 引用：goety_revelation:chests/frostyard x24、
+  minecraft:chests/ancient_city x3、minecraft:chests/bastion_bridge x3
+  —— 目标表均存在（loot_table/chests/*.json；启动日志无战利品表解析错误）
+- 方块 id 存在性：结构中出现的 66 个 goety:* 方块在 goety 3.2.1 全部有 blockstate
+
+二、代码级差异（原作 vs 移植），已修复
+1) 教堂装饰陶罐
+   原作：仅旧版 church_1..church_8 模板随机纹饰；切片模板（church/slice_x_y）从不随机。
+   移植：对所有空纹饰陶罐随机。实机 /data get 显示 goety 纹饰（修复前）。
+   修复：src/main/java/com/goetyrevelation/structure/ChurchPieces.java
+        增加 isLegacyTemplate() 门槛，切片保持 NBT 默认纹饰。
+   证据：修复后 /data get block 611 130 567 sherds -> “没有与sherds相匹配的元素”（默认砖纹）
+         shots/05_church_spawner_and_pot.png（修复前随机纹饰）
+         shots/34_church_fix_data.png（修复后默认纹饰）
+2) 霜原 BOSS 生成点
+   原作：模板高须为 102，且 arenaCenter 的上/中/下三格必须全是空气，否则不生成。
+   移植（修复前）：从 arenaCenter 向上 0..8 找第一个三格空气位置。
+   修复：FrostyardPiece.java 改回原作精确判定。
+   证据：shots/39_center_air_probe.png —— 新放置的霜原中心 (1200,130..134,1200) 非空气，
+         仅 135/136 为空气；修复后不再生成 BOSS（与原作一致）。
+         旧存档内 2 只寒冰隐士坐标 (959.9,134,1029.8)/(951.5,133,963.7) 与本结构中心不符，
+         判定为此前测试遗留。
+3) 未迁移（不影响方块/战利品引用，已记录）
+   - 原作 ChurchGenerationProtection / FrostyardGenerationProtection（世界生成写保护）未移植
+   - 原作 FrostyardPiece.move() 覆写（平移时同步 arenaCenter）未移植
+   - 原作 prepareContainer 额外检查容器已存数据 + setChanged（移植用 processed 集合等效处理）
+
+三、实机证据（265 实例，quicktest 超平坦世界 + 下界）
+- 教堂 /place structure goety_revelation:church 600 90 600 成功：shots/32_church_fix_place.png
+  旋转 180（shots/33_church_fix_rotation.png: K180）
+  刷怪笼 NBT 生效：/data get block 621 115 613 SpawnData.entity.id -> goety:heretic
+  食物桶随机战利品：修复前 /data get block -> goety_revelation:chests/church_food_2（shots/03）
+- 霜原 /place structure goety_revelation:frostyard 1200 64 1200 成功：
+  shots/35_frostyard_after_fix.png、shots/38_frostyard_above_roof.png
+  （本超平坦世界地表 y=-61，霜原高度检查无法通过：feetY-24 < -64；下界正常生成）
+- 说明：主世界为超平坦（level.dat generator=minecraft:flat），霜原无法在主世界放置；
+  下界可放置但中心下方为实体方块，故按原作条件不刷 BOSS。
+
+四、备份
+_compare\structures_20261111\backup\ChurchPieces.java
+_compare\structures_20261111\backup\FrostyardPiece.java
+_compare\structures_20261111\backup\backup_paths.txt

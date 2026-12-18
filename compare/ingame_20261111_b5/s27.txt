@@ -1,0 +1,1 @@
+cmd:/gamemode creative|cmd:/effect give @s instant_health 10 10|cmd:/tp @s 100 120 100|sleep:1200|cmd:/effect clear @s|cmd:/gamemode survival|cmd:/effect give @s resistance 9999 4|cmd:/effect give @s regeneration 30 4|cmd:/kill @e[type=wither_skeleton]|cmd:/kill @e[type=item]|cmd:/data get entity @s Health|shot:reset_spot.png

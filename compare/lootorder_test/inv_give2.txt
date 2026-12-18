@@ -1,0 +1,2 @@
+give @s goety_revelation:apocalyptium_upgrade_smithing_template
+clear @s goety_revelation:apocalyptium_upgrade_smithing_template 0

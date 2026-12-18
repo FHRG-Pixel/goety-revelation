@@ -1,0 +1,14 @@
+﻿chest x=8193 y=85 z=11110 chunk=512,694
+chest x=8222 y=85 z=11107 chunk=513,694
+chest x=8228 y=85 z=11107 chunk=514,694
+chest x=8250 y=85 z=11123 chunk=515,695
+chest x=8256 y=85 z=11123 chunk=516,695
+chest x=8269 y=85 z=11148 chunk=516,696
+chest x=8269 y=85 z=11154 chunk=516,697
+chest x=8269 y=85 z=11182 chunk=516,698
+chest x=8269 y=85 z=11188 chunk=516,699
+chest x=8253 y=85 z=11210 chunk=515,700
+chest x=8194 y=85 z=11229 chunk=512,701
+chest x=8222 y=85 z=11229 chunk=513,701
+chest x=8228 y=85 z=11229 chunk=514,701
+chest x=8253 y=85 z=11216 chunk=515,701

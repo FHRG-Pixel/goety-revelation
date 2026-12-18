@@ -1,0 +1,86 @@
+﻿# 咒灵光束 6.1/6.2 自动实测证据（2026-12-02）
+# 世界: at_quietus_20261202  客户端: 1.21.1-NeoForge_21.1.265
+# 提取自 latest_copy.log 的 [ATQ] 行
+
+[0212月2026 11:52:18.074] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [ATQ] LOADED
+[0212月2026 11:52:23.266] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [ATQ] SETUP_DONE
+[0212月2026 11:52:23.268] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [ATQ] READY
+[0212月2026 11:52:23.697] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] DIAG slot=0
+[0212月2026 11:52:23.698] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] DIAG inv=[{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}]},count:1,id:"goety:nether_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:52:23.700] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [ATQ] SETUP_DONE
+[0212月2026 11:52:23.701] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [ATQ] READY
+[0212月2026 11:52:35.826] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:35.826] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN hp100=10000
+[0212月2026 11:52:35.828] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=0
+[0212月2026 11:52:35.828] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN effects=
+[0212月2026 11:52:35.829] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:52:35.830] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:37.595] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] MONITOR_START
+[0212月2026 11:52:37.600] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] MONITOR_START
+[0212月2026 11:52:39.943] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] FIRST_EFF [{duration:200,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:52:39.944] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] TICKDROP hp100=2000
+[0212月2026 11:52:42.166] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN hp100=8000
+[0212月2026 11:52:42.167] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=155
+[0212月2026 11:52:42.168] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN effects=[{duration:155,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:52:42.168] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:42.175] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:97500}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:52:42.176] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:46.012] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] MONITOR_DONE
+[0212月2026 11:52:46.015] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAXDROP hp100=2000
+[0212月2026 11:52:46.015] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] MONITOR_DONE
+[0212月2026 11:52:47.463] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN hp100=8000
+[0212月2026 11:52:47.463] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:47.465] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN quietus_amp=0 quietus_dur=49
+[0212月2026 11:52:47.465] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] MAIN effects=[{duration:49,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:52:47.466] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:97500}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:52:47.466] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_MAIN_DONE
+[0212月2026 11:52:56.143] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] STACK_READY
+[0212月2026 11:52:56.163] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] STACK_READY
+[0212月2026 11:52:59.831] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:52:59.837] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK hp100=8000
+[0212月2026 11:52:59.837] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK effects=[{duration:147,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:52:59.838] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:95000}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:52:59.839] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:07.862] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:07.868] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK hp100=5000
+[0212月2026 11:53:07.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:1b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:53:07.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:92500}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:53:07.870] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:15.860] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:15.864] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK hp100=3000
+[0212月2026 11:53:15.866] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:2b,duration:151,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:53:15.868] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:90000}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:53:15.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:23.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:23.767] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK hp100=2400
+[0212月2026 11:53:23.767] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:152,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:53:23.767] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:87500}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:53:23.768] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:31.676] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:31.680] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK hp100=1400
+[0212月2026 11:53:31.680] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] STACK effects=[{amplifier:3b,duration:150,id:"goety_revelation:quietus","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0212月2026 11:53:31.681] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:wither_quietus_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":0,Cool:0,Cooldown:0,Duration:0,Seconds:0,Shots:0,"Soul Cost":2500,"Soul Use":2500}},count:1,id:"goety:nether_staff"},{Slot:100b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:85000}},count:1,id:"goety:totem_of_souls"}]
+[0212月2026 11:53:31.681] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_HEAL_DONE
+[0212月2026 11:53:41.665] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] KILL_READY
+[0212月2026 11:53:41.672] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] KILL_READY
+[0212月2026 11:53:43.688] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_KILL_DONE
+[0212月2026 11:53:43.693] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL target_gone=0
+[0212月2026 11:53:43.694] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servants=0
+[0212月2026 11:53:43.695] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL life=0
+[0212月2026 11:53:43.695] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL owner=
+[0212月2026 11:53:43.695] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servant_health=
+[0212月2026 11:53:43.696] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servant_type=
+[0212月2026 11:53:43.696] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+[0212月2026 11:53:43.697] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_KILL_DONE
+[0212月2026 11:53:50.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL target_gone=1
+[0212月2026 11:53:50.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servants=1
+[0212月2026 11:53:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL type_ok=goety:wither_skeleton_servant
+[0212月2026 11:53:50.432] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] READ_KILL_DONE
+[0212月2026 11:53:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL life=5931
+[0212月2026 11:53:50.433] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL owner=[I;0,0,0,0]
+[0212月2026 11:53:50.433] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servant_health=20.0f
+[0212月2026 11:53:50.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] KILL servant_type=
+[0212月2026 11:53:50.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+[0212月2026 11:53:50.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] READ_KILL_DONE
+[0212月2026 11:53:52.509] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [ATQ] CLEANUP_DONE
+[0212月2026 11:53:52.514] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [ATQ] CLEANUP_DONE

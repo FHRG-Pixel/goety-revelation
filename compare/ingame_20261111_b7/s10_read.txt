@@ -1,0 +1,1 @@
+cmd:/scoreboard players get #total b7|cmd:/scoreboard players get #max b7|cmd:/scoreboard players get #php b7|cmd:/attribute @s minecraft:generic.max_health get|shot:b7_doom_count2.png

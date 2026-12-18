@@ -1,0 +1,24 @@
+[2026-11-12] 最终构建残留检查（探针/临时数据包均已移除后重启）
+
+jar: build/libs/goety-revelation-0.1.0.jar
+SHA1: 56096D5B5660F650EEB70A3C7C29D454C15F0942
+同步: 1.21.1-NeoForge_21.1.265 与 1.21.1-NeoForge-1.0 的 mods/goety-revelation-0.1.0.jar 均为同一 SHA1
+jar 内探针类检查: VerificationProbe/ProbeCommand/debug/ 条目数 = 0
+
+# probe_frost（12:32:38 启动，12:33:02 登录）
+PROBETAG=0
+MODPROBE=0
+GRPROBE=0
+MISSINGPACK=0
+FROSTDECOR=0
+logged in at (8208.5, 150.0, 11168.5)
+
+# probe_verify（12:43:2x 启动，12:43:26 登录）
+PROBETAG=0
+MODPROBE=0
+GRPROBE=0
+MISSINGPACK=0
+VERIFY_CONTAINER=0
+DATAPACKERR=0
+logged in at (66560.5, 130.0625, 66560.5)
+（启动日志副本：sessionG_probe_verify_clean.log）

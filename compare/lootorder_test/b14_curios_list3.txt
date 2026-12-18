@@ -1,0 +1,3 @@
+curios list wrqe head 0
+curios list head wrqe 0
+tellraw @a [{"text":"CURIOS_LIST3_DONE"}]

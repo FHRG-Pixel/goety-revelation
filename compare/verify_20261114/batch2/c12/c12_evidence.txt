@@ -1,0 +1,82 @@
+C12 收尾与实例核对 — 2026-11-14
+========================================================
+环境
+- 实例：C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265（本轮全部操作在此实例）
+- 另一实例：versions\1.21.1-NeoForge-1.0（仅做静态核对，未启动）
+- 启动：jdk21 java @_tmp_argfile_frost.txt（--quickPlaySingleplayer frostyard_probe2），工作目录 = 游戏目录
+- 存档备份（清理前）：..\_save_backup_pre_c12_20261114\
+  probe_verify 175 文件 / 117.3 MB；frostyard_probe2 569 文件 / 128.7 MB；e2e_survival 50 文件 / 39.0 MB
+
+一、实例核对（全部通过）
+- jar 四处一致（16,261,170 B，SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43）：
+  1) versions\1.21.1-NeoForge-1.0\mods\goety-revelation-0.1.0.jar
+  2) versions\1.21.1-NeoForge_21.1.265\mods\goety-revelation-0.1.0.jar
+  3) goety-revelation\build\libs\goety-revelation-0.1.0.jar
+  4) goety-revelation\run\mods\goety-revelation-0.1.0.jar
+- mods jar 数量：1.21.1-NeoForge-1.0 = 38；1.21.1-NeoForge_21.1.265 = 14
+- 两个实例 mods 目录均无 *diag* 临时 jar
+- 退出后 java 进程：无
+- 未修改模组代码/数据/资源
+
+二、背包与掉落物（按存档）
+1) frostyard_probe2（level.dat 显示名“新的世界”）
+   - 进入时在出生点被模组敌对生物“收割者”连续击杀 2 次（16:58:02 / 16:58:45），死亡掉落散落在出生点；
+     重生后立即 /gamemode creative + 抗性 V 保命，清理结束前已切回 survival（截图 c12_19_frost_survival.png：生存 HUD + 空手栏）。
+   - 背包：清理前读数为 []（死亡已掉落全部物品）；/clear @s 返回“未能从玩家Dev找到任何物品”。
+   - 掉落物：
+     · 出生点：/kill @e[type=item] 杀 31 个实体；随后清非玩家实体 364 个（其掉落）再清 823 个物品；回读“未找到实体” ✓
+     · 霜原竞技场：清非玩家实体 160 个 → 清物品 465 个；回读“未找到实体” ✓（远处 67 格外的天然骷髅保留）
+     · 下界 C11 场地：清非玩家实体 653 个 → 清物品 385 个；回读“未找到实体” ✓
+   - 召唤物/测试实体：下界测试亚波伦先 /data merge {isApollyon:0b} 再随实体清理 → 读取“未找到实体” ✓；
+     霜原竞技场内的测试冰霜隐士与冰墙随 160 个实体一并清除。
+   - 最终回读：/data get entity @s Inventory → [] ✓；@e[type=item] → 未找到实体 ✓
+   - 说明：/kill @e[type=!player,type=!item] 的覆盖范围是“当时已加载区块内全部非玩家实体”，
+     因此出生点村庄的约 12 名村民与部分天然生物也被清除（属于清理过宽，已如实记录；完整备份见上）。
+2) probe_verify
+   - 进入位置 (664.5, 151.5, 664.5)（教堂区，本轮未卡死）
+   - 背包清理前：2 件——goety:philosophers_stone、totem_of_souls（C5b 残留）
+   - 掉落物：church 区有 1 个 minecraft:stone_sword{damage:129} 等，/kill @e[type:item] 杀 7 个实体
+   - /clear @s 返回“已移除玩家Dev的2个物品”；回读 Inventory=[] ✓，@e[type=item] 未找到 ✓
+   - 测试区 (13,-60,9)：清非玩家实体 1 个（火球）；回读物品“未找到实体” ✓
+   - 最终回读：Inventory=[] ✓
+3) e2e_survival
+   - 进入位置 (430.6, 80.6, 356.2)；本批未做任何方块改动（批次一现场保留）
+   - 背包清理前：116 件（含 Slot1 损坏物品 damage=59）；出生区有 1 个 minecraft:egg 掉落
+   - /clear @s → “已移除玩家Dev的116个物品”；/kill @e[type:item] 杀 14 个实体
+   - 最终回读：Inventory=[] ✓，@e[type=item] 未找到 ✓
+
+三、世界现场现状（本轮选择“记录现状，不做复原”）
+1) frostyard_probe2
+   - C10 四角仪式竖井：/execute if block ...
+     · (8188, 75, 11148) air → 测试通过 ✓
+     · (8228, 75, 11188) air → 测试通过 ✓
+     · (8188, 67, 11148) air → 测试失败（底部仍为实体方块，竖井未挖到 y=67）
+   - C9 霜原箱位 (8269, 85, 11148)：/data get block → “目标方块不是方块实体”；if block chest → 测试失败；
+     邻位 (8269,85,11147/11149)、(8269,86/84,11148) 均无箱子 → 当前该处没有箱子（C9 取证以当时截图/NBT 为准，需人工复核）
+   - C11 下界：石平台 (100,100,9) stone → 测试通过 ✓；y=140 观察台 (100,139,29) stone → 测试通过 ✓
+     （平台/观察台/竖井均保留，未回填）
+2) probe_verify
+   - C4 bolt 方块位 (13,-60,9) air → 测试通过 ✓（已移除）
+   - C5b 测试点 (-9,-60,-3) air → 测试通过 ✓
+   - 教堂区 (656..671) 未做方块改动；本轮进出未触发卡死
+3) e2e_survival
+   - 本批未改动；批次一 C1–C3 的基地/矿洞/熔炉等现场保留
+
+四、过程偏差与事故（照实记录）
+- 第一次启动用错了工作目录（temp_20261103_02），latest.log 落到该目录且为 0 字节；改为以游戏目录为 cwd 重启后日志通道恢复。
+- 世界列表点选曾误选第一行，重新载入了一次 frostyard_probe2（未做破坏性操作）。
+- frostyard 出生点“收割者”连杀 2 次，改用创造模式完成清理，最后已切回生存。
+- /kill @e[type=!player,type=!item] 清理过宽（见二.1），已记录。
+
+截图索引（c12/）
+c12_00_loaded / c12_01_pos / c12_02_frost_pre / c12_03_frost_alive / c12_04_frost_after_spawn
+c12_05_frost_arena / c12_06_frost_nether_clean / c12_07_frost_scene / c12_08_frost_scene2
+c12_09_chest_scan / c12_10_worldlist / c12_11_probe_loaded / c12_12_probe_clean / c12_13_probe_loaded2
+c12_14_probe_clean2 / c12_15_probe_scene / c12_16_worldlist2 / c12_17_e2e_loaded / c12_18_e2e_clean
+c12_19_frost_survival
+java_console.log（首次错误 cwd 启动，0 字节）/ java_console.err.log
+
+结论
+- 三个存档背包均已清空并回读为 []；已加载区域内掉落物回读为“未找到实体”；测试召唤物/测试 BOSS 已移除。
+- 四处 jar 哈希一致、两实例 mods 分别 38/14、无 diag 临时 jar、退出后无 java 残留。
+- 世界现场按要求“记录现状未复原”；C9 箱位当前无箱子、C10 竖井底部一处非 air，已单列待人工复核。

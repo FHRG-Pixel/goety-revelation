@@ -1,0 +1,4 @@
+execute store result score #gnd skull if entity @e[type=item,nbt={Item:{id:"minecraft:wither_skeleton_skull"}}]
+execute store result score #inv skull run clear @s minecraft:wither_skeleton_skull 0
+execute store result score #all skull if entity @e[type=item]
+tellraw @a [{"text":"MEAS inv="},{"score":{"name":"#inv","objective":"skull"}},{"text":" groundSkull="},{"score":{"name":"#gnd","objective":"skull"}},{"text":" groundAll="},{"score":{"name":"#all","objective":"skull"}}]

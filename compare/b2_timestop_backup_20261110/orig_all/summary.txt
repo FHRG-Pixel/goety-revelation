@@ -1,0 +1,55 @@
+Summary for C:\Users\1\Documents\Trae-CN\temp_20261103_02\tools\revelationfix-4.8.jar
+Decompiled with CFR 0.152
+
+
+com.mega.revelationfix.common.item.armor.SpectreDarkmageArmor
+----------------------------
+
+addSetDescription(net.minecraft.world.item.ItemStack net.minecraft.world.level.Level java.util.List<com.mega.endinglib.api.client.cmc.CuriosMutableComponent> net.minecraft.world.item.TooltipFlag )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.armor.SpiderArmor
+----------------------------
+
+addSetDescription(net.minecraft.world.item.ItemStack net.minecraft.world.level.Level java.util.List<com.mega.endinglib.api.client.cmc.CuriosMutableComponent> net.minecraft.world.item.TooltipFlag )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.armor.SpiderDarkmageArmor
+----------------------------
+
+addSetDescription(net.minecraft.world.item.ItemStack net.minecraft.world.level.Level java.util.List<com.mega.endinglib.api.client.cmc.CuriosMutableComponent> net.minecraft.world.item.TooltipFlag )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.curios.AmuletOfSlimeItem
+----------------------------
+
+<init>()
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.curios.DimensionalWillItem
+----------------------------
+
+<init>()
+  Exception : java.lang.UnsupportedOperationException
+appendShiftShowMore(net.minecraft.world.item.ItemStack java.util.List<net.minecraft.network.chat.Component> )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.curios.EternalWatchItem
+----------------------------
+
+<init>()
+  Exception : java.lang.UnsupportedOperationException
+appendShiftShowMore(net.minecraft.world.item.ItemStack java.util.List<net.minecraft.network.chat.Component> )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.mega.revelationfix.common.item.food.AscensionHardCandy
+----------------------------
+
+m_7373_(net.minecraft.world.item.ItemStack net.minecraft.world.level.Level java.util.List<net.minecraft.network.chat.Component> net.minecraft.world.item.TooltipFlag )
+  Exception : java.lang.UnsupportedOperationException

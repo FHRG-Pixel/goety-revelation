@@ -1,0 +1,9 @@
+备份批次：tetra_effects_20261111
+时间：2026-11-11
+
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\GoetyRevelation.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\resources\goetyrevelation.mixins.json
+
+备份文件：
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\tetra_effects_20261111\GoetyRevelation.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\tetra_effects_20261111\goetyrevelation.mixins.json

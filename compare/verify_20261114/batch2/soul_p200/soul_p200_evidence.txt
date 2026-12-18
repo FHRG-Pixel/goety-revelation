@@ -1,0 +1,80 @@
+「玩家死亡瞬间魂值 +200」根因定位 — probe_verify
+================================================
+时间：2026-11-14 18:07–18:20；probe_verify；生存模式；jar 16,261,170 B / SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43（跑前跑后一致）
+
+一、代码定位（未改任何代码）
+--------------------------
+类：com.Polarice3.Goety.common.events.SoulEnergyEvents
+方法：onLivingDeathEvent(LivingDeathEvent)
+依据：goety-3.2.1-1.21.1.jar 的字节码（javap -c -p），偏移 337–384，逻辑等价于：
+
+    Entity killer = event.getSource().getEntity();
+    LivingEntity victim = event.getEntity();
+    if (victim != killer && killer instanceof LivingEntity
+        && CuriosFinder.hasCurio(victim, s -> s.getItem() instanceof ITotem)) {
+        ItemStack totem = CuriosFinder.findCurio(victim, s -> s.getItem() instanceof ITotem);
+        ITotem.increaseSouls(totem, SEHelper.getSoulGiven(victim) * 2);   // iconst_2; imul
+    }
+
+- SEHelper.getSoulGiven(Player) 读 MainConfig.PlayerSouls（goety.toml playerSouls=100），
+  本路径的 ×2 是硬编码常量，不读 soulTakenMultiplier（该乘数只作用于正常击杀的 handleKill 路径）。
+- 触发条件三条同时满足：① 死者身上有 ITotem（灵魂图腾）且位于 Curios 槽；② 伤害源带 LivingEntity 击杀者；
+  ③ 死者不是击杀者本人。玩家普通死亡（被生物打死）正好全部命中，故恒 +200。
+- 原作对照：goety-2.5.49.3（1.20.1 原作）与 goety-3.2.2（1.20.1）的 SoulEnergyEvents 中同一段
+  hasCurio → getSoulGiven ×2 → ITotem.increaseSouls 字节码序列完全一致 → 属上游设计行为，不是移植回归。
+
+二、实机控制变量（全部命令交付）
+----------------------------
+图腾一律经 /curios replace charm 0 @s with goety:totem_of_souls 放入饰品槽（Inventory Slot 102b），
+魂值基线 /goety soul set @s 1000；击杀用 /damage @s 1000 minecraft:mob_attack by @e[type=zombie,tag=…]；
+周边 8 格内预先用 /execute if entity 校验无村民/僵尸（“测试失败”），doMobSpawning=false、夜间执行。
+
+编号 | 条件                                   | 魂值变化        | 结论
+1    | 图腾在 charm；僵尸击杀                 | 1000→1200 (+200) | 复现
+2    | 图腾在 charm；僵尸击杀（第二次）       | 1200→1400 (+200) | 可重复
+3    | 图腾在 charm；真实摔落（无击杀者）     | 1400→1400 (+0)   | 无击杀者不给魂
+4    | 图腾在 charm；村民在旁边 + 僵尸击杀    | 1400→1600 (+200) | 村民无关
+5    | 图腾在背包 Slot 0b（不在 Curios 槽）   | 1000→1000 (+0)   | 必须位于饰品槽
+附   | 残留僵尸意外击杀（测试中途）           | 1600→1800 (+200) | 与人为死亡一致
+
+注：第 3 组死亡信息显示“Dev因为僵尸注定要摔死”（CombatTracker 记录最近攻击者），但摔落伤害源的
+getEntity() 为 null，故不触发 +200 —— 说明判定用的是伤害源实体，而不是“最近攻击者”。
+
+三、结论
+--------
++200 = PlayerSouls(100，goety.toml 默认) × 2（硬编码），来源是 SoulEnergyEvents.onLivingDeathEvent 里
+“死者自带的 Curios 灵魂图腾在死亡时收取自身灵魂”的设计分支。它是玩家图腾在死亡时的固定结算，
+与击杀者是谁、旁边是否有村民均无关，只要求“伤害源带生物击杀者 + 图腾在饰品槽”。
+
+三次历史现象均可解释：
+- 930→1130（死亡）：+200，图腾在饰品槽；
+- 1530→1730（当时无击杀记录）：玩家被生物击杀（日志未注意），或死亡信息被忽略；
+- 1202→1402（17:37:47 被僵尸打死）：本次已实机复现。
+若图腾只在背包/副手而不在 Curios 槽，则死亡不产生该增量（第 5 组）。
+
+四、命令交付标注与清理
+----------------------
+- 图腾：/curios replace（命令交付）；魂值：/goety soul set（命令交付）；
+- 死亡：/damage … mob_attack by @e[zombie]（命令交付的最后一击/致死伤）；摔落为 /tp 到 y=200 的真实坠落；
+- 清理：/kill @e[type=minecraft:zombie]、/kill @e[type=minecraft:husk]、/kill @e[type=item]、
+  /clear、/curios clear @s；恢复 /gamerule doMobSpawning true、/time set day、/tp @s -7.5 100 3.5；
+  回读 Inventory=[]；暂停菜单保存退出，无 java 残留。
+
+五、截图索引
+------------
+p200_03_state.png                 进场状态（图腾在背包、魂 1000）
+p200_04_slots.png                 /curios list 槽位表（charm 等）
+p200_05_charm.png                 图腾入 charm（Slot 102b，Souls 1000）
+p200_11_death1c.png               第 1 次僵尸致死：HUD 1200/10000
+p200_11_after_death1c.png         重生后 NBT Souls=1200
+p200_12_death2.png                第 2 次：HUD 1400/10000
+p200_12_after_death2.png          重生后 Souls=1400
+p200_13_death_fall.png            摔落致死：HUD 1400/10000（无变化）
+p200_13_after_fall.png            重生后 Souls=1400
+p200_14_villager_near.png         村民在旁边
+p200_15_death_villager_near.png   村民在旁致死：HUD 1600/10000
+p200_15_after_villager_near.png   重生后 Souls=1600
+p200_18_totem_inv.png             图腾移出饰品槽（Slot 0b）/魂 1000
+p200_19_death_no_curio.png        无饰品槽致死：HUD 1000/10000（无 +200）
+p200_19_after_no_curio.png        重生后 Souls=1000
+p200_20_cleanup.png               清场回读 Inventory=[]

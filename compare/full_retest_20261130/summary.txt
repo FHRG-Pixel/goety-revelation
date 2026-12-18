@@ -1,0 +1,13 @@
+c|assets orig=0 port=0|data orig=0 port=4
+curios|assets orig=0 port=0|data orig=7 port=4
+ending_library|assets orig=0 port=0|data orig=1 port=0
+fantasy_ending|assets orig=0 port=0|data orig=1 port=0
+goety|assets orig=116 port=117|data orig=9 port=9
+goety_revelation|assets orig=150 port=457|data orig=202 port=269
+goety_revelation(alias)|assets orig=0 port=4|data orig=0 port=0
+l2hostility|assets orig=0 port=0|data orig=1 port=1
+minecraft|assets orig=0 port=0|data orig=20 port=21
+neoforge|assets orig=0 port=0|data orig=14 port=1
+obscure_tooltips|assets orig=3 port=0|data orig=0 port=0
+revelationfix|assets orig=28 port=14|data orig=18 port=0
+tetra|assets orig=4 port=13|data orig=76 port=76

@@ -1,0 +1,32 @@
+﻿[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] PERF_END dur_ticks=568 ps=149 pe=717 kt=148
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DEATH_PERFORMANCE_FINISHED
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=1 halo=1 disc=1 needle=1 rev=1
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DROPS_ALL_WITH_REVELATION
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] ITEM_DUMP_DONE
+[04:12:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DONE
+--- 服务端事件 ---
+[04:11:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DEATH_PERFORMANCE_FINISHED
+[04:12:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DROPS_ALL_WITH_REVELATION
+[04:12:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] ITEM_DUMP_DONE
+[04:12:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DONE
+--- 首杀状态 NBT (DIM-1/data/killed_apollyon_in_nether.dat) ---
+ApollyonIsDropped = 1b

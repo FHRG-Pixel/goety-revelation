@@ -1,0 +1,431 @@
+﻿Compiled from "Apostle.java"
+class com.Polarice3.Goety.common.entities.boss.Apostle$ApostleBowGoal<T extends com.Polarice3.Goety.common.entities.boss.Apostle> extends net.minecraft.world.entity.ai.goal.Goal {
+  public final T mob;
+
+  public final float attackRadiusSqr;
+
+  public int attackTime;
+
+  public int seeTime;
+
+  public boolean strafingClockwise;
+
+  public boolean strafingBackwards;
+
+  public int strafingTime;
+
+  public com.Polarice3.Goety.common.entities.boss.Apostle$ApostleBowGoal(T, float);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method net/minecraft/world/entity/ai/goal/Goal."<init>":()V
+       4: aload_0
+       5: iconst_m1
+       6: putfield      #7                  // Field attackTime:I
+       9: aload_0
+      10: iconst_m1
+      11: putfield      #13                 // Field strafingTime:I
+      14: aload_0
+      15: aload_1
+      16: putfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      19: aload_0
+      20: fload_2
+      21: fload_2
+      22: fmul
+      23: putfield      #20                 // Field attackRadiusSqr:F
+      26: aload_0
+      27: getstatic     #24                 // Field net/minecraft/world/entity/ai/goal/Goal$Flag.MOVE:Lnet/minecraft/world/entity/ai/goal/Goal$Flag;
+      30: getstatic     #30                 // Field net/minecraft/world/entity/ai/goal/Goal$Flag.LOOK:Lnet/minecraft/world/entity/ai/goal/Goal$Flag;
+      33: invokestatic  #33                 // Method java/util/EnumSet.of:(Ljava/lang/Enum;Ljava/lang/Enum;)Ljava/util/EnumSet;
+      36: invokevirtual #39                 // Method setFlags:(Ljava/util/EnumSet;)V
+      39: return
+
+  public boolean canUse();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+       4: invokevirtual #43                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+       7: ifnull        41
+      10: aload_0
+      11: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      14: invokevirtual #49                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.isCasting:()Z
+      17: ifne          41
+      20: aload_0
+      21: invokevirtual #53                 // Method HaveBow:()Z
+      24: ifeq          41
+      27: aload_0
+      28: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      31: invokevirtual #56                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.isSettingUpSecond:()Z
+      34: ifne          41
+      37: iconst_1
+      38: goto          42
+      41: iconst_0
+      42: ireturn
+
+  public boolean canContinueToUse();
+    Code:
+       0: aload_0
+       1: invokevirtual #59                 // Method canUse:()Z
+       4: ifne          20
+       7: aload_0
+       8: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      11: invokevirtual #62                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getNavigation:()Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+      14: invokevirtual #66                 // Method net/minecraft/world/entity/ai/navigation/PathNavigation.isDone:()Z
+      17: ifne          41
+      20: aload_0
+      21: invokevirtual #53                 // Method HaveBow:()Z
+      24: ifeq          41
+      27: aload_0
+      28: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      31: invokevirtual #49                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.isCasting:()Z
+      34: ifne          41
+      37: iconst_1
+      38: goto          42
+      41: iconst_0
+      42: ireturn
+
+  public void start();
+    Code:
+       0: aload_0
+       1: invokespecial #71                 // Method net/minecraft/world/entity/ai/goal/Goal.start:()V
+       4: aload_0
+       5: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+       8: iconst_1
+       9: invokevirtual #74                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.setAggressive:(Z)V
+      12: return
+
+  public void stop();
+    Code:
+       0: aload_0
+       1: invokespecial #78                 // Method net/minecraft/world/entity/ai/goal/Goal.stop:()V
+       4: aload_0
+       5: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+       8: iconst_0
+       9: invokevirtual #74                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.setAggressive:(Z)V
+      12: aload_0
+      13: iconst_0
+      14: putfield      #81                 // Field seeTime:I
+      17: aload_0
+      18: iconst_m1
+      19: putfield      #7                  // Field attackTime:I
+      22: aload_0
+      23: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      26: invokevirtual #84                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.stopUsingItem:()V
+      29: return
+
+  public boolean requiresUpdateEveryTick();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public void tick();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+       4: invokevirtual #43                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+       7: astore_1
+       8: aload_1
+       9: ifnull        614
+      12: aload_0
+      13: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      16: aload_1
+      17: invokevirtual #87                 // Method net/minecraft/world/entity/LivingEntity.getX:()D
+      20: aload_1
+      21: invokevirtual #93                 // Method net/minecraft/world/entity/LivingEntity.getY:()D
+      24: aload_1
+      25: invokevirtual #96                 // Method net/minecraft/world/entity/LivingEntity.getZ:()D
+      28: invokevirtual #99                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.distanceToSqr:(DDD)D
+      31: dstore_2
+      32: aload_0
+      33: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+      36: invokevirtual #103                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getSensing:()Lnet/minecraft/world/entity/ai/sensing/Sensing;
+      39: aload_1
+      40: invokevirtual #107                // Method net/minecraft/world/entity/ai/sensing/Sensing.hasLineOfSight:(Lnet/minecraft/world/entity/Entity;)Z
+      43: istore        4
+      45: aload_0
+      46: getfield      #81                 // Field seeTime:I
+      49: ifle          56
+      52: iconst_1
+      53: goto          57
+      56: iconst_0
+      57: istore        5
+      59: iload         4
+      61: iload         5
+      63: if_icmpeq     71
+      66: aload_0
+      67: iconst_0
+      68: putfield      #81                 // Field seeTime:I
+      71: iload         4
+      73: ifeq          89
+      76: aload_0
+      77: dup
+      78: getfield      #81                 // Field seeTime:I
+      81: iconst_1
+      82: iadd
+      83: putfield      #81                 // Field seeTime:I
+      86: goto          99
+      89: aload_0
+      90: dup
+      91: getfield      #81                 // Field seeTime:I
+      94: iconst_1
+      95: isub
+      96: putfield      #81                 // Field seeTime:I
+      99: aload_0
+     100: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     103: invokevirtual #113                // Method com/Polarice3/Goety/common/entities/boss/Apostle.aboutToShoot:()Z
+     106: ifne          113
+     109: iconst_1
+     110: goto          114
+     113: iconst_0
+     114: istore        6
+     116: dload_2
+     117: aload_0
+     118: getfield      #20                 // Field attackRadiusSqr:F
+     121: f2d
+     122: dcmpl
+     123: ifgt          158
+     126: aload_0
+     127: getfield      #81                 // Field seeTime:I
+     130: bipush        20
+     132: if_icmplt     158
+     135: aload_0
+     136: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     139: invokevirtual #62                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getNavigation:()Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+     142: invokevirtual #116                // Method net/minecraft/world/entity/ai/navigation/PathNavigation.stop:()V
+     145: aload_0
+     146: dup
+     147: getfield      #13                 // Field strafingTime:I
+     150: iconst_1
+     151: iadd
+     152: putfield      #13                 // Field strafingTime:I
+     155: goto          181
+     158: iload         6
+     160: ifeq          176
+     163: aload_0
+     164: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     167: invokevirtual #62                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getNavigation:()Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+     170: aload_1
+     171: dconst_1
+     172: invokevirtual #117                // Method net/minecraft/world/entity/ai/navigation/PathNavigation.moveTo:(Lnet/minecraft/world/entity/Entity;D)Z
+     175: pop
+     176: aload_0
+     177: iconst_m1
+     178: putfield      #13                 // Field strafingTime:I
+     181: aload_0
+     182: getfield      #13                 // Field strafingTime:I
+     185: bipush        20
+     187: if_icmplt     267
+     190: aload_0
+     191: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     194: invokevirtual #121                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getRandom:()Lnet/minecraft/util/RandomSource;
+     197: invokeinterface #125,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     202: f2d
+     203: ldc2_w        #131                // double 0.3d
+     206: dcmpg
+     207: ifge          226
+     210: aload_0
+     211: aload_0
+     212: getfield      #133                // Field strafingClockwise:Z
+     215: ifne          222
+     218: iconst_1
+     219: goto          223
+     222: iconst_0
+     223: putfield      #133                // Field strafingClockwise:Z
+     226: aload_0
+     227: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     230: invokevirtual #121                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getRandom:()Lnet/minecraft/util/RandomSource;
+     233: invokeinterface #125,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     238: f2d
+     239: ldc2_w        #131                // double 0.3d
+     242: dcmpg
+     243: ifge          262
+     246: aload_0
+     247: aload_0
+     248: getfield      #137                // Field strafingBackwards:Z
+     251: ifne          258
+     254: iconst_1
+     255: goto          259
+     258: iconst_0
+     259: putfield      #137                // Field strafingBackwards:Z
+     262: aload_0
+     263: iconst_0
+     264: putfield      #13                 // Field strafingTime:I
+     267: aload_0
+     268: getfield      #13                 // Field strafingTime:I
+     271: iconst_m1
+     272: if_icmple     372
+     275: dload_2
+     276: aload_0
+     277: getfield      #20                 // Field attackRadiusSqr:F
+     280: ldc           #140                // float 0.75f
+     282: fmul
+     283: f2d
+     284: dcmpl
+     285: ifle          296
+     288: aload_0
+     289: iconst_0
+     290: putfield      #137                // Field strafingBackwards:Z
+     293: goto          314
+     296: dload_2
+     297: aload_0
+     298: getfield      #20                 // Field attackRadiusSqr:F
+     301: ldc           #141                // float 0.25f
+     303: fmul
+     304: f2d
+     305: dcmpg
+     306: ifge          314
+     309: aload_0
+     310: iconst_1
+     311: putfield      #137                // Field strafingBackwards:Z
+     314: iload         6
+     316: ifeq          357
+     319: aload_0
+     320: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     323: invokevirtual #142                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getMoveControl:()Lnet/minecraft/world/entity/ai/control/MoveControl;
+     326: aload_0
+     327: getfield      #137                // Field strafingBackwards:Z
+     330: ifeq          338
+     333: ldc           #146                // float -0.5f
+     335: goto          340
+     338: ldc           #147                // float 0.5f
+     340: aload_0
+     341: getfield      #133                // Field strafingClockwise:Z
+     344: ifeq          352
+     347: ldc           #147                // float 0.5f
+     349: goto          354
+     352: ldc           #146                // float -0.5f
+     354: invokevirtual #148                // Method net/minecraft/world/entity/ai/control/MoveControl.strafe:(FF)V
+     357: aload_0
+     358: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     361: aload_1
+     362: ldc           #154                // float 30.0f
+     364: ldc           #154                // float 30.0f
+     366: invokevirtual #155                // Method com/Polarice3/Goety/common/entities/boss/Apostle.lookAt:(Lnet/minecraft/world/entity/Entity;FF)V
+     369: goto          387
+     372: aload_0
+     373: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     376: invokevirtual #159                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getLookControl:()Lnet/minecraft/world/entity/ai/control/LookControl;
+     379: aload_1
+     380: ldc           #154                // float 30.0f
+     382: ldc           #154                // float 30.0f
+     384: invokevirtual #163                // Method net/minecraft/world/entity/ai/control/LookControl.setLookAt:(Lnet/minecraft/world/entity/Entity;FF)V
+     387: aload_0
+     388: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     391: invokevirtual #168                // Method com/Polarice3/Goety/common/entities/boss/Apostle.isUsingItem:()Z
+     394: ifeq          562
+     397: iload         4
+     399: ifne          421
+     402: aload_0
+     403: getfield      #81                 // Field seeTime:I
+     406: bipush        -60
+     408: if_icmpge     421
+     411: aload_0
+     412: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     415: invokevirtual #84                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.stopUsingItem:()V
+     418: goto          614
+     421: iload         4
+     423: ifeq          614
+     426: aload_0
+     427: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     430: invokevirtual #171                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getTicksUsingItem:()I
+     433: istore        7
+     435: aload_0
+     436: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     439: invokevirtual #113                // Method com/Polarice3/Goety/common/entities/boss/Apostle.aboutToShoot:()Z
+     442: ifeq          467
+     445: aload_0
+     446: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     449: invokevirtual #62                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.getNavigation:()Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+     452: invokevirtual #116                // Method net/minecraft/world/entity/ai/navigation/PathNavigation.stop:()V
+     455: aload_0
+     456: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     459: invokevirtual #142                // Method com/Polarice3/Goety/common/entities/boss/Apostle.getMoveControl:()Lnet/minecraft/world/entity/ai/control/MoveControl;
+     462: fconst_0
+     463: fconst_0
+     464: invokevirtual #148                // Method net/minecraft/world/entity/ai/control/MoveControl.strafe:(FF)V
+     467: iload         7
+     469: bipush        20
+     471: if_icmplt     559
+     474: aload_0
+     475: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     478: invokevirtual #84                 // Method com/Polarice3/Goety/common/entities/boss/Apostle.stopUsingItem:()V
+     481: aload_0
+     482: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     485: aload_1
+     486: iload         7
+     488: invokestatic  #175                // Method net/minecraft/world/item/BowItem.getPowerForTime:(I)F
+     491: invokevirtual #181                // Method com/Polarice3/Goety/common/entities/boss/Apostle.performRangedAttack:(Lnet/minecraft/world/entity/LivingEntity;F)V
+     494: aload_0
+     495: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     498: invokevirtual #185                // Method com/Polarice3/Goety/common/entities/boss/Apostle.level:()Lnet/minecraft/world/level/Level;
+     501: invokevirtual #189                // Method net/minecraft/world/level/Level.getDifficulty:()Lnet/minecraft/world/Difficulty;
+     504: astore        8
+     506: aload         8
+     508: getstatic     #195                // Field net/minecraft/world/Difficulty.HARD:Lnet/minecraft/world/Difficulty;
+     511: if_acmpeq     519
+     514: bipush        20
+     516: goto          521
+     519: bipush        10
+     521: istore        9
+     523: aload_0
+     524: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     527: invokevirtual #201                // Method com/Polarice3/Goety/common/entities/boss/Apostle.monolithWeakened:()Z
+     530: ifeq          540
+     533: bipush        40
+     535: istore        9
+     537: goto          553
+     540: aload_0
+     541: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     544: invokevirtual #204                // Method com/Polarice3/Goety/common/entities/boss/Apostle.isInNether:()Z
+     547: ifeq          553
+     550: iconst_5
+     551: istore        9
+     553: aload_0
+     554: iload         9
+     556: putfield      #7                  // Field attackTime:I
+     559: goto          614
+     562: aload_0
+     563: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     566: getfield      #207                // Field com/Polarice3/Goety/common/entities/boss/Apostle.toTeleportTime:I
+     569: ifgt          614
+     572: aload_0
+     573: dup
+     574: getfield      #7                  // Field attackTime:I
+     577: iconst_1
+     578: isub
+     579: dup_x1
+     580: putfield      #7                  // Field attackTime:I
+     583: ifgt          614
+     586: aload_0
+     587: getfield      #81                 // Field seeTime:I
+     590: bipush        -60
+     592: if_icmplt     614
+     595: aload_0
+     596: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     599: aload_0
+     600: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+     603: invokedynamic #210,  0            // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+     608: invokestatic  #214                // Method net/minecraft/world/entity/projectile/ProjectileUtil.getWeaponHoldingHand:(Lnet/minecraft/world/entity/LivingEntity;Ljava/util/function/Predicate;)Lnet/minecraft/world/InteractionHand;
+     611: invokevirtual #220                // Method com/Polarice3/Goety/common/entities/boss/Apostle.startUsingItem:(Lnet/minecraft/world/InteractionHand;)V
+     614: return
+
+  protected boolean HaveBow();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field mob:Lcom/Polarice3/Goety/common/entities/boss/Apostle;
+       4: invokedynamic #224,  0            // InvokeDynamic #1:test:()Ljava/util/function/Predicate;
+       9: invokevirtual #225                // Method com/Polarice3/Goety/common/entities/boss/Apostle.isHolding:(Ljava/util/function/Predicate;)Z
+      12: ireturn
+
+  private static boolean lambda$HaveBow$1(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+       4: instanceof    #176                // class net/minecraft/world/item/BowItem
+       7: ireturn
+
+  private static boolean lambda$tick$0(net.minecraft.world.item.Item);
+    Code:
+       0: aload_0
+       1: instanceof    #176                // class net/minecraft/world/item/BowItem
+       4: ireturn
+}

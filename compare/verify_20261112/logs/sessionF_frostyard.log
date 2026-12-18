@@ -1,0 +1,509 @@
+[1211月2026 12:25:01.309] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--quickPlaySingleplayer, probe_frost, --username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[1211月2026 12:25:01.318] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS
+[1211月2026 12:25:01.320] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[1211月2026 12:25:01.591] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[1211月2026 12:25:01.842] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[1211月2026 12:25:02.023] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[1211月2026 12:25:02.534] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT
+[1211月2026 12:25:02.647] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel
+[1211月2026 12:25:02.975] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
+[1211月2026 12:25:03.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[1211月2026 12:25:03.027] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.036] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.043] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.054] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.065] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.071] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.113] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.1-1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.126] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.133] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.143] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.149] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.153] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.160] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.169] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 12:25:03.303] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[1211月2026 12:25:03.303] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 12:25:03.304] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 12:25:03.305] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 12:25:03.309] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.1 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config)
+[1211月2026 12:25:04.304] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[1211月2026 12:25:04.342] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --quickPlaySingleplayer, probe_frost, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release]
+[1211月2026 12:25:04.488] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.489] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.493] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.497] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.498] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.499] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.500] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.501] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:04.502] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 12:25:05.035] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu)
+[1211月2026 12:25:05.038] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer)
+[1211月2026 12:25:05.148] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen)
+[1211月2026 12:25:05.285] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[1211月2026 12:25:05.591] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[1211月2026 12:25:07.877] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 382 milliseconds
+[1211月2026 12:25:13.142] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[1211月2026 12:25:13.142] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[1211月2026 12:25:13.179] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[1211月2026 12:25:13.187] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[1211月2026 12:25:13.297] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[1211月2026 12:25:13.776] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[1211月2026 12:25:18.607] [Render thread/INFO] [se.mickelus.tetra.util.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[1211月2026 12:25:19.769] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[1211月2026 12:25:19.792] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[1211月2026 12:25:19.862] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[1211月2026 12:25:19.863] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[1211月2026 12:25:19.891] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[1211月2026 12:25:19.925] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[1211月2026 12:25:19.926] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[1211月2026 12:25:19.937] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[1211月2026 12:25:19.938] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[1211月2026 12:25:19.939] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[1211月2026 12:25:19.939] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[1211月2026 12:25:19.959] [Worker-Main-5/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod curios
+[1211月2026 12:25:19.966] [Worker-Main-5/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod patchouli
+[1211月2026 12:25:19.992] [Worker-Main-5/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[1211月2026 12:25:19.993] [Worker-Main-5/INFO] [com.goetyrevelation.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[1211月2026 12:25:20.230] [Worker-Main-6/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[1211月2026 12:25:20.335] [Worker-Main-7/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[1211月2026 12:25:20.447] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite goety_revelation:item/apocalyptium_ingot: [6, 7]
+[1211月2026 12:25:20.560] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[1211月2026 12:25:20.567] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[1211月2026 12:25:20.634] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[1211月2026 12:25:20.635] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[1211月2026 12:25:21.440] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[1211月2026 12:25:21.445] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[1211月2026 12:25:21.447] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[1211月2026 12:25:21.447] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[1211月2026 12:25:21.448] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[1211月2026 12:25:21.456] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[1211月2026 12:25:21.456] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[1211月2026 12:25:22.471] [Worker-Main-7/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[1211月2026 12:25:22.746] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[1211月2026 12:25:22.747] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[1211月2026 12:25:22.747] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[1211月2026 12:25:22.747] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[1211月2026 12:25:23.891] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[1211月2026 12:25:23.893] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[1211月2026 12:25:24.030] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[1211月2026 12:25:24.223] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[1211月2026 12:25:24.227] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[1211月2026 12:25:24.231] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[1211月2026 12:25:24.235] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[1211月2026 12:25:24.269] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[1211月2026 12:25:24.274] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[1211月2026 12:25:24.276] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[1211月2026 12:25:24.279] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[1211月2026 12:25:24.467] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[1211月2026 12:25:24.516] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[1211月2026 12:25:24.522] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[1211月2026 12:25:24.530] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[1211月2026 12:25:24.532] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[1211月2026 12:25:24.583] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[1211月2026 12:25:24.670] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[1211月2026 12:25:24.671] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[1211月2026 12:25:24.690] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatIndicatorStore/]: Loaded 2 stat indicators
+[1211月2026 12:25:24.709] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatBarStore/]: Loaded 17 stat bars
+[1211月2026 12:25:24.714] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatSorterStore/]: Loaded 1 stat sorters
+[1211月2026 12:25:24.716] [Render thread/INFO] [se.mickelus.tetra.items.modular.impl.holo.gui.craft.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[1211月2026 12:25:24.717] [Render thread/INFO] [se.mickelus.tetra.client.ToolActionIconStore/]: Loaded 7 tool action icons
+[1211月2026 12:25:24.803] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2329 jsons
+[1211月2026 12:25:24.805] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[1211月2026 12:25:26.549] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 3376 recipes
+[1211月2026 12:25:26.791] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2179 advancements
+[1211月2026 12:25:26.801] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[1211月2026 12:25:26.804] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[1211月2026 12:25:26.809] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[1211月2026 12:25:26.811] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[1211月2026 12:25:26.813] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[1211月2026 12:25:26.822] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[1211月2026 12:25:26.880] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[1211月2026 12:25:26.991] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[1211月2026 12:25:26.992] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[1211月2026 12:25:26.992] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[1211月2026 12:25:26.996] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[1211月2026 12:25:27.001] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[1211月2026 12:25:27.065] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[1211月2026 12:25:27.086] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[1211月2026 12:25:27.090] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[1211月2026 12:25:27.091] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[1211月2026 12:25:27.091] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[1211月2026 12:25:27.091] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[1211月2026 12:25:27.102] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[1211月2026 12:25:27.917] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[1211月2026 12:25:27.917] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[1211月2026 12:25:28.165] [Server thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[1211月2026 12:25:29.430] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[1211月2026 12:25:29.742] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：0%
+[1211月2026 12:25:29.950] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[1211月2026 12:25:29.953] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 510 ms
+[1211月2026 12:25:29.963] [Server thread/INFO] [io.redspace.ironslib.IronsLib/]: Successfully loaded Cache
+[1211月2026 12:25:29.990] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[1211月2026 12:25:30.104] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[1211月2026 12:25:30.106] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[1211月2026 12:25:30.702] [Render thread/INFO] [net.bettercombat.BetterCombatMod/]: Received config sync packet
+[1211月2026 12:25:30.733] [Render thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[1211月2026 12:25:31.113] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:6ab4c7ad] logged in with entity id 84 at (-4.5, 100.0, -4.5)
+[1211月2026 12:25:31.209] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev加入了游戏
+[1211月2026 12:25:31.265] [Server thread/INFO] [se.mickelus.tetra.data.DataManager/]: Sending data to client: Dev
+[1211月2026 12:25:31.271] [Render thread/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Handling spell config sync 0 files
+[1211月2026 12:25:31.291] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[1211月2026 12:25:31.336] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[1211月2026 12:25:31.477] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[1211月2026 12:25:31.477] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[1211月2026 12:25:31.478] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[1211月2026 12:25:31.479] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[1211月2026 12:25:31.479] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[1211月2026 12:25:31.479] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[1211月2026 12:25:31.516] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[1211月2026 12:25:31.517] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[1211月2026 12:25:31.518] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[1211月2026 12:25:31.525] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[1211月2026 12:25:31.542] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[1211月2026 12:25:31.603] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[1211月2026 12:25:31.605] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[1211月2026 12:25:31.606] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[1211月2026 12:25:31.607] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[1211月2026 12:25:31.610] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[1211月2026 12:25:31.655] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[1211月2026 12:25:31.665] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[1211月2026 12:25:31.667] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[1211月2026 12:25:31.667] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[1211月2026 12:25:31.667] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[1211月2026 12:25:31.667] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[1211月2026 12:25:31.668] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[1211月2026 12:25:31.674] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 58 advancements
+[1211月2026 12:25:31.685] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.002 ms
+[1211月2026 12:25:31.701] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.123 ms
+[1211月2026 12:25:31.751] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.895 ms
+[1211月2026 12:25:32.248] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 56.90 μs
+[1211月2026 12:25:32.248] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 42.30 μs
+[1211月2026 12:25:32.250] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 38.60 μs
+[1211月2026 12:25:32.250] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 78.70 μs
+[1211月2026 12:25:32.251] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 80.20 μs
+[1211月2026 12:25:32.252] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 71.80 μs
+[1211月2026 12:25:32.252] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[1211月2026 12:25:32.252] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[1211月2026 12:25:32.254] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 108.9 μs
+[1211月2026 12:25:32.255] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 179.5 μs
+[1211月2026 12:25:32.258] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 77.10 μs
+[1211月2026 12:25:32.630] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 你的游戏模式已被更新为旁观模式
+[1211月2026 12:25:32.943] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] MARK FROST_TP_START
+[1211月2026 12:25:41.811] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=67, z=11156} chunk=[512,697]
+[1211月2026 12:25:41.820] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,697] blocked=164 allowed=25920 body=25920 insideArena=0
+[1211月2026 12:25:41.927] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8189, y=69, z=11178} chunk=[512,698]
+[1211月2026 12:25:41.932] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,698] blocked=165 allowed=25936 body=25936 insideArena=0
+[1211月2026 12:25:41.983] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=67, z=11188} chunk=[512,699]
+[1211月2026 12:25:41.985] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,699] blocked=198 allowed=26048 body=26048 insideArena=0
+[1211月2026 12:25:42.041] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11152} chunk=[513,697]
+[1211月2026 12:25:42.043] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,697] blocked=156 allowed=25692 body=25692 insideArena=0
+[1211月2026 12:25:42.078] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] BOSS-CHECK center=BlockPos{x=8208, y=67, z=11168} height=102 below=Block{goety:freezing_lamp} at=Block{minecraft:air} above=Block{minecraft:air} space=true
+[1211月2026 12:25:42.083] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] BOSS-SPAWN uuid=8ad7c266-1a63-40bb-97d5-80b9631a91b6 center=BlockPos{x=8208, y=67, z=11168} dim=minecraft:overworld
+[1211月2026 12:25:42.102] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8212, y=64, z=11185} chunk=[513,698]
+[1211月2026 12:25:42.104] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,698] blocked=160 allowed=25950 body=25950 insideArena=0
+[1211月2026 12:25:42.149] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11184} chunk=[513,699]
+[1211月2026 12:25:42.150] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,699] blocked=196 allowed=25895 body=25895 insideArena=0
+[1211月2026 12:25:42.201] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=67, z=11156} chunk=[514,697]
+[1211月2026 12:25:42.205] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,697] blocked=196 allowed=25787 body=25787 insideArena=0
+[1211月2026 12:25:42.259] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=67, z=11168} chunk=[514,698]
+[1211月2026 12:25:42.261] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,698] blocked=191 allowed=26022 body=26022 insideArena=0
+[1211月2026 12:25:42.306] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=67, z=11188} chunk=[514,699]
+[1211月2026 12:25:42.307] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,699] blocked=174 allowed=26004 body=26004 insideArena=0
+[1211月2026 12:25:42.564] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11136} chunk=[513,696]
+[1211月2026 12:25:42.564] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,696] blocked=198 allowed=25758 body=25758 insideArena=0
+[1211月2026 12:25:42.602] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=63, z=11139} chunk=[514,696]
+[1211月2026 12:25:42.610] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,696] blocked=163 allowed=25761 body=25761 insideArena=0
+[1211月2026 12:25:42.645] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=76, z=11137} chunk=[515,696]
+[1211月2026 12:25:42.646] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,696] blocked=77 allowed=25919 body=25919 insideArena=0
+[1211月2026 12:25:42.677] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=67, z=11152} chunk=[515,697]
+[1211月2026 12:25:42.678] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,697] blocked=80 allowed=26038 body=26038 insideArena=0
+[1211月2026 12:25:42.716] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=71, z=11184} chunk=[515,698]
+[1211月2026 12:25:42.718] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,698] blocked=84 allowed=25943 body=25943 insideArena=0
+[1211月2026 12:25:42.764] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=67, z=11184} chunk=[515,699]
+[1211月2026 12:25:42.765] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,699] blocked=77 allowed=25968 body=25968 insideArena=0
+[1211月2026 12:25:42.874] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=67, z=11200} chunk=[512,700]
+[1211月2026 12:25:42.878] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,700] blocked=101 allowed=26055 body=26055 insideArena=0
+[1211月2026 12:25:42.981] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11200} chunk=[513,700]
+[1211月2026 12:25:42.982] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,700] blocked=104 allowed=26108 body=26108 insideArena=0
+[1211月2026 12:25:43.049] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=73, z=11209} chunk=[514,700]
+[1211月2026 12:25:43.051] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,700] blocked=72 allowed=26023 body=26023 insideArena=0
+[1211月2026 12:25:43.144] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=67, z=11152} chunk=[511,697]
+[1211月2026 12:25:43.145] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,697] blocked=197 allowed=25864 body=25864 insideArena=0
+[1211月2026 12:25:43.171] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=67, z=11168} chunk=[511,698]
+[1211月2026 12:25:43.173] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,698] blocked=193 allowed=25952 body=25952 insideArena=0
+[1211月2026 12:25:43.206] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8185, y=66, z=11201} chunk=[511,699]
+[1211月2026 12:25:43.207] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,699] blocked=164 allowed=25933 body=25933 insideArena=0
+[1211月2026 12:25:43.251] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=75, z=11200} chunk=[511,700]
+[1211月2026 12:25:43.252] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,700] blocked=78 allowed=26007 body=26007 insideArena=0
+[1211月2026 12:25:43.317] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=75, z=11200} chunk=[515,700]
+[1211月2026 12:25:43.318] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,700] blocked=196 allowed=25989 body=25989 insideArena=0
+[1211月2026 12:25:43.432] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=75, z=11136} chunk=[511,696]
+[1211月2026 12:25:43.433] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,696] blocked=178 allowed=25917 body=25917 insideArena=0
+[1211月2026 12:25:43.496] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=67, z=11136} chunk=[512,696]
+[1211月2026 12:25:43.497] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,696] blocked=201 allowed=25761 body=25761 insideArena=0
+[1211月2026 12:25:43.666] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 10675ms or 213 ticks behind
+[1211月2026 12:25:44.236] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8166, y=67, z=11165} chunk=[510,698]
+[1211月2026 12:25:44.240] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,698] blocked=72 allowed=25948 body=25948 insideArena=0
+[1211月2026 12:25:44.288] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8171, y=67, z=11200} chunk=[510,699]
+[1211月2026 12:25:44.289] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,699] blocked=80 allowed=26028 body=26028 insideArena=0
+[1211月2026 12:25:44.404] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8158, y=65, z=11211} chunk=[510,700]
+[1211月2026 12:25:44.412] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,700] blocked=198 allowed=26081 body=26081 insideArena=0
+[1211月2026 12:25:44.469] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8160, y=69, z=11153} chunk=[510,697]
+[1211月2026 12:25:44.469] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,697] blocked=68 allowed=25778 body=25778 insideArena=0
+[1211月2026 12:25:44.599] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8256, y=69, z=11153} chunk=[516,697]
+[1211月2026 12:25:44.601] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,697] blocked=173 allowed=25933 body=25933 insideArena=0
+[1211月2026 12:25:44.652] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8256, y=69, z=11181} chunk=[516,698]
+[1211月2026 12:25:44.654] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,698] blocked=175 allowed=25915 body=25915 insideArena=0
+[1211月2026 12:25:44.717] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8256, y=69, z=11188} chunk=[516,699]
+[1211月2026 12:25:44.718] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,699] blocked=202 allowed=26016 body=26016 insideArena=2
+[1211月2026 12:25:44.787] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8274, y=64, z=11147} chunk=[516,696]
+[1211月2026 12:25:44.812] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,696] blocked=205 allowed=25937 body=25937 insideArena=4
+[1211月2026 12:25:44.862] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8256, y=69, z=11200} chunk=[516,700]
+[1211月2026 12:25:44.864] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,700] blocked=127 allowed=18286 body=18286 insideArena=182
+[1211月2026 12:25:44.919] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8160, y=69, z=11136} chunk=[510,696]
+[1211月2026 12:25:44.920] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,696] blocked=83 allowed=25957 body=25957 insideArena=0
+[1211月2026 12:25:45.033] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=69, z=11218} chunk=[512,701]
+[1211月2026 12:25:45.034] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,701] blocked=184 allowed=26041 body=26041 insideArena=0
+[1211月2026 12:25:45.089] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=69, z=11220} chunk=[513,701]
+[1211月2026 12:25:45.090] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,701] blocked=185 allowed=26044 body=26044 insideArena=0
+[1211月2026 12:25:45.141] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8236, y=66, z=11232} chunk=[514,701]
+[1211月2026 12:25:45.142] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,701] blocked=203 allowed=25796 body=25796 insideArena=2
+[1211月2026 12:25:45.181] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=69, z=11216} chunk=[515,701]
+[1211月2026 12:25:45.182] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,701] blocked=130 allowed=18581 body=18581 insideArena=176
+[1211月2026 12:25:45.214] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8260, y=69, z=11219} chunk=[516,701]
+[1211月2026 12:25:45.216] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,701] blocked=1 allowed=5487 body=5487 insideArena=800
+[1211月2026 12:25:45.628] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8147, y=69, z=11134} chunk=[509,695]
+[1211月2026 12:25:45.630] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,695] blocked=98 allowed=16598 body=16598 insideArena=190
+[1211月2026 12:25:45.668] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8143, y=63, z=11141} chunk=[509,696]
+[1211月2026 12:25:45.668] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,696] blocked=196 allowed=25648 body=25648 insideArena=12
+[1211月2026 12:25:45.699] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8144, y=127, z=11152} chunk=[509,697]
+[1211月2026 12:25:45.699] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,697] blocked=183 allowed=25943 body=25943 insideArena=0
+[1211月2026 12:25:45.754] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8160, y=127, z=11122} chunk=[510,695]
+[1211月2026 12:25:45.756] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,695] blocked=192 allowed=25756 body=25756 insideArena=0
+[1211月2026 12:25:45.779] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=69, z=11120} chunk=[511,695]
+[1211月2026 12:25:45.780] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,695] blocked=81 allowed=26007 body=26007 insideArena=0
+[1211月2026 12:25:45.826] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8144, y=69, z=11168} chunk=[509,698]
+[1211月2026 12:25:45.827] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,698] blocked=183 allowed=26067 body=26067 insideArena=0
+[1211月2026 12:25:45.857] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8144, y=127, z=11184} chunk=[509,699]
+[1211月2026 12:25:45.859] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,699] blocked=196 allowed=25834 body=25834 insideArena=8
+[1211月2026 12:25:45.901] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=69, z=11121} chunk=[512,695]
+[1211月2026 12:25:45.903] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,695] blocked=91 allowed=25889 body=25889 insideArena=0
+[1211月2026 12:25:45.952] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=63, z=11116} chunk=[513,695]
+[1211月2026 12:25:45.952] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,695] blocked=94 allowed=25850 body=25850 insideArena=0
+[1211月2026 12:25:46.003] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8145, y=69, z=11202} chunk=[509,700]
+[1211月2026 12:25:46.003] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,700] blocked=115 allowed=17338 body=17338 insideArena=198
+[1211月2026 12:25:46.045] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=69, z=11121} chunk=[514,695]
+[1211月2026 12:25:46.046] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,695] blocked=73 allowed=25907 body=25907 insideArena=0
+[1211月2026 12:25:46.082] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8240, y=69, z=11120} chunk=[515,695]
+[1211月2026 12:25:46.083] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,695] blocked=202 allowed=25870 body=25870 insideArena=0
+[1211月2026 12:25:46.142] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8256, y=127, z=11122} chunk=[516,695]
+[1211月2026 12:25:46.143] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,695] blocked=115 allowed=17528 body=17528 insideArena=174
+[1211月2026 12:25:46.210] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8272, y=69, z=11140} chunk=[517,696]
+[1211月2026 12:25:46.210] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,696] blocked=14 allowed=8371 body=8371 insideArena=500
+[1211月2026 12:25:46.230] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8272, y=127, z=11152} chunk=[517,697]
+[1211月2026 12:25:46.232] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,697] blocked=124 allowed=15727 body=15727 insideArena=242
+[1211月2026 12:25:46.251] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8272, y=69, z=11168} chunk=[517,698]
+[1211月2026 12:25:46.253] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,698] blocked=136 allowed=16024 body=16024 insideArena=224
+[1211月2026 12:25:46.280] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8276, y=62, z=11123} chunk=[517,695]
+[1211月2026 12:25:46.281] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,695] blocked=20 allowed=4686 body=4686 insideArena=502
+[1211月2026 12:25:46.329] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=69, z=11216} chunk=[511,701]
+[1211月2026 12:25:46.330] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,701] blocked=202 allowed=26009 body=26009 insideArena=4
+[1211月2026 12:25:46.373] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8144, y=62, z=11227} chunk=[509,701]
+[1211月2026 12:25:46.374] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,701] blocked=16 allowed=4632 body=4632 insideArena=564
+[1211月2026 12:25:46.417] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8160, y=69, z=11223} chunk=[510,701]
+[1211月2026 12:25:46.418] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,701] blocked=113 allowed=17796 body=17796 insideArena=208
+[1211月2026 12:25:46.455] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8272, y=127, z=11184} chunk=[517,699]
+[1211月2026 12:25:46.456] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,699] blocked=18 allowed=8554 body=8554 insideArena=510
+[1211月2026 12:25:46.484] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,700] blocked=0 allowed=4776 body=4776 insideArena=872
+[1211月2026 12:25:46.516] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,701] blocked=0 allowed=2661 body=2661 insideArena=934
+[1211月2026 12:25:46.637] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=127, z=11232} chunk=[512,702]
+[1211月2026 12:25:46.639] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,702] blocked=128 allowed=15758 body=15758 insideArena=262
+[1211月2026 12:25:46.664] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=69, z=11232} chunk=[513,702]
+[1211月2026 12:25:46.665] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,702] blocked=138 allowed=16327 body=16327 insideArena=272
+[1211月2026 12:25:46.692] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=127, z=11232} chunk=[514,702]
+[1211月2026 12:25:46.693] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,702] blocked=17 allowed=8364 body=8364 insideArena=623
+[1211月2026 12:25:46.754] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8191, y=64, z=11248} chunk=[511,702]
+[1211月2026 12:25:46.755] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,702] blocked=14 allowed=8349 body=8349 insideArena=537
+[1211月2026 12:25:47.199] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8243, y=69, z=11232} chunk=[515,702]
+[1211月2026 12:25:47.200] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,702] blocked=1 allowed=4755 body=4755 insideArena=803
+[1211月2026 12:25:47.222] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,702] blocked=0 allowed=3123 body=3123 insideArena=1112
+[1211月2026 12:25:47.346] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,702] blocked=0 allowed=266 body=266 insideArena=1018
+[1211月2026 12:25:47.666] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[506,693] blocked=0 allowed=0 body=0 insideArena=24
+[1211月2026 12:25:47.713] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,692] blocked=0 allowed=0 body=0 insideArena=1073
+[1211月2026 12:25:47.739] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,693] blocked=0 allowed=0 body=0 insideArena=1085
+[1211月2026 12:25:47.766] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,692] blocked=0 allowed=0 body=0 insideArena=1208
+[1211月2026 12:25:47.812] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8142, y=62, z=11100} chunk=[508,693]
+[1211月2026 12:25:47.812] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,693] blocked=3 allowed=128 body=128 insideArena=1045
+[1211月2026 12:25:48.033] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,694] blocked=0 allowed=1 body=1 insideArena=629
+[1211月2026 12:25:48.046] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,694] blocked=0 allowed=2412 body=2412 insideArena=414
+[1211月2026 12:25:48.067] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,692] blocked=0 allowed=9 body=9 insideArena=987
+[1211月2026 12:25:48.090] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8161, y=63, z=11088} chunk=[509,693]
+[1211月2026 12:25:48.093] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,693] blocked=22 allowed=2748 body=2748 insideArena=446
+[1211月2026 12:25:48.114] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8159, y=91, z=11104} chunk=[509,694]
+[1211月2026 12:25:48.115] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,694] blocked=11 allowed=5284 body=5284 insideArena=336
+[1211月2026 12:25:48.902] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8167, y=68, z=11108} chunk=[510,694]
+[1211月2026 12:25:48.907] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,694] blocked=116 allowed=16162 body=16162 insideArena=190
+[1211月2026 12:25:48.952] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8176, y=69, z=11105} chunk=[511,694]
+[1211月2026 12:25:48.954] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,694] blocked=196 allowed=25388 body=25388 insideArena=10
+[1211月2026 12:25:49.017] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8208, y=71, z=11111} chunk=[513,694]
+[1211月2026 12:25:49.020] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,694] blocked=387 allowed=25800 body=25800 insideArena=0
+[1211月2026 12:25:49.055] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8224, y=127, z=11104} chunk=[514,694]
+[1211月2026 12:25:49.056] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,694] blocked=196 allowed=25569 body=25569 insideArena=8
+[1211月2026 12:25:49.074] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8240, y=68, z=11106} chunk=[515,694]
+[1211月2026 12:25:49.076] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,694] blocked=117 allowed=17291 body=17291 insideArena=194
+[1211月2026 12:25:49.113] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=127, z=11104} chunk=[512,694]
+[1211月2026 12:25:49.114] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,694] blocked=190 allowed=25854 body=25854 insideArena=0
+[1211月2026 12:25:49.141] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8160, y=62, z=11239} chunk=[510,702]
+[1211月2026 12:25:49.142] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,702] blocked=11 allowed=4509 body=4509 insideArena=666
+[1211月2026 12:25:49.174] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8259, y=62, z=11108} chunk=[516,694]
+[1211月2026 12:25:49.176] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,694] blocked=21 allowed=4973 body=4973 insideArena=440
+[1211月2026 12:25:49.185] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8282, y=61, z=11111} chunk=[517,694]
+[1211月2026 12:25:49.203] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,694] blocked=11 allowed=2944 body=2944 insideArena=702
+[1211月2026 12:25:49.320] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8121, y=62, z=11133} chunk=[507,695]
+[1211月2026 12:25:49.321] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,695] blocked=11 allowed=681 body=681 insideArena=402
+[1211月2026 12:25:49.338] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8132, y=61, z=11136} chunk=[508,695]
+[1211月2026 12:25:49.369] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,695] blocked=50 allowed=4388 body=4388 insideArena=275
+[1211月2026 12:25:50.149] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8171, y=62, z=11095} chunk=[510,693]
+[1211月2026 12:25:50.153] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,693] blocked=84 allowed=4610 body=4610 insideArena=785
+[1211月2026 12:25:50.427] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,703] blocked=0 allowed=0 body=0 insideArena=1168
+[1211月2026 12:25:50.458] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,704] blocked=0 allowed=0 body=0 insideArena=2
+[1211月2026 12:25:50.663] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8172, y=62, z=11084} chunk=[510,692]
+[1211月2026 12:25:50.670] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,692] blocked=30 allowed=1044 body=1044 insideArena=784
+[1211月2026 12:25:51.295] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8130, y=62, z=11151} chunk=[508,696]
+[1211月2026 12:25:51.295] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,696] blocked=27 allowed=7298 body=7298 insideArena=432
+[1211月2026 12:25:51.374] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8115, y=61, z=11152} chunk=[507,696]
+[1211月2026 12:25:51.376] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,696] blocked=13 allowed=2266 body=2266 insideArena=780
+[1211月2026 12:25:51.646] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,704] blocked=0 allowed=0 body=0 insideArena=1
+[1211月2026 12:25:51.739] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,703] blocked=0 allowed=0 body=0 insideArena=1016
+[1211月2026 12:25:51.768] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,702] blocked=0 allowed=0 body=0 insideArena=952
+[1211月2026 12:25:52.467] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8184, y=68, z=11099} chunk=[511,693]
+[1211月2026 12:25:52.477] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,693] blocked=91 allowed=6499 body=6499 insideArena=600
+[1211月2026 12:25:52.602] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,703] blocked=0 allowed=20 body=20 insideArena=998
+[1211月2026 12:25:52.632] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,701] blocked=0 allowed=13 body=13 insideArena=979
+[1211月2026 12:25:52.685] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[519,701] blocked=0 allowed=0 body=0 insideArena=8
+[1211月2026 12:25:54.075] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,703] blocked=0 allowed=1108 body=1108 insideArena=932
+[1211月2026 12:25:54.201] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,700] blocked=0 allowed=1111 body=1111 insideArena=930
+[1211月2026 12:25:54.875] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8149, y=62, z=11237} chunk=[509,702]
+[1211月2026 12:25:54.875] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,702] blocked=10 allowed=2267 body=2267 insideArena=738
+[1211月2026 12:25:54.927] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8292, y=63, z=11136} chunk=[518,696]
+[1211月2026 12:25:54.929] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,696] blocked=2 allowed=2971 body=2971 insideArena=670
+[1211月2026 12:25:54.952] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8299, y=67, z=11169} chunk=[518,697]
+[1211月2026 12:25:54.959] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,697] blocked=46 allowed=7660 body=7660 insideArena=584
+[1211月2026 12:25:54.974] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8288, y=68, z=11174} chunk=[518,698]
+[1211月2026 12:25:54.974] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,698] blocked=47 allowed=7930 body=7930 insideArena=580
+[1211月2026 12:25:54.990] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,699] blocked=0 allowed=2419 body=2419 insideArena=732
+[1211月2026 12:25:55.039] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8175, y=60, z=11257} chunk=[511,703]
+[1211月2026 12:25:55.058] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,703] blocked=16 allowed=2596 body=2596 insideArena=705
+[1211月2026 12:25:55.074] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8192, y=62, z=11258} chunk=[512,703]
+[1211月2026 12:25:55.074] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,703] blocked=78 allowed=7313 body=7313 insideArena=504
+[1211月2026 12:25:55.108] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11252} chunk=[513,703]
+[1211月2026 12:25:55.109] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,703] blocked=54 allowed=7909 body=7909 insideArena=639
+[1211月2026 12:25:55.129] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8173, y=62, z=11252} chunk=[510,703]
+[1211月2026 12:25:55.129] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[510,703] blocked=4 allowed=986 body=986 insideArena=862
+[1211月2026 12:25:55.143] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,703] blocked=0 allowed=2365 body=2365 insideArena=854
+[1211月2026 12:25:55.162] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[509,703] blocked=0 allowed=15 body=15 insideArena=1012
+[1211月2026 12:25:55.240] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8204, y=70, z=11093} chunk=[512,693]
+[1211月2026 12:25:55.254] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,693] blocked=326 allowed=14599 body=14599 insideArena=352
+[1211月2026 12:25:55.274] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8211, y=70, z=11102} chunk=[513,693]
+[1211月2026 12:25:55.293] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,693] blocked=160 allowed=15106 body=15106 insideArena=181
+[1211月2026 12:25:55.328] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8232, y=71, z=11103} chunk=[514,693]
+[1211月2026 12:25:55.360] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,693] blocked=27 allowed=7027 body=7027 insideArena=1137
+[1211月2026 12:25:55.397] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8241, y=60, z=11098} chunk=[515,693]
+[1211月2026 12:25:55.408] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,693] blocked=13 allowed=4550 body=4550 insideArena=1002
+[1211月2026 12:25:55.422] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8256, y=61, z=11092} chunk=[516,693]
+[1211月2026 12:25:55.430] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,693] blocked=59 allowed=1877 body=1877 insideArena=1082
+[1211月2026 12:25:55.447] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,693] blocked=0 allowed=73 body=73 insideArena=769
+[1211月2026 12:25:55.521] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,693] blocked=0 allowed=0 body=0 insideArena=1134
+[1211月2026 12:25:55.559] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8288, y=55, z=11120} chunk=[518,694]
+[1211月2026 12:25:55.560] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,694] blocked=23 allowed=22 body=22 insideArena=1142
+[1211月2026 12:25:55.583] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8288, y=62, z=11123} chunk=[518,695]
+[1211月2026 12:25:55.583] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,695] blocked=7 allowed=1199 body=1199 insideArena=1057
+[1211月2026 12:25:55.673] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8128, y=62, z=11156} chunk=[508,697]
+[1211月2026 12:25:55.674] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,697] blocked=125 allowed=14624 body=14624 insideArena=190
+[1211月2026 12:25:55.721] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8128, y=68, z=11174} chunk=[508,698]
+[1211月2026 12:25:55.721] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,698] blocked=130 allowed=14980 body=14980 insideArena=250
+[1211月2026 12:25:55.747] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8130, y=63, z=11186} chunk=[508,699]
+[1211月2026 12:25:55.748] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,699] blocked=7 allowed=6908 body=6908 insideArena=567
+[1211月2026 12:25:55.761] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8143, y=69, z=11203} chunk=[508,700]
+[1211月2026 12:25:55.761] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,700] blocked=1 allowed=4242 body=4242 insideArena=592
+[1211月2026 12:25:55.810] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8141, y=62, z=11220} chunk=[508,701]
+[1211月2026 12:25:55.810] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,701] blocked=3 allowed=2129 body=2129 insideArena=818
+[1211月2026 12:25:55.818] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,702] blocked=0 allowed=84 body=84 insideArena=1004
+[1211月2026 12:25:55.839] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,703] blocked=0 allowed=0 body=0 insideArena=1003
+[1211月2026 12:25:55.886] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8181, y=59, z=11078} chunk=[511,692]
+[1211月2026 12:25:55.890] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,692] blocked=7 allowed=2010 body=2010 insideArena=1146
+[1211月2026 12:25:56.030] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8115, y=62, z=11159} chunk=[507,697]
+[1211月2026 12:25:56.031] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,697] blocked=10 allowed=6879 body=6879 insideArena=312
+[1211月2026 12:25:56.107] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[511,704] blocked=0 allowed=0 body=0 insideArena=22
+[1211月2026 12:25:56.176] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8115, y=62, z=11182} chunk=[507,698]
+[1211月2026 12:25:56.177] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,698] blocked=8 allowed=7363 body=7363 insideArena=386
+[1211月2026 12:25:56.202] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8115, y=62, z=11184} chunk=[507,699]
+[1211月2026 12:25:56.202] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,699] blocked=5 allowed=1935 body=1935 insideArena=706
+[1211月2026 12:25:56.232] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8201, y=67, z=11074} chunk=[512,692]
+[1211月2026 12:25:56.232] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[512,692] blocked=89 allowed=7285 body=7285 insideArena=186
+[1211月2026 12:25:56.264] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=MutableBlockPos{x=8208, y=67, z=11074} chunk=[513,692]
+[1211月2026 12:25:56.265] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[513,692] blocked=105 allowed=7723 body=7723 insideArena=387
+[1211月2026 12:25:56.332] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,700] blocked=0 allowed=726 body=726 insideArena=794
+[1211月2026 12:25:56.385] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,701] blocked=0 allowed=4 body=4 insideArena=892
+[1211月2026 12:25:56.415] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,702] blocked=0 allowed=0 body=0 insideArena=860
+[1211月2026 12:25:56.442] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,703] blocked=0 allowed=0 body=0 insideArena=826
+[1211月2026 12:25:56.513] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-BLOCK-SAMPLE pos=BlockPos{x=8230, y=71, z=11081} chunk=[514,692]
+[1211月2026 12:25:56.525] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,692] blocked=7 allowed=2257 body=2257 insideArena=1708
+[1211月2026 12:25:56.549] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[515,692] blocked=0 allowed=1074 body=1074 insideArena=1348
+[1211月2026 12:25:56.584] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[516,692] blocked=0 allowed=6 body=6 insideArena=1013
+[1211月2026 12:25:56.614] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[517,692] blocked=0 allowed=0 body=0 insideArena=1070
+[1211月2026 12:25:56.653] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[518,692] blocked=0 allowed=0 body=0 insideArena=1254
+[1211月2026 12:25:56.681] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[508,704] blocked=0 allowed=0 body=0 insideArena=2
+[1211月2026 12:25:56.766] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[507,704] blocked=0 allowed=0 body=0 insideArena=27
+[1211月2026 12:25:56.829] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[519,694] blocked=0 allowed=0 body=0 insideArena=18
+[1211月2026 12:25:57.019] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[519,693] blocked=0 allowed=0 body=0 insideArena=1
+[1211月2026 12:25:58.039] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[514,691] blocked=0 allowed=0 body=0 insideArena=3
+[1211月2026 12:25:58.284] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[506,698] blocked=0 allowed=0 body=0 insideArena=5
+[1211月2026 12:25:58.549] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[506,703] blocked=0 allowed=0 body=0 insideArena=53
+[1211月2026 12:26:00.592] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] MARK FROST_TP_DONE
+[1211月2026 12:26:08.698] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (probe_frost): All chunks are saved
+[1211月2026 12:26:08.700] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[1211月2026 12:26:08.700] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[1211月2026 12:26:08.700] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[1211月2026 12:26:08.700] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[1211月2026 12:26:08.701] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] SAVE flushed
+[1211月2026 12:26:08.725] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5085ms or 101 ticks behind
+[1211月2026 12:26:10.640] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] MARK FROST_SESSION_END

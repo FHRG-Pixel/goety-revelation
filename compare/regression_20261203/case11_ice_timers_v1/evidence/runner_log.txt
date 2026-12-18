@@ -1,0 +1,23 @@
+﻿14:25:32 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c11_ice_v1
+14:25:33 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case11_ice_timers_v1\evidence\world_backup_before.zip
+14:25:34 LAUNCH case=11 world=reg_c11_ice_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case11_ice_timers_v1\launch_logs\phaseA
+14:25:48 PID=25524
+14:25:50 HWND=7603250
+14:26:21 READY_A
+14:26:24 SHOT 00_ready
+14:26:31 SHOT 01_after_cast
+14:26:34 INJECTED
+14:26:34 STOP_GRACEFUL A
+14:26:42 COPIED latest.log A
+14:26:42 COPIED debug.log A
+14:26:42 LAUNCH case=11 world=reg_c11_ice_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case11_ice_timers_v1\launch_logs\phaseB
+14:26:56 PID=14832
+14:26:58 HWND=20972598
+14:27:27 READY_B
+14:27:28 SHOT 02_reload
+14:27:36 SHOT 03_reload_after_wait
+14:27:38 STOP_GRACEFUL B
+14:27:45 COPIED latest.log B
+14:27:45 COPIED debug.log B
+14:27:45 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c11_ice_v1
+14:27:45 RUNNER_DONE

@@ -1,0 +1,200 @@
+﻿[1211月2026 13:08:57.988] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BOOT world=minecraft:the_nether player=Dev
+[1211月2026 13:09:00.539] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PURGE oldDummies=0 hellfire=0
+[1211月2026 13:09:00.543] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] SETUP dummyA=true dummyB=true
+[1211月2026 13:09:00.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:valettein attackDamage=16.0 attackSpeed=1.4000000953674316 entityReach=5.0 blockReach=5.0
+[1211月2026 13:09:01.239] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:gungnir attackDamage=22.0 attackSpeed=1.0999999046325684 entityReach=5.0 blockReach=5.0
+[1211月2026 13:09:01.658] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:ender_keeper_sword attackDamage=25.0 attackSpeed=0.5 entityReach=8.0 blockReach=5.0
+[1211月2026 13:09:02.041] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:broken_ender_keeper attackDamage=2.0 attackSpeed=0.5 entityReach=5.0 blockReach=5.0
+[1211月2026 13:09:02.480] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:eerie_axe attackDamage=9.0 attackSpeed=1.0 entityReach=5.0 blockReach=8.0
+[1211月2026 13:09:02.827] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:venomous_spider_whip attackDamage=5.0 attackSpeed=1.7999999523162842 entityReach=5.0 blockReach=5.0
+[1211月2026 13:09:03.231] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WEAPON goety_revelation:spectre_whip attackDamage=6.0 attackSpeed=1.7999999523162842 entityReach=5.0 blockReach=5.0
+[1211月2026 13:09:03.529] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BATCH1-DONE
+[1211月2026 13:09:03.684] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] THROW spectral=false baseDamage=5.0
+[1211月2026 13:09:03.755] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=trident target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=25.0
+[1211月2026 13:09:03.770] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=trident direct=false target=probe_dummy_a amount=25.0 invuln=20 health=775.0
+[1211月2026 13:09:03.839] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:03.840] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=739.48
+[1211月2026 13:09:04.296] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:04.296] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=703.95996
+[1211月2026 13:09:04.729] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] THROW spectral=true baseDamage=0.0
+[1211月2026 13:09:04.789] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:04.790] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=764.48
+[1211月2026 13:09:05.312] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:05.312] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=728.95996
+[1211月2026 13:09:05.789] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:05.790] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=693.43994
+[1211月2026 13:09:06.274] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:06.275] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=657.9199
+[1211月2026 13:09:06.786] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=goety.hellfire target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=35.52
+[1211月2026 13:09:06.787] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=goety.hellfire direct=false target=probe_dummy_a amount=35.52 invuln=20 health=622.3999
+[1211月2026 13:09:06.794] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PURGE oldDummies=0 hellfire=5
+[1211月2026 13:09:06.794] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BATCH2-DONE
+[1211月2026 13:09:08.824] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PIERCER enchantRegistered=true
+[1211月2026 13:09:09.872] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:09.873] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=792.0
+[1211月2026 13:09:09.874] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:09.874] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=784.0
+[1211月2026 13:09:09.874] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PIERCER-L10 twice-in-tick hits=2 invulnAfter=0
+[1211月2026 13:09:11.166] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:11.166] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=792.0
+[1211月2026 13:09:11.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PIERCER-CONTROL twice-in-tick hits=1 invulnAfter=20
+[1211月2026 13:09:11.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BATCH3-DONE
+[1211月2026 13:09:11.418] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] NEEDLE-ON armorPenetration=1.7 enchantmentPiercing=1.5
+[1211月2026 13:09:11.419] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_b armorReduction=5.76 enchantReduction=1.4335998 newDamage=0.80639994
+[1211月2026 13:09:11.420] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_b amount=5.5551996 invuln=20 health=794.4448
+[1211月2026 13:09:12.470] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] NEEDLE-OFF armorPenetration=1.0 enchantmentPiercing=1.0
+[1211月2026 13:09:12.471] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_b armorReduction=5.76 enchantReduction=1.4335998 newDamage=0.80639994
+[1211月2026 13:09:12.471] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_b amount=0.80639994 invuln=20 health=799.1936
+[1211月2026 13:09:13.515] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BATCH4-DONE
+[1211月2026 13:09:15.866] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:15.866] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=792.0
+[1211月2026 13:09:15.867] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:15.867] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=788.0
+[1211月2026 13:09:15.881] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#0 healthBefore=800.0 healthAfter=764.36005 maxBefore=800.0 maxAfter=784.0 cursed=true damageEvents=2
+[1211月2026 13:09:16.418] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:16.419] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=756.36005
+[1211月2026 13:09:16.420] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#1 healthBefore=764.36005 healthAfter=733.66925 maxBefore=784.0 maxAfter=768.0 cursed=true damageEvents=1
+[1211月2026 13:09:16.965] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:16.965] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=725.66925
+[1211月2026 13:09:16.966] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#2 healthBefore=733.66925 healthAfter=703.8992 maxBefore=768.0 maxAfter=752.0 cursed=true damageEvents=1
+[1211月2026 13:09:17.519] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:17.519] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=695.8992
+[1211月2026 13:09:17.519] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#3 healthBefore=703.8992 healthAfter=695.8992 maxBefore=752.0 maxAfter=752.0 cursed=true damageEvents=1
+[1211月2026 13:09:18.066] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:18.066] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=687.8992
+[1211月2026 13:09:18.067] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#4 healthBefore=695.8992 healthAfter=667.2622 maxBefore=752.0 maxAfter=736.0 cursed=true damageEvents=1
+[1211月2026 13:09:18.616] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:18.616] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=659.2622
+[1211月2026 13:09:18.618] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#5 healthBefore=667.2622 healthAfter=659.2622 maxBefore=736.0 maxAfter=736.0 cursed=true damageEvents=1
+[1211月2026 13:09:19.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:19.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=651.2622
+[1211月2026 13:09:19.168] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:19.169] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=647.2622
+[1211月2026 13:09:19.169] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#6 healthBefore=659.2622 healthAfter=627.84436 maxBefore=736.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:19.718] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:19.720] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=619.84436
+[1211月2026 13:09:19.720] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#7 healthBefore=627.84436 healthAfter=619.84436 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:20.266] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:20.266] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=611.84436
+[1211月2026 13:09:20.267] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#8 healthBefore=619.84436 healthAfter=593.4891 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:20.816] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:20.817] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=585.4891
+[1211月2026 13:09:20.817] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#9 healthBefore=593.4891 healthAfter=585.4891 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:21.368] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:21.368] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=577.4891
+[1211月2026 13:09:21.369] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:21.369] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=573.4891
+[1211月2026 13:09:21.369] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#10 healthBefore=585.4891 healthAfter=556.2844 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:21.916] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:21.917] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=548.2844
+[1211月2026 13:09:21.917] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#11 healthBefore=556.2844 healthAfter=548.2844 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:22.467] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:22.468] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=540.2844
+[1211月2026 13:09:22.470] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#12 healthBefore=548.2844 healthAfter=540.2844 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:23.018] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:23.019] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=532.2844
+[1211月2026 13:09:23.020] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#13 healthBefore=540.2844 healthAfter=532.2844 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:23.566] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:23.566] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=524.2844
+[1211月2026 13:09:23.567] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#14 healthBefore=532.2844 healthAfter=508.5559 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:24.116] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:24.116] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=500.5559
+[1211月2026 13:09:24.116] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#15 healthBefore=508.5559 healthAfter=500.5559 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:24.664] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:24.665] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=492.5559
+[1211月2026 13:09:24.665] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#16 healthBefore=500.5559 healthAfter=492.5559 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:25.217] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:25.217] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=484.5559
+[1211月2026 13:09:25.217] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#17 healthBefore=492.5559 healthAfter=484.5559 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:25.766] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:25.767] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=476.5559
+[1211月2026 13:09:25.768] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:25.768] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=472.5559
+[1211月2026 13:09:25.768] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#18 healthBefore=484.5559 healthAfter=458.37924 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:26.315] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:26.317] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=450.37924
+[1211月2026 13:09:26.317] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#19 healthBefore=458.37924 healthAfter=450.37924 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:26.866] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:26.867] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=442.37924
+[1211月2026 13:09:26.867] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#20 healthBefore=450.37924 healthAfter=442.37924 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:27.417] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:27.418] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=434.37924
+[1211月2026 13:09:27.418] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#21 healthBefore=442.37924 healthAfter=434.37924 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:27.966] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:27.967] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=426.37924
+[1211月2026 13:09:27.967] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:27.968] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=422.37924
+[1211月2026 13:09:27.968] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#22 healthBefore=434.37924 healthAfter=409.7079 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:28.516] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:28.516] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=401.7079
+[1211月2026 13:09:28.516] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:28.516] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=397.7079
+[1211月2026 13:09:28.517] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#23 healthBefore=409.7079 healthAfter=385.77667 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:29.070] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:29.070] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=377.77667
+[1211月2026 13:09:29.071] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#24 healthBefore=385.77667 healthAfter=366.4434 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:29.619] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:29.621] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=358.4434
+[1211月2026 13:09:29.622] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:29.622] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=354.4434
+[1211月2026 13:09:29.623] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#25 healthBefore=366.4434 healthAfter=343.8101 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:30.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:30.167] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=335.8101
+[1211月2026 13:09:30.168] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:30.168] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=331.8101
+[1211月2026 13:09:30.168] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#26 healthBefore=343.8101 healthAfter=321.8558 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:30.716] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:30.717] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=313.8558
+[1211月2026 13:09:30.718] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:30.718] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=309.8558
+[1211月2026 13:09:30.718] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#27 healthBefore=321.8558 healthAfter=300.56015 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:31.266] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:31.267] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=292.56015
+[1211月2026 13:09:31.267] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#28 healthBefore=300.56015 healthAfter=292.56015 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:31.814] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:31.814] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=284.56015
+[1211月2026 13:09:31.815] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#29 healthBefore=292.56015 healthAfter=284.56015 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:32.367] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:32.368] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=276.56015
+[1211月2026 13:09:32.368] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#30 healthBefore=284.56015 healthAfter=276.56015 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:32.917] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:32.918] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=268.56015
+[1211月2026 13:09:32.919] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:32.919] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=264.56015
+[1211月2026 13:09:32.920] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#31 healthBefore=276.56015 healthAfter=256.62335 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:33.466] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:33.467] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=248.62335
+[1211月2026 13:09:33.467] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:33.467] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=244.62335
+[1211月2026 13:09:33.468] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#32 healthBefore=256.62335 healthAfter=237.28465 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:34.016] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:34.016] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=229.28465
+[1211月2026 13:09:34.017] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#33 healthBefore=237.28465 healthAfter=229.28465 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:34.566] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:34.567] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=221.28465
+[1211月2026 13:09:34.567] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:34.567] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=217.28465
+[1211月2026 13:09:34.567] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#34 healthBefore=229.28465 healthAfter=210.76611 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:35.116] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:35.116] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=202.76611
+[1211月2026 13:09:35.117] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:35.117] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=198.76611
+[1211月2026 13:09:35.118] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#35 healthBefore=210.76611 healthAfter=192.80313 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:35.668] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:35.669] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=184.80313
+[1211月2026 13:09:35.669] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#36 healthBefore=192.80313 healthAfter=184.80313 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:36.217] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:36.217] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=176.80313
+[1211月2026 13:09:36.218] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#37 healthBefore=184.80313 healthAfter=176.80313 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=1
+[1211月2026 13:09:36.765] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:36.765] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=168.80313
+[1211月2026 13:09:36.766] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:36.766] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=164.80313
+[1211月2026 13:09:36.767] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#38 healthBefore=176.80313 healthAfter=159.85904 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:37.317] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=player target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=8.0
+[1211月2026 13:09:37.318] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=player direct=true target=probe_dummy_a amount=8.0 invuln=20 health=151.85904
+[1211月2026 13:09:37.318] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-PRE src=magic target=probe_dummy_a armorReduction=0.0 enchantReduction=0.0 newDamage=4.0
+[1211月2026 13:09:37.318] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] DMG-POST src=magic direct=true target=probe_dummy_a amount=4.0 invuln=20 health=147.85904
+[1211月2026 13:09:37.319] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] VALETTEIN hit#39 healthBefore=159.85904 healthAfter=143.42328 maxBefore=720.0 maxAfter=720.0 cursed=true damageEvents=2
+[1211月2026 13:09:37.867] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BATCH5-DONE
+[1211月2026 13:09:37.868] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PROBE-DONE

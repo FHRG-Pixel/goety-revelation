@@ -1,0 +1,46 @@
+﻿[10:38:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] READY1
+[10:38:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:setup]
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:setup
+[10:38:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] READ_PLAYER_DONE
+[10:38:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] SETUP_DONE
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] HP 20.0f | INV [{Slot:0b,count:5,id:"minecraft:diamond"}]
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] EFF [{amplifier:10b,duration:1,id:"minecraft:instant_health","neoforge:cures":["protected_by_totem","milk"],show_icon:0b,show_particles:0b}]
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"620b5024-a4ec-4add-916d-8335c727c440","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] READ_PLAYER_DONE
+[10:38:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] SETUP_DONE
+[10:38:27] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 87 advancements
+[10:38:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:read_player]
+[10:38:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:read_player
+[10:38:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] READ_PLAYER_DONE
+[10:38:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] HP 11.5f | INV [{Slot:0b,count:5,id:"minecraft:diamond"}]
+[10:38:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] EFF 
+[10:38:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ATT_ITEM [{components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"620b5024-a4ec-4add-916d-8335c727c440","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"},{}]
+[10:38:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] READ_PLAYER_DONE
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:hit]
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:hit
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev被僵尸使用的魔法杀死了
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev被僵尸使用的魔法杀死了
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev死了
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] HIT_DONE
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev死了
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] HIT_DONE
+[10:38:31] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 127 advancements
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c2:hit]
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c2:hit
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev被僵尸使用的魔法杀死了
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev被僵尸使用的魔法杀死了
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dev死了
+[10:38:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C2] HIT_DONE
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev死了
+[10:38:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C2] HIT_DONE
+[10:38:31] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 127 advancements
+[10:38:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] SCAN_BEGIN
+[10:38:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] HAS_diamond
+[10:38:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C2] SCAN_END
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] SCAN_BEGIN
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] ITEM_COUNT 1
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] DROP {count:5,id:"minecraft:diamond"}
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] HAS_diamond
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] PLAYER_HP 0.0f
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C2] PLAYER_EFF 
+[10:38:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C2] SCAN_END

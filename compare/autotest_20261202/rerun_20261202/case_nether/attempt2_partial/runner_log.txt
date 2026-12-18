@@ -1,0 +1,11 @@
+﻿04:03:38 START tag=AT_NT world=at_nether_20261202
+04:03:53 PID=27220
+04:04:58 SHOT 01_boss_spawned
+04:05:13 FOCUS target=45090556 foreground=45090556 match=True
+04:05:25 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_nether\shots\01_boss_spawned.png
+04:05:25 SNAP FG_PID=27220 IS_MC=True MINIMIZED=False
+04:07:53 MONITOR_END done=False
+04:07:53 STOP_GRACEFUL
+04:07:59 COPIED latest.log
+04:07:59 COPIED debug.log
+04:07:59 RUNNER_DONE

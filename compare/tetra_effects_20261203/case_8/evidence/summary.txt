@@ -1,0 +1,6 @@
+﻿case=8
+world=att_c8_v2
+item=[02:12:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":897,"tetra:legacy_tag":{id:"804ce783-8c3b-44de-9d8f-a86cfb477857","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_goety_revelation_doom_medal"}},count:1,id:"tetra:modular_sword"}
+target_hp_before=300 target_hp_after= death_time=
+target_gone_after_1_5s=True
+control_hp_before=1000 control_hp_after=999.06 control_present_hp=999.06

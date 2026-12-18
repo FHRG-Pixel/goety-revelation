@@ -1,0 +1,32 @@
+﻿03:54:47 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_verify_mbve_v1
+03:54:50 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_verify_mbve\evidence\world_backup_before.zip
+03:54:50 LAUNCH world=att_verify_mbve_v1
+03:55:02 PID=30472
+03:55:05 HWND=40043784
+03:55:05 WAIT_READY
+03:55:34 READY
+03:55:38 ITEM1 case12 (soul_ruby / mysterious_blade)
+03:55:40 ITEM1_ITEM [03:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"f8d26439-14f9-463c-8f60-1a2446179ac0","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+03:55:42 ITEM1_BASE_HP 1024
+03:55:43 ITEM1_HIT_HP 1012.16
+03:55:43 ITEM1_DAMAGE 11.84
+03:55:43 ITEM2 diag13b (att_void_test / void_echo 100%)
+03:55:44 ITEM2_ITEM [03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"f31d37a3-88f1-4599-848e-84670876e137","sword/basic_blade_material":"basic_blade/att_void_test","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+03:55:46 ITEM2_HIT_DURATION 100
+03:55:46 ITEM2_HIT_EFF [03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b},{duration:100,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:55:52 ITEM2_AFTER4S_DURATION 
+03:55:52 ITEM2_AFTER4S_EFF [03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+03:55:52 CLEANUP
+03:55:54 STOP_GRACEFUL
+03:56:00 COPIED latest.log
+03:56:00 COPIED debug.log
+03:56:00 SUMMARY world=att_verify_mbve_v1
+03:56:00 SUMMARY item1_case=12 socket=socket_gr_soul_ruby level=20
+03:56:00 SUMMARY item1_baseline_hp=1024 item1_hit_hp=1012.16 item1_damage=11.84
+03:56:00 SUMMARY item1_item=[03:55:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"f8d26439-14f9-463c-8f60-1a2446179ac0","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+03:56:00 SUMMARY item2_case=13 blade=att_void_test void_echo=100%
+03:56:00 SUMMARY item2_item=[03:55:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":155,"tetra:legacy_tag":{id:"f31d37a3-88f1-4599-848e-84670876e137","sword/basic_blade_material":"basic_blade/att_void_test","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+03:56:00 SUMMARY item2_hit_duration=100 item2_hit_eff=[03:55:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b},{duration:100,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:56:00 SUMMARY item2_after4s_duration= item2_after4s_eff=[03:55:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF 
+03:56:00 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_verify_mbve_v1
+03:56:00 RUNNER_DONE

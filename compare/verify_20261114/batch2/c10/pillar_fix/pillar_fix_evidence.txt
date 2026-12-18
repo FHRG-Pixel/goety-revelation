@@ -1,0 +1,128 @@
+C10 冰柱 ritualPillar 同步修复与复测（pillar_fix） — frostyard_probe2
+==================================================================
+时间：2026-11-14 19:26–20:20；frostyard_probe2（F3 确认 `minecraft:overworld`）；生存模式
+环境：1.21.1-NeoForge_21.1.265
+jar：改前 16,261,170 B / SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43
+     改后 16,261,687 B / SHA1 9D038C43D2E3B3F253F3A55E5155C5CA6BCC2ACE（四处一致）
+编译：`gradlew build` BUILD SUCCESSFUL（2 条 `EventBusSubscriber` 过时 API 警告，与本次改动无关）
+
+一、方案选择（二选一）
+--------------------
+采用方案 A：`SynchedEntityData` 布尔量 `DATA_RITUAL_PILLAR`。
+理由：
+1. 原版标准同步通道，实体开始被客户端追踪与数据变更时自动下发，无需自定义包；
+2. 旧存档兼容：`addAdditionalSaveData`/`readAdditionalSaveData` 保留原键
+   `HermitRitualPillar`，读档时把 NBT 值写回同步数据，客户端随即得到正确值；
+3. 改动量最小（1 个 accessor + defineSynchedData + 读写封装），
+   不需要覆写 `getAddEntityPacket()` 或维护自定义 payload。
+放弃方案 B（`getAddEntityPacket` 携带标记）：需要自定义包/覆写方法，
+客户端实体更新路径更易漏（尤其是运行期 `setRitualPillar` 切换时），代码量更大。
+
+代码改动（`HermitGlacialWall.java`）：
+- 新增 `DATA_RITUAL_PILLAR = SynchedEntityData.defineId(...BOOLEAN)`；
+- `defineSynchedData(builder)` 中 `builder.define(DATA_RITUAL_PILLAR, false)`；
+- `setRitualPillar(int)` → `setRitualPillarState(true)` → 同时写字段与 `entityData`；
+- `isRitualPillar()` / `getPillarScale()` / `aiStep` 守卫均读同步值；
+- `readAdditionalSaveData` 用 `setRitualPillarState(tag.getBoolean("HermitRitualPillar"))`；
+- `addAdditionalSaveData` 键不变。
+- 客户端 `getPillarScale()` 与 `HermitGlacialWallRenderer` 三个分支语义未改，仅取值来源改为同步数据。
+
+二、对照场景重建（命令交付，与上轮同机位）
+----------------------------------------
+- 先 `/kill @e[type=goety_revelation:hermit_glacial_wall]` 与
+  `/kill @e[type=goety_revelation:ice_hermit,tag=c10p_owner]`，`/time set noon`、`/weather clear`。
+- Owner（NoAI 冰霜隐士）：
+  `/summon goety_revelation:ice_hermit 8228.5 67 11196.5 {UUID:[I;631800944,1248281165,-1474633909,547908188],
+   Tags:["c10p_owner"],NoAI:1b,Silent:1b,PersistenceRequired:1b,Invulnerable:1b}`
+- 仪式柱：
+  `/summon goety_revelation:hermit_glacial_wall 8227.0 67.0625 11189.5 {Owner:[I;631800944,1248281165,-1474633909,547908188],
+   HermitRitualPillar:1b,HermitRitualIndex:0,NoAI:1b,Silent:1b,PersistenceRequired:1b,Invulnerable:1b,LifeSpan:100000}`
+- 普通柱：同上，改为 `HermitRitualPillar:0b,HermitRitualIndex:-1`，坐标 `8230.0 67.0625 11189.5`。
+- 观察点 `(8228.5, 68.5, 11193.5)`：与两柱水平距离均 4.27 格（等距），同朝向、同 Age（出土完成后）。
+- 另取中景 `(8228.5, 70.5, 11197.5, 180, 0)` 用于像素测量（两柱等距 8.14 格、模型完整入画）。
+
+三、服务端 NBT 回读
+------------------
+`/execute as @e[type=goety_revelation:hermit_glacial_wall] run data get entity @s Pos`
+→ 只有两根：`[8227.0d, 67.0625d, 11189.5d]`、`[8230.0d, 67.0625d, 11189.5d]`。
+`/data get entity @e[type=...,sort=nearest,limit=1,x=8227.0,y=67.0,z=11189.5,distance=..1.0] HermitRitualPillar` → `1b`
+`/data get entity @e[type=...,sort=nearest,limit=1,x=8230.0,y=67.0,z=11189.5,distance=..1.0] HermitRitualPillar` → `0b`
+
+四、客户端渲染结果（判据通过）
+----------------------------
+1. 仪式柱：模型放大、专属贴图出现（深蓝碎冰纹理，`revelationfix:...glacial_wall.png`），
+   与普通柱的浅蓝冰面明显不同；普通柱保持原版 1.0 外观。
+2. 锁链：读档后 Owner 入画时，仪式柱与冰霜隐士之间出现带链条纹理的蓝色 `chain.png` 光带
+   （`pf_50_reload_pair.png`、`pf_52_reload_nbt2.png`），流动方向随 Age 推进。
+   说明：前几次近景未拍到，是召唤的 NoAI 冰霜隐士仍在自行位移
+   （放置 `8224/11189.5` 后 1 s 回读 `[8223.58, 67.0, 11193.32]`）跑出画面，不是锁链分支未执行；
+   读档后它落在画面右侧，锁链完整可见。
+3. F3+B 同框（`pf_11_hitbox_near.png`、`pf_18_mid_hitbox_clean.png`）：
+   仪式柱模型明显超出自身白色碰撞箱；普通柱模型与碰撞箱严格重合。
+   注意：`getPillarScale()` 只作用于渲染（`pose.scale`），不改实体尺寸，
+   所以两根柱的碰撞箱投影尺寸本来就相同，不能拿碰撞箱尺寸判定比例。
+
+五、像素测量（`pf_18_mid_hitbox_clean.png`，网格放大图 `pf_18_grid.png`）
+---------------------------------------------------------------------
+测量方法：中景等距机位，按行/列统计较背景（天空/雪地）差异的连续像素段，配合 3× 网格读边界。
+| 对象 | 宽 (px) | 高 (px) | 说明 |
+|---|---|---|---|
+| 仪式柱模型 | 58（x≈333–390） | 190（y≈120–310） | 深色专属贴图，边缘抗锯齿计入 |
+| 普通柱模型/碰撞箱 | 42–43（x≈474–516） | 144（y≈166–310） | 白色碰撞箱与模型重合 |
+
+- 宽比 58 / 43 ≈ **1.35**；高比 190 / 144 ≈ **1.32**；
+- 与 `getPillarScale() = 1.3` 一致（考虑 1–2 px 边缘抗锯齿与投影误差）；
+- 上轮基线（57×130 vs 56×128，比例≈1.0）为「未生效」；本轮仪式柱已稳定高于普通柱约 1.3 倍。
+- 绝对像素与基线不同是因为机位距离不同，判据看的是两柱之间的比值。
+
+六、回归
+--------
+1. 普通冰柱（`HermitRitualPillar=0`）：贴图/尺寸与修改前一致（1.0，无锁链），见 `pf_11`、`pf_18`、`pf_27`。
+2. 读档：暂停菜单 →「保存并退出到标题屏幕」→「退出游戏」→ 用同一 argfile 重启自动进入存档：
+   - 仪式柱仍放大、专属贴图仍在（`pf_50_reload_pair.png`）；
+   - NBT 回读仍为 `1b`，普通柱 `0b`（`pf_51_reload_nbt.png`、`pf_52_reload_nbt2.png`），
+     说明 `readAdditionalSaveData` → `setRitualPillarState` → 同步数据链路有效。
+
+七、清场与恢复
+--------------
+- `/kill @e[type=goety_revelation:hermit_glacial_wall]` → 杀死了 2 个实体；
+- `/kill @e[type=goety_revelation:ice_hermit,tag=c10p_owner]` → 杀死了寒冰隐士；
+- `/kill @e[type=item]` → 杀死了 16 个实体；
+- `/clear` → 未能从玩家 Dev 找到任何物品；`/curios clear @s` → 已清除所有栏位；
+- `/data get entity @s Inventory` → `[]`；
+- `/execute if entity @e[type=goety_revelation:hermit_glacial_wall]` → 测试失败；
+- `/execute if entity @e[type=goety_revelation:ice_hermit,tag=c10p_owner]` → 测试失败；
+- 本轮未破坏/回填方块；退出后 `Get-Process java` 无残留。
+
+八、环境核对
+------------
+- 四处 jar（build/libs、两实例 mods、run/mods）均为 16,261,687 B / `9D038C43D2E3B3F253F3A55E5155C5CA6BCC2ACE`；
+- mods 数量：`versions/1.21.1-NeoForge-1.0` 38、`versions/1.21.1-NeoForge_21.1.265` 14；
+- 本轮未新建任何临时/诊断 jar（两实例 mods 无 `*diag*`）；此前 A1 轮遗留的
+  `_tmp_tetra_wb*.jar` 与 church_diag 证据目录内的 jar 不属本轮，未改动。
+- 日志：`java_console.log`（修复后首启）、`java_console2.log`（读档回归）。
+
+九、截图索引
+------------
+pf_00_entry.png                 进场
+pf_01_tp.png                    传送到 4.27 格观察点
+pf_02_pair.png                  首次并排（仪式柱已放大）
+pf_03/04/05/06/07_*.png         NBT/Index/Age 回读过程
+pf_08_allpos.png                全部冰柱坐标（仅两根）
+pf_09_ritual_flag.png           仪式柱标记（1b）
+pf_10_normal_flag.png           两柱标记对照（1b / 0b）
+pf_11_hitbox_near.png           近景 F3+B：仪式柱模型超出碰撞箱
+pf_12_far_clean.png             远景干净同框
+pf_13_far_hitbox.png            远景 F3+B（调试文字遮挡）
+pf_15/16/17_*.png               中景与主人坐标
+pf_18_mid_hitbox_clean.png      判据图：等距 8.14 格、模型完整、碰撞箱重合
+pf_18_grid.png                  判据图 3× 网格放大（像素测量用）
+pf_22_chain_close.png           侧视（含调试蓝线，仅参考）
+pf_27_pair_clean.png            白天干净并排
+pf_28/29/30/31/32_*.png         锁链定位过程（主人位移导致出画）
+pf_50_reload_pair.png           读档后并排：仪式柱仍放大、锁链可见
+pf_51_reload_nbt.png            读档后仪式柱 `1b`
+pf_52_reload_nbt2.png           读档后两柱 `1b / 0b`（同框含锁链）
+pf_53..60_*.png                 清场与回读
+pf_61..63_title*.png            保存退出过程
+pf_33..49_*.png                 菜单/键盘导航过程（含误入模组/进度界面，已退出）

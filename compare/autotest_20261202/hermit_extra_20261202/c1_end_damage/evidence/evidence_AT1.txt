@@ -1,0 +1,17 @@
+﻿[09:42:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT1] LOADED
+[09:42:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT1] SETUP_DONE
+[09:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT1] SETUP_DONE
+[09:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] DEBUG after_set player_hp_x100=2000 player_max_x100=100000
+[09:42:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT1] BOSS_SUMMONED
+[09:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT1] BOSS_SUMMONED
+[09:42:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] RITUAL_STARTED ritual=590
+[09:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] BEFORE phase=1 ritual0=590 husk_hp_x100=2000 player_hp_x100=1600 husk_fr=0 husk_fr_dur=-1 player_fr=0 player_fr_dur=-1 husk_tf=0 player_tf=196
+[09:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] BEFORE_POS husk=[0.5d,-60.0d,70.5d] player=[0.5d,-60.0d,60.5d]
+[09:43:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] AFTER phase=2 boss_hp_x100=20100 triggered=1 husk_hp_x100=1400 player_hp_x100=1400 husk_fr=1 husk_fr_amp=0 husk_fr_dur=999 player_fr=1 player_fr_amp=0 player_fr_dur=999 husk_tf=4 player_tf=0
+[09:43:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] AFTER_HUSK_RAW [{duration:999,id:"goety:freezing","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+[09:43:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] AFTER_PLAYER_RAW [{duration:999,id:"goety:freezing","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+[09:43:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT1] AFTER_POS husk=[0.5d,-60.0d,70.5d] player=[0.5d,-60.0d,60.5d]
+[09:43:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT1] CLEANUP
+[09:43:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT1] DONE
+[09:43:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT1] CLEANUP
+[09:43:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT1] DONE

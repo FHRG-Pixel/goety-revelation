@@ -1,0 +1,1 @@
+cmd:/attribute @s minecraft:generic.max_health get|cmd:/attribute @s minecraft:generic.max_health base get|cmd:/data get entity @s AbsorptionAmount|cmd:/effect list|shot:s30_attr.png

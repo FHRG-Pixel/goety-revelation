@@ -1,0 +1,13 @@
+﻿[1211月2026 13:45:23.746] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-COUNT values=7
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=0 name=COMMON serialized=common styleColor=#FFFFFF
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=1 name=UNCOMMON serialized=uncommon styleColor=#FFFF55
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=2 name=RARE serialized=rare styleColor=#55FFFF
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=3 name=EPIC serialized=epic styleColor=#FF55FF
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=4 name=goetyrevelation_gr_spectre serialized=goetyrevelation:gr_spectre styleColor=#8EC5FC
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=5 name=goetyrevelation_gr_spider serialized=goetyrevelation:gr_spider styleColor=#6F4853
+[1211月2026 13:45:23.749] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY-ENUM ordinal=6 name=IRONS_SPELLBOOKS_RARITY_CINDEROUS serialized=irons_spellbooks:cinderous styleColor=#F2552E
+[1211月2026 13:45:23.751] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] SAVE-SLOT 0 item=goety_revelation:ender_keeper_sword count=1 rarity=EPIC
+[1211月2026 13:45:23.751] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] SAVE-SLOT 1 item=goety_revelation:doom_medal count=1 rarity=COMMON
+[1211月2026 13:45:23.754] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:venomous_spider_whip rarity=goetyrevelation_gr_spider serialized=goetyrevelation:gr_spider ordinal=5 hoverName=毒蛛长鞭 rgb=#6F4853 tooltipNameRgb=#6F4853 tooltipLines=7
+[1211月2026 13:45:23.755] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] WHIP goety_revelation:spectre_whip rarity=goetyrevelation_gr_spectre serialized=goetyrevelation:gr_spectre ordinal=4 hoverName=幽魂长鞭 rgb=#8EC5FC tooltipNameRgb=#8EC5FC tooltipLines=7
+[1211月2026 13:45:23.755] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] READY-FOR-SHOT

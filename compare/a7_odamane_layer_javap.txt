@@ -1,0 +1,377 @@
+﻿Compiled from "OdamaneHaloLayer.java"
+public class com.mega.revelationfix.common.odamane.client.OdamaneHaloLayer implements top.theillusivec4.curios.api.client.ICurioRenderer {
+  public static final net.minecraft.resources.ResourceLocation HALO_TEX;
+
+  static net.minecraft.client.renderer.RenderType secondVanilla;
+
+  static net.minecraft.client.renderer.RenderType vanilla;
+
+  static net.minecraft.client.renderer.RenderType shader;
+
+  static net.minecraft.client.renderer.RenderType eyesAlpha;
+
+  private com.mega.revelationfix.common.odamane.client.OdamaneHaloModel<net.minecraft.client.player.AbstractClientPlayer> model;
+
+  public com.mega.revelationfix.common.odamane.client.OdamaneHaloLayer();
+    Code:
+       0: aload_0
+       1: invokespecial #35                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  float smoothstep(float, float, float);
+    Code:
+       0: fload_3
+       1: fconst_2
+       2: fmul
+       3: fstore        4
+       5: getstatic     #45                 // Field com/mega/endinglib/api/client/Easing.IN_OUT_QUART:Lcom/mega/endinglib/api/client/Easing;
+       8: fload         4
+      10: ldc           #46                 // float 180.0f
+      12: frem
+      13: ldc           #46                 // float 180.0f
+      15: fdiv
+      16: fconst_0
+      17: fconst_1
+      18: invokevirtual #49                 // Method com/mega/endinglib/api/client/Easing.interpolate:(FFF)F
+      21: ldc           #46                 // float 180.0f
+      23: fmul
+      24: ldc           #50                 // float 0.017453292f
+      26: fmul
+      27: freturn
+
+  public <T extends net.minecraft.world.entity.LivingEntity, M extends net.minecraft.client.model.EntityModel<T>> void render(net.minecraft.world.item.ItemStack, top.theillusivec4.curios.api.SlotContext, com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.entity.RenderLayerParent<T, M>, net.minecraft.client.renderer.MultiBufferSource, int, float, float, float, float, float, float);
+    Code:
+       0: aload_0
+       1: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+       4: ifnonnull     28
+       7: aload_0
+       8: invokestatic  #66                 // Method com/mega/revelationfix/proxy/ClientProxy.getInstance:()Lcom/mega/revelationfix/proxy/ClientProxy;
+      11: invokevirtual #70                 // Method com/mega/revelationfix/proxy/ClientProxy.getPlayerRendererContext:()Lcom/mega/revelationfix/client/PlayerRendererContext;
+      14: getfield      #75                 // Field com/mega/revelationfix/client/PlayerRendererContext.ODAMANE_HALO_MODEL:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+      17: putfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+      20: aload_0
+      21: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+      24: ifnonnull     28
+      27: return
+      28: getstatic     #77                 // Field secondVanilla:Lnet/minecraft/client/renderer/RenderType;
+      31: ifnull        52
+      34: getstatic     #79                 // Field vanilla:Lnet/minecraft/client/renderer/RenderType;
+      37: ifnull        52
+      40: getstatic     #81                 // Field shader:Lnet/minecraft/client/renderer/RenderType;
+      43: ifnull        52
+      46: getstatic     #83                 // Field eyesAlpha:Lnet/minecraft/client/renderer/RenderType;
+      49: ifnonnull     99
+      52: getstatic     #85                 // Field HALO_TEX:Lnet/minecraft/resources/ResourceLocation;
+      55: invokestatic  #91                 // Method com/mega/revelationfix/client/citadel/GRRenderTypes.getOdamane:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+      58: putstatic     #77                 // Field secondVanilla:Lnet/minecraft/client/renderer/RenderType;
+      61: invokestatic  #66                 // Method com/mega/revelationfix/proxy/ClientProxy.getInstance:()Lcom/mega/revelationfix/proxy/ClientProxy;
+      64: invokevirtual #70                 // Method com/mega/revelationfix/proxy/ClientProxy.getPlayerRendererContext:()Lcom/mega/revelationfix/client/PlayerRendererContext;
+      67: getfield      #75                 // Field com/mega/revelationfix/client/PlayerRendererContext.ODAMANE_HALO_MODEL:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+      70: getstatic     #85                 // Field HALO_TEX:Lnet/minecraft/resources/ResourceLocation;
+      73: invokevirtual #96                 // Method com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.m_103119_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+      76: putstatic     #79                 // Field vanilla:Lnet/minecraft/client/renderer/RenderType;
+      79: getstatic     #85                 // Field HALO_TEX:Lnet/minecraft/resources/ResourceLocation;
+      82: fconst_1
+      83: fconst_1
+      84: invokestatic  #102                // Method net/minecraft/client/renderer/RenderType.m_110436_:(Lnet/minecraft/resources/ResourceLocation;FF)Lnet/minecraft/client/renderer/RenderType;
+      87: putstatic     #81                 // Field shader:Lnet/minecraft/client/renderer/RenderType;
+      90: getstatic     #85                 // Field HALO_TEX:Lnet/minecraft/resources/ResourceLocation;
+      93: invokestatic  #107                // Method com/mega/revelationfix/client/renderer/MegaRenderType.getEyesAlphaEnabled:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+      96: putstatic     #83                 // Field eyesAlpha:Lnet/minecraft/client/renderer/RenderType;
+      99: aload_2
+     100: invokevirtual #113                // Method top/theillusivec4/curios/api/SlotContext.entity:()Lnet/minecraft/world/entity/LivingEntity;
+     103: astore        15
+     105: aload         15
+     107: instanceof    #115                // class net/minecraft/world/entity/player/Player
+     110: ifeq          127
+     113: aload         15
+     115: checkcast     #115                // class net/minecraft/world/entity/player/Player
+     118: astore        14
+     120: aload         14
+     122: astore        13
+     124: goto          128
+     127: return
+     128: invokestatic  #121                // Method com/mega/revelationfix/common/compat/SafeClass.usingShaderPack:()Z
+     131: ifne          431
+     134: aload         13
+     136: invokestatic  #127                // Method com/mega/revelationfix/util/entity/ATAHelper2.hasOdamane:(Lnet/minecraft/world/entity/Entity;)Z
+     139: ifeq          746
+     142: aload         13
+     144: invokevirtual #130                // Method net/minecraft/world/entity/player/Player.m_20145_:()Z
+     147: ifne          746
+     150: aload         14
+     152: invokevirtual #134                // Method net/minecraft/world/entity/player/Player.m_7755_:()Lnet/minecraft/network/chat/Component;
+     155: invokeinterface #140,  1          // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+     160: invokevirtual #146                // Method java/lang/String.length:()I
+     163: i2f
+     164: invokestatic  #152                // Method net/minecraft/util/Mth.m_14089_:(F)F
+     167: ldc           #153                // float 3201123.0f
+     169: fmul
+     170: invokestatic  #159                // Method com/mojang/blaze3d/Blaze3D.m_83640_:()D
+     173: d2f
+     174: ldc           #160                // float 90.0f
+     176: fmul
+     177: fadd
+     178: ldc           #50                 // float 0.017453292f
+     180: fmul
+     181: fstore        15
+     183: ldc           #161                // int 15728880
+     185: istore        6
+     187: aload_3
+     188: invokevirtual #166                // Method com/mojang/blaze3d/vertex/PoseStack.m_85836_:()V
+     191: aload_0
+     192: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     195: getfield      #170                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.f_102808_:Lnet/minecraft/client/model/geom/ModelPart;
+     198: aload_3
+     199: invokevirtual #176                // Method net/minecraft/client/model/geom/ModelPart.m_104299_:(Lcom/mojang/blaze3d/vertex/PoseStack;)V
+     202: aload_0
+     203: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     206: getfield      #179                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.Halo:Lnet/minecraft/client/model/geom/ModelPart;
+     209: aload_3
+     210: invokevirtual #176                // Method net/minecraft/client/model/geom/ModelPart.m_104299_:(Lcom/mojang/blaze3d/vertex/PoseStack;)V
+     213: aload         13
+     215: invokevirtual #183                // Method net/minecraft/world/entity/player/Player.m_21223_:()F
+     218: aload         13
+     220: invokevirtual #186                // Method net/minecraft/world/entity/player/Player.m_21233_:()F
+     223: fdiv
+     224: ldc           #187                // float 0.5f
+     226: fcmpg
+     227: ifge          234
+     230: iconst_1
+     231: goto          235
+     234: iconst_0
+     235: istore        16
+     237: iload         16
+     239: ifeq          260
+     242: getstatic     #193                // Field com/mega/revelationfix/common/config/ClientConfig.enableSpecialHaloEffect:Z
+     245: ifeq          254
+     248: getstatic     #77                 // Field secondVanilla:Lnet/minecraft/client/renderer/RenderType;
+     251: goto          263
+     254: getstatic     #81                 // Field shader:Lnet/minecraft/client/renderer/RenderType;
+     257: goto          263
+     260: getstatic     #79                 // Field vanilla:Lnet/minecraft/client/renderer/RenderType;
+     263: astore        17
+     265: aload_3
+     266: dconst_0
+     267: ldc2_w        #194                // double -0.0d
+     270: ldc2_w        #196                // double -0.5d
+     273: invokevirtual #201                // Method com/mojang/blaze3d/vertex/PoseStack.m_85837_:(DDD)V
+     276: aload_0
+     277: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     280: getfield      #204                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone2:Lnet/minecraft/client/model/geom/ModelPart;
+     283: fload         15
+     285: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     288: aload_0
+     289: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     292: getfield      #210                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone3:Lnet/minecraft/client/model/geom/ModelPart;
+     295: fload         15
+     297: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     300: aload_0
+     301: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     304: getfield      #213                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone4:Lnet/minecraft/client/model/geom/ModelPart;
+     307: fload         15
+     309: fneg
+     310: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     313: aload_0
+     314: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     317: getfield      #216                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone5:Lnet/minecraft/client/model/geom/ModelPart;
+     320: fload         15
+     322: fneg
+     323: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     326: aload_0
+     327: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     330: getfield      #219                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone:Lnet/minecraft/client/model/geom/ModelPart;
+     333: fload         15
+     335: invokestatic  #152                // Method net/minecraft/util/Mth.m_14089_:(F)F
+     338: fconst_1
+     339: fadd
+     340: putfield      #222                // Field net/minecraft/client/model/geom/ModelPart.f_104201_:F
+     343: invokestatic  #228                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+     346: invokevirtual #232                // Method net/minecraft/client/Minecraft.m_91269_:()Lnet/minecraft/client/renderer/RenderBuffers;
+     349: invokevirtual #238                // Method net/minecraft/client/renderer/RenderBuffers.m_110104_:()Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;
+     352: astore        18
+     354: aload         18
+     356: aload         17
+     358: invokevirtual #242                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_6299_:(Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     361: astore        19
+     363: iload         16
+     365: ifeq          380
+     368: getstatic     #193                // Field com/mega/revelationfix/common/config/ClientConfig.enableSpecialHaloEffect:Z
+     371: ifeq          380
+     374: getstatic     #245                // Field com/mega/revelationfix/proxy/ClientProxy.ODAMANE_SHADER:Lnet/minecraft/resources/ResourceLocation;
+     377: invokestatic  #251                // Method com/mega/revelationfix/client/citadel/PostEffectRegistry.renderEffectForNextTick:(Lnet/minecraft/resources/ResourceLocation;)V
+     380: aload_0
+     381: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     384: getfield      #179                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.Halo:Lnet/minecraft/client/model/geom/ModelPart;
+     387: aload_3
+     388: aload         19
+     390: iload         6
+     392: getstatic     #259                // Field net/minecraft/client/renderer/texture/OverlayTexture.f_118083_:I
+     395: invokevirtual #263                // Method net/minecraft/client/model/geom/ModelPart.m_104301_:(Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+     398: iload         16
+     400: ifeq          424
+     403: getstatic     #193                // Field com/mega/revelationfix/common/config/ClientConfig.enableSpecialHaloEffect:Z
+     406: ifeq          424
+     409: aload         18
+     411: invokevirtual #266                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_109911_:()V
+     414: invokestatic  #228                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+     417: invokevirtual #270                // Method net/minecraft/client/Minecraft.m_91385_:()Lcom/mojang/blaze3d/pipeline/RenderTarget;
+     420: iconst_0
+     421: invokevirtual #276                // Method com/mojang/blaze3d/pipeline/RenderTarget.m_83947_:(Z)V
+     424: aload_3
+     425: invokevirtual #279                // Method com/mojang/blaze3d/vertex/PoseStack.m_85849_:()V
+     428: goto          746
+     431: aload         13
+     433: invokestatic  #127                // Method com/mega/revelationfix/util/entity/ATAHelper2.hasOdamane:(Lnet/minecraft/world/entity/Entity;)Z
+     436: ifeq          746
+     439: aload         13
+     441: invokevirtual #130                // Method net/minecraft/world/entity/player/Player.m_20145_:()Z
+     444: ifne          746
+     447: aload         14
+     449: invokevirtual #134                // Method net/minecraft/world/entity/player/Player.m_7755_:()Lnet/minecraft/network/chat/Component;
+     452: invokeinterface #140,  1          // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+     457: invokevirtual #146                // Method java/lang/String.length:()I
+     460: i2f
+     461: invokestatic  #152                // Method net/minecraft/util/Mth.m_14089_:(F)F
+     464: ldc           #153                // float 3201123.0f
+     466: fmul
+     467: invokestatic  #159                // Method com/mojang/blaze3d/Blaze3D.m_83640_:()D
+     470: d2f
+     471: ldc           #160                // float 90.0f
+     473: fmul
+     474: fadd
+     475: ldc           #50                 // float 0.017453292f
+     477: fmul
+     478: fstore        15
+     480: ldc           #161                // int 15728880
+     482: istore        6
+     484: aload_3
+     485: invokevirtual #166                // Method com/mojang/blaze3d/vertex/PoseStack.m_85836_:()V
+     488: aload_0
+     489: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     492: getfield      #170                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.f_102808_:Lnet/minecraft/client/model/geom/ModelPart;
+     495: aload_3
+     496: invokevirtual #176                // Method net/minecraft/client/model/geom/ModelPart.m_104299_:(Lcom/mojang/blaze3d/vertex/PoseStack;)V
+     499: aload_0
+     500: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     503: getfield      #179                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.Halo:Lnet/minecraft/client/model/geom/ModelPart;
+     506: aload_3
+     507: invokevirtual #176                // Method net/minecraft/client/model/geom/ModelPart.m_104299_:(Lcom/mojang/blaze3d/vertex/PoseStack;)V
+     510: aload         13
+     512: invokevirtual #183                // Method net/minecraft/world/entity/player/Player.m_21223_:()F
+     515: aload         13
+     517: invokevirtual #186                // Method net/minecraft/world/entity/player/Player.m_21233_:()F
+     520: fdiv
+     521: ldc           #187                // float 0.5f
+     523: fcmpg
+     524: ifge          531
+     527: iconst_1
+     528: goto          532
+     531: iconst_0
+     532: istore        16
+     534: iload         16
+     536: ifeq          545
+     539: getstatic     #81                 // Field shader:Lnet/minecraft/client/renderer/RenderType;
+     542: goto          548
+     545: getstatic     #79                 // Field vanilla:Lnet/minecraft/client/renderer/RenderType;
+     548: astore        17
+     550: aload_3
+     551: dconst_0
+     552: ldc2_w        #284                // double 0.3d
+     555: ldc2_w        #196                // double -0.5d
+     558: invokevirtual #201                // Method com/mojang/blaze3d/vertex/PoseStack.m_85837_:(DDD)V
+     561: aload_0
+     562: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     565: getfield      #204                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone2:Lnet/minecraft/client/model/geom/ModelPart;
+     568: fload         15
+     570: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     573: aload_0
+     574: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     577: getfield      #210                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone3:Lnet/minecraft/client/model/geom/ModelPart;
+     580: fload         15
+     582: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     585: aload_0
+     586: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     589: getfield      #213                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone4:Lnet/minecraft/client/model/geom/ModelPart;
+     592: fload         15
+     594: fneg
+     595: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     598: aload_0
+     599: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     602: getfield      #216                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone5:Lnet/minecraft/client/model/geom/ModelPart;
+     605: fload         15
+     607: fneg
+     608: putfield      #207                // Field net/minecraft/client/model/geom/ModelPart.f_104205_:F
+     611: aload_0
+     612: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     615: getfield      #219                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.bone:Lnet/minecraft/client/model/geom/ModelPart;
+     618: fload         15
+     620: invokestatic  #152                // Method net/minecraft/util/Mth.m_14089_:(F)F
+     623: fconst_1
+     624: fadd
+     625: putfield      #222                // Field net/minecraft/client/model/geom/ModelPart.f_104201_:F
+     628: invokestatic  #228                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+     631: invokevirtual #232                // Method net/minecraft/client/Minecraft.m_91269_:()Lnet/minecraft/client/renderer/RenderBuffers;
+     634: invokevirtual #238                // Method net/minecraft/client/renderer/RenderBuffers.m_110104_:()Lnet/minecraft/client/renderer/MultiBufferSource$BufferSource;
+     637: astore        18
+     639: aload         18
+     641: aload         17
+     643: invokevirtual #242                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_6299_:(Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     646: astore        19
+     648: aload_0
+     649: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     652: getfield      #179                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.Halo:Lnet/minecraft/client/model/geom/ModelPart;
+     655: aload_3
+     656: aload         19
+     658: iload         6
+     660: getstatic     #259                // Field net/minecraft/client/renderer/texture/OverlayTexture.f_118083_:I
+     663: invokevirtual #263                // Method net/minecraft/client/model/geom/ModelPart.m_104301_:(Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+     666: aload         18
+     668: invokevirtual #266                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_109911_:()V
+     671: aload         18
+     673: getstatic     #83                 // Field eyesAlpha:Lnet/minecraft/client/renderer/RenderType;
+     676: invokevirtual #242                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_6299_:(Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+     679: astore        20
+     681: fconst_1
+     682: fconst_1
+     683: fconst_1
+     684: iload         16
+     686: ifeq          693
+     689: fconst_2
+     690: goto          716
+     693: fconst_1
+     694: invokestatic  #288                // Method com/mega/endinglib/util/time/TimeContext$Client.getCommonDegrees:()F
+     697: ldc_w         #289                // float 44.5f
+     700: fdiv
+     701: invokestatic  #292                // Method net/minecraft/util/Mth.m_14031_:(F)F
+     704: ldc_w         #293                // float 1.5f
+     707: fdiv
+     708: invokestatic  #296                // Method net/minecraft/util/Mth.m_14154_:(F)F
+     711: fadd
+     712: ldc_w         #297                // float 0.1f
+     715: fadd
+     716: invokestatic  #303                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+     719: aload_0
+     720: getfield      #60                 // Field model:Lcom/mega/revelationfix/common/odamane/client/OdamaneHaloModel;
+     723: getfield      #179                // Field com/mega/revelationfix/common/odamane/client/OdamaneHaloModel.Halo:Lnet/minecraft/client/model/geom/ModelPart;
+     726: aload_3
+     727: aload         20
+     729: iload         6
+     731: getstatic     #259                // Field net/minecraft/client/renderer/texture/OverlayTexture.f_118083_:I
+     734: invokevirtual #263                // Method net/minecraft/client/model/geom/ModelPart.m_104301_:(Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;II)V
+     737: aload         18
+     739: invokevirtual #306                // Method net/minecraft/client/renderer/MultiBufferSource$BufferSource.m_173043_:()V
+     742: aload_3
+     743: invokevirtual #279                // Method com/mojang/blaze3d/vertex/PoseStack.m_85849_:()V
+     746: return
+
+  static {};
+    Code:
+       0: new           #337                // class net/minecraft/resources/ResourceLocation
+       3: dup
+       4: ldc_w         #339                // String revelationfix
+       7: ldc_w         #341                // String textures/entity/player/halo_the_end.png
+      10: invokespecial #344                // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      13: putstatic     #85                 // Field HALO_TEX:Lnet/minecraft/resources/ResourceLocation;
+      16: return
+}

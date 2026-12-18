@@ -1,0 +1,8 @@
+﻿case=14
+world=att_c14_v1
+item=[03:17:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":223,"minecraft:max_damage":447,"tetra:legacy_tag":{id:"34f08d07-842c-4fe5-9582-2fd2bed95842","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_emerald"}},count:1,id:"tetra:modular_sword"}
+dur_before=223 dur_after=199
+souls_before=100000 souls_after=99940
+totem_before=[03:17:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] TOTEM {Slot:1b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}
+dur_delta=24
+souls_delta=60

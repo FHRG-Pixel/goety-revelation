@@ -1,0 +1,83 @@
+﻿[14:10:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C9] READY1
+[14:10:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:setup]
+[14:10:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:setup
+[14:10:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] SETUP_DONE
+[14:10:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] SETUP_FREE_HP 300.0f FREE_OWNER  OWNED_HP 300.0f ALLY_HP 20.0f
+[14:10:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] SETUP_DONE
+[14:10:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:read_wither]
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:read_wither
+[14:10:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FREE_W_HP 300.0f INVUL 0 INVULNERABLE 0b NOAI 1b
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWN_W_HP 300.0f ALLY_HP 20.0f
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:10:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_fall]
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_fall
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_BEFORE 300.0f
+[14:10:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FALL_DONE
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_AFTER 300.0f
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FALL_DONE
+[14:10:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_normal]
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_normal
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_BEFORE 300.0f
+[14:10:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] NORMAL_DONE
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_AFTER 290.32f
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] NORMAL_DONE
+[14:10:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_invul]
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_invul
+[14:10:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] INVUL_DONE
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_BEFORE 290.32f INVULNERABLE 1b
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_AFTER 290.32f
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] INVUL_DONE
+[14:10:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_friendly]
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_friendly
+[14:10:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FRIENDLY_DONE
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_BEFORE 300.0f
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_AFTER 300.0f
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FRIENDLY_DONE
+[14:10:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:test_owner_immune]
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:test_owner_immune
+[14:10:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] OWNERIMM_DONE
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWNERIMM_BEFORE 300.0f
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWNERIMM_AFTER 300.0f
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] OWNERIMM_DONE
+[14:10:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:read_wither]
+[14:10:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:read_wither
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FREE_W_HP 290.32f INVUL 0 INVULNERABLE 0b NOAI 1b
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWN_W_HP 300.0f ALLY_HP 20.0f
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:10:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] SETUP_DONE
+[14:10:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] SETUP_FREE_HP 300.0f FREE_OWNER  OWNED_HP 300.0f ALLY_HP 20.0f
+[14:10:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] SETUP_DONE
+[14:10:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FREE_W_HP 300.0f INVUL 0 INVULNERABLE 0b NOAI 1b
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWN_W_HP 300.0f ALLY_HP 20.0f
+[14:10:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_BEFORE 300.0f
+[14:10:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FALL_DONE
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FALL_AFTER 300.0f
+[14:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FALL_DONE
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_BEFORE 300.0f
+[14:10:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] NORMAL_DONE
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] NORMAL_AFTER 290.32f
+[14:10:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] NORMAL_DONE
+[14:10:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] INVUL_DONE
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_BEFORE 290.32f INVULNERABLE 1b
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] INVUL_ON_AFTER 290.32f
+[14:10:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] INVUL_DONE
+[14:10:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] FRIENDLY_DONE
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_BEFORE 300.0f
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FRIENDLY_AFTER 300.0f
+[14:10:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] FRIENDLY_DONE
+[14:10:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] OWNERIMM_DONE
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWNERIMM_BEFORE 300.0f
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWNERIMM_AFTER 300.0f
+[14:10:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] OWNERIMM_DONE
+[14:10:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] READ_WITHER_DONE
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] FREE_W_HP 290.32f INVUL 0 INVULNERABLE 0b NOAI 1b
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C9] OWN_W_HP 300.0f ALLY_HP 20.0f
+[14:10:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] READ_WITHER_DONE
+[14:10:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c9:cleanup]
+[14:10:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C9] CLEANUP_DONE
+[14:10:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c9:cleanup
+[14:10:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C9] CLEANUP_DONE

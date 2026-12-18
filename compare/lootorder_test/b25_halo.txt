@@ -1,0 +1,8 @@
+datapack disable "file/rev_order"
+kill @e[type=item]
+kill @e[type=minecraft:wither_skeleton]
+clear @s
+curios replace head 0 @s with goety_revelation:halo_of_the_end
+curios drop @s head
+execute store result score #c skull run clear @s goety_revelation:halo_of_the_end 0
+tellraw @a [{"text":"HALO_HEAD_WEARABLE="},{"score":{"name":"#c","objective":"skull"}}]

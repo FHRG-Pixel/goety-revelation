@@ -1,0 +1,111 @@
+C9 结构验收证据（2026-11-14 batch2/c9）
+================================================
+环境：1.21.1-NeoForge_21.1.265；世界 frostyard_probe2（霜原）/ probe_verify（教堂尝试）
+玩家：Dev；客户端进程最终 31708；命令通道 pcmd / pkey+WM_CHAR（本轮曾因输入法 Enter 失效触发整局无响应，后经重启恢复；详见“输入通道”）
+只读取证；未改模组代码与数据、未改配置。
+
+一、教堂 goety_revelation:church
+------------------------------------------------
+1. 结构定义（源码）
+   - 固定候选区块 ChurchPlacement.CANDIDATES（ChurchPlacement.java:16-21）：
+     (41,41)、(416,416)、(416,-417)、(-417,416)、(-417,-417)、
+     (4162,4162)、(4162,-4163)、(-4163,4162)、(-4163,-4163)、
+     (41625,41625)、(41625,-41625)、(-41625,41625)、(-41625,-41625)
+   - 尺寸 91x101（WIDTH/DEPTH），Y=90..201；origin = 区块最小角 + (0,90,0)
+     （ChurchLayout / ChurchStructure.findGenerationPoint）
+   - 最近候选区块 (41,41) → 方块坐标 x=656..671, z=656..671，结构范围约
+     x=611..702, z=606..707, y=90..201（下界）
+2. /locate 结果：两次均“无法在附近找到类型为 goety_revelation:church 的结构”
+   （自定义 ChurchPlacement；/locate 只对 RandomSpread/ConcentricRings 生效）
+   证据：c9_01_locate_church.png、c9_02_locate_frostyard.png
+3. 直接进入：/execute in minecraft:the_nether run tp @s 664 205 664
+   - 第 1 次（probe_verify，约 01:59:23）：服务端卡死；此后再无命令回显，
+     “保存世界”界面长时间不结束；日志停在 01:59:23 的区块/结构生成。
+   - 第 2 次（frostyard_probe2，约 02:29:51）：重现。debug.log 最后一行：
+     [02:29:51.390] [Worker-Main-2] Mixing StructurePiecesBuilderAccessor from vivideru.mixins.json
+     into net.minecraft.world.level.levelgen.structure.pieces.StructurePiecesBuilder
+     [02:29:51.391] ... Class version 65 required is higher than ... (JAVA_17 supports class version 61)
+     之后无任何日志；tp 未完成（latest 日志无“已将 Dev 传送至 664...”），
+     后续 /data get 不再返回。两次都在同一坐标、同一阶段。
+   - 判定：教堂可达性 FAIL（卡点，可复现）。已按“失败即停”停止，未继续重试。
+   - 代码侧可疑路径（仅指出，未改）：教堂写保护 ChurchGenerationProtection 仅在下界
+     装饰阶段启用；ChurchStructureProtection.boxesNear() 在区块未生成时会同步
+     church.generate(...) 预测 StructureStart，并在 chunkAt() 里调用
+     ServerChunkCache.getChunk(..., STRUCTURE_STARTS, false)。该路径与卡死时机吻合，
+     但当前 JRE 无 jstack，未能做线程转储确认。
+4. 静态战利品/写保护（模板与代码，未改）
+   - 模板 slice_0_0/0_1/0_2/2_2 内检测到箱子，LootTable 为
+     minecraft:chests/ancient_city 与 minecraft:chests/bastion_bridge；
+     BE id 见 goety:lofty_chest / minecraft:chest。
+   - ChurchPieces.placeChurchLoot：箱子 y<128 → bastion_treasure 或 ancient_city，
+     y>=128 → nether_bridge；lofty_chest y>128 → bastion_treasure/ancient_city；
+     barrel 按 ChurchLayout.isFoodBarrel / y<128 / y>=128 分别给食物、材料、堡垒表。
+   - 写保护实现：ChurchGenerationProtection（下界 applyBiomeDecoration 期间拒绝
+     教堂包围盒内写入，教堂自身 postProcess 用 allowChurchWrites 放行）。
+
+二、霜原 goety_revelation:frostyard
+------------------------------------------------
+1. 定位与到位
+   - /locate structure → [8208, ~, 11168]（本世界 frostyard_probe2；该次 locate 耗时 17.4s）
+   - 传送后 F3 回读：Dimension=minecraft:overworld；XYZ=8208.500 / 124.000 / 11168.500；
+     Biome=minecraft:snowy_plains（证据 c9_90_frost_arrive.png）
+2. 箱子定位（离线扫描 region/r.16.21.mca，BE id=goety:chest，模板方块 goety:windswept_chest）
+   命中 14 个箱子（扫描原样，离线反解坐标可能有 ±1~2 偏移；实机以 2.3 的方块读数为准）：
+   chest x=8193 y=85 z=11110 chunk=512,694
+   chest x=8222 y=85 z=11107 chunk=513,694
+   chest x=8228 y=85 z=11107 chunk=514,694
+   chest x=8250 y=85 z=11123 chunk=515,695
+   chest x=8256 y=85 z=11123 chunk=516,695
+   chest x=8269 y=85 z=11148 chunk=516,696
+   chest x=8269 y=85 z=11154 chunk=516,697
+   chest x=8269 y=85 z=11182 chunk=516,698
+   chest x=8269 y=85 z=11188 chunk=516,699
+   chest x=8253 y=85 z=11210 chunk=515,700
+   chest x=8194 y=85 z=11229 chunk=512,701
+   chest x=8222 y=85 z=11229 chunk=513,701
+   chest x=8228 y=85 z=11229 chunk=514,701
+   chest x=8253 y=85 z=11216 chunk=515,701
+   原始输出：frostyard_chest_coords.txt
+   另同区块有 goety:pedestal（单格 inventory）与 lectern，均带同一 LootTable。
+3. 开箱取证（取 (8194,85,11107)；玩家站位 8194.500 / 86.000 / 11108.500，朝向 yaw=180）
+   - 方块：goety:windswept_chest（facing=west, type=single）
+     证据：c9_113_aim2_f3.png（Targeted Block 8194,85,11107 goety:windswept_chest）
+   - 开箱前 NBT（c9_114_before_open.png）：
+     {LootTable: "goety_revelation:chests/frostyard", x:8194, y:85, z:11107,
+      id:"goety:chest", LootTableSeed:-1998958089422839511}
+     —— 无 Items，未开启
+   - 开箱：右键（pmbtn right），GUI 正常打开，27 格（c9_115_open_after.png）
+   - 开箱后 NBT（c9_116_after_open.png）：
+     {x:8194, y:85, z:11107, id:"goety:chest", Items:[
+       {count:1, Slot:0b, id:"goety:ectoplasm"},
+       {count:1, Slot:4b, id:"goety:ice_cube"},
+       {count:1, Slot:6b, id:"goety:ectoplasm"},
+       {count:1, Slot:13b, id:"goety:chill_fabric"},
+       {count:5, Slot:15b, id:"goety:ice_cube"},
+       {count:1, Slot:19b, id:"minecraft:packed_ice"},
+       {count:1, Slot:20b, id:"goety:ectoplasm"},
+       {count:1, Slot:22b, id:"goety:chill_fabric"},
+       {count:1, Slot:26b, id:"minecraft:packed_ice"}]}
+     合计：ectoplasm 3 / ice_cube 6 / chill_fabric 2 / packed_ice 2 = 13 件（9 堆）
+     LootTable 与 LootTableSeed 已消失 → 一次性生成后清空
+4. 写保护（已开启后不可重复取）
+   - 关闭 GUI 后再次右键打开：GUI 内容与首次逐格一致（c9_117_reopen_after.png）
+   - 二次开箱后 NBT 与首次完全相同，无新增/重掷（c9_118_after_reopen.png）
+   - 方块仍在原位、未被空气替换：/execute if block ... air run say CHEST_GONE 未触发
+     （c9_119_blockcheck.png）；结构方块（snow_bricks/quartz/ice）完好（c9_110/112）
+   - 判定：PASS（LootTable 清空 + 二次开箱不刷新 + 方块与结构本体未被破坏）
+5. 战利品口径：沿用既有结论（不再重复验证）——LootTable.fill → shuffleAndSplitItems 拆堆为
+   原版行为；EL+ special_loot_modifier 一次性替换首堆（ServerPlayer + chests/ 前缀）。
+
+三、输入通道事件（影响本轮取证，记录备查）
+------------------------------------------------
+02:00 之后曾出现“聊天能输入、Enter 不提交”，导致命令未到达服务端（latest.log 无 [Dev: ...]）。
+排查为输入法 Enter 被消费（曾出现中文候选窗）；切换键盘布局后仍间歇复现。
+最终重启客户端（新 pid 31708）后命令通道恢复，C9 取证均在恢复后完成。
+
+四、结论
+------------------------------------------------
+- 霜原：可达、开箱正常、LootTable 一次性清空、二次开箱无重掷、方块与结构完好 → PASS
+- 教堂：固定坐标可计算，但进入即触发服务端卡死（两次复现）→ 可达性 FAIL（卡点，待人工）
+  静态侧：模板箱子与 placeChurchLoot 的表分配、ChurchGenerationProtection 写保护逻辑均在。
+- 未上 C10；未改动模组代码/数据/配置。

@@ -1,0 +1,41 @@
+== PORT 1.21.1 (jar 7AF2C0D0...) ==
+[0112月2026 02:45:20.821] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:46:03.575] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性攻击伤害的值为10.0
+[0112月2026 02:46:08.328] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性护甲值的值为4.0
+[0112月2026 02:46:13.152] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性盔甲韧性的值为3.0
+[0112月2026 02:46:17.634] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：134.0f
+[0112月2026 02:46:22.284] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:46:30.676] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：150.0f
+[0112月2026 02:46:35.314] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:46:42.249] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[{duration: 44, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 2b, id: "goety:frosty_aura"}, {duration: 44, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 3b, id: "goety:chill_hide"}, {duration: 44, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 1b, id: "goety:deflective"}]
+[0112月2026 02:48:05.737] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[15.097170301362837d, -60.0d, -12.763329154787872d]
+[0112月2026 02:48:10.401] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：0
+[0112月2026 02:48:14.861] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：0
+[0112月2026 02:48:18.333] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev拥有以下实体数据：[11.017149375126552d, 109.0d, -11.77464393967587d]
+[0112月2026 02:49:10.757] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[1.76969753463192d, -60.0d, -14.039036665019706d]
+[0112月2026 02:49:16.175] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:49:23.652] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：1
+[0112月2026 02:50:00.934] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：2
+[0112月2026 02:50:05.136] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：268.0f
+[0112月2026 02:50:09.726] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性攻击伤害的值为15.0
+[0112月2026 02:50:14.919] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性护甲值的值为6.0
+[0112月2026 02:50:19.754] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性盔甲韧性的值为4.5
+[0112月2026 02:50:24.340] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:50:32.555] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：158.0f
+[0112月2026 02:50:36.951] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 02:50:43.271] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[{duration: 58, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 2b, id: "goety:frosty_aura"}, {duration: 58, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 3b, id: "goety:chill_hide"}, {duration: 58, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 1b, id: "goety:deflective"}]
+
+== ORIG 1.20.1 (GR 2.3.6 + RF 4.9) ==
+[0112月2026 03:13:14.044] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[3.6035767819455926d, -60.0d, 1.3260073255480291d]
+[0112月2026 03:13:18.314] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[{"forge:id": "goety:frosty_aura", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 46, Id: 94, Amplifier: 1b}, {"forge:id": "goety:deflective", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 46, Id: 110, Amplifier: 1b}]
+[0112月2026 03:13:22.668] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 03:13:30.832] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：1
+[0112月2026 03:14:08.839] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：2
+[0112月2026 03:14:14.681] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：268.0f
+[0112月2026 03:14:19.671] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性攻击伤害的值为15.0
+[0112月2026 03:14:24.367] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性护甲值的值为6.0
+[0112月2026 03:14:29.163] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 实体寒冰隐士的属性盔甲韧性的值为4.5
+[0112月2026 03:14:33.541] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 03:14:41.839] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：159.0f
+[0112月2026 03:14:46.573] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 已修改寒冰隐士的实体数据
+[0112月2026 03:14:53.251] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 寒冰隐士拥有以下实体数据：[{"forge:id": "goety:frosty_aura", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 47, Id: 94, Amplifier: 2b}, {"forge:id": "goety:chill_hide", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 47, Id: 52, Amplifier: 3b}, {"forge:id": "goety:deflective", Ambient: 0b, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1b}], ShowIcon: 1b, ShowParticles: 1b, Duration: 47, Id: 110, Amplifier: 1b}]

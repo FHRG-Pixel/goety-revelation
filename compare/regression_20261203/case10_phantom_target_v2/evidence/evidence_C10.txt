@@ -1,0 +1,41 @@
+﻿[14:15:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] READY1
+[14:15:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:setup]
+[14:15:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:setup
+[14:15:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] SETUP_DONE
+[14:15:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SETUP_PHANTOM_HP 20.0f ALLY_HP 20.0f PLAYER_HP 20.0f
+[14:15:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] SETUP_DONE
+[14:15:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:start_a]
+[14:15:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] A_STARTED
+[14:15:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:start_a
+[14:15:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] A_STARTED
+[14:15:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:start_b]
+[14:15:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:start_b
+[14:15:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] B_STARTED
+[14:15:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] B_STARTED
+[14:15:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] SETUP_DONE
+[14:15:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SETUP_PHANTOM_HP 20.0f ALLY_HP 20.0f PLAYER_HP 20.0f
+[14:15:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] SETUP_DONE
+[14:15:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] A_STARTED
+[14:15:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] A_STARTED
+[14:15:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=20 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=60 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=100 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=140 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=180 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=220 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] A_END
+[14:15:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C10] A_END
+[14:15:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] B_STARTED
+[14:15:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] B_STARTED
+[14:15:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=20 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=60 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=100 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=140 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=180 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=220 ENEMY_GONE ALLY_HP 20.0f PLAYER_HP 20.0f PHANTOM_HP 20.0f
+[14:15:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] B_END
+[14:15:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C10] B_END
+[14:15:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:cleanup]
+[14:15:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:cleanup
+[14:15:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] CLEANUP_DONE
+[14:15:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] CLEANUP_DONE

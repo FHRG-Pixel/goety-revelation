@@ -1,0 +1,25 @@
+﻿04:10:11 START tag=AT_NT world=at_nether_20261202
+04:10:26 PID=22048
+04:11:32 SHOT 01_boss_spawned
+04:11:47 FOCUS target=14682060 foreground=14682060 match=True
+04:12:05 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_nether\shots\01_boss_spawned.png
+04:12:05 SNAP FG_PID=22048 IS_MC=True MINIMIZED=False
+04:12:09 SHOT 03_perf_end
+04:12:18 FOCUS target=14682060 foreground=14682060 match=True
+04:12:25 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_nether\shots\03_perf_end.png
+04:12:25 SNAP FG_PID=22048 IS_MC=True MINIMIZED=False
+04:12:25 SHOT 04_drops_all
+04:12:31 FOCUS target=14682060 foreground=14682060 match=True
+04:12:36 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_nether\shots\04_drops_all.png
+04:12:36 SNAP FG_PID=22048 IS_MC=True MINIMIZED=False
+04:12:36 SHOT 05_done
+04:12:41 FOCUS target=14682060 foreground=14682060 match=True
+04:12:47 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_nether\shots\05_done.png
+04:12:47 SNAP FG_PID=22048 IS_MC=True MINIMIZED=False
+04:12:47 SAW_DONE
+04:12:47 SAW_DONE
+04:12:47 MONITOR_END done=True
+04:12:47 STOP_GRACEFUL
+04:12:53 COPIED latest.log
+04:12:53 COPIED debug.log
+04:12:53 RUNNER_DONE

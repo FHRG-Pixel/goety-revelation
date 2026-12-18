@@ -1,0 +1,30 @@
+﻿Compiled from "RevelationItems.java"
+public class com.goetyrevelation.RevelationItems {
+  public static final net.neoforged.neoforge.registries.DeferredRegister$Items ITEMS;
+
+  public static final net.neoforged.neoforge.registries.DeferredItem<net.minecraft.world.item.Item> APOCALYPSE_CRYSTAL;
+
+  public com.goetyrevelation.RevelationItems();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  static {};
+    Code:
+       0: ldc           #9                  // String goetyrevelation
+       2: invokestatic  #11                 // Method net/neoforged/neoforge/registries/DeferredRegister.createItems:(Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       5: putstatic     #17                 // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+       8: getstatic     #17                 // Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister$Items;
+      11: ldc           #23                 // String apocalypse_crystal
+      13: new           #25                 // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #27                 // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: getstatic     #28                 // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      23: invokevirtual #34                 // Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      26: bipush        16
+      28: invokevirtual #38                 // Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;
+      31: invokevirtual #42                 // Method net/neoforged/neoforge/registries/DeferredRegister$Items.registerSimpleItem:(Ljava/lang/String;Lnet/minecraft/world/item/Item$Properties;)Lnet/neoforged/neoforge/registries/DeferredItem;
+      34: putstatic     #48                 // Field APOCALYPSE_CRYSTAL:Lnet/neoforged/neoforge/registries/DeferredItem;
+      37: return
+}

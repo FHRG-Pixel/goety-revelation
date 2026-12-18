@@ -1,0 +1,971 @@
+[0312月2026 04:40:14.470] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, edge_stun_v1]
+[0312月2026 04:40:14.475] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS
+[0312月2026 04:40:14.479] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[0312月2026 04:40:14.715] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[0312月2026 04:40:14.996] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[0312月2026 04:40:15.321] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[0312月2026 04:40:15.790] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel
+[0312月2026 04:40:15.798] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT
+[0312月2026 04:40:16.208] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
+[0312月2026 04:40:16.294] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[0312月2026 04:40:16.308] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.316] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.323] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.331] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.341] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.349] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.375] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.382] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.390] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.399] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.405] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.412] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.416] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.425] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0312月2026 04:40:16.578] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[0312月2026 04:40:16.631] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 04:40:16.633] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 04:40:16.633] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0312月2026 04:40:16.635] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config)
+[0312月2026 04:40:17.214] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[0312月2026 04:40:17.314] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, edge_stun_v1]
+[0312月2026 04:40:17.490] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.505] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.510] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.512] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.512] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.512] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.513] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.513] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:17.515] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0312月2026 04:40:18.068] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu)
+[0312月2026 04:40:18.126] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer)
+[0312月2026 04:40:18.246] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen)
+[0312月2026 04:40:18.436] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[0312月2026 04:40:18.831] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[0312月2026 04:40:22.028] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 779 milliseconds
+[0312月2026 04:40:27.025] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[0312月2026 04:40:27.027] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[0312月2026 04:40:27.060] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[0312月2026 04:40:27.072] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[0312月2026 04:40:27.176] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[0312月2026 04:40:28.077] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[0312月2026 04:40:32.675] [Render thread/INFO] [se.mickelus.tetra.util.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[0312月2026 04:40:33.667] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[0312月2026 04:40:33.688] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[0312月2026 04:40:33.688] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[0312月2026 04:40:33.717] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[0312月2026 04:40:33.718] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[0312月2026 04:40:33.719] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[0312月2026 04:40:33.719] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[0312月2026 04:40:33.719] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[0312月2026 04:40:33.720] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[0312月2026 04:40:33.720] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[0312月2026 04:40:33.744] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[0312月2026 04:40:33.748] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[0312月2026 04:40:33.749] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[0312月2026 04:40:33.750] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[0312月2026 04:40:33.751] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[0312月2026 04:40:33.752] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[0312月2026 04:40:33.864] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[0312月2026 04:40:33.900] [Worker-Main-3/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod curios
+[0312月2026 04:40:33.903] [Worker-Main-3/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod patchouli
+[0312月2026 04:40:33.926] [Worker-Main-3/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[0312月2026 04:40:33.927] [Worker-Main-3/INFO] [com.goetyrevelation.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[0312月2026 04:40:33.947] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[0312月2026 04:40:34.476] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[0312月2026 04:40:34.480] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[0312月2026 04:40:34.531] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[0312月2026 04:40:34.532] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[0312月2026 04:40:35.168] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[0312月2026 04:40:35.175] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[0312月2026 04:40:35.177] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[0312月2026 04:40:35.178] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[0312月2026 04:40:35.179] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[0312月2026 04:40:35.191] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[0312月2026 04:40:35.191] [Worker-Main-6/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[0312月2026 04:40:36.355] [Worker-Main-6/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[0312月2026 04:40:36.609] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[0312月2026 04:40:36.662] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[0312月2026 04:40:36.662] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[0312月2026 04:40:36.664] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[0312月2026 04:40:37.157] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[0312月2026 04:40:37.211] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[0312月2026 04:40:37.314] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[0312月2026 04:40:37.470] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[0312月2026 04:40:37.473] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[0312月2026 04:40:37.477] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[0312月2026 04:40:37.481] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[0312月2026 04:40:37.508] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[0312月2026 04:40:37.509] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[0312月2026 04:40:37.513] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[0312月2026 04:40:37.515] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[0312月2026 04:40:37.681] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[0312月2026 04:40:37.761] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[0312月2026 04:40:37.766] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[0312月2026 04:40:37.771] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[0312月2026 04:40:37.774] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[0312月2026 04:40:37.812] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[0312月2026 04:40:37.895] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[0312月2026 04:40:37.896] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[0312月2026 04:40:37.897] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[0312月2026 04:40:37.897] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[0312月2026 04:40:37.897] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[0312月2026 04:40:37.897] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[0312月2026 04:40:37.897] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[0312月2026 04:40:37.911] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatIndicatorStore/]: Loaded 2 stat indicators
+[0312月2026 04:40:37.925] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatBarStore/]: Loaded 17 stat bars
+[0312月2026 04:40:37.927] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatSorterStore/]: Loaded 1 stat sorters
+[0312月2026 04:40:37.931] [Render thread/INFO] [se.mickelus.tetra.items.modular.impl.holo.gui.craft.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[0312月2026 04:40:37.932] [Render thread/INFO] [se.mickelus.tetra.client.ToolActionIconStore/]: Loaded 7 tool action icons
+[0312月2026 04:40:38.004] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[0312月2026 04:40:38.007] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[0312月2026 04:40:38.154] [Render thread/WARN] [net.neoforged.neoforge.common.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[0312月2026 04:40:39.725] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 3393 recipes
+[0312月2026 04:40:39.958] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2181 advancements
+[0312月2026 04:40:40.019] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[0312月2026 04:40:40.022] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[0312月2026 04:40:40.025] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0312月2026 04:40:40.029] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0312月2026 04:40:40.033] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0312月2026 04:40:40.041] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0312月2026 04:40:40.096] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0312月2026 04:40:40.182] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[0312月2026 04:40:40.183] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0312月2026 04:40:40.183] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0312月2026 04:40:40.185] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0312月2026 04:40:40.192] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0312月2026 04:40:40.256] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0312月2026 04:40:40.277] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0312月2026 04:40:40.280] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0312月2026 04:40:40.282] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0312月2026 04:40:40.282] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0312月2026 04:40:40.282] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0312月2026 04:40:40.296] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0312月2026 04:40:40.997] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[0312月2026 04:40:40.997] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[0312月2026 04:40:41.239] [Server thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[0312月2026 04:40:41.940] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[0312月2026 04:40:41.983] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：2%
+[0312月2026 04:40:42.131] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[0312月2026 04:40:42.133] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 185 ms
+[0312月2026 04:40:42.151] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[0312月2026 04:40:42.256] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [EDGE] LOADED
+[0312月2026 04:40:42.276] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[0312月2026 04:40:42.276] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[0312月2026 04:40:42.672] [Render thread/INFO] [net.bettercombat.BetterCombatMod/]: Received config sync packet
+[0312月2026 04:40:42.715] [Render thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[0312月2026 04:40:43.010] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:dd268439] logged in with entity id 1 at (4.5, -60.0, -8.5)
+[0312月2026 04:40:43.102] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev加入了游戏
+[0312月2026 04:40:43.146] [Render thread/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Handling spell config sync 0 files
+[0312月2026 04:40:43.151] [Server thread/INFO] [se.mickelus.tetra.data.DataManager/]: Sending data to client: Dev
+[0312月2026 04:40:43.177] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[0312月2026 04:40:43.314] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[0312月2026 04:40:43.314] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[0312月2026 04:40:43.314] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[0312月2026 04:40:43.314] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[0312月2026 04:40:43.315] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[0312月2026 04:40:43.316] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[0312月2026 04:40:43.316] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[0312月2026 04:40:43.341] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0312月2026 04:40:43.342] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0312月2026 04:40:43.344] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0312月2026 04:40:43.347] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0312月2026 04:40:43.360] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0312月2026 04:40:43.412] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[0312月2026 04:40:43.414] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0312月2026 04:40:43.414] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0312月2026 04:40:43.415] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0312月2026 04:40:43.417] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0312月2026 04:40:43.437] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0312月2026 04:40:43.446] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0312月2026 04:40:43.447] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0312月2026 04:40:43.448] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0312月2026 04:40:43.448] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0312月2026 04:40:43.448] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0312月2026 04:40:43.448] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0312月2026 04:40:43.455] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 41 advancements
+[0312月2026 04:40:43.466] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.808 ms
+[0312月2026 04:40:43.477] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.955 ms
+[0312月2026 04:40:43.507] [ForkJoinPool.commonPool-worker-7/INFO] [io.redspace.ironslib.IronsLib/]: Loaded 288
+[0312月2026 04:40:43.516] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.160 ms
+[0312月2026 04:40:43.957] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[Long Gone]
+[0312月2026 04:40:43.988] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 48.00 μs
+[0312月2026 04:40:44.012] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 30.70 μs
+[0312月2026 04:40:44.014] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 20.40 μs
+[0312月2026 04:40:44.014] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[风雪纪事]
+[0312月2026 04:40:44.015] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 79.10 μs
+[0312月2026 04:40:44.015] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 46.30 μs
+[0312月2026 04:40:44.016] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 39.20 μs
+[0312月2026 04:40:44.016] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[0312月2026 04:40:44.016] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[0312月2026 04:40:44.017] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 54.40 μs
+[0312月2026 04:40:44.017] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 51.00 μs
+[0312月2026 04:40:44.018] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 52.80 μs
+[0312月2026 04:40:44.239] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[Long Gone]
+[0312月2026 04:40:44.298] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[0312月2026 04:40:44.299] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 68 advancements
+[0312月2026 04:40:44.342] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[0312月2026 04:40:47.344] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [EDGE] READY
+[0312月2026 04:40:47.395] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [EDGE] READY
+[0312月2026 04:40:52.392] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_setup]
+[0312月2026 04:40:52.394] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_setup
+[0312月2026 04:40:52.426] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] READ_ITEM_DONE
+[0312月2026 04:40:52.427] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] STUN_READY
+[0312月2026 04:40:52.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":71,"tetra:legacy_tag":{id:"f53c71aa-5f3c-43e0-90cd-63449be45182","sword/basic_blade_material":"basic_blade/gr_ice_cube","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+[0312月2026 04:40:52.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] READ_ITEM_DONE
+[0312月2026 04:40:52.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] STUN_READY
+[0312月2026 04:40:54.803] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:40:54.804] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:40:54.818] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:54.820] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:40:54.821] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:56.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:40:56.262] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:40:56.320] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:56.322] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:40:56.322] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:57.724] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:40:57.726] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:40:57.728] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:57.740] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:40:57.740] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:59.289] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:40:59.292] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:40:59.292] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:40:59.301] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:40:59.301] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:00.775] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:00.786] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:00.830] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:00.833] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:00.835] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:02.285] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:02.286] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:02.288] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:02.295] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:02.295] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:03.782] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:03.786] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:03.786] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:03.787] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:03.795] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:05.223] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:05.227] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:05.234] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:05.235] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:05.235] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:06.783] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:06.787] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:06.787] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:06.788] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:06.788] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:08.226] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:08.227] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:08.228] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:08.235] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:08.236] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:09.747] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:09.751] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:09.783] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:09.785] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:09.786] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:11.214] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:11.216] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:11.269] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:11.271] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:11.271] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:12.660] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:12.662] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:12.665] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:12.666] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:41:12.666] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:14.217] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:14.219] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:14.220] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:14.229] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:41:14.230] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:15.663] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:15.664] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:15.668] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:15.673] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:15.674] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:17.170] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:17.174] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:17.175] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:17.175] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:17.176] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:18.604] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:18.605] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:18.662] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:18.665] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:18.666] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:20.124] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:20.127] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:20.127] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:20.129] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:20.130] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:21.597] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:21.598] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:21.600] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:21.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:21.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:23.052] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:23.053] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:23.110] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:23.119] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:23.120] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:24.540] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:24.545] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:24.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:24.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:24.546] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:26.002] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:26.004] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:26.052] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:26.054] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:26.054] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:27.497] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:27.499] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:27.502] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:27.502] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:27.502] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:28.931] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:28.942] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:28.995] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:28.995] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:28.999] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:30.376] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:30.379] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:30.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:30.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:13,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:30.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:31.942] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:31.945] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:31.948] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:31.955] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:31.955] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:33.387] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:33.387] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:33.389] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:33.396] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:33.397] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:34.900] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:34.903] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:34.956] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:34.961] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:34.961] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:36.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:36.370] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:36.424] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:36.425] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:36.426] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:37.833] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:37.838] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:37.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:37.894] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:37.895] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:39.276] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:39.277] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:39.278] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:39.285] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:39.286] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:40.736] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:40.741] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:40.792] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:40.795] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:40.796] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:42.284] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:42.286] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:42.287] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:42.287] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:41:42.288] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:43.790] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:43.791] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:43.794] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:43.799] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:41:43.799] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:45.255] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:45.257] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:45.258] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:45.265] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:41:45.265] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:46.760] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:46.763] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:46.815] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:46.817] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:46.817] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:48.213] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:48.214] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:48.215] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:48.223] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:48.223] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:49.725] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:49.726] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:49.729] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:49.735] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:49.735] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:51.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:51.266] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:51.321] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:51.325] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:51.326] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:52.707] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:52.708] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:52.762] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:52.769] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:52.770] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:54.198] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:54.199] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:54.256] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:54.259] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:54.260] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:55.688] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:55.693] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:55.754] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:55.755] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:55.763] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:57.160] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:57.161] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:57.163] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:57.170] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:57.171] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:58.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:41:58.654] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:41:58.655] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:41:58.663] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:41:58.664] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:00.097] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:00.101] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:00.151] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:00.155] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:00.156] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:01.554] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:01.554] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:01.556] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:01.563] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:01.563] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:03.139] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:03.144] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:03.144] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:03.144] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:03.152] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:04.631] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:04.631] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:04.652] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:04.660] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:04.660] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:06.184] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:06.185] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:06.242] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:06.244] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:06.244] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:07.635] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:07.638] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:07.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:07.697] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:07.699] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:09.111] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:09.115] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:09.118] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:09.118] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:09.119] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:10.630] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:10.630] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:10.634] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:10.641] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:10.642] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:12.086] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:12.087] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:12.089] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:12.098] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:12.098] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:13.657] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:13.657] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:13.658] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:13.665] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:13.665] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:15.109] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:15.111] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:15.111] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:15.111] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:15.111] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:16.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:16.576] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:16.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:16.633] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:42:16.633] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:18.154] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:18.157] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:18.158] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:18.159] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:18.159] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:19.589] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:19.591] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:19.632] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:19.634] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:19.635] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:21.073] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:21.073] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:21.129] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:21.144] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:21.160] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:22.517] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:22.521] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:22.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:22.579] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:22.580] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:23.996] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:23.997] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:23.999] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:24.007] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:42:24.007] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:25.446] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:25.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:25.497] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:25.505] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:25.506] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:26.997] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:27.000] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:27.055] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:27.056] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:27.058] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:28.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:28.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:28.497] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:28.500] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:28.500] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:29.908] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:29.914] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:29.931] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:29.938] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:29.939] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:31.385] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:31.387] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:31.441] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:31.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:31.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:32.955] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:32.960] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:33.003] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:33.011] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:33.011] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:34.440] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:34.443] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:34.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:34.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:34.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:36.035] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:36.040] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:36.077] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:36.079] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:36.080] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:37.475] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:37.478] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:37.531] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:37.539] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:37.540] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:39.036] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:39.039] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:39.085] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:39.093] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:39.094] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:40.567] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:40.569] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:40.570] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:40.577] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:40.578] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:42.124] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:42.125] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:42.128] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:42.137] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:42.137] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:43.582] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:43.585] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:43.587] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:43.593] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:43.594] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:45.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:45.098] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:45.151] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:45.159] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:45.159] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:46.539] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:46.541] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:46.542] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:46.542] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:46.542] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:47.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:47.975] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:47.975] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:47.976] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:47.976] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:49.431] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:49.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:49.434] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:49.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:49.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:50.944] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:50.948] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:50.948] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:50.949] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:50.949] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:52.384] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:52.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:52.386] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:52.396] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:52.397] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:53.900] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:53.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:53.906] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:53.907] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:53.907] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:55.384] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:55.388] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:55.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:55.399] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:55.399] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:56.848] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:56.849] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:56.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:56.857] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:56.858] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:58.323] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:58.324] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:58.325] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:58.332] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:58.332] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:59.812] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:42:59.816] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:42:59.818] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:42:59.818] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:42:59.819] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:01.274] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:01.278] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:01.281] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:01.287] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:01.287] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:02.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:02.897] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:02.946] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:02.957] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:02.958] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:04.366] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:04.371] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:04.397] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:04.402] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:04.402] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:05.856] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:05.856] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:05.913] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:05.915] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:05.915] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:07.335] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:07.337] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:07.338] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:07.345] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:07.346] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:08.798] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:08.799] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:08.852] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:08.856] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF 
+[0312月2026 04:43:08.857] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:10.279] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:10.280] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:10.336] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:10.341] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:10.342] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:11.739] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:11.743] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:11.743] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:11.743] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:11.743] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:13.229] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:13.233] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:13.237] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:13.237] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:13.238] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:14.675] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:14.676] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:14.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:14.684] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:14.685] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:16.149] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:16.152] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:16.206] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:16.208] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:16.209] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:17.612] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:17.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:17.627] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:17.628] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:17.628] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:19.049] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:19.049] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:19.051] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:19.057] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:19.057] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:20.530] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:20.532] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:20.532] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:20.540] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:20.540] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:22.066] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:22.068] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:22.069] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:22.077] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:22.078] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:23.558] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:23.560] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:23.564] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:23.565] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:23.565] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:25.075] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:25.078] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:25.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:25.138] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:25.138] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:26.532] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:26.533] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:26.537] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:26.538] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:26.538] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:28.014] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:28.015] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:28.025] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:28.027] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:28.027] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:29.461] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:29.465] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:29.465] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:29.466] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:29.466] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:30.981] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:30.981] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:31.038] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:31.047] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:31.048] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:32.432] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:32.433] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:32.436] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:32.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:32.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:33.974] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:33.979] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:33.980] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:33.987] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:33.987] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:35.492] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:35.493] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:35.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:35.551] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:35.551] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:36.944] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:36.946] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:36.999] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:37.006] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:37.006] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:38.369] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:38.370] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:38.372] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:38.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:38.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:39.836] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:39.837] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:39.892] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:39.894] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:39.894] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:41.390] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:41.394] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:41.446] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:41.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:41.449] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:42.868] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:42.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:42.922] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:42.926] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:42.927] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:44.301] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:44.302] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:44.303] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:44.312] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:44.313] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:45.829] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:45.830] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:45.833] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:45.833] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:45.833] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:47.321] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:47.326] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:47.349] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:47.360] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:47.360] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:48.874] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:48.876] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:48.878] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:48.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:48.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:50.386] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:50.387] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:50.388] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:50.395] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:50.396] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:51.866] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:51.868] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:51.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:51.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:51.869] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:53.337] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:53.337] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:53.366] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:53.371] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:53.372] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:54.848] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:54.849] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:54.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:54.858] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:54.858] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:56.470] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:stun_hit]
+[0312月2026 04:43:56.473] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:56.476] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:stun_hit
+[0312月2026 04:43:56.476] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:56.476] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[0312月2026 04:43:57.934] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:read_target]
+[0312月2026 04:43:57.935] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:read_target
+[0312月2026 04:43:57.989] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] READ_TARGET_DONE
+[0312月2026 04:43:57.992] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_HP 849.6398f
+[0312月2026 04:43:57.992] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:40,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[0312月2026 04:43:57.993] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] READ_TARGET_DONE
+[0312月2026 04:43:59.325] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: 正在运行函数edge:cleanup]
+[0312月2026 04:43:59.327] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 正在运行函数edge:cleanup
+[0312月2026 04:43:59.404] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Dev] [EDGE] CLEANUP_DONE
+[0312月2026 04:43:59.407] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Dev] [EDGE] CLEANUP_DONE
+[0312月2026 04:43:59.415] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/hammer_fix
+[0312月2026 04:43:59.416] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/sweeper
+[0312月2026 04:43:59.416] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/percussion_scanner
+[0312月2026 04:43:59.416] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[0312月2026 04:43:59.416] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[0312月2026 04:43:59.416] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/refill_cell
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/earthpiercer
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[0312月2026 04:43:59.417] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[0312月2026 04:43:59.418] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[0312月2026 04:43:59.419] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[0312月2026 04:43:59.420] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement enigmaticlegacyplus:main/root
+[0312月2026 04:43:59.420] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode_open
+[0312月2026 04:43:59.420] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/geode
+[0312月2026 04:43:59.420] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[0312月2026 04:43:59.420] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_ruins_map
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[0312月2026 04:43:59.421] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_scroll
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/refill_cell
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/hammer_fix
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_cell
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/percussion_scanner
+[0312月2026 04:43:59.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/schematic_complete
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/schematic_pry
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_latch
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/earthpiercer
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_planar
+[0312月2026 04:43:59.423] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/stonecutter
+[0312月2026 04:43:59.424] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/find_bolt
+[0312月2026 04:43:59.424] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/containers
+[0312月2026 04:43:59.424] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/sweeper
+[0312月2026 04:43:59.424] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/ancient_ruins
+[0312月2026 04:43:59.424] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Forgot about advancement tetra:spelunking/root
+[0312月2026 04:43:59.424] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[0312月2026 04:43:59.424] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/forbidden_fruit but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/recall_potion but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_warforge but I don't know what that is
+[0312月2026 04:43:59.425] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/heaven_scroll but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/infernal_cinder but I don't know what that is
+[0312月2026 04:43:59.426] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement goety_revelation:dark_ingot_hammer_improved but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/schematic_complete but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_efficiency but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/geode but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/chthonic_extractor but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_sturdy but I don't know what that is
+[0312月2026 04:43:59.427] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[0312月2026 04:43:59.428] [Render thread/WARN] [net.minecraft.advancements.AdvancementTree/]: Told to remove advancement tetra:spelunking/find_scroll_gild but I don't know what that is
+[0312月2026 04:43:59.428] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 25 advancements
+[0312月2026 04:43:59.982] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 52 advancements
+[0312月2026 04:44:00.867] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[0312月2026 04:44:00.880] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: 连接中断
+[0312月2026 04:44:00.880] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev退出了游戏
+[0312月2026 04:44:00.907] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[0312月2026 04:44:00.961] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[0312月2026 04:44:00.962] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[0312月2026 04:44:00.963] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[0312月2026 04:44:01.607] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[edge_stun_v1]'/minecraft:overworld
+[0312月2026 04:44:02.135] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[edge_stun_v1]'/minecraft:the_nether
+[0312月2026 04:44:02.145] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[edge_stun_v1]'/irons_spellbooks:pocket_dimension
+[0312月2026 04:44:02.156] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[edge_stun_v1]'/minecraft:the_end
+[0312月2026 04:44:02.173] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (edge_stun_v1): All chunks are saved
+[0312月2026 04:44:02.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[0312月2026 04:44:02.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[0312月2026 04:44:02.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[0312月2026 04:44:02.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

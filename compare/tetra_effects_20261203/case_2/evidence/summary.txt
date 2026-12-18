@@ -1,0 +1,9 @@
+﻿case=2
+world=att_c2_v1
+item=[01:30:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":71,"tetra:legacy_tag":{id:"ab5abb73-f20f-4e7f-97e8-e2ba85fbf30f","sword/basic_blade_material":"basic_blade/gr_ice_cube","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+max_hits=15 hits_done=1
+proc_pattern=goety:freezing
+proc_found=True
+proc_line=[01:30:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+final_T_EFF=[01:30:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:44,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+final_P_EFF=[01:30:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 

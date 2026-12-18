@@ -1,0 +1,967 @@
+﻿[15:00:41.651] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, --xuid, --userType, legacy, --versionType, PCL, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --width, 854, --height, 480, --quickPlaySingleplayer, frostyard_probe2] 
+[15:00:41.656] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation OpenJDK 64-Bit Server VM 21.0.2+13-58 
+[15:00:41.659] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.2 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0 
+[15:00:42.102] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[15:00:42.390] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[15:00:43.005] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[15:00:43.540] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT 
+[15:00:43.759] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel 
+[15:00:44.031] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client] 
+[15:00:44.073] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest] 
+[15:00:44.090] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.099] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.108] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.120] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.130] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.141] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.177] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.1-1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.187] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.199] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.215] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.225] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.234] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.242] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.254] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[15:00:44.440] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection 
+[15:00:44.441] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[15:00:44.441] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[15:00:44.441] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[15:00:44.442] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.1 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config) 
+[15:00:45.120] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[15:00:45.163] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, --xuid, --userType, legacy, --versionType, PCL, --width, 854, --height, 480, --quickPlaySingleplayer, frostyard_probe2] 
+[15:00:45.892] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.893] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.899] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.905] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.906] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.907] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.909] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.910] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:45.912] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[15:00:46.604] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu) 
+[15:00:46.614] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer) 
+[15:00:46.758] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen) 
+[15:00:46.898] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment) 
+[15:00:47.237] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[15:00:50] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 488 milliseconds
+[15:00:56] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[15:00:56] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[15:00:56] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:00:56] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[15:00:56] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[15:00:56] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[15:01:03] [Render thread/INFO] [se.mi.te.ut.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[15:01:04] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[15:01:04] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[15:01:04] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[15:01:04] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[15:01:04] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[15:01:04] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod patchouli
+[15:01:05] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[15:01:05] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: ���� Goety ��ģ��� API ������չ��ֲ...
+[15:01:05] [Worker-Main-5/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[15:01:05] [Worker-Main-6/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[15:01:05] [Worker-Main-2/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[15:01:05] [Worker-Main-6/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[15:01:05] [Worker-Main-3/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[15:01:05] [Worker-Main-3/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[15:01:06] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[15:01:08] [Worker-Main-3/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[15:01:08] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[15:01:08] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[15:01:08] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[15:01:08] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[15:01:09] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on ������ (Realtek(R) Audio)
+[15:01:09] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[15:01:09] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[15:01:10] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[15:01:10] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[15:01:11] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[15:01:11] [Render thread/INFO] [se.mi.te.gu.st.da.StatIndicatorStore/]: Loaded 2 stat indicators
+[15:01:11] [Render thread/INFO] [se.mi.te.gu.st.da.StatBarStore/]: Loaded 17 stat bars
+[15:01:11] [Render thread/INFO] [se.mi.te.gu.st.da.StatSorterStore/]: Loaded 1 stat sorters
+[15:01:11] [Render thread/INFO] [se.mi.te.it.mo.im.ho.gu.cr.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[15:01:11] [Render thread/INFO] [se.mi.te.cl.ToolActionIconStore/]: Loaded 7 tool action icons
+[15:01:11] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2329 jsons
+[15:01:11] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[15:01:13] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3376 recipes
+[15:01:13] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2179 advancements
+[15:01:13] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[15:01:13] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[15:01:13] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[15:01:13] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[15:01:14] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[15:01:15] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[15:01:15] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[15:01:15] [Server thread/INFO] [ne.be.lo.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[15:01:16] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[15:01:17] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: ׼�����������У�0%
+[15:01:17] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[15:01:17] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 534 ms
+[15:01:17] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[15:01:17] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[15:01:17] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[15:01:18] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[15:01:18] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[15:01:18] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:3b59dbec] logged in with entity id 30 at (8194.5, 86.0, 11230.5)
+[15:01:18] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��������Ϸ
+[15:01:18] [Render thread/INFO] [io.re.ir.IronsSpellbooks/]: Handling spell config sync 0 files
+[15:01:18] [Server thread/INFO] [se.mi.te.da.DataManager/]: Sending data to client: Dev
+[15:01:18] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[15:01:18] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[15:01:18] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[15:01:18] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[15:01:18] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[15:01:18] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[15:01:18] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[15:01:19] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[15:01:19] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[15:01:19] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[15:01:20] [ForkJoinPool.commonPool-worker-4/INFO] [io.re.ir.IronsLib/]: Loaded 273
+[15:01:22] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4460ms or 89 ticks behind
+[15:01:23] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 168 advancements
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 4.164 ms
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.424 ms
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.928 ms
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 45.20 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 28.50 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 19.20 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 44.50 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 37.70 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 43.60 ��s
+[15:01:23] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[15:01:23] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 60.10 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 52.30 ��s
+[15:01:23] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 121.5 ��s
+[15:02:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ]
+[15:02:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ
+[15:02:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�ʱ����Ϊ1000]
+[15:02:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�ʱ����Ϊ1000
+[15:02:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ��������Ϊ����]
+[15:02:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ��������Ϊ����
+[15:02:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѷ�δ�䣬��ԭ������normal
+[15:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8232.500000, 92.000000, 11168.500000]
+[15:02:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8232.500000, 92.000000, 11168.500000
+[15:02:26] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�Ӹߴ�ˤ������
+[15:02:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�Ӹߴ�ˤ������
+[15:04:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�ͷ��]�滻Dev�Ĳ�λ]
+[15:04:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�ͷ��]�滻Dev�Ĳ�λ
+[15:04:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ��ؼ�]�滻Dev�Ĳ�λ]
+[15:04:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ��ؼ�]�滻Dev�Ĳ�λ
+[15:04:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ���]�滻Dev�Ĳ�λ]
+[15:04:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ���]�滻Dev�Ĳ�λ
+[15:04:33] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�������ս[�к�����]
+[15:04:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�ѥ��]�滻Dev�Ĳ�λ]
+[15:04:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�������ս[�к�����]
+[15:04:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�ѥ��]�滻Dev�Ĳ�λ
+[15:04:33] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 170 advancements
+[15:04:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�]�滻Dev�Ĳ�λ]
+[15:04:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�]�滻Dev�Ĳ�λ
+[15:04:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[����ͼ��]�滻Dev�Ĳ�λ]
+[15:04:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[����ͼ��]�滻Dev�Ĳ�λ
+[15:04:42] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 172 advancements
+[15:04:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:04:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:04:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[15:04:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[15:04:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[15:04:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[15:05:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[15:05:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[15:05:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8232.500000, 68.000000, 11168.500000]
+[15:05:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8232.500000, 68.000000, 11168.500000
+[15:05:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�{Brain: {memories: {}}, "neoforge:attachments": {"goety:misc": {shields: 0, clientTargetID: 0, mobTargetID: 0, shakeTime: 0, shieldTime: 0, ambientSoundTime: 0, freezeLevel: 0, customSpinTexture: "textures/entity/trident_riptide.png", shieldCool: 0, enchanterID: 0}, "enigmaticlegacyplus:ichor_permeation": {IchorPermeation: 0b}, "enigmaticlegacyplus:enigmatic_data": {NebulaPower: 0b, annihilationSweepData: [I; 0, 0, 0], MagnetRingEffect: 0b, SpellstoneCooldown: 0, UnlockedNarrator: 0b, WitherKills: 0, FireImmunityTimerLast: 0, timeWithoutCurses: 70556L, FireImmunityTimer: 0, reviveCooldown: 0, ElytraBoosting: 0b, isForbiddenCursed: 0b, EtheriumShieldTick: 0L, annihilatingTick: 0, EtherealShield: 0.0f, InBeaconRangeTick: 0, isThirstForbiddenCursed: 0b, timeWithCurses: 0L}}, HurtByTimestamp: 0, ArenaCenter: 2256197905940547L, FinalElapsed: 0, Invulnerable: 0b, FallFlying: 0b, PortalCooldown: 0, AbsorptionAmount: 0.0f, ArenaRotation: "CLOCKWISE_180", BrokenPillars: 0, FallDistance: 0.0f, FinalCooldown: 0, DeathTime: 0s, RitualTicks: 0, HandDropChances: [0.085f, 0.085f], PersistenceRequired: 1b, UUID: [I; -2086544440, 1577470030, -1956740156, 1298720818], NeoForgeData: {}, Motion: [0.0d, -0.0784000015258789d, 0.0d], RitualElapsed: 0, Health: 268.0f, HermitPhase: 0, LeftHanded: 0b, Air: 300s, OnGround: 1b, FinalActive: 0b, Rotation: [227.83188f, 0.0f], RitualTriggered: 0b, HandItems: [{}, {}], ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], "neoforge:spawn_type": "STRUCTURE", FinalStarted: 0b, Pos: [8262.572050816532d, 71.0d, 11047.931883066596d], Fire: -1s, ArmorItems: [{}, {}, {}, {}], ExecuteCooldown: 0, CanPickUpLoot: 0b, attributes: [{id: "minecraft:generic.armor_toughness", base: 3.0d}, {id: "minecraft:generic.oxygen_bonus", base: 0.0d}, {id: "minecraft:generic.follow_range", modifiers: [{amount: -0.007096954757922809d, id: "minecraft:random_spawn_bonus", operation: "add_multiplied_base"}], base: 32.0d}, {id: "minecraft:generic.movement_speed", base: 0.35d}, {id: "minecraft:generic.armor", base: 4.0d}, {id: "minecraft:generic.attack_damage", base: 10.0d}, {id: "caelus:fall_flying", base: 0.1d}], HurtTime: 0s}
+[15:05:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:05:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8260.496018303711d, 72.0d, 11061.349379378507d]
+[15:05:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:05:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:06:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8265.621766079621d, 73.0d, 11058.431455576474d]
+[15:06:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:06:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+java.exe : libpng warning: iCCP: known incorrect sRGB profile
+所在位置 行:15 字符: 1459
++ ... M = 'dumb'; & 'C:\Users\1\Documents\Trae-CN\temp_20261103_02\_tools\j ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (libpng warning:...ct sRGB profile:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[15:11:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8248.497386, 69.000000, 11061.336979]
+[15:11:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8248.497386, 69.000000, 11061.336979
+[15:12:00] [Worker-Main-3/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:0b}]'
+[15:12:00] [Worker-Main-3/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:1b}]'
+[15:12:05] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�������ս[�����ؿ���]
+[15:12:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�������ս[�����ؿ���]
+[15:12:05] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 173 advancements
+[15:12:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:12:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:15:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:15:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:15:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[8208.5d, 67.0d, 11168.5d]
+[15:16:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�ʱ����Ϊ1000]
+[15:16:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�ʱ����Ϊ1000
+[15:16:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µĺ�����ʿ]
+[15:16:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µĺ�����ʿ
+[15:16:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:16:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:16:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:16:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8205.646693245088d, 67.0d, 11166.500665669364d]
+[15:16:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8196.414842, 67.000000, 11164.188179]
+[15:16:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8196.414842, 67.000000, 11164.188179
+[15:16:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8196.125739, 67.000000, 11161.896666]
+[15:16:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8196.125739, 67.000000, 11161.896666
+[15:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8194.139866, 67.155983, 11161.832980]
+[15:17:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8194.139866, 67.155983, 11161.832980
+[15:17:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8192.412647, 67.000000, 11162.456743]
+[15:17:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8192.412647, 67.000000, 11162.456743
+[15:17:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8188.032937, 67.000000, 11161.735050]
+[15:17:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8188.032937, 67.000000, 11161.735050
+[15:17:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�134.41595f
+[15:17:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8184.607974, 67.000000, 11161.746307]
+[15:17:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8184.607974, 67.000000, 11161.746307
+[15:17:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:17:52] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�����Ŀ��[��Խ����]
+[15:17:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�����Ŀ��[��Խ����]
+[15:17:52] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 173 advancements
+[15:17:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�2
+[15:17:57] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��������ʿ������
+[15:17:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev��������ʿ������
+[15:22:14] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[15:22:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:overworld
+[15:22:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/irons_spellbooks:pocket_dimension
+[15:22:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_nether
+[15:22:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_end
+[15:23:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:23:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:23:28] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��������ʿ����������
+[15:23:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev��������ʿ����������
+[15:25:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:25:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:25:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 110.000000, 11168.500000]
+[15:25:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 110.000000, 11168.500000
+[15:26:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�251.0f
+[15:26:05] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��������ʿ����������
+[15:26:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev��������ʿ����������
+[15:27:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:27:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:28:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 90.000000, 11290.500000]
+[15:28:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 90.000000, 11290.500000
+[15:28:05] [Worker-Main-13/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:0b}]'
+[15:28:05] [Worker-Main-13/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:1b}]'
+[15:28:05] [Worker-Main-5/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:0b}]'
+[15:28:05] [Worker-Main-5/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:1b}]'
+[15:28:06] [Worker-Main-5/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'No key id in MapLike[{slot:0b}]'
+[15:28:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:28:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�2
+[15:28:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:28:18] [Server thread/INFO] [minecraft/Villager]: Villager Villager['����'/8025, l='ServerLevel[�µ�����]', x=8217.28, y=123.50, z=11475.37] died, message: '������ǽ����Ϣ����'
+[15:28:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:28:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] û����attributes[{Name:"minecraft:generic.max_health"}]��ƥ���Ԫ��
+[15:28:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8.500000, 100.000000, -1.500000]
+[15:28:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8.500000, 100.000000, -1.500000
+[15:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:29:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:29:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 90.000000, 11290.500000]
+[15:29:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 90.000000, 11290.500000
+[15:30:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:30:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8211.012721310923d, 67.0d, 11175.181520837026d]
+[15:30:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:30:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:30:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000]
+[15:30:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000
+[15:30:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:31:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�ͷ��]�滻Dev�Ĳ�λ]
+[15:31:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�ͷ��]�滻Dev�Ĳ�λ
+[15:31:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ��ؼ�]�滻Dev�Ĳ�λ]
+[15:31:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ��ؼ�]�滻Dev�Ĳ�λ
+[15:31:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ���]�滻Dev�Ĳ�λ]
+[15:31:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ���]�滻Dev�Ĳ�λ
+[15:31:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�ѥ��]�滻Dev�Ĳ�λ]
+[15:31:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�ѥ��]�滻Dev�Ĳ�λ
+[15:31:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�]�滻Dev�Ĳ�λ]
+[15:31:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�]�滻Dev�Ĳ�λ
+[15:31:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ��Ч��ID
+[15:31:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ...hand with minecraft:acacia_fence_gate:totem_of_undying<--[�˴�]
+[15:31:27] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 173 advancements
+[15:31:27] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 182 advancements
+[15:31:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[15:31:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[15:31:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[15:31:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[15:31:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[15:31:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[15:31:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:31:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:31:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:31:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:31:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[15:31:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[15:31:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:31:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:32:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µĺ�����ʿ]
+[15:32:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µĺ�����ʿ
+[15:32:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:32:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:32:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:32:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8211.507472, 67.000000, 11165.291348]
+[15:32:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8211.507472, 67.000000, 11165.291348
+[15:32:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8211.500601, 67.000000, 11161.369886]
+[15:32:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8211.500601, 67.000000, 11161.369886
+[15:32:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8211.193767, 67.000000, 11151.272933]
+[15:32:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8211.193767, 67.000000, 11151.272933
+[15:33:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:33:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:33:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:33:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[8204.33102415059d, 67.118375d, 11139.919022243605d]
+[15:33:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8199.574006838897d, 67.0d, 11139.564788407082d]
+[15:33:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8202.759906, 67.000000, 11140.271315]
+[15:33:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8202.759906, 67.000000, 11140.271315
+[15:34:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8209.452927, 67.000000, 11143.333818]
+[15:34:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8209.452927, 67.000000, 11143.333818
+[15:34:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 67.000000, 11166.000000]
+[15:34:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 67.000000, 11166.000000
+[15:34:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�251.0f
+[15:34:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�{components: {"minecraft:damage": 25}, count: 1, id: "minecraft:netherite_sword"}
+[15:34:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8222.066479, 67.000000, 11177.999786]
+[15:35:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8222.066479, 67.000000, 11177.999786
+[15:35:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8217.637899, 67.000000, 11178.431402]
+[15:35:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8217.637899, 67.000000, 11178.431402
+[15:35:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8220.148394, 67.000000, 11176.462315]
+[15:35:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8220.148394, 67.000000, 11176.462315
+[15:35:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8216.188983, 67.000000, 11177.557559]
+[15:35:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8216.188983, 67.000000, 11177.557559
+[15:35:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8216.237105, 67.425274, 11177.298714]
+[15:35:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8216.237105, 67.425274, 11177.298714
+[15:35:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8218.965820, 67.000000, 11177.776968]
+[15:35:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8218.965820, 67.000000, 11177.776968
+[15:36:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�59.086975f
+[15:36:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8215.371041350927d, 67.04080000042916d, 11180.521162999932d]
+[15:36:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�2
+[15:36:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:36:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:36:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�209.08698f
+[15:38:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:38:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:38:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 110.000000, 11168.500000]
+[15:38:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 110.000000, 11168.500000
+[15:38:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:38:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:38:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000]
+[15:38:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000
+[15:38:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����8������]
+[15:38:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����8������
+[15:38:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����7������]
+[15:38:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����7������
+[15:39:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����2������]
+[15:39:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����2������
+[15:39:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����7������]
+[15:39:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����7������
+[15:39:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:39:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:39:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µĺ�����ʿ]
+[15:39:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µĺ�����ʿ
+[15:39:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:39:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:39:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:40:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8205.686092, 67.000000, 11164.064676]
+[15:40:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8205.686092, 67.000000, 11164.064676
+[15:40:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8206.036711, 67.000000, 11162.775240]
+[15:40:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8206.036711, 67.000000, 11162.775240
+[15:40:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:40:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8209.535613326063d, 67.0d, 11145.709056379255d]
+[15:40:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8185.397864, 67.000000, 11137.213328]
+[15:40:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8185.397864, 67.000000, 11137.213328
+[15:40:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8186.300000, 67.000000, 11135.029170]
+[15:40:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8186.300000, 67.000000, 11135.029170
+[15:40:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8187.466729, 68.500000, 11132.106342]
+[15:40:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8187.466729, 68.500000, 11132.106342
+[15:41:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:41:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:41:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������8182.443777, 68.466348, 11132.684478]
+[15:41:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������8182.443777, 68.466348, 11132.684478
+[15:41:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8191.257746, 68.846874, 11132.632919]
+[15:41:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8191.257746, 68.846874, 11132.632919
+[15:42:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������8187.072032, 68.500000, 11137.820737]
+[15:42:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������8187.072032, 68.500000, 11137.820737
+[15:42:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8186.234772, 68.500000, 11134.038535]
+[15:42:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8186.234772, 68.500000, 11134.038535
+[15:42:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:42:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8176.4810080336d, 69.0d, 11130.033989030118d]
+[15:42:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:42:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:42:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:42:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:43:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������8208.500000, 68.000000, 11172.500000]
+[15:43:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������8208.500000, 68.000000, 11172.500000
+[15:43:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8210.371790, 68.364556, 11172.711827]
+[15:43:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8210.371790, 68.364556, 11172.711827
+[15:43:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������8208.500000, 68.000000, 11172.500000]
+[15:43:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������8208.500000, 68.000000, 11172.500000
+[15:43:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8205.488739, 67.000000, 11168.569515]
+[15:43:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8205.488739, 67.000000, 11168.569515
+[15:43:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:43:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8202.699999988079d, 67.0d, 11170.508885777337d]
+[15:44:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:44:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:44:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8201.538269, 67.000000, 11155.138689]
+[15:44:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8201.538269, 67.000000, 11155.138689
+[15:44:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8201.317214, 67.000000, 11156.480192]
+[15:44:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8201.317214, 67.000000, 11156.480192
+[15:44:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8200.371518, 67.000000, 11156.913388]
+[15:44:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8200.371518, 67.000000, 11156.913388
+[15:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8201.474203, 67.000000, 11159.860807]
+[15:44:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8201.474203, 67.000000, 11159.860807
+[15:44:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:44:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:45:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:45:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8214.489565, 67.000000, 11178.920824]
+[15:45:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8214.489565, 67.000000, 11178.920824
+[15:45:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:45:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:45:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:46:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:46:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����֮ǽӵ������ʵ�����ݣ�[8217.5d, 67.0625d, 11142.5d]
+[15:46:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ��]�滻Dev�Ĳ�λ]
+[15:46:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ��]�滻Dev�Ĳ�λ
+[15:46:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8225.700000, 67.000000, 11134.300000]
+[15:46:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8225.700000, 67.000000, 11134.300000
+[15:47:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ����[�½�Ͻ�]�滻Dev�Ĳ�λ]
+[15:47:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����[�½�Ͻ�]�滻Dev�Ĳ�λ
+[15:47:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8224.570359, 67.000000, 11150.219407]
+[15:47:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8224.570359, 67.000000, 11150.219407
+[15:47:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:47:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:47:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�130.0�˺�ʩ���ں�����ʿ]
+[15:47:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�130.0�˺�ʩ���ں�����ʿ
+[15:48:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�142.16f
+[15:48:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:48:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�10.0�˺�ʩ���ں�����ʿ]
+[15:48:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�10.0�˺�ʩ���ں�����ʿ
+[15:48:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:48:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1
+[15:48:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�205
+[15:48:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�132.48001f
+[15:49:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 90.000000, 11220.500000]
+[15:49:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 90.000000, 11220.500000
+[15:49:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:49:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�2
+[15:49:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:49:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:49:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�[8208.13700379675d, 69.0d, 11225.895211454817d]
+[15:50:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:50:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:50:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000]
+[15:50:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000
+[15:50:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:50:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:50:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µĺ�����ʿ]
+[15:50:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µĺ�����ʿ
+[15:50:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�140.0�˺�ʩ���ں�����ʿ]
+[15:50:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�140.0�˺�ʩ���ں�����ʿ
+[15:50:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 90.000000, 11225.500000]
+[15:50:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 90.000000, 11225.500000
+[15:51:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:51:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1
+[15:51:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�27
+[15:51:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�197.40727f
+[15:51:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�194.75636f
+[15:52:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] û����active_effects��ƥ���Ԫ��
+[15:52:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] û����attributes[{Name:"minecraft:generic.max_health"}]��ƥ���Ԫ��
+[15:52:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸ĺ�����ʿ��ʵ������]
+[15:52:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸ĺ�����ʿ��ʵ������
+[15:52:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000]
+[15:52:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�������ʿ������5000.500000, 100.000000, 5000.500000
+[15:53:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:53:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:53:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µĺ�����ʿ]
+[15:53:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µĺ�����ʿ
+[15:53:11] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��������ʿɱ����
+[15:53:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev��������ʿɱ����
+[15:54:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[15:54:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[15:54:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[15:54:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[15:54:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[15:54:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[15:55:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[15:55:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[15:55:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[15:55:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[15:55:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 68.000000, 11168.500000]
+[15:55:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 68.000000, 11168.500000
+[15:55:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�268.0f
+[15:55:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0
+[15:55:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�0b
+[15:56:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�140.0�˺�ʩ���ں�����ʿ]
+[15:56:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�140.0�˺�ʩ���ں�����ʿ
+[15:56:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 90.000000, 11225.500000]
+[15:56:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 90.000000, 11225.500000
+[15:56:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����֮ǽӵ������ʵ�����ݣ�1b
+[15:56:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ����֮ǽӵ������ʵ�����ݣ�[8228.5d, 67.0625d, 11188.5d]
+[15:56:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�155
+[15:56:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1
+[15:56:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�201.0f
+[15:57:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�2
+[15:57:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�1b
+[15:57:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������ʿӵ������ʵ�����ݣ�201.0f
+[15:57:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[15:59:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[I; 0, 0, 0, 0]
+[15:59:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������8208.500000, 75.000000, 11350.500000]
+[15:59:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������8208.500000, 75.000000, 11350.500000
+[15:59:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[8208.5d, 75.0d, 11350.5d]
+[15:59:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[I; 0, 0, 0, 0]
+[16:00:10] [Server thread/INFO] [minecraft/MinecraftServer]: Devȡ���˽���[����ֱ��]
+[16:00:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 100.000000, 0.500000]
+[16:00:10] [Worker-Main-5/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:10] [Worker-Main-5/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:10] [Worker-Main-5/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:10] [Worker-Main-5/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devȡ���˽���[����ֱ��]
+[16:00:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 100.000000, 0.500000
+[16:00:13] [Worker-Main-16/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:13] [Worker-Main-16/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:13] [Worker-Main-16/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:13] [Worker-Main-16/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[16:00:13] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 201 advancements
+[16:00:13] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3613ms or 72 ticks behind
+[16:00:14] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 201 advancements
+[16:00:15] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:00:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Devӵ������ʵ�����ݣ�[100.5d, 70.0d, 0.5d]
+[16:00:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:00:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:00:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µ�ʹͽ]
+[16:00:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µ�ʹͽ
+[16:00:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� �������ӵ������ʵ�����ݣ�560.0f
+[16:00:53] [Server thread/INFO] [minecraft/MinecraftServer]: Dev��ͼ����������Ӿ
+[16:00:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev��ͼ����������Ӿ
+[16:02:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ��λ����δ������
+[16:02:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ��λ����δ������
+[16:02:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.000000, 26.500000]
+[16:02:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.000000, 26.500000
+[16:02:44] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 201 advancements
+[16:02:45] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�Ӹߴ�ˤ������
+[16:02:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�Ӹߴ�ˤ������
+[16:03:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:03:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:03:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:03:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:03:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[16:03:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[16:03:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[16:03:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[16:03:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:03:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:04:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:04:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:04:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 90.000000, 0.500000]
+[16:04:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 90.000000, 0.500000
+[16:04:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����3822������]
+[16:04:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����3822������
+[16:04:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����2520������]
+[16:04:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����2520������
+[16:04:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.000000, 26.500000]
+[16:04:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.000000, 26.500000
+[16:04:38] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:04:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��ǲ��� ������Ĵ�����100.500000, 101.000000, 6.500000]
+[16:04:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��ǲ��� ������Ĵ�����100.500000, 101.000000, 6.500000
+[16:04:48] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ���������ɱ
+[16:04:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ���������ɱ
+[16:05:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:05:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:05:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:05:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:05:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[16:05:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[16:05:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[16:05:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[16:05:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:05:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:05:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:05:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:06:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.000000, 26.500000]
+[16:06:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.000000, 26.500000
+[16:06:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����20������]
+[16:06:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����20������
+[16:06:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����20������]
+[16:06:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����20������
+[16:06:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����12������]
+[16:06:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����12������
+[16:06:19] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ���������ɱ
+[16:06:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ���������ɱ
+[16:08:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:08:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:08:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:08:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:08:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[16:08:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[16:08:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��˺�����Ч��Ӧ����Dev]
+[16:08:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��˺�����Ч��Ӧ����Dev
+[16:08:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:08:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:08:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 110.000000, 120.500000]
+[16:08:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 110.000000, 120.500000
+[16:08:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ������ĵ�ʵ������]
+[16:08:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ������ĵ�ʵ������
+[16:08:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� �������ӵ������ʵ�����ݣ�[100.30637474800217d, 91.0d, 38.099679850033205d]
+[16:08:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� �������ӵ������ʵ�����ݣ�1b
+[16:09:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:09:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:09:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ������ĵ�ʵ������]
+[16:09:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ������ĵ�ʵ������
+[16:09:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�3.0f
+[16:09:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:09:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:09:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�4.0f
+[16:09:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�0b
+[16:09:54] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Apostle['�ǲ��� ĩ���ս�'/26813, l='ServerLevel[�µ�����]', x=100.31, y=91.00, z=38.10] died: �ǲ��� ĩ���ս�����
+[16:10:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:10:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:10:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:11:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.000000, 26.500000]
+[16:11:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.000000, 26.500000
+[16:11:05] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:11:05] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:11:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µ�ʹͽ]
+[16:11:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µ�ʹͽ
+[16:11:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ������������
+[16:11:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ...boost 312 add<--[�˴�]
+[16:11:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ������ĵ�ʵ������]
+[16:11:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ������ĵ�ʵ������
+[16:11:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �Ѹ���λ��99, 101, 8�ķ���]
+[16:11:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѹ���λ��99, 101, 8�ķ���
+[16:11:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �Ѹ���λ��101, 101, 8�ķ���]
+[16:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѹ���λ��101, 101, 8�ķ���
+[16:11:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �Ѹ���λ��100, 101, 7�ķ���]
+[16:11:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѹ���λ��100, 101, 7�ķ���
+[16:11:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �Ѹ���λ��100, 101, 9�ķ���]
+[16:11:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѹ���λ��100, 101, 9�ķ���
+[16:11:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �Ѹ���λ��100, 102, 8�ķ���]
+[16:11:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �Ѹ���λ��100, 102, 8�ķ���
+[16:11:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:11:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:11:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� �������ӵ������ʵ�����ݣ�560.0f
+[16:11:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� �������ӵ������ʵ�����ݣ�[105.49360775458065d, 101.0d, 9.544502911992312d]
+[16:12:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ������ĵ�ʵ������]
+[16:12:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ������ĵ�ʵ������
+[16:12:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�3.0f
+[16:12:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:12:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:12:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�4.0f
+[16:12:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�2b
+[16:12:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�[105.49360775458065d, 101.0d, 9.544502911992312d]
+[16:13:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�34.0f
+[16:13:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�2b
+[16:13:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�[105.49360775458065d, 101.0d, 9.544502911992312d]
+[16:13:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:17:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:17:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:17:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:18:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:18:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:18:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:18:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:18:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:18:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:18:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[16:18:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[16:18:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �޷��ҵ�����Ϊ��minecraft:attribute����Ԫ�ء�minecraft:max_health��
+[16:18:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ...max_health get<--[�˴�]
+[16:18:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.500000, 29.500000]
+[16:18:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.500000, 29.500000
+[16:19:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ʵ��Dev�������������ֵ��ֵΪ20.0
+[16:19:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��ȼ����ӵ������ʵ�����ݣ�492.45f
+[16:19:27] [Server thread/INFO] [minecraft/MinecraftServer]: Dev������֮��ȼ�մ���
+[16:19:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev������֮��ȼ�մ���
+[16:20:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:20:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:20:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:20:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:20:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:20:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:20:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ��λ����δ������
+[16:20:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 140.000000, 29.500000]
+[16:20:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 140.000000, 29.500000
+[16:20:56] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:21:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ��ȼ������ʵ������]
+[16:21:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ��ȼ������ʵ������
+[16:21:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ɱ�����ǲ��� ��ȼ����]
+[16:21:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ɱ�����ǲ��� ��ȼ����
+[16:21:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:21:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѳɹ����12������]
+[16:21:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѳɹ����12������
+[16:21:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 140.500000, 29.500000]
+[16:21:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 140.500000, 29.500000
+[16:22:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Ϊʵ��Dev�������������ֵ��������η�c11test:boost
+[16:22:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ʵ��Dev�������������ֵ��ֵΪ120.0
+[16:22:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Ϊʵ��Dev�������������ֵ�Ƴ������η�c11test:boost
+[16:22:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:22:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µ�ʹͽ]
+[16:22:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µ�ʹͽ
+[16:22:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Ϊʵ���ǲ��� ������ĵ������������ֵ��������η�apollyon_test:boost
+[16:23:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ʵ���ǲ��� ��ڰ�Ӱ�������������ֵ��ֵΪ872.0
+[16:23:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��ڰ�Ӱӵ������ʵ�����ݣ�567.0f
+[16:23:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ��ڰ�Ӱ��ʵ������]
+[16:23:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ��ڰ�Ӱ��ʵ������
+[16:23:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:23:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:23:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�8.0f
+[16:23:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�0b
+[16:24:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ĩ���ս��ʵ������]
+[16:24:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ĩ���ս��ʵ������
+[16:24:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:24:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:24:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�4.0f
+[16:24:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�2b
+[16:24:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�[100.5d, 101.0d, 6.5d]
+[16:25:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 101.500000, 29.500000]
+[16:25:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 101.500000, 29.500000
+[16:25:15] [Server thread/INFO] [minecraft/MinecraftServer]: Dev������֮��ȼ�մ���
+[16:25:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev������֮��ȼ�մ���
+[16:26:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:26:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:26:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:26:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:26:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�The Nether�е�����[0, 0]���Ϊǿ�Ƽ���]
+[16:26:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�The Nether�е�����[0, 0]���Ϊǿ�Ƽ���
+[16:26:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:26:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:27:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:27:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�The Nether�е�����[6, 0]���Ϊǿ�Ƽ���]
+[16:27:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�The Nether�е�����[6, 0]���Ϊǿ�Ƽ���
+[16:27:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��ȼ����ӵ������ʵ�����ݣ�1b
+[16:28:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��ȼ����ӵ������ʵ�����ݣ�872.0f
+[16:28:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��ȼ����ӵ������ʵ�����ݣ�[95.89915326229793d, 101.0d, 14.10309206484144d]
+[16:28:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ���������Ч��Ӧ����Dev]
+[16:28:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ���������Ч��Ӧ����Dev
+[16:28:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:28:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:29:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�����Ч��Ӧ����Dev]
+[16:29:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�����Ч��Ӧ����Dev
+[16:29:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ������ָ�Ч��Ӧ����Dev]
+[16:29:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ������ָ�Ч��Ӧ����Dev
+[16:29:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 140.500000, 29.500000]
+[16:29:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 140.500000, 29.500000
+[16:29:13] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:29:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ��ȼ������ʵ������]
+[16:29:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ��ȼ������ʵ������
+[16:29:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:29:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:29:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�15.0f
+[16:29:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:29:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:29:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�1b
+[16:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս�ը����
+[16:29:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս�ը����
+[16:29:50] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�Ӹߴ�ˤ������
+[16:29:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�Ӹߴ�ˤ������
+[16:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:52] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:53] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:54] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:55] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:55] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:56] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:29:56] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ĩ���ս���ɱ
+[16:29:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ĩ���ս���ɱ
+[16:30:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�63.657143f
+[16:30:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�1b
+[16:31:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ���ڹ�һ��ʵ������]
+[16:31:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ���ڹ�һ��ʵ������
+[16:31:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ���ڹ�һ]
+[16:31:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ���ڹ�һ
+[16:31:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:31:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:31:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 140.500000, 29.500000]
+[16:31:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 140.500000, 29.500000
+[16:31:33] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:31:38] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�����ǲ��� ĩ���ս�ս��ʱ���������˻���
+[16:31:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev�����ǲ��� ĩ���ս�ս��ʱ���������˻���
+[16:33:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ]
+[16:33:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ
+[16:33:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�The Nether�е�[5, 0]��[7, 1]���5��������Ϊǿ�Ƽ���]
+[16:33:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�The Nether�е�[5, 0]��[7, 1]���5��������Ϊǿ�Ƽ���
+[16:33:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�14.0f
+[16:33:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�2b
+[16:33:55] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Apostle['�ǲ��� ĩ���ս�'/38919, l='ServerLevel[�µ�����]', x=97.98, y=128.00, z=29.48] died: �ǲ��� ĩ���ս�����
+[16:34:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 140.500000, 29.500000]
+[16:34:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 140.500000, 29.500000
+[16:34:11] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:34:11] [Render thread/WARN] [minecraft/ClientPacketListener]: Received passengers for unknown entity
+[16:34:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ�ҵ�ʵ��
+[16:34:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ɱ����11��ʵ��]
+[16:34:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ɱ����11��ʵ��
+[16:35:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µ�ʹͽ]
+[16:35:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µ�ʹͽ
+[16:35:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Ϊʵ���ǲ��� ������ĵ������������ֵ��������η�apollyon_test:boost
+[16:35:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ��ڰ�Ӱ��ʵ������]
+[16:35:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ��ڰ�Ӱ��ʵ������
+[16:35:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:35:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:35:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:35:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:35:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�8.0f
+[16:35:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�2b
+[16:36:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�{Brain: {memories: {}}, HurtByTimestamp: 598, spellCycle: 0, tornadoCoolDown: 0, PatrolLeader: 0b, Invulnerable: 0b, ApollyonDeathFlags: 1b, toTeleportTime: 0, AbsorptionAmount: 0.0f, damnedCoolDown: 0, deathGrowTime: 0, isApollyon: 1b, FallDistance: 0.0f, titleNumber: 0, antiRegenTotal: 0, HandDropChances: [0.085f, 0.085f], antiRegen: 0, PersistenceRequired: 1b, SpellTicks: 0, UUID: [I; -1132756301, -93304203, -1245675672, 1937454443], IllusionMode: 0b, Patrolling: 0b, moddedInvul: 0, NeoForgeData: {}, secondPhase: 0b, finalDeathTime: -1, Air: 300s, HandItems: [{count: 1, id: "minecraft:bow"}, {}], Wave: 0, ArmorDropChances: [0.085f, 0.085f, 0.085f, 0.085f], CustomName: '{"translate":"name.goety_revelation.apollyon","extra":[{"translate":"title.goety.12"}],"color":"#AA0000","bold":true}', Pos: [100.540555100025d, 101.0d, 5.462940264976618d], fireArrows: 0b, CanPickUpLoot: 0b, HurtTime: 0s, obsidianInvul: 0, "neoforge:attachments": {"goety:witchbarter": {barterTimer: 0, barterTraderID: -1}, "goety:misc": {shields: 0, clientTargetID: 0, mobTargetID: 0, shakeTime: 0, shieldTime: 0, ambientSoundTime: 0, freezeLevel: 0, customSpinTexture: "textures/entity/trident_riptide.png", shieldCool: 0, enchanterID: 0}, "enigmaticlegacyplus:ichor_permeation": {IchorPermeation: 0b}, "enigmaticlegacyplus:enigmatic_data": {NebulaPower: 0b, annihilationSweepData: [I; 0, 0, 0], MagnetRingEffect: 0b, SpellstoneCooldown: 0, UnlockedNarrator: 0b, WitherKills: 0, FireImmunityTimerLast: 0, timeWithoutCurses: 1641L, FireImmunityTimer: 0, reviveCooldown: 0, ElytraBoosting: 0b, isForbiddenCursed: 0b, EtheriumShieldTick: 0L, annihilatingTick: 0, EtherealShield: 0.0f, InBeaconRangeTick: 0, isThirstForbiddenCursed: 0b, timeWithCurses: 0L}}, settingSecondPhase: 0b, CanJoinRaid: 0b, regen: 1b, FallFlying: 0b, PortalCooldown: 0, active_effects: [{duration: 100, show_icon: 0b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 1b, id: "minecraft:speed", show_particles: 0b}, {duration: 100, show_icon: 0b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 1b, id: "goety:fiery_aura", show_particles: 0b}, {duration: 100, show_icon: 0b, "neoforge:cures": ["milk", "protected_by_totem"], amplifier: 1b, id: "minecraft:night_vision", show_particles: 0b}, {duration: 100, show_icon: 0b, "neoforge:cures": ["milk", "protected_by_totem"], id: "minecraft:resistance", show_particles: 0b}], monolithCoolDown: 0, DeathTime: 0s, deathPerformance: -1, hitTimes: 0, infernoCoolDown: 0, Motion: [0.0d, -0.0784000015258789d, 0.0d], Health: 89.04f, LeftHanded: 0b, OnGround: 1b, Rotation: [233.0368f, 0.0f], coolDown: 50, Fire: -1s, ArmorItems: [{}, {}, {}, {}], attributes: [{id: "enigmaticlegacyplus:etherium_shield", base: 0.0d}, {id: "minecraft:generic.armor_toughness", base: 6.0d}, {id: "minecraft:generic.oxygen_bonus", base: 0.0d}, {id: "minecraft:generic.follow_range", base: 40.0d}, {id: "minecraft:generic.movement_speed", modifiers: [{amount: 0.4000000059604645d, id: "minecraft:effect.speed", operation: "add_multiplied_total"}], base: 0.35d}, {id: "minecraft:generic.attack_damage", base: 3.0d}, {id: "minecraft:generic.armor", base: 12.0d}, {id: "minecraft:generic.max_health", modifiers: [{amount: 312.0d, id: "apollyon_test:boost", operation: "add_value"}], base: 560.0d}, {id: "enigmaticlegacyplus:lifesteal", base: 0.0d}, {id: "caelus:fall_flying", base: 0.1d}]}
+[16:36:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�95.04f
+[16:36:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�101.04f
+[16:36:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�1b
+[16:36:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�113.04f
+[16:36:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�119.04f
+[16:37:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��������ӵ������ʵ�����ݣ�140.04001f
+[16:37:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��������ӵ������ʵ�����ݣ�150.04001f
+[16:37:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ʵ���ǲ��� ���������������������ֵ��ֵΪ872.0
+[16:38:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�Dev������100.500000, 105.000000, 20.500000]
+[16:38:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�Dev������100.500000, 105.000000, 20.500000
+[16:38:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: ���޸��ǲ��� ʮ�����ʵ������]
+[16:38:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ���޸��ǲ��� ʮ�����ʵ������
+[16:39:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�]
+[16:39:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�20.0�˺�ʩ�����ǲ��� ĩ���ս�
+[16:39:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ٻ����µļ�]
+[16:39:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ٻ����µļ�
+[16:39:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ĩ���ս�ӵ������ʵ�����ݣ�11.0f
+[16:39:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�76.04f
+[16:39:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�86.04f
+[16:40:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�93.04f
+[16:40:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�100.04f
+[16:40:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ���ڹ�һӵ������ʵ�����ݣ�1b
+[16:40:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��������ӵ������ʵ�����ݣ�128.04001f
+[16:41:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��������ӵ������ʵ�����ݣ�148.04001f
+[16:41:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ǲ��� ��������ӵ������ʵ�����ݣ�168.04001f
+[16:43:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ]
+[16:43:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ��Լ�����Ϸģʽ����Ϊ����ģʽ
+[16:43:35] [Server thread/INFO] [minecraft/MinecraftServer]: Dev���ǲ��� ��Ắ����ɱ
+[16:43:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev���ǲ��� ��Ắ����ɱ
+[16:44:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�The Nether�е�[5, 0]��[7, 1]���6������ȡ��ǿ�Ƽ���]
+[16:44:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�The Nether�е�[5, 0]��[7, 1]���6������ȡ��ǿ�Ƽ���
+[16:44:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: �ѽ�The Nether�е�����[0, 0]���ǿ�Ƽ���]
+[16:44:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] �ѽ�The Nether�е�����[0, 0]���ǿ�Ƽ���
+[16:44:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ֪������������������
+[16:44:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] save-all<--[�˴�]
+[16:44:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] δ֪������������������
+[16:44:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] save-all flush<--[�˴�]
+[16:45:13] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[16:45:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:overworld
+[16:45:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/irons_spellbooks:pocket_dimension
+[16:45:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_nether
+[16:45:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_end
+[16:45:56] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[16:45:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:overworld
+[16:45:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/irons_spellbooks:pocket_dimension
+[16:45:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_nether
+[16:45:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_end
+[16:45:59] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: �����ж�
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Dev�˳�����Ϸ
+[16:45:59] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:overworld
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/irons_spellbooks:pocket_dimension
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_nether
+[16:45:59] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[�µ�����]'/minecraft:the_end
+[16:46:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (frostyard_probe2): All chunks are saved
+[16:46:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[16:46:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:46:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:46:00] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:46:40] [Render thread/INFO] [minecraft/Minecraft]: Stopping!

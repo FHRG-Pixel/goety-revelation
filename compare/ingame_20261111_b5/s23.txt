@@ -1,0 +1,1 @@
+cmd:/data get entity @s playerGameType|cmd:/data get entity @s DeathTime|cmd:/data get entity @s HurtTime|key:1B|sleep:600|shot:dbg_screen.png

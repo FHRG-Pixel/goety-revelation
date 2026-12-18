@@ -1,0 +1,1 @@
+cmd:/data get entity @s SelectedItemSlot|cmd:/data get entity @s SelectedItem|cmd:/data get entity @s Inventory[{Slot:0b}].id|cmd:/data get entity @s Inventory[{Slot:1b}].id|shot:inv_state.png

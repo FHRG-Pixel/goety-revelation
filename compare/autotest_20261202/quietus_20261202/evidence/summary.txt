@@ -1,0 +1,21 @@
+﻿case=6.1/6.2 Wither Quietus
+cast1_ok=True
+hp_pre=100
+maxdrop=20
+hp_post2s=80
+quietus_cast1_amp=0 dur=49
+souls_pre=100000 souls_post=97500
+cooldown_hp=80 souls=97500 amp=0 dur=49
+stack_cast1 amp=0 dur=147 hp=80 souls=95000
+stack_cast2 amp=1 dur=151 hp=50 souls=92500
+stack_cast3 amp=2 dur=151 hp=30 souls=90000
+stack_cast4 amp=3 dur=152 hp=24 souls=87500
+stack_cast5 amp=3 dur=150 hp=14 souls=85000
+kill_servants_before=0
+kill_servants_after=1
+kill_target_gone=1
+kill_life=5931
+kill_owner=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL owner=[I;0,0,0,0]
+player_uuid=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] PLAYER uuid=[I;0,0,0,0]
+kill_type=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL type_ok=goety:wither_skeleton_servant
+kill_hp=[11:53:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATQ] KILL servant_health=20.0f

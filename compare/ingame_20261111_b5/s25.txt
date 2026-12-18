@@ -1,0 +1,1 @@
+key:1B|sleep:700|shot:after_esc.png

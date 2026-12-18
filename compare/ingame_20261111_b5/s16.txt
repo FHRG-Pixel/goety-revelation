@@ -1,0 +1,1 @@
+cmd:/execute if entity @e[type=item,distance=..10] run say items_nearby|cmd:/tp @s ~ ~ ~2|sleep:800|cmd:/clear @s minecraft:wither_skeleton_skull 0|cmd:/clear @s minecraft:bone 0|shot:loot_pilot_on2.png

@@ -1,0 +1,1 @@
+cmd:/attribute @s minecraft:generic.max_health base set 20|sleep:500|cmd:/effect give @s instant_health 10 10|sleep:600|cmd:/data get entity @s Health|cmd:/attribute @s minecraft:generic.max_health get|shot:s31_health.png

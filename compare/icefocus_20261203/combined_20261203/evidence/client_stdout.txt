@@ -1,0 +1,658 @@
+[00:49:18.350] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, at_ice_20261203] 
+[00:49:18.358] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS 
+[00:49:18.360] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0 
+[00:49:18.582] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[00:49:18.816] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[00:49:19.150] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[00:49:19.634] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel 
+[00:49:19.646] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT 
+[00:49:20.041] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client] 
+[00:49:20.076] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest] 
+[00:49:20.093] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.100] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.109] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.117] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.126] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.135] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.168] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.179] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.186] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.196] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.205] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.213] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.219] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.229] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[00:49:20.404] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection 
+[00:49:20.405] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[00:49:20.406] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[00:49:20.406] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[00:49:20.408] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config) 
+[00:49:21.073] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[00:49:21.123] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, at_ice_20261203] 
+[00:49:21.334] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.336] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.340] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.345] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.346] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.347] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.348] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.349] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.350] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[00:49:21.870] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu) 
+[00:49:21.872] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer) 
+[00:49:21.990] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen) 
+[00:49:22.106] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment) 
+[00:49:22.427] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[00:49:24] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 346 milliseconds
+[00:49:29] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[00:49:29] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[00:49:29] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[00:49:29] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[00:49:29] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[00:49:30] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[00:49:35] [Render thread/INFO] [se.mi.te.ut.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[00:49:36] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[00:49:36] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[00:49:36] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[00:49:36] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[00:49:37] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[00:49:37] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[00:49:37] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[00:49:37] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[00:49:37] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[00:49:37] [Worker-Main-3/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[00:49:37] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[00:49:37] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod patchouli
+[00:49:37] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[00:49:37] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[00:49:37] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[00:49:37] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[00:49:37] [Worker-Main-1/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[00:49:37] [Worker-Main-1/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[00:49:37] [Worker-Main-1/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[00:49:37] [Worker-Main-1/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[00:49:38] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[00:49:39] [Worker-Main-5/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[00:49:39] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[00:49:39] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[00:49:39] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[00:49:39] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[00:49:40] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[00:49:40] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[00:49:40] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[00:49:41] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[00:49:41] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[00:49:41] [Render thread/INFO] [se.mi.te.gu.st.da.StatIndicatorStore/]: Loaded 2 stat indicators
+[00:49:41] [Render thread/INFO] [se.mi.te.gu.st.da.StatBarStore/]: Loaded 17 stat bars
+[00:49:41] [Render thread/INFO] [se.mi.te.gu.st.da.StatSorterStore/]: Loaded 1 stat sorters
+[00:49:41] [Render thread/INFO] [se.mi.te.it.mo.im.ho.gu.cr.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[00:49:41] [Render thread/INFO] [se.mi.te.cl.ToolActionIconStore/]: Loaded 7 tool action icons
+[00:49:41] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[00:49:41] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[00:49:41] [Render thread/WARN] [ne.ne.ne.co.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[00:49:43] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3393 recipes
+[00:49:43] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2181 advancements
+[00:49:43] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[00:49:43] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[00:49:43] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[00:49:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[00:49:44] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[00:49:44] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[00:49:44] [Server thread/INFO] [ne.be.lo.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[00:49:44] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[00:49:45] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: 准备生成区域中：2%
+[00:49:45] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[00:49:45] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 191 ms
+[00:49:45] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[00:49:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] LOADED
+[00:49:45] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[00:49:45] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[00:49:45] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[00:49:45] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[00:49:46] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:f471c3d8] logged in with entity id 1 at (-6.5, -60.0, -4.5)
+[00:49:46] [Server thread/INFO] [minecraft/MinecraftServer]: Dev加入了游戏
+[00:49:46] [Render thread/INFO] [io.re.ir.IronsSpellbooks/]: Handling spell config sync 0 files
+[00:49:46] [Server thread/INFO] [se.mi.te.da.DataManager/]: Sending data to client: Dev
+[00:49:46] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[00:49:46] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[00:49:46] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[00:49:46] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[00:49:46] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 41 advancements
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.070 ms
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.013 ms
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.611 ms
+[00:49:46] [ForkJoinPool.commonPool-worker-7/INFO] [io.re.ir.IronsLib/]: Loaded 288
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 48.30 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 32.00 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 20.70 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 39.60 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 41.20 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 31.20 μs
+[00:49:46] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[00:49:46] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 54.80 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 51.00 μs
+[00:49:46] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 60.10 μs
+[00:49:47] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[风雪纪事]
+[00:49:47] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[Long Gone]
+[00:49:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[00:49:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[Long Gone]
+[00:49:47] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 68 advancements
+[00:49:47] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[00:49:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] SETUP_DONE
+[00:49:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [ATIC] READY
+[00:49:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 你的游戏模式已被更新为生存模式
+[00:49:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DIAG slot=0
+[00:49:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DIAG inv=[{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}]},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:49:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATIC] SETUP_DONE
+[00:49:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [ATIC] READY
+[00:49:50] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 69 advancements
+[00:50:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:50:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=20000 frost100=0 rem100=0
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={}
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=102400 frost100=0 rem100=0
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=0 maxdropC100=0 maxspear=0 nowspear=0
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:0,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:50:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:50:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_start]
+[00:50:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_START
+[00:50:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_start
+[00:50:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_START
+[00:50:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:50:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 已将Dev传送至0.500000, -60.000000, 0.500000]
+[00:50:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 已将Dev传送至0.500000, -60.000000, 0.500000
+[00:50:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:50:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SPIKE_SEEN type=goety:ice_spear pos=[-23.037092820517053d,-26.042911248575567d,-26.133459683341236d]
+[00:50:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=0 probe_hp100=102400 in_eff=
+[00:50:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FROST in frost100=1000
+[00:50:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_SLOW in effects=[{amplifier:2b,duration:200,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:07] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 112 advancements
+[00:50:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19705 in_frost100=1000 probe_hp100=102105 in_eff=[{amplifier:2b,duration:194,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19311 in_frost100=2000 probe_hp100=101711 in_eff=[{amplifier:2b,duration:194,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19017 in_frost100=3000 probe_hp100=101417 in_eff=[{amplifier:2b,duration:194,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18623 in_frost100=3800 probe_hp100=101023 in_eff=[{amplifier:2b,duration:194,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FREEZING in effects=[{amplifier:2b,duration:197,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18329 in_frost100=4800 probe_hp100=100729 in_eff=[{amplifier:2b,duration:194,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18229 in_frost100=4800 probe_hp100=100629 in_eff=[{amplifier:2b,duration:174,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=18229 frost100=4600 rem100=0
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:156,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:19,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:4,goetyrevelation_frost_value:46.0f}
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=276
+[00:50:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100629 frost100=4600 rem100=0
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{amplifier:2b,duration:156,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:19,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=37 nowspear=5
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:99,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:50:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18229 in_frost100=4600 probe_hp100=100629 in_eff=[{amplifier:2b,duration:154,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18129 in_frost100=4600 probe_hp100=100529 in_eff=[{amplifier:2b,duration:134,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18129 in_frost100=4600 probe_hp100=100529 in_eff=[{amplifier:2b,duration:114,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18029 in_frost100=4400 probe_hp100=100429 in_eff=[{amplifier:2b,duration:94,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18029 in_frost100=4400 probe_hp100=100429 in_eff=[{amplifier:2b,duration:74,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=18029 frost100=4400 rem100=0
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:69,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:31,goetyrevelation_frost_value:44.0f}
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=450
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=100429 frost100=4400 rem100=0
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{amplifier:2b,duration:69,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=295 maxdropC100=295 maxspear=37 nowspear=0
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:99,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:50:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:50:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17929 in_frost100=4400 probe_hp100=100329 in_eff=[{amplifier:2b,duration:54,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:17,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_stop]
+[00:50:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_stop
+[00:50:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_STOP
+[00:50:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_STOP
+[00:50:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:reset_targets]
+[00:50:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:reset_targets
+[00:50:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] RESET_DONE
+[00:50:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] RESET_DONE
+[00:50:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:50:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=20000 frost100=3400 rem100=0
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:19,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:54,goetyrevelation_frost_value:34.0f}
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=102400 frost100=3400 rem100=0
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{duration:19,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=0 maxdropC100=0 maxspear=0 nowspear=0
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:99,Cooldown:200,Duration:72000,Seconds:0,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:50:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:50:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_start]
+[00:50:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_START
+[00:50:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_start
+[00:50:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_START
+[00:50:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FROST in frost100=3200
+[00:50:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_SLOW in effects=[{duration:19,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=3200 probe_hp100=102400 in_eff=[{duration:20,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 已将Dev传送至0.500000, -60.000000, 0.500000]
+[00:50:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 已将Dev传送至0.500000, -60.000000, 0.500000
+[00:50:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=3000 probe_hp100=102400 in_eff=[{duration:20,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SPIKE_SEEN type=goety:ice_spear pos=[-40.77512863456693d,-71.48434461021422d,35.35188000367744d]
+[00:50:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=20000 in_frost100=3000 probe_hp100=102400 in_eff=[{duration:20,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=885 hp100=101220
+[00:50:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19705 in_frost100=4000 probe_hp100=101220 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] FIRST_FREEZING in effects=[{amplifier:2b,duration:197,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19311 in_frost100=4800 probe_hp100=100826 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=19017 in_frost100=5800 probe_hp100=100532 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=787 hp100=99351
+[00:50:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=18623 in_frost100=6800 probe_hp100=99351 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=886 hp100=98171
+[00:50:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=885 hp100=17444
+[00:50:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17444 in_frost100=7600 probe_hp100=98171 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:58,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17344 in_frost100=7800 probe_hp100=97777 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:38,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[00:50:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=353 hp100=97424
+[00:50:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=17050 in_frost100=8800 probe_hp100=97424 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=353 hp100=16697
+[00:50:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=411 hp100=97013
+[00:50:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=16577 in_frost100=9600 probe_hp100=96873 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=412 hp100=16165
+[00:50:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=412 hp100=96461
+[00:50:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=16165 in_frost100=10000 probe_hp100=96461 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=411 hp100=15754
+[00:50:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=412 hp100=96049
+[00:50:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=15614 in_frost100=10000 probe_hp100=95909 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=412 hp100=15202
+[00:50:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=411 hp100=95498
+[00:50:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=15202 in_frost100=10000 probe_hp100=95498 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=411 hp100=14791
+[00:50:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=412 hp100=95086
+[00:50:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=14651 in_frost100=10000 probe_hp100=94946 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=412 hp100=14239
+[00:50:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=411 hp100=94535
+[00:50:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=14239 in_frost100=10000 probe_hp100=94535 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=411 hp100=13828
+[00:50:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=412 hp100=94123
+[00:50:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=13688 in_frost100=10000 probe_hp100=93983 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_IN drop100=412 hp100=13276
+[00:50:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] DROP_PROBE drop100=412 hp100=93571
+[00:50:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=13276 in_frost100=10000 probe_hp100=93571 in_eff=[{amplifier:2b,duration:187,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=13136 in_frost100=10000 probe_hp100=93431 in_eff=[{amplifier:2b,duration:167,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:50:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=13136 frost100=10000 rem100=132
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:152,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:15,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:15,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:20,goetyrevelation_frost_remaining:132,goetyrevelation_frost_value:100.0f}
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=93431 frost100=10000 rem100=112
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{amplifier:2b,duration:152,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:15,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,hidden_effect:{"neoforge:cures":["milk","protected_by_totem"],show_icon:1b},id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:15,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:15,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=885 maxdropC100=886 maxspear=38 nowspear=1
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:199,Cooldown:200,Duration:72000,Seconds:1,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:50:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=13136 in_frost100=10000 probe_hp100=93431 in_eff=[{amplifier:2b,duration:147,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12996 in_frost100=10000 probe_hp100=93291 in_eff=[{amplifier:2b,duration:127,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12996 in_frost100=10000 probe_hp100=93291 in_eff=[{amplifier:2b,duration:107,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12856 in_frost100=10000 probe_hp100=93151 in_eff=[{amplifier:2b,duration:87,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:50:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12856 in_frost100=10000 probe_hp100=93151 in_eff=[{amplifier:2b,duration:67,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:51:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:read_all]
+[00:51:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] READ_ALL_DONE
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:read_all
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN hp100=12716 frost100=10000 rem100=36
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:2b,duration:56,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:19,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:19,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:20,goetyrevelation_frost_remaining:36,goetyrevelation_frost_value:100.0f}
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT hp100=20000 frost100=0
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT nbt={}
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE hp100=93011 frost100=10000 rem100=16
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] PROBE effects=[{amplifier:2b,duration:56,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:19,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,hidden_effect:{"neoforge:cures":["milk","protected_by_totem"],show_icon:1b},id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:19,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] STATS maxdropA100=885 maxdropC100=886 maxspear=38 nowspear=0
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] INV [{Slot:0b,components:{"minecraft:container":[{item:{count:1,id:"goety_revelation:ice_focus"},slot:0}],"minecraft:custom_data":{"Cast Time":72000,Cool:199,Cooldown:200,Duration:72000,Seconds:1,Shots:0,"Soul Cost":100,"Soul Use":100}},count:1,id:"goety:frost_staff"},{Slot:-106b,components:{"minecraft:custom_data":{"Max Souls":100000,Souls:100000}},count:1,id:"goety:totem_of_souls"}]
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] READ_ALL_DONE
+[00:51:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12716 in_frost100=10000 probe_hp100=93011 in_eff=[{amplifier:2b,duration:47,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:51:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] SNAP in_hp100=12716 in_frost100=10000 probe_hp100=93011 in_eff=[{amplifier:2b,duration:27,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{amplifier:1b,duration:20,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{duration:20,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:20,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+[00:51:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:monitor_stop]
+[00:51:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:monitor_stop
+[00:51:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] MONITOR_STOP
+[00:51:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] MONITOR_STOP
+[00:51:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数atic:cleanup]
+[00:51:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数atic:cleanup
+[00:51:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [ATIC] CLEANUP_DONE
+[00:51:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [ATIC] CLEANUP_DONE
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/ol_betsy
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_any_armor_pattern
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:gungnir
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lighten_up
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:ender_keeper
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_all_mobs
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/hammer_fix but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:dark_ingot_hammer_improved but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/fall_from_world_height
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_gild but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_totem
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_complete but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/whos_the_pillager_now but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:valettein but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/two_birds_one_arrow but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sleep_in_bed
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/honey_block_slide
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/bullseye
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sniper_duel
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:darkmage
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_any_armor_pattern
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_mob_near_sculk_catalyst
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/very_very_frightening
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/throw_trident
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_all_mobs
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/totem_of_undying
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/bullseye
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sniper_duel
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_a_mob
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/fall_from_world_height
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lighten_up
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/who_needs_rockets
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/overoverkill
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/minecraft_trials_edition
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:ender_keeper
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/honey_block_slide
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lightning_rod_with_villager_no_fire
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/salvage_sherd
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_ghast
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_parrot
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sleep_in_bed
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/ol_betsy
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/brush_armadillo
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:darkmage
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/crafters_crafting_crafters
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:gungnir
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/root
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/overoverkill but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/salvage_sherd but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/minecraft_trials_edition but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/ichor_droplet but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_mob_near_sculk_catalyst but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/sweeper but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/under_lock_and_key but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trade but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/sniper_duel but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/throw_trident but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/who_needs_rockets but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_howling but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/very_very_frightening but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/lightning_rod_with_villager_no_fire but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/totem_of_undying but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/crafters_crafting_crafters but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/summon_iron_golem but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/brush_armadillo but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/bullseye but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/earthpiercer but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_a_mob but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/spyglass_at_parrot but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/adventuring_time but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/spyglass_at_ghast but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[00:51:05] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[00:51:05] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements
+[00:51:06] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 52 advancements
+[00:51:10] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[00:51:10] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: 连接中断
+[00:51:10] [Server thread/INFO] [minecraft/MinecraftServer]: Dev退出了游戏
+[00:51:10] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[00:51:10] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[00:51:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[00:51:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[00:51:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[at_ice_20261203]'/minecraft:overworld
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[at_ice_20261203]'/minecraft:the_nether
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[at_ice_20261203]'/irons_spellbooks:pocket_dimension
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[at_ice_20261203]'/minecraft:the_end
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (at_ice_20261203): All chunks are saved
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:51:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,95 @@
+﻿[04:11:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] LOADED wait_player
+[04:11:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] SETUP_DONE nether_platform
+[04:11:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] BOSS_SPAWNED nether
+[04:11:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] KILL_SENT generic_kill
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] SETUP_DONE nether_platform
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] BOSS_SPAWNED nether
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] KILL_SENT generic_kill
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=157
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=167
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=177
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=187
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=197
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=207
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=217
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=227
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=237
+[04:11:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=247
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=257
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=267
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=277
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=287
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=297
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=307
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=317
+[04:11:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=327
+[04:11:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=337
+[04:11:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=347
+[04:11:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=357
+[04:11:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=367
+[04:11:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=377
+[04:11:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=387
+[04:11:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=397
+[04:11:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=407
+[04:11:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=417
+[04:11:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=427
+[04:11:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=437
+[04:11:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=447
+[04:11:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=457
+[04:11:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=467
+[04:11:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=477
+[04:11:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=487
+[04:11:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=497
+[04:11:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=507
+[04:11:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=517
+[04:11:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=527
+[04:11:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=537
+[04:11:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=547
+[04:11:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=557
+[04:11:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=567
+[04:11:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=577
+[04:11:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=587
+[04:11:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=597
+[04:11:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=607
+[04:11:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=617
+[04:11:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=627
+[04:11:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=637
+[04:11:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=647
+[04:11:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=657
+[04:11:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=667
+[04:11:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=677
+[04:11:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=687
+[04:11:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=697
+[04:11:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1500 finalkill=0 t=707
+[04:11:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DEATH_PERFORMANCE_FINISHED
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] PERF_END dur_ticks=568 ps=149 pe=717 kt=148
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DEATH_PERFORMANCE_FINISHED
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=717
+[04:11:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:11:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=0 halo=0 disc=0 needle=0 rev=0
+[04:12:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DROPS_ALL_WITH_REVELATION
+[04:12:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] ITEM_DUMP_DONE
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] DROPS doom=1 halo=1 disc=1 needle=1 rev=1
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DROPS_ALL_WITH_REVELATION
+[04:12:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] ITEM_DUMP_DONE
+[04:12:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] CLEANUP_DONE
+[04:12:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] CLEANUP_DONE
+[04:12:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] DONE
+[04:12:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] DONE

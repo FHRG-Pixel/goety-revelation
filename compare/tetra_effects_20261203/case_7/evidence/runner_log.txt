@@ -1,0 +1,31 @@
+﻿02:08:02 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c7_v2
+02:08:03 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_7\evidence\world_backup_before.zip
+02:08:03 LAUNCH case=7 world=att_c7_v2
+02:08:15 PID=29880
+02:08:17 HWND=16124686
+02:08:17 WAIT_READY
+02:08:40 READY
+02:08:43 SHOT 00_ready
+02:08:46 SHOT 01_setup
+02:08:46 ITEM [02:08:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"57e0b7e8-efc9-4ea4-8db3-eed5942fb49f","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ominous_orb"}},count:1,id:"tetra:modular_sword"}
+02:08:53 PROC_VEX hit=6
+02:08:53 SHOT 02_proc_6
+02:09:02 SHOT 03_after_7s
+02:09:18 SHOT 03_after_22s
+02:09:18 SHOT 03_final
+02:09:18 CLEANUP
+02:09:21 SHOT 04_cleanup
+02:09:21 STOP_GRACEFUL
+02:09:28 COPIED latest.log
+02:09:28 COPIED debug.log
+02:09:28 SUMMARY case=7
+02:09:28 SUMMARY world=att_c7_v2
+02:09:28 SUMMARY item=[02:08:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"57e0b7e8-efc9-4ea4-8db3-eed5942fb49f","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_ominous_orb"}},count:1,id:"tetra:modular_sword"}
+02:09:28 SUMMARY hits_done=6 proc_found=True
+02:09:28 SUMMARY vex_life=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_LIFE 100
+02:09:28 SUMMARY vex_hand=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_HAND [{components:{"minecraft:enchantments":{levels:{"minecraft:sharpness":3}}},count:1,id:"minecraft:iron_sword"},{}]
+02:09:28 SUMMARY vex_owner=[02:08:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] VEX_OWNER [I;0,0,0,0]
+02:09:28 SUMMARY vex_hp_spawn=14 vex_hp_7s=10 present_7s=True
+02:09:28 SUMMARY vex_gone_22s=True
+02:09:28 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c7_v2
+02:09:28 RUNNER_DONE

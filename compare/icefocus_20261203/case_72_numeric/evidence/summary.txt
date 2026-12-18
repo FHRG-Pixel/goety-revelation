@@ -1,0 +1,15 @@
+﻿case=7.2 ice_focus
+world=at_ice72_20261203
+base_in_hp=20000 base_in_frost=0 base_out_hp=20000
+hold_ms=15000
+post_in_hp=13194 post_in_frost=10000 post_in_rem=174
+post_out_hp=20000 post_out_frost=0
+probe_frost=10000 probe_rem=174
+maxdropA_100=1240 maxdropC_100=1240 maxspear=42
+effects=[00:55:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:16,id:"goety:sapped","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:16,id:"minecraft:weakness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:16,hidden_effect:{duration:31,"neoforge:cures":["protected_by_totem","milk"],show_icon:1b},id:"goety:freezing","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{duration:16,id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:154,id:"minecraft:slowness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+out_effects=[00:55:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+nbt=[00:55:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:20,goetyrevelation_frost_remaining:174,goetyrevelation_frost_value:100.0f}
+frozen=[00:55:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+post2_in_hp=12914 post2_in_frost=10000 post2_in_rem=87
+post2_effects=[00:55:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:19,id:"goety:sapped","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,id:"minecraft:weakness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:19,hidden_effect:{"neoforge:cures":["protected_by_totem","milk"],show_icon:1b},id:"goety:freezing","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{duration:19,id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:67,id:"minecraft:slowness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+counts drop=0 snap=5 spike_seen=0 first_frost=0 first_slow=0 first_freezing=0

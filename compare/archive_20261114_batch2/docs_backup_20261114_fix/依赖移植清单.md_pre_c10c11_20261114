@@ -1,0 +1,209 @@
+# 依赖移植清单
+
+生成日期：2026-11-07  
+依据：[启示录数据差异报告.md](file:///C:/Users/1/Documents/Trae-CN/temp_20261103_02/启示录数据差异报告.md)  
+当前状态：原版有而移植无 **27 项**（依赖项口径：文件 missing 28 − `minecraft:tools` 1 条无消费方；2026-11-09 Better Combat 的 3 个 `weapon_attributes`、2026-11-10 `l2hostility:no_seal` 均已补回）；其中仅 **EndingLibrary** 需要另开项目移植。Goety 的 4 项（`goety_brew` / `goety_ritual`）已由 1.21 配方与代码级仪式类型等价实现，见下文。
+
+## 速览
+
+| 分类 | 项目 | 处理方式 |
+|------|------|----------|
+| 需移植 | EndingLibrary | 1.20.1 Forge 库 mod → 1.21.1 NeoForge |
+| 已等价实现 | Goety `goety_brew` / `goety_ritual`（4 项） | 1.21 `recipe/brewing` + `SimpleRitualType` / `TeMagicRitualType` / `MasterForgeRitualType`；A4/A5 已实机验证 |
+| 可直接下载 | Better Combat 2.4.0+1.21.1-neoforge | 3 个 `weapon_attributes` **已补回**，装 BC 后生效，未装无告警 |
+| 可直接下载 | L2Hostility 3.0.18 | `l2hostility:no_seal` 标签**已补回**（1 个条目，1:1 迁移；未装 L2Hostility 时无告警） |
+| 无需移植 | `forge` 旧标签/全局列表 13、Goety 自带标签 5、`minecraft:tools` 1、重命名等价 2 | 1.21 已废弃或已有替代 |
+
+> 2026-11-10 复核补充：`forge:tools/*` 中 `bows`、`weapons`、`scythe`、`tridents` 四项已有 1.21 等价落点，并已在移植侧补为 `c:tools/{bow,melee_weapon,scythes,tridents}`（实机计数验证）；`armors/*`、`tools`、`tools/axes`、`tools/swords` 由 `minecraft:*_armor` / `minecraft:axes` / `minecraft:swords` 承接；仅 `tools/whips`（`c:tools/whip(s)` 在 1.21 生态不存在）、`minecraft:tools`（原版已删标签）与 `ending_library:invulnerable_item`（无 mod 消费）三项无载体。
+
+---
+
+## 一、需要移植（无 1.21.1 可下载版本）
+
+### 1. EndingLibrary
+
+- **现有版本**：1.20.1 Forge（Modrinth `endinglibrary` 2.0.1；CurseForge 另有 Linggango Variant 2.2.1fix，同样仅 1.20.1）
+- **缺失数据**：`data/ending_library/tags/items/invulnerable_item.json`（1.21 目录为 `tags/item/`）
+- **原文件内容**：
+
+```json
+{
+  "replace": false,
+  "values": [
+    "goety_revelation:quietus_star",
+    "goety_revelation:halo_of_the_end",
+    "goety_revelation:curios_storage_crystal",
+    "goety_revelation:revelation",
+    "goety_revelation:doom_medal",
+    "goety_revelation:ascension_halo",
+    "goety_revelation:broken_halo",
+    "goety_revelation:apollyon_robe"
+  ]
+}
+```
+
+- **作用**：EndingLibrary 用该标签标记「不会因死亡/虚空/清理机制被销毁」的物品；本整合包没有该 mod 时，标签没有消费方，单独补文件无实际效果。
+- **移植范围建议**：
+  1. 将 EndingLibrary 的 1.20.1 Forge 源码适配到 1.21.1 NeoForge（网络/注册/事件 API 迁移）。
+  2. 保留 `ending_library:invulnerable_item` 标签语义；确认 1.21 的物品组件/死亡掉落流程下行为等价。
+  3. 若只关心这 8 个物品不被销毁，更轻量的方案是写一个小型兼容 mod 实现相同保护逻辑，而不移植整个库。
+- **验收标准**：
+  - `ending_library:invulnerable_item` 标签正常加载（`/reload` 无解析错误）
+  - 8 个物品在死亡掉落/虚空/清理场景下的行为与原版一致
+  - 未安装时不产生缺失依赖或日志报错
+- **优先级**：低（仅 1 个标签，影响面小）
+
+### 2. Goety `goety_brew` / `goety_ritual`：已等价实现（无需移植）
+
+Goety 3.2.1（1.21.1）已移除旧版 `goety_brew/brew` 与 `goety_ritual/ritual` 目录，但对应功能已在移植工程中按 1.21 体系重建，**不再需要移植 Goety 本体**：
+
+| 原 1.20.1 数据 | 1.21 等价实现 | 验证状态 |
+|---|---|---|
+| `goety_brew/brew/gr_brew_plugin.json`（催化剂 `goety:empty_focus` → 反制） | `data/goety_revelation/recipe/brewing/counterspell.json`（`type: goety:brewing`，soulCost 50 / capacityExtra 4 / duration 900） | 实机验证（B2 指南书页 + 酿造链路） |
+| `goety_brew/brew/gr_brew_plugin_cracker_wither_strom.json` | `data/goety_revelation/recipe/brewing/wither_sickness.json` + `neoforge:conditions`；Patchouli 展示页由 `BookContentResourceListenerLoaderMixin` 运行期注入，判定按注册表探测（效果 + 催化剂物品） | **已实现（数据层 + 代码层，条件支持）**：配方条件加载；页面在上游就位时自动注入并由 `BrewEffectsMixin` 解析效果值，上游缺席时零注入 |
+| `goety_ritual/ritual/master_forge.json` | `MasterForgeRitualType`（代码注册，结构门槛：锻造台/铁砧/符文雕刻台/熔岩锅各 1） | 实机验证（A4） |
+| `goety_ritual/ritual/simple.json` | `SimpleRitualType`（代码注册，无方块要求，产物落点已修正） | 实机验证（A4） |
+| `expanded.capacity`（`goety:unholy_blood` +7） | `BrewCauldronBlockEntityMixin` 扩展硬编码容量 | 实机验证（A5，容量 16→24；上限第 6 级，原作第 7 级） |
+
+- **结论**：这 4 项在数据 diff 中仍计为 missing（旧路径文件不存在），但功能已由配方/代码等价覆盖，**不属于待移植依赖**。
+- **遗留**：① witherstormmod 页面注入已实现并改为条件支持（无上游零注入、有上游自动生效），本环境无 1.21.1 版 `witherstormmod`，页面本体仍未实机渲染；② 容量上限与原作差 1 级（port 适配降级）。
+
+---
+
+## 二、可直接下载（无需移植）
+
+### Better Combat
+
+- **版本**：`2.4.0+1.21.1-neoforge`（Modrinth slug `better-combat`，支持 1.21 / 1.21.1）；依赖 `Cloth Config 15.0.140-neoforge`、`PlayerAnimator 2.0.4+1.21.1`（测试实例已有，直接复用）
+- **状态**：3 个 `weapon_attributes` 已于 2026-11-09 补入 jar，并已在装了 BC 的实例完成实机验证
+  - `data/goety_revelation/weapon_attributes/spectre_whip.json` → `{"parent":"bettercombat:scythe"}`
+  - `data/goety_revelation/weapon_attributes/valettein.json` → `{"parent":"bettercombat:sword"}`
+  - `data/goety_revelation/weapon_attributes/venomous_spider_whip.json` → `{"parent":"bettercombat:scythe"}`
+- **未装 BC**：该数据目录无加载器，文件不被解析，`latest.log` 无 `weapon_attributes` / `bettercombat` 记录，无告警（`1.21.1-NeoForge_21.1.265` 与 `1.21.1-NeoForge-1.0` 两实例已实测）
+- **装 BC 实测（2026-11-09）**：启动 0 ERROR、无缺失依赖/解析错误/注册冲突；BC 注册表 91 条中三件全部命中（whips → scythe、two_handed、range_bonus 0.5、150° 横扫；valettein → sword、120°），本模组仅这 3 条。±65° 三只尸壳对照：`spectre_whip` / `venomous_spider_whip` 三只全中，`valettein` 只中正面一只；第一人称姿势分别为双手镰刀与单手剑
+- **最终环境状态**：BC + Cloth Config **保留在测试实例 `1.21.1-NeoForge_21.1.265` 的 mods**；`1.21.1-NeoForge-1.0` 未安装（保持干净）。验证时临时打开的 `weapon_registry_logging` 已改回 `false`；jar 未改动
+
+### L2Hostility
+
+- **版本**：`3.0.18`（Modrinth slug `l2hostility`，支持 1.21.1 NeoForge）
+- **已补回**（2026-11-09）：`data/l2hostility/tags/item/no_seal.json`；原作仅 1 个条目且移植版物品存在，无需替换 id。未装 L2Hostility 时该标签不被消费，两实例启动日志均无告警。
+  ```json
+  {
+    "replace": false,
+    "values": [
+      "goety_revelation:bow_of_revelation"
+    ]
+  }
+  ```
+
+### 已安装/已完成
+
+- Enigmatic Legacy+ 1.21.1-1.1.2
+- Iron's Spells 'n Spellbooks 1.21.1-3.16.3
+- Tetra 1.21.1-6.13.0-port.1（已修复 3 个问题）
+- Goety 3.2.1-1.21.1
+
+---
+
+## 三、无需移植
+
+| 项目 | 数量 | 原因 |
+|------|------|------|
+| `forge` 旧标签 12 + `forge/loot_modifiers/global_loot_modifiers.json` 1 | 13 | 1.21 使用 `c:` 公共标签；全局列表已迁移到 `data/neoforge/loot_modifiers/global_loot_modifiers.json` |
+| Goety 自带/已废弃标签 5（`shade_blocks`、`shade_stone`、`tunnel_blacklist`、`bosses`、`unblowable_entities`） | 5 | Goety 3.2.1 已自带或机制废弃 |
+| `minecraft:tools` 标签 | 1 | 1.21 工具判定改为组件/其他标签 |
+| 重命名等价 2 | 2 | `quietus` → `quietus_star`、`apocalyptium_set` → `apocalyptium` |
+
+---
+
+## 四、移植完成后验收清单
+
+1. `gradlew build` 成功，jar 可加载，无缺失依赖
+2. 数据加载无 `Parsing error` / `Couldn't parse element` / `LootModifierManager` 告警
+3. 新增标签/配方在 `/reload` 后可用
+4. 客户端无 `Missing textures in model` / `Unable to load model` 告警
+5. 对应玩法实机验证（仪式、酿造、特殊掉落、武器手感）
+6. 更新 [启示录数据差异报告.md](file:///C:/Users/1/Documents/Trae-CN/temp_20261103_02/启示录数据差异报告.md) 的 missing 计数与依赖清单
+
+---
+
+## 五、移植验收清单遗留项（与《移植验收清单.md》对齐）
+
+以下 3 项属于验收清单中仍未闭环的内容，不涉及新的依赖移植：
+
+1. **A5 witherstormmod 酿造配方**：配方与 Patchouli 催化剂页均已实现（页面走运行期注入，2026-11-12 改为按注册表探测的条件支持）；端到端实机仍需同时安装 1.21.1 NeoForge 版 witherstormmod + Goety，该版本目前不存在（页面本体不可见，但无上游时已验证零注入、书页不错位）。
+2. **P1 真实长按拉弓**：已完成（2026-11-09 实机验证）。按住 `goety_revelation:puzzle_item` 4.5 秒，`overwhelming` 去饱和随拉弓时间渐入、松开后渐出；证据 `goety-revelation/docs/p1-puzzle-draw/`。
+3. **P2 PostChain 懒创建延迟与时停提示文字重叠**：需要真人玩家在触发瞬间观察首帧延迟与文字位置，属主观体验项。
+
+其余 A/B/C 组与 shader 15 工单均已在《移植验收清单.md》中标注为实机验证通过。
+
+---
+
+## 六、参考路径
+
+- 原版数据：`_compare/orig/data/`
+- 移植版数据：`goety-revelation/src/main/resources/data/`
+- 完整差异清单：`_compare/data-diff-2026-11-07.txt`
+- 原版 jar 解包资源：`_compare/orig/`
+- 当前移植工程：`goety-revelation/`
+
+---
+
+## 三、2026-11-12 收口口径（与最终 jar 一致）
+
+> 与《启示录数据差异报告》第十三节、《移植验收清单》第 8 节同一口径。
+
+| 项 | 值 |
+|---|---|
+| 最终 jar | `goety-revelation-0.1.0.jar`，**16,260,799 字节**（2026-11-12 催化剂页上游探测加固轮） |
+| SHA1 | `DB5CA1B37D98DDADD8A61CF97A0AA6F01C66E5D2` |
+| 部署一致性 | 构建目录 / 开发服 `run/mods` / `1.21.1-NeoForge_21.1.265` / `1.21.1-NeoForge-1.0` 四处 SHA1 均为 `DB5C…`（2026-11-12 加固轮同步；引雷轮 `16,260,061` / `BE55…` 已被就地覆盖、无单独留档，Patchouli 催化剂页轮 `16,259,211` / `860F…` 已备份到 `_compare/instance_mods_backup_20261112_channeling/`，JEI 图标修复轮 `16,257,801` / `BC3D…` 在 `_compare/instance_mods_backup_20261112_patchouli/`，资源缺口轮 `16,257,741` / `4F95…` 在 `_compare/instance_mods_backup_20261112_jeiicon/`，更早的 `838E…`、`F93F…`、`239CDD…` 均已备份到 `_compare/instance_mods_backup_20261112/`） |
+| 枚举运行时复测 | 已通过：客户端 `Rarity.values=7`、专用服务器 `values=6`；两端 ordinal 4/5 = `goetyrevelation_gr_spectre` / `goetyrevelation_gr_spider` |
+| 数据计数 | `data/**` **385**（`goety_revelation/**` 269）、JSON **599**、`assets/**` **606**、条目 **1,411** |
+| 依赖项口径 | 语义 missing 20 → 依赖项待办 27；本轮未新增依赖项 |
+
+### 3.1 已完成
+
+- Tetra：5 个自定义效果（`deicide` / `fading` / `mysterious_blade` / `void_echo` / `soul_repair`）接入并实机触发，客户端统计条 / tooltip 展示层已于 2026-11-12 迁移，并实机目视 5 条统计条全部显示、tooltip 逐条核对；6 配方 + 2 进度已按 1.21 数据格式落地；Tetra 数据、黑暗锭锤子机制已接入并实机验证（暗金锤 4 项读数齐全）；工作台 GUI 合成已用 Tetra 自带 `double/basic_hammer` + 金合欢木板实机跑通；**原作六配方 2026-11-13 已全部实机合成通过**（见报告 13.12 / 清单 8.9.5）。
+- **Patchouli 催化剂页（2026-11-12 补全，同日改为条件支持）**：`BrewPatchouliPages` 注入始终可用的 `effect.goety_revelation.counterspell`，以及按注册表探测（`witherstormmod:wither_sickness` 效果 + `tainted_dust` 物品均已注册）才注入的 `wither_sickness`；实机打开 `goety:witches_brew` 的 Catalysts 末页已显示「反制法术」页（额外容量 4 / 灵魂 50 / 45s / 原作文字），无上游时全书 118 页且无空白页，详见 3.2。
+- **JEI + Tetra（2026-11-12 图标修复后实机目视闭环）**：临时把 JEI `19.70.0.464` 与 Tetra `1.21.1-6.13.0-port.1`、本模组同时装载，进入单人世界 `/item replace entity @s hotbar.0 with tetra:hammer_base`，悬停快捷栏按 R 进入分类。分类标签为自定义深色锤形图标（深锤头 + 浅灰斜柄）、居中无裁切，tooltip「信息：黑暗金属锻锤 / goety_revelation」；信息页中文正常、7 种材料 + Tetra 锤、1/1 页、无未翻译键。图标此前不可见的根因是 `createDrawable(...)` 未设纹理尺寸，`DrawableBuilder` 默认 256×256 对 16×16 纹理导致 UV 采样错，已改为 `drawableBuilder(...).setTextureSize(16,16).build()`。测试后已移除 JEI，实例 A 恢复为 14 个 mod 的「Tetra、无 JEI」并重启通过；截图 `_compare/verify_20261112/jei_panel_20261112/run3/`，组合日志 `_compare/verify_20261112/jei_tetra_combined_20261112.log`。
+- Better Combat：3 个 `weapon_attributes` 已入 jar，BC 实例实机验证。
+- Enigmatic Legacy+：`invulnerable_item` 标签实机加载、8 件物品行为核对。
+- Goety：`goety_brew` / `goety_ritual` 4 项已由 1.21 配方/代码等价覆盖（酿造链路实机）。
+
+### 3.2 条件支持（无上游静默、有上游自动生效）
+
+**本节最终状态（2026-11-12 收口）**：残留 2 条——`FrostyardPiece.move()`（原作即不可达、移植版保持一致，证据等级=静态分析）与 `wither_sickness` 页（条件支持：注入判定单测 + 实机，页内取值静态分析）；无因上游缺失而挂起的未决项。最终产物 **16,260,799 字节 / SHA1 `DB5CA1B37D98DDADD8A61CF97A0AA6F01C66E5D2`**，四处一致。
+
+- 原「JEI + Tetra」待补验证项已随 2026-11-12 图标修复后的 run3 实机目视关闭，移至 3.1 已完成。
+- **`FrostyardPiece.move()` 的 `arenaCenter` 同步（非上游项，并列记录）**：**原作即不可达，移植版保持一致，不构成移植缺口**（证据等级：静态分析）。原作 `m_6324_`（RF 4.8 `FrostyardPiece.java` 180–182 行）只在 `StructurePiecesBuilder.offsetPiecesVertically/moveBelowSeaLevel/moveInsideHeights` 平移片段时才被调用；1.21.1 全 jar 常量池扫描显示这三个方法只被 `MineshaftStructure`、`NetherFortressStructure`、`StrongholdStructure` 引用，霜原生成链 `FrostyardStructure.findGenerationPoint → FrostyardLayout.addPieces → addPiece` 只追加片段、0 次平移（原作 `addPieces` 同样只调 `m_142679_`）。移植版保留覆写（`FrostyardPiece.java` 134–139 行），`javap -c` 确认与原作逐句一致；完整依据见《启示录数据差异报告》13.3。
+- **Patchouli `wither_sickness` 页 → 条件支持**：判定改为注册表探测（`witherstormmod:wither_sickness` 效果与 `witherstormmod:tainted_dust` 物品都已注册，`ModEffects.isWitherSicknessAvailable()`），不再读 modid；`BrewEffectsMixin` 同步桥接 `getBrewEffect` / `getCatalystFromEffect`，上游就位时页面能查到效果值（10 / 10 / 12000，与配方一致），**无需改代码**。条件不满足时零注入：书仍 118 页、无空白 `goety:catalyst` 页、无悬空 recipe id。证据：注入逻辑单测 9 项全过 + 无上游实机 118 页复核（`_compare/verify_20261112/patchouli_upstream_20261112/`）；页内取值仅静态分析（Goety 3.2.1 `BrewEffects` 反编译）。**2026-11-12 复核**：Modrinth / CurseForge / GitHub 官方与社区仓库均无 1.21.1 NeoForge 构建，复验步骤见《启示录数据差异报告》13.3.1、判定取舍见 13.3.2。
+
+### 3.3 原「未迁移」项现状（2026-11-12 收口）
+
+- ~~witherstormmod 的 Patchouli 图鉴催化剂展示页~~ → **已实现（运行期注入，2026-11-12 改为条件支持）**：`BookContentResourceListenerLoaderMixin` + `BrewPatchouliPages`；Patchouli 未装跳过 Mixin。`counterspell` 页始终注入并已实机渲染；`wither_sickness` 页按注册表探测（效果 + 催化剂物品）注入，上游就位即自动生效，缺席时零注入。
+- ~~Tetra 专属 6 配方 + 2 进度~~ → **已迁移并全部实机通过**，`neoforge:conditions` 条件加载；六配方本体 2026-11-13 已在实例 A 用原版工作台 / 2×2 格逐一实机合成通过（见报告 13.12 / 清单 8.9.5），工作台 GUI 合成另有 `double/basic_hammer` 案例（13.11.5 / 8.9.4）；卷轴阅读界面 2026-11-14 已在实例 A（`probe_verify`）用 PostMessage 右键实机打开（报告 13.13.3 / 清单 8.10）。
+- 仍不迁移：1.20.1 专用目录 4 类。
+
+### 3.4 2026-11-12 执行轮补正
+
+- 枚举运行时复测已在探针构建（含仆从贴图与 renderer mixin，与最终发布包仅差探针类）上重跑并通过（客户端 7 / 专用服务器 6，ordinal 4/5 映射一致）；撤探针后重建产物与发布包逐字节一致，`EnumProbe` 类与 `GRPROBE` 字符串均无残留。
+- **收尾轮（2026-11-12）**：`apocalyptium_ingot` 贴图按原作动画帧数裁为 6 帧（16×96），启动 `Unused frames` WARN 消失；Tetra 展示层、6 配方 + 2 进度、A5 Patchouli 催化剂页均已迁移。同日补测：Tetra 5 条统计条已实机目视；`counterspell` 催化剂页已实机渲染；`wither_sickness` 页改为条件支持（无上游静默、有上游自动生效，见 3.2）。
+- **资源缺口六组（2026-11-12）**：RF `rune0-10` 判原作死资源；冰墙补 2 贴图 + `HermitGlacialWallRenderer`；7 张 Goety 法术图标补 14 模型 + 7 贴图与 item predicate；JEI 锤图标补图标 + Tetra 信息页（`isLoaded("tetra")` 守卫），并在 2026-11-12 修复分类图标（`createDrawable(...)` 未设纹理尺寸 → 改为 `drawableBuilder(...).setTextureSize(16,16).build()`，实机目视确认深色锤形图标与信息页）；第五组四组全部判死资源/等价不补；`eternal_watch` / `curios_storage_crystal` 补 `.mcmeta`。最终 jar **16,260,799 字节** / `DB5CA1B37D98DDADD8A61CF97A0AA6F01C66E5D2`，四处一致；引雷轮 `16,260,061` / `BE55…` 已被就地覆盖，Patchouli 催化剂页轮 `16,259,211` / `860F…` 已备份到 `_compare/instance_mods_backup_20261112_channeling/`，JEI 图标修复轮 `16,257,801` / `BC3D…` 在 `_compare/instance_mods_backup_20261112_patchouli/`，资源缺口轮 `16,257,741` / `4F95…` 在 `_compare/instance_mods_backup_20261112_jeiicon/`。
+- 物品口径统一为：原作 **79** / 移植 **83** / 对齐 **79** / 缺失 **0** / 移植新增 **4**（`apocalypse_crystal`、`apollyon_staff`、`gungnir_transformed`、`revelation`）。旧口径 78 系 `registrations.csv` 漏计 `registerSimpleItem` 与辅助注册方法所致，CSV 已重写。
+- 仆从 husk / inferno / malghast 贴图与渲染由「缺失」改为 **已补**（14 张贴图 + 3 个 renderer mixin，注入点全部命中）；`malghast_scream` / `malghast_shooting` 为原作即不可达的死资源。
+- `enable_dynamic_scarlet_rain` 默认改为 **false**（原作 false），运行时生成配置读数为 `false`；已有配置文件不会自动更新。
+- `apollyon_hat` / `apollyon_robe` 的 `.desc` 已按原作原文对齐；`assets/goetyrevelation/lang` 命名空间不一致经核实**非缺陷**（缺键 0，目录未改）。
+- 3 个 RF 自定义掉落函数为命名空间未归一化导致的假阳性，已关闭；`nameless_one`、`apostle_aura.png`、`icons.png`、`tab_items.png` 归为原作死资源，不列入待补。
+
+### 3.5 2026-11-13 端到端冒烟轮（依赖 / 第三方行为结论）
+
+- **Enigmatic Legacy+ 1.1.2**：`data/enigmaticlegacyplus/loot_modifiers/special_loot_modifier.json` 的 `conditions` 为空，Java 内对任意 `chests/*` 生效——要求 `ServerPlayer`、玩家持久标记 `LootedArchitectEye` 未置位，命中后 `generatedLoot.set(0, ENIGMATIC_EYE.toStack())` 并置位。效果为**每玩家首个箱子必出一个「休眠之眼」，且替换第 0 条**（霜原表第 1 池是 ectoplasm，故该箱缺 ectoplasm）。属第三方固有行为，不改本模组数据。
+- **Enigmatic Legacy+ 其余箱子 addon（13 个）**与 **Iron's Spellbooks `chest_loot`（8 个）**均用 `neoforge:loot_table_id` 精确匹配原版 / 其它模组表，不命中 `goety_revelation:chests/frostyard`；Goety 的 `instant_pick` / `*_dig` 与 Tetra 的 `bartering_additions` 也不涉及箱子。
+- **拆堆**：原版 `LootTable.fill` → `shuffleAndSplitItems` 的固有分布（1.20.1 与 1.21.1 字节码一致），不是本模组或第三方改动；`/loot insert` 不走该路径，故对照不拆堆。
+- **箱子方块**：`goety:chest` 是 BlockEntity 注册名，模板方块 `goety:windswept_chest` 在 1.20.1 与 Goety 3.2.1 均原生存在，`LootTable` / `id` 原样可用；模板与 NBT 无需改动。实机读数见《启示录数据差异报告》13.10。
+- **Tetra / Patchouli**：Tetra 6 配方 + 2 进度数据层完整（`neoforge:mod_loaded: tetra` 条件加载）；Patchouli 条目跳转已用 `lclick` 实机打通（见《启示录数据差异报告》13.11 / 《移植验收清单》8.9）；Tetra 工作台 GUI 合成与标题界面点击已实机通过（界面路径，见报告 13.11.5 / 清单 8.9.4）；**原作六配方已全部实机合成通过**（报告 13.12 / 清单 8.9.5）。两者都不是依赖缺失；验证通道的可靠性口径统一见 13.11 与 8.9。
+- 结论：本轮**无新增待迁移依赖**，依赖清单口径不变（语义 missing 20 → 依赖项待办 27）。
+- **2026-11-14 教堂死锁修复**：只改 `ChurchStructureProtection.java` / `ChurchGenerationProtection.java` 两处 Java 逻辑（改为非阻塞读取已加载区块 + 读不到时按 seed 预测包围盒），未新增/删除依赖、未改数据或资源文件、未改 goety 本体；依赖清单条目不变。清单见《移植验收清单》8.11，根因与验证见 `_compare/verify_20261114/church_diag/church_deadlock_rootcause.md`。
+- **2026-11-14 霜原同类修复**：`FrostyardGenerationProtection.java` 同一处同步取区块改为复用 `ChurchStructureProtection.loadedChunk()`；同样无依赖/资源变更。
+- 文档改动前备份 `_compare/backup_20261113_smoke_round/`。

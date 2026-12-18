@@ -1,0 +1,15 @@
+﻿09:38:55 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c2_mysterious_v1
+09:38:56 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case2_mysterious_lethal\evidence\world_backup_before.zip
+09:38:56 LAUNCH case=2 world=reg_c2_mysterious_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case2_mysterious_lethal\launch_logs\phaseA
+09:39:08 PID=4884
+09:39:10 HWND=25362518
+09:39:36 READY_A
+09:39:39 SHOT 00_ready
+09:39:41 SHOT 01_setup
+09:39:52 SHOT 02_death_screen
+09:39:55 SHOT 03_death_screen_after_scan
+09:39:55 STOP_GRACEFUL A
+09:40:03 COPIED latest.log A
+09:40:03 COPIED debug.log A
+09:40:03 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c2_mysterious_v1
+09:40:03 RUNNER_DONE

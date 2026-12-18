@@ -1,0 +1,719 @@
+﻿[04:40:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [EDGE] READY
+[04:40:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [EDGE] READY
+[04:40:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_setup]
+[04:40:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_setup
+[04:40:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] READ_ITEM_DONE
+[04:40:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] STUN_READY
+[04:40:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":71,"tetra:legacy_tag":{id:"f53c71aa-5f3c-43e0-90cd-63449be45182","sword/basic_blade_material":"basic_blade/gr_ice_cube","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+[04:40:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] READ_ITEM_DONE
+[04:40:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] STUN_READY
+[04:40:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:40:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:40:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:40:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:40:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:40:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:40:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:40:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:40:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:40:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:40:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:40:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:40:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:40:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:40:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:40:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:40:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:40:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:40:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:40:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:41:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:41:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:24] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:13,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:41:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:41:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:41:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:41:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:41:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:41:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:41:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:41:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:00] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:03] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:12] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:39,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:15] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:42:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:18] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:21] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:42:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:27] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:34] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:37] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:42,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:40] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:55] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:42:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:42:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:42:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:42:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:02] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:04] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:07] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF 
+[04:43:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:11] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:16] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:17] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:19] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:20] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:22] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:10,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:23] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:26] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:28] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:31] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:33] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:36] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:42] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:41,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:47] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:stun_hit]
+[04:43:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HIT_DONE
+[04:43:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:stun_hit
+[04:43:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HIT_DONE
+[04:43:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:read_target]
+[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:read_target
+[04:43:57] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] READ_TARGET_DONE
+[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_HP 849.6398f
+[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:40,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] READ_TARGET_DONE
+[04:43:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数edge:cleanup]
+[04:43:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数edge:cleanup
+[04:43:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] CLEANUP_DONE
+[04:43:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] CLEANUP_DONE
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/forbidden_fruit but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_spellstone but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/recall_potion but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_warforge but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/heaven_scroll but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_ruins_map but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/infernal_cinder but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:dark_ingot_hammer_improved but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_complete but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_efficiency but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/chthonic_extractor but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_sturdy but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[04:43:59] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_gild but I don't know what that is
+[04:43:59] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements

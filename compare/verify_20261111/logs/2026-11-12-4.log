@@ -1,0 +1,761 @@
+[1211月2026 01:52:32.889] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--quickPlaySingleplayer, probe_verify, --username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[1211月2026 01:52:32.911] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS
+[1211月2026 01:52:32.915] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[1211月2026 01:52:33.877] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[1211月2026 01:52:34.601] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[1211月2026 01:52:35.360] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[1211月2026 01:52:36.745] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT
+[1211月2026 01:52:36.919] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel
+[1211月2026 01:52:37.510] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
+[1211月2026 01:52:37.566] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[1211月2026 01:52:37.626] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.645] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.657] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.678] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.734] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.744] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.826] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.1-1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.844] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.878] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.921] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.959] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.983] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:37.995] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:38.037] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[1211月2026 01:52:38.241] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[1211月2026 01:52:38.242] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 01:52:38.243] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 01:52:38.243] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[1211月2026 01:52:38.246] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.1 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config)
+[1211月2026 01:52:39.657] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[1211月2026 01:52:39.715] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --quickPlaySingleplayer, probe_verify, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release]
+[1211月2026 01:52:40.293] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.294] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.300] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.327] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.327] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.328] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.329] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.329] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:40.333] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[1211月2026 01:52:41.089] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu)
+[1211月2026 01:52:41.094] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer)
+[1211月2026 01:52:41.284] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen)
+[1211月2026 01:52:41.486] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[1211月2026 01:52:41.892] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[1211月2026 01:52:47.461] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 2615 milliseconds
+[1211月2026 01:52:54.035] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[1211月2026 01:52:54.036] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[1211月2026 01:52:54.090] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[1211月2026 01:52:54.112] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[1211月2026 01:52:54.319] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[1211月2026 01:52:55.183] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[1211月2026 01:53:02.669] [Render thread/INFO] [se.mickelus.tetra.util.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[1211月2026 01:53:04.419] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[1211月2026 01:53:04.457] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[1211月2026 01:53:04.457] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[1211月2026 01:53:04.561] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[1211月2026 01:53:04.562] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[1211月2026 01:53:04.564] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[1211月2026 01:53:04.564] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[1211月2026 01:53:04.564] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[1211月2026 01:53:04.564] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[1211月2026 01:53:04.564] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[1211月2026 01:53:04.735] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[1211月2026 01:53:04.741] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[1211月2026 01:53:04.743] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[1211月2026 01:53:04.745] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[1211月2026 01:53:04.749] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[1211月2026 01:53:04.750] [Worker-Main-7/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[1211月2026 01:53:04.821] [Worker-Main-4/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod curios
+[1211月2026 01:53:04.824] [Worker-Main-4/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod patchouli
+[1211月2026 01:53:04.840] [Worker-Main-4/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[1211月2026 01:53:04.841] [Worker-Main-4/INFO] [com.goetyrevelation.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[1211月2026 01:53:05.047] [Worker-Main-4/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[1211月2026 01:53:05.604] [Worker-Main-1/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[1211月2026 01:53:05.719] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite goety_revelation:item/apocalyptium_ingot: [6, 7]
+[1211月2026 01:53:05.900] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[1211月2026 01:53:05.913] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[1211月2026 01:53:06.001] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[1211月2026 01:53:06.003] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[1211月2026 01:53:07.018] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[1211月2026 01:53:07.025] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[1211月2026 01:53:07.027] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[1211月2026 01:53:07.028] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[1211月2026 01:53:07.032] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[1211月2026 01:53:07.049] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[1211月2026 01:53:07.049] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[1211月2026 01:53:08.761] [Worker-Main-3/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[1211月2026 01:53:09.169] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[1211月2026 01:53:09.169] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[1211月2026 01:53:09.170] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[1211月2026 01:53:09.170] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[1211月2026 01:53:10.733] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[1211月2026 01:53:10.734] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[1211月2026 01:53:10.897] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[1211月2026 01:53:11.187] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[1211月2026 01:53:11.192] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[1211月2026 01:53:11.198] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[1211月2026 01:53:11.205] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[1211月2026 01:53:11.254] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[1211月2026 01:53:11.261] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[1211月2026 01:53:11.264] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[1211月2026 01:53:11.268] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[1211月2026 01:53:11.552] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[1211月2026 01:53:11.643] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[1211月2026 01:53:11.648] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[1211月2026 01:53:11.660] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[1211月2026 01:53:11.663] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[1211月2026 01:53:11.750] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[1211月2026 01:53:11.890] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[1211月2026 01:53:11.923] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatIndicatorStore/]: Loaded 2 stat indicators
+[1211月2026 01:53:11.945] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatBarStore/]: Loaded 17 stat bars
+[1211月2026 01:53:11.951] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatSorterStore/]: Loaded 1 stat sorters
+[1211月2026 01:53:11.957] [Render thread/INFO] [se.mickelus.tetra.items.modular.impl.holo.gui.craft.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[1211月2026 01:53:11.961] [Render thread/INFO] [se.mickelus.tetra.client.ToolActionIconStore/]: Loaded 7 tool action icons
+[1211月2026 01:53:12.097] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2329 jsons
+[1211月2026 01:53:12.102] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[1211月2026 01:53:15.029] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 3376 recipes
+[1211月2026 01:53:15.396] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2179 advancements
+[1211月2026 01:53:15.409] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[1211月2026 01:53:15.414] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[1211月2026 01:53:15.422] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[1211月2026 01:53:15.424] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[1211月2026 01:53:15.432] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[1211月2026 01:53:15.450] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[1211月2026 01:53:15.549] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[1211月2026 01:53:15.703] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[1211月2026 01:53:15.704] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[1211月2026 01:53:15.704] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[1211月2026 01:53:15.710] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[1211月2026 01:53:15.722] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[1211月2026 01:53:15.826] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[1211月2026 01:53:15.859] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[1211月2026 01:53:15.864] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[1211月2026 01:53:15.866] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[1211月2026 01:53:15.866] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[1211月2026 01:53:15.866] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[1211月2026 01:53:15.880] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[1211月2026 01:53:17.328] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[1211月2026 01:53:17.329] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[1211月2026 01:53:17.668] [Server thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[1211月2026 01:53:18.030] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[1211月2026 01:53:18.297] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：0%
+[1211月2026 01:53:18.690] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：51%
+[1211月2026 01:53:18.789] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, -3] writes=0 blocked=0
+[1211月2026 01:53:18.792] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, -2] writes=0 blocked=0
+[1211月2026 01:53:18.796] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, -1] writes=0 blocked=0
+[1211月2026 01:53:18.826] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, -4] writes=0 blocked=0
+[1211月2026 01:53:18.828] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, -3] writes=0 blocked=0
+[1211月2026 01:53:18.829] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, -2] writes=0 blocked=0
+[1211月2026 01:53:18.831] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-3, -4] writes=0 blocked=0
+[1211月2026 01:53:18.833] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-2, -4] writes=0 blocked=0
+[1211月2026 01:53:18.837] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, -1] writes=0 blocked=0
+[1211月2026 01:53:18.842] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, 0] writes=0 blocked=0
+[1211月2026 01:53:18.847] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-1, -4] writes=0 blocked=0
+[1211月2026 01:53:18.850] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[0, -4] writes=0 blocked=0
+[1211月2026 01:53:18.854] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[1, -4] writes=0 blocked=0
+[1211月2026 01:53:18.858] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[2, -4] writes=0 blocked=0
+[1211月2026 01:53:18.862] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, 1] writes=0 blocked=0
+[1211月2026 01:53:18.865] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, 2] writes=0 blocked=0
+[1211月2026 01:53:18.870] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[3, -4] writes=0 blocked=0
+[1211月2026 01:53:18.877] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, 3] writes=0 blocked=0
+[1211月2026 01:53:18.881] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, 0] writes=0 blocked=0
+[1211月2026 01:53:18.883] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, -4] writes=0 blocked=0
+[1211月2026 01:53:18.890] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-4, 4] writes=0 blocked=0
+[1211月2026 01:53:18.892] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-3, 4] writes=0 blocked=0
+[1211月2026 01:53:18.894] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-2, 4] writes=0 blocked=0
+[1211月2026 01:53:18.898] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[-1, 4] writes=0 blocked=0
+[1211月2026 01:53:18.901] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[0, 4] writes=0 blocked=0
+[1211月2026 01:53:18.904] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[1, 4] writes=0 blocked=0
+[1211月2026 01:53:18.907] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[2, 4] writes=0 blocked=0
+[1211月2026 01:53:18.910] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, 1] writes=0 blocked=0
+[1211月2026 01:53:18.913] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, 2] writes=0 blocked=0
+[1211月2026 01:53:18.916] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, 3] writes=0 blocked=0
+[1211月2026 01:53:18.920] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[3, 4] writes=0 blocked=0
+[1211月2026 01:53:18.922] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-DECORATE chunk=[4, 4] writes=0 blocked=0
+[1211月2026 01:53:18.945] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[1211月2026 01:53:18.947] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 901 ms
+[1211月2026 01:53:19.003] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[1211月2026 01:53:19.197] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] RUN-START path=C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge_21.1.265/saves/probe_verify/.
+[1211月2026 01:53:19.197] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[1211月2026 01:53:19.197] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[1211月2026 01:53:20.086] [ForkJoinPool.commonPool-worker-4/INFO] [io.redspace.ironslib.IronsLib/]: Loaded 272
+[1211月2026 01:53:20.201] [Render thread/INFO] [net.bettercombat.BetterCombatMod/]: Received config sync packet
+[1211月2026 01:53:20.217] [Render thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[1211月2026 01:53:20.820] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:89e8a528] logged in with entity id 1 at (1000.5, 100.0, 1000.5)
+[1211月2026 01:53:20.968] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev加入了游戏
+[1211月2026 01:53:21.031] [Render thread/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Handling spell config sync 0 files
+[1211月2026 01:53:21.049] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev达成了目标[末影守卫]
+[1211月2026 01:53:21.054] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev达成了目标[天启之徽]
+[1211月2026 01:53:21.057] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev完成了挑战[始与终]
+[1211月2026 01:53:21.068] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[深藏不露]
+[1211月2026 01:53:21.075] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev完成了挑战[暗夜信标]
+[1211月2026 01:53:21.077] [Server thread/INFO] [se.mickelus.tetra.data.DataManager/]: Sending data to client: Dev
+[1211月2026 01:53:21.110] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[1211月2026 01:53:21.215] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[1211月2026 01:53:21.389] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[1211月2026 01:53:21.390] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[1211月2026 01:53:21.391] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[1211月2026 01:53:21.391] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[1211月2026 01:53:21.391] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[1211月2026 01:53:21.391] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[1211月2026 01:53:21.441] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-TICKET chunk=416,416
+[1211月2026 01:53:21.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev达成了目标[末影守卫]
+[1211月2026 01:53:21.449] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev达成了目标[天启之徽]
+[1211月2026 01:53:21.451] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev完成了挑战[始与终]
+[1211月2026 01:53:21.452] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[深藏不露]
+[1211月2026 01:53:21.452] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev完成了挑战[暗夜信标]
+[1211月2026 01:53:21.462] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[1211月2026 01:53:21.462] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[1211月2026 01:53:21.464] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[1211月2026 01:53:21.472] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[1211月2026 01:53:21.531] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[1211月2026 01:53:21.603] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[1211月2026 01:53:21.604] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[1211月2026 01:53:21.605] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[1211月2026 01:53:21.608] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[1211月2026 01:53:21.612] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[1211月2026 01:53:21.648] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[1211月2026 01:53:21.659] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[1211月2026 01:53:21.662] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[1211月2026 01:53:21.663] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[1211月2026 01:53:21.663] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[1211月2026 01:53:21.663] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[1211月2026 01:53:21.664] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[1211月2026 01:53:21.669] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 55 advancements
+[1211月2026 01:53:21.689] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 5.275 ms
+[1211月2026 01:53:21.707] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 5.305 ms
+[1211月2026 01:53:21.778] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 3.397 ms
+[1211月2026 01:53:22.625] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 714.6 μs
+[1211月2026 01:53:22.626] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 77.30 μs
+[1211月2026 01:53:22.629] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 40.70 μs
+[1211月2026 01:53:22.630] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 69.30 μs
+[1211月2026 01:53:22.630] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 65.60 μs
+[1211月2026 01:53:22.631] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 72.70 μs
+[1211月2026 01:53:22.631] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[1211月2026 01:53:22.631] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[1211月2026 01:53:22.632] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 92.70 μs
+[1211月2026 01:53:22.633] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 102.6 μs
+[1211月2026 01:53:22.635] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 152.8 μs
+[1211月2026 01:53:26.819] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 5646ms or 112 ticks behind
+[1211月2026 01:53:27.490] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[Long Gone]
+[1211月2026 01:53:27.491] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[风雪纪事]
+[1211月2026 01:53:27.509] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[Long Gone]
+[1211月2026 01:53:27.511] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[1211月2026 01:53:27.539] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 72 advancements
+[1211月2026 01:53:31.278] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 74] writes=613 blocked=0
+[1211月2026 01:53:31.290] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 74] writes=28 blocked=0
+[1211月2026 01:53:31.303] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 74] writes=30 blocked=0
+[1211月2026 01:53:31.619] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 74] writes=32 blocked=0
+[1211月2026 01:53:31.691] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 74] writes=123 blocked=0
+[1211月2026 01:53:31.747] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 74] writes=139 blocked=0
+[1211月2026 01:53:31.808] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 74] writes=33 blocked=0
+[1211月2026 01:53:32.956] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 50] writes=10 blocked=0
+[1211月2026 01:53:32.969] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 50] writes=4 blocked=0
+[1211月2026 01:53:32.983] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 50] writes=36 blocked=0
+[1211月2026 01:53:33.038] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 50] writes=8 blocked=0
+[1211月2026 01:53:33.123] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 50] writes=5845 blocked=0
+[1211月2026 01:53:33.312] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 50] writes=50 blocked=0
+[1211月2026 01:53:33.320] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 50] writes=8 blocked=0
+[1211月2026 01:53:33.442] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 61] writes=34 blocked=0
+[1211月2026 01:53:33.450] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 62] writes=60 blocked=0
+[1211月2026 01:53:33.484] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 63] writes=39 blocked=0
+[1211月2026 01:53:33.665] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 50] writes=11 blocked=0
+[1211月2026 01:53:33.670] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 50] writes=153 blocked=0
+[1211月2026 01:53:33.679] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 50] writes=42 blocked=0
+[1211月2026 01:53:33.723] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 50] writes=13 blocked=0
+[1211月2026 01:53:33.736] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 50] writes=796 blocked=0
+[1211月2026 01:53:33.807] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 50] writes=16487 blocked=0
+[1211月2026 01:53:33.841] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 50] writes=32 blocked=0
+[1211月2026 01:53:33.865] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 50] writes=69 blocked=0
+[1211月2026 01:53:33.889] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 64] writes=14 blocked=0
+[1211月2026 01:53:33.908] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 65] writes=8 blocked=0
+[1211月2026 01:53:33.977] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 74] writes=30 blocked=0
+[1211月2026 01:53:34.019] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 74] writes=334 blocked=0
+[1211月2026 01:53:34.060] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 74] writes=34 blocked=0
+[1211月2026 01:53:34.133] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 50] writes=18325 blocked=0
+[1211月2026 01:53:34.169] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 50] writes=14889 blocked=0
+[1211月2026 01:53:34.198] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 50] writes=14373 blocked=0
+[1211月2026 01:53:34.289] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 69] writes=11669 blocked=0
+[1211月2026 01:53:34.331] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 68] writes=4131 blocked=0
+[1211月2026 01:53:34.362] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 70] writes=8605 blocked=0
+[1211月2026 01:53:34.403] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 71] writes=9645 blocked=0
+[1211月2026 01:53:34.433] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 72] writes=16120 blocked=0
+[1211月2026 01:53:34.450] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 67] writes=0 blocked=0
+[1211月2026 01:53:34.457] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 66] writes=8 blocked=0
+[1211月2026 01:53:34.485] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 73] writes=11219 blocked=0
+[1211月2026 01:53:34.518] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 50] writes=10328 blocked=0
+[1211月2026 01:53:34.534] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 50] writes=7788 blocked=0
+[1211月2026 01:53:34.559] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 53] writes=24 blocked=0
+[1211月2026 01:53:34.583] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 50] writes=6630 blocked=0
+[1211月2026 01:53:34.705] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 74] writes=1150 blocked=0
+[1211月2026 01:53:34.708] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 74] writes=20 blocked=0
+[1211月2026 01:53:34.714] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 74] writes=23 blocked=0
+[1211月2026 01:53:34.731] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 74] writes=16 blocked=0
+[1211月2026 01:53:34.749] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 74] writes=5 blocked=0
+[1211月2026 01:53:34.767] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 74] writes=29 blocked=0
+[1211月2026 01:53:34.772] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 74] writes=54 blocked=0
+[1211月2026 01:53:34.795] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 74] writes=24 blocked=0
+[1211月2026 01:53:34.826] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 58] writes=2 blocked=0
+[1211月2026 01:53:34.914] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 74] writes=874 blocked=0
+[1211月2026 01:53:34.921] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 74] writes=1678 blocked=0
+[1211月2026 01:53:34.949] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 73] writes=4 blocked=0
+[1211月2026 01:53:34.978] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 74] writes=710 blocked=0
+[1211月2026 01:53:35.068] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 74] writes=8 blocked=0
+[1211月2026 01:53:35.101] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 74] writes=12594 blocked=0
+[1211月2026 01:53:35.130] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 52] writes=336 blocked=0
+[1211月2026 01:53:35.174] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 50] writes=12 blocked=0
+[1211月2026 01:53:35.198] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 57] writes=286 blocked=0
+[1211月2026 01:53:35.277] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 56] writes=6 blocked=0
+[1211月2026 01:53:35.357] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 51] writes=10 blocked=0
+[1211月2026 01:53:35.360] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 52] writes=12 blocked=0
+[1211月2026 01:53:35.363] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 53] writes=27 blocked=0
+[1211月2026 01:53:35.366] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 54] writes=286 blocked=0
+[1211月2026 01:53:35.369] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 55] writes=4 blocked=0
+[1211月2026 01:53:35.384] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 50] writes=2 blocked=0
+[1211月2026 01:53:35.412] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 51] writes=6 blocked=0
+[1211月2026 01:53:35.461] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 50] writes=8 blocked=0
+[1211月2026 01:53:35.513] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 50] writes=359 blocked=0
+[1211月2026 01:53:35.570] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 74] writes=16381 blocked=0
+[1211月2026 01:53:35.611] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 74] writes=11569 blocked=0
+[1211月2026 01:53:35.773] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 51] writes=132 blocked=0
+[1211月2026 01:53:35.777] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 52] writes=13 blocked=0
+[1211月2026 01:53:35.780] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 53] writes=12 blocked=0
+[1211月2026 01:53:35.840] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 54] writes=36 blocked=0
+[1211月2026 01:53:35.843] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 55] writes=26 blocked=0
+[1211月2026 01:53:35.861] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 50] writes=122 blocked=0
+[1211月2026 01:53:35.935] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 49] writes=4 blocked=0
+[1211月2026 01:53:35.944] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 49] writes=10175 blocked=0
+[1211月2026 01:53:35.965] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 49] writes=19519 blocked=0
+[1211月2026 01:53:35.985] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 49] writes=24 blocked=0
+[1211月2026 01:53:36.006] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 49] writes=202 blocked=0
+[1211月2026 01:53:36.035] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 49] writes=3 blocked=0
+[1211月2026 01:53:36.061] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 56] writes=20 blocked=0
+[1211月2026 01:53:36.096] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 49] writes=19386 blocked=0
+[1211月2026 01:53:36.248] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 49] writes=4071 blocked=0
+[1211月2026 01:53:36.252] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 49] writes=6 blocked=0
+[1211月2026 01:53:36.255] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 49] writes=8 blocked=0
+[1211月2026 01:53:36.274] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 49] writes=7596 blocked=0
+[1211月2026 01:53:36.294] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 49] writes=8 blocked=0
+[1211月2026 01:53:36.330] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 49] writes=14 blocked=0
+[1211月2026 01:53:36.335] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 49] writes=10 blocked=0
+[1211月2026 01:53:36.515] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 75] writes=30 blocked=0
+[1211月2026 01:53:36.518] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 75] writes=36 blocked=0
+[1211月2026 01:53:36.522] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 75] writes=24 blocked=0
+[1211月2026 01:53:36.554] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 75] writes=24 blocked=0
+[1211月2026 01:53:36.596] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 75] writes=34 blocked=0
+[1211月2026 01:53:36.678] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 75] writes=22 blocked=0
+[1211月2026 01:53:36.680] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 75] writes=32 blocked=0
+[1211月2026 01:53:36.739] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 49] writes=13086 blocked=0
+[1211月2026 01:53:36.750] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 49] writes=14227 blocked=0
+[1211月2026 01:53:36.763] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 49] writes=15452 blocked=0
+[1211月2026 01:53:36.858] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 59] writes=8 blocked=0
+[1211月2026 01:53:36.860] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 60] writes=20 blocked=0
+[1211月2026 01:53:36.863] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 61] writes=10 blocked=0
+[1211月2026 01:53:36.887] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 62] writes=18 blocked=0
+[1211月2026 01:53:36.913] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 63] writes=52 blocked=0
+[1211月2026 01:53:36.951] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 64] writes=16 blocked=0
+[1211月2026 01:53:36.953] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 65] writes=6 blocked=0
+[1211月2026 01:53:37.038] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 60] writes=16 blocked=0
+[1211月2026 01:53:37.042] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 61] writes=60 blocked=0
+[1211月2026 01:53:37.045] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 62] writes=14 blocked=0
+[1211月2026 01:53:37.071] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 63] writes=21 blocked=0
+[1211月2026 01:53:37.073] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 64] writes=6 blocked=0
+[1211月2026 01:53:37.087] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 65] writes=4 blocked=0
+[1211月2026 01:53:37.103] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 66] writes=14 blocked=0
+[1211月2026 01:53:37.125] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 57] writes=44 blocked=0
+[1211月2026 01:53:37.128] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 58] writes=20 blocked=0
+[1211月2026 01:53:37.131] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 59] writes=181 blocked=0
+[1211月2026 01:53:37.165] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 49] writes=176 blocked=0
+[1211月2026 01:53:37.208] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 49] writes=8 blocked=0
+[1211月2026 01:53:37.211] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 49] writes=211 blocked=0
+[1211月2026 01:53:37.227] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 58] writes=2 blocked=0
+[1211月2026 01:53:37.303] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 75] writes=44 blocked=0
+[1211月2026 01:53:37.345] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 75] writes=12 blocked=0
+[1211月2026 01:53:37.349] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 75] writes=12 blocked=0
+[1211月2026 01:53:37.398] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 75] writes=17042 blocked=0
+[1211月2026 01:53:37.425] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 75] writes=10676 blocked=0
+[1211月2026 01:53:37.444] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 75] writes=10 blocked=0
+[1211月2026 01:53:37.464] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 75] writes=16 blocked=0
+[1211月2026 01:53:37.489] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 75] writes=14 blocked=0
+[1211月2026 01:53:37.522] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 75] writes=29 blocked=0
+[1211月2026 01:53:37.524] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 75] writes=14 blocked=0
+[1211月2026 01:53:37.623] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 49] writes=18 blocked=0
+[1211月2026 01:53:37.625] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 49] writes=20 blocked=0
+[1211月2026 01:53:37.628] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 49] writes=8 blocked=0
+[1211月2026 01:53:37.681] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 75] writes=151 blocked=0
+[1211月2026 01:53:37.684] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 75] writes=53 blocked=0
+[1211月2026 01:53:37.707] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 75] writes=1668 blocked=0
+[1211月2026 01:53:37.734] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 75] writes=2646 blocked=0
+[1211月2026 01:53:37.761] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 75] writes=1558 blocked=0
+[1211月2026 01:53:37.786] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 75] writes=768 blocked=0
+[1211月2026 01:53:37.846] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 50] writes=4 blocked=0
+[1211月2026 01:53:37.848] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 51] writes=4 blocked=0
+[1211月2026 01:53:37.850] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 52] writes=6 blocked=0
+[1211月2026 01:53:37.894] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 53] writes=6 blocked=0
+[1211月2026 01:53:37.899] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 54] writes=10 blocked=0
+[1211月2026 01:53:37.901] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 55] writes=34 blocked=0
+[1211月2026 01:53:37.915] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 49] writes=6 blocked=0
+[1211月2026 01:53:37.919] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 75] writes=22 blocked=0
+[1211月2026 01:53:38.065] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 68] writes=37 blocked=0
+[1211月2026 01:53:38.068] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 69] writes=14 blocked=0
+[1211月2026 01:53:38.073] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 70] writes=157 blocked=0
+[1211月2026 01:53:38.086] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 71] writes=303 blocked=0
+[1211月2026 01:53:38.102] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 72] writes=6 blocked=0
+[1211月2026 01:53:38.143] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 73] writes=8 blocked=0
+[1211月2026 01:53:38.145] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 74] writes=300 blocked=0
+[1211月2026 01:53:38.147] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 66] writes=8 blocked=0
+[1211月2026 01:53:38.154] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 67] writes=152 blocked=0
+[1211月2026 01:53:38.178] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 67] writes=1119 blocked=0
+[1211月2026 01:53:38.205] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 57] writes=2 blocked=0
+[1211月2026 01:53:38.219] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 56] writes=72 blocked=0
+[1211月2026 01:53:38.274] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 71] writes=10099 blocked=0
+[1211月2026 01:53:38.297] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 69] writes=10898 blocked=0
+[1211月2026 01:53:38.308] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 70] writes=9247 blocked=0
+[1211月2026 01:53:38.320] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 68] writes=12463 blocked=0
+[1211月2026 01:53:38.392] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 49] writes=10 blocked=0
+[1211月2026 01:53:38.394] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 49] writes=11 blocked=0
+[1211月2026 01:53:38.428] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 72] writes=10621 blocked=0
+[1211月2026 01:53:38.450] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 73] writes=9352 blocked=0
+[1211月2026 01:53:38.482] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 74] writes=9724 blocked=0
+[1211月2026 01:53:38.526] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 75] writes=12793 blocked=0
+[1211月2026 01:53:38.540] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 75] writes=12333 blocked=0
+[1211月2026 01:53:38.561] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 49] writes=10 blocked=0
+[1211月2026 01:53:38.590] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 75] writes=1509 blocked=0
+[1211月2026 01:53:38.701] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 55] writes=8 blocked=0
+[1211月2026 01:53:38.703] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 56] writes=6 blocked=0
+[1211月2026 01:53:38.705] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 57] writes=4 blocked=0
+[1211月2026 01:53:38.728] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 54] writes=20 blocked=0
+[1211月2026 01:53:38.747] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 58] writes=2 blocked=0
+[1211月2026 01:53:38.781] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 59] writes=6 blocked=0
+[1211月2026 01:53:38.809] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 60] writes=22 blocked=0
+[1211月2026 01:53:38.924] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 76] writes=24 blocked=0
+[1211月2026 01:53:38.927] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 76] writes=68 blocked=0
+[1211月2026 01:53:38.928] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 76] writes=20 blocked=0
+[1211月2026 01:53:38.946] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 76] writes=30 blocked=0
+[1211月2026 01:53:38.990] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 76] writes=20 blocked=0
+[1211月2026 01:53:38.992] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 76] writes=31 blocked=0
+[1211月2026 01:53:38.996] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 76] writes=15 blocked=0
+[1211月2026 01:53:39.032] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 76] writes=9767 blocked=0
+[1211月2026 01:53:39.153] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 50] writes=32 blocked=0
+[1211月2026 01:53:39.155] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 51] writes=14 blocked=0
+[1211月2026 01:53:39.158] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 52] writes=180 blocked=0
+[1211月2026 01:53:39.171] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 49] writes=8 blocked=0
+[1211月2026 01:53:39.208] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 53] writes=18 blocked=0
+[1211月2026 01:53:39.246] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 54] writes=36 blocked=0
+[1211月2026 01:53:39.281] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 55] writes=22 blocked=0
+[1211月2026 01:53:39.406] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 59] writes=18 blocked=0
+[1211月2026 01:53:39.409] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 60] writes=14 blocked=0
+[1211月2026 01:53:39.412] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 61] writes=10 blocked=0
+[1211月2026 01:53:39.425] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 62] writes=4 blocked=0
+[1211月2026 01:53:39.459] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 63] writes=4 blocked=0
+[1211月2026 01:53:39.461] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 64] writes=16 blocked=0
+[1211月2026 01:53:39.464] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 65] writes=10 blocked=0
+[1211月2026 01:53:39.567] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 48] writes=8 blocked=0
+[1211月2026 01:53:39.569] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 48] writes=42 blocked=0
+[1211月2026 01:53:39.572] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 48] writes=10 blocked=0
+[1211月2026 01:53:39.587] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 48] writes=26 blocked=0
+[1211月2026 01:53:39.611] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 48] writes=16 blocked=0
+[1211月2026 01:53:39.628] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 48] writes=10 blocked=0
+[1211月2026 01:53:39.645] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 48] writes=22 blocked=0
+[1211月2026 01:53:39.698] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 48] writes=17473 blocked=0
+[1211月2026 01:53:39.706] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 48] writes=8584 blocked=0
+[1211月2026 01:53:39.712] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 48] writes=2092 blocked=0
+[1211月2026 01:53:39.741] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 48] writes=21716 blocked=0
+[1211月2026 01:53:39.895] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 76] writes=43 blocked=0
+[1211月2026 01:53:39.896] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 76] writes=36 blocked=0
+[1211月2026 01:53:39.899] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 76] writes=14 blocked=0
+[1211月2026 01:53:39.902] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 76] writes=42 blocked=0
+[1211月2026 01:53:39.991] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 67] writes=48 blocked=0
+[1211月2026 01:53:39.994] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 68] writes=20 blocked=0
+[1211月2026 01:53:39.999] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 69] writes=942 blocked=0
+[1211月2026 01:53:40.014] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 70] writes=1636 blocked=0
+[1211月2026 01:53:40.026] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 71] writes=6 blocked=0
+[1211月2026 01:53:40.039] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 72] writes=12 blocked=0
+[1211月2026 01:53:40.053] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 73] writes=7 blocked=0
+[1211月2026 01:53:40.189] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 48] writes=224 blocked=0
+[1211月2026 01:53:40.192] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 48] writes=2 blocked=0
+[1211月2026 01:53:40.194] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 48] writes=8 blocked=0
+[1211月2026 01:53:40.219] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 48] writes=14 blocked=0
+[1211月2026 01:53:40.296] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 48] writes=14 blocked=0
+[1211月2026 01:53:40.300] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 48] writes=24 blocked=0
+[1211月2026 01:53:40.302] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 48] writes=32 blocked=0
+[1211月2026 01:53:40.325] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 76] writes=9815 blocked=0
+[1211月2026 01:53:40.370] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 76] writes=10081 blocked=0
+[1211月2026 01:53:40.381] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 76] writes=10150 blocked=0
+[1211月2026 01:53:40.441] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 69] writes=13031 blocked=0
+[1211月2026 01:53:40.475] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 70] writes=10005 blocked=0
+[1211月2026 01:53:40.483] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 71] writes=8590 blocked=0
+[1211月2026 01:53:40.528] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 72] writes=11039 blocked=0
+[1211月2026 01:53:40.539] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 73] writes=11748 blocked=0
+[1211月2026 01:53:40.568] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 74] writes=15598 blocked=0
+[1211月2026 01:53:40.600] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 75] writes=17962 blocked=0
+[1211月2026 01:53:40.638] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 48] writes=10 blocked=0
+[1211月2026 01:53:40.678] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 48] writes=13 blocked=0
+[1211月2026 01:53:40.694] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 48] writes=10 blocked=0
+[1211月2026 01:53:40.839] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 76] writes=1603 blocked=0
+[1211月2026 01:53:40.843] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 76] writes=1233 blocked=0
+[1211月2026 01:53:40.850] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 76] writes=455 blocked=0
+[1211月2026 01:53:40.910] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 76] writes=53 blocked=0
+[1211月2026 01:53:40.973] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 49] writes=8 blocked=0
+[1211月2026 01:53:40.975] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 50] writes=2 blocked=0
+[1211月2026 01:53:40.976] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 51] writes=4 blocked=0
+[1211月2026 01:53:40.979] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 52] writes=12 blocked=0
+[1211月2026 01:53:40.982] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 53] writes=6 blocked=0
+[1211月2026 01:53:41.009] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 76] writes=982 blocked=0
+[1211月2026 01:53:41.083] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 76] writes=1475 blocked=0
+[1211月2026 01:53:41.086] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 76] writes=772 blocked=0
+[1211月2026 01:53:41.119] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 48] writes=327 blocked=0
+[1211月2026 01:53:41.121] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 48] writes=23 blocked=0
+[1211月2026 01:53:41.144] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 48] writes=4 blocked=0
+[1211月2026 01:53:41.169] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 48] writes=4 blocked=0
+[1211月2026 01:53:41.172] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 48] writes=2 blocked=0
+[1211月2026 01:53:41.233] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 58] writes=16 blocked=0
+[1211月2026 01:53:41.327] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 76] writes=37 blocked=0
+[1211月2026 01:53:41.330] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 76] writes=40 blocked=0
+[1211月2026 01:53:41.333] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 76] writes=106 blocked=0
+[1211月2026 01:53:41.356] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 48] writes=11015 blocked=0
+[1211月2026 01:53:41.369] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 48] writes=17973 blocked=0
+[1211月2026 01:53:41.380] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 48] writes=16560 blocked=0
+[1211月2026 01:53:41.400] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 68] writes=12558 blocked=0
+[1211月2026 01:53:41.403] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 76] writes=28 blocked=0
+[1211月2026 01:53:41.405] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 76] writes=88 blocked=0
+[1211月2026 01:53:41.434] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 74] writes=861 blocked=0
+[1211月2026 01:53:41.443] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 56] writes=66 blocked=0
+[1211月2026 01:53:41.445] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 57] writes=46 blocked=0
+[1211月2026 01:53:41.495] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 65] writes=10 blocked=0
+[1211月2026 01:53:41.539] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 61] writes=10 blocked=0
+[1211月2026 01:53:41.541] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 62] writes=50 blocked=0
+[1211月2026 01:53:41.543] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 63] writes=18 blocked=0
+[1211月2026 01:53:41.544] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 64] writes=10 blocked=0
+[1211月2026 01:53:41.549] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 66] writes=8 blocked=0
+[1211月2026 01:53:41.554] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 67] writes=9553 blocked=0
+[1211月2026 01:53:41.558] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 66] writes=16 blocked=0
+[1211月2026 01:53:41.593] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 75] writes=1535 blocked=0
+[1211月2026 01:53:41.634] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 76] writes=508 blocked=0
+[1211月2026 01:53:41.681] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 76] writes=12585 blocked=0
+[1211月2026 01:53:41.824] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 56] writes=4 blocked=0
+[1211月2026 01:53:41.826] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 57] writes=2 blocked=0
+[1211月2026 01:53:41.827] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 58] writes=12 blocked=0
+[1211月2026 01:53:41.839] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 55] writes=8 blocked=0
+[1211月2026 01:53:41.899] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 59] writes=24 blocked=0
+[1211月2026 01:53:41.901] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 60] writes=69 blocked=0
+[1211月2026 01:53:41.902] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 61] writes=18 blocked=0
+[1211月2026 01:53:41.969] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 69] writes=14644 blocked=0
+[1211月2026 01:53:41.977] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 70] writes=10688 blocked=0
+[1211月2026 01:53:41.985] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 71] writes=9773 blocked=0
+[1211月2026 01:53:42.006] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 72] writes=13318 blocked=0
+[1211月2026 01:53:42.027] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 68] writes=14047 blocked=0
+[1211月2026 01:53:42.055] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 73] writes=15608 blocked=0
+[1211月2026 01:53:42.086] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 74] writes=19572 blocked=0
+[1211月2026 01:53:42.120] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 75] writes=25205 blocked=0
+[1211月2026 01:53:42.133] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 76] writes=20623 blocked=0
+[1211月2026 01:53:42.186] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 62] writes=16 blocked=0
+[1211月2026 01:53:42.188] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 63] writes=35 blocked=0
+[1211月2026 01:53:42.190] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 64] writes=6 blocked=0
+[1211月2026 01:53:42.272] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 77] writes=87 blocked=0
+[1211月2026 01:53:42.277] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 77] writes=6535 blocked=0
+[1211月2026 01:53:42.283] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 77] writes=5189 blocked=0
+[1211月2026 01:53:42.324] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 77] writes=7149 blocked=0
+[1211月2026 01:53:42.333] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 77] writes=10105 blocked=0
+[1211月2026 01:53:42.342] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 77] writes=12234 blocked=0
+[1211月2026 01:53:42.362] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 77] writes=14112 blocked=0
+[1211月2026 01:53:42.388] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 66] writes=5318 blocked=0
+[1211月2026 01:53:42.396] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 67] writes=10714 blocked=0
+[1211月2026 01:53:42.414] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 65] writes=14 blocked=0
+[1211月2026 01:53:42.451] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 66] writes=18 blocked=0
+[1211月2026 01:53:42.453] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 67] writes=16 blocked=0
+[1211月2026 01:53:42.476] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 68] writes=1680 blocked=0
+[1211月2026 01:53:42.538] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 70] writes=1538 blocked=0
+[1211月2026 01:53:42.561] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 71] writes=59 blocked=0
+[1211月2026 01:53:42.563] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 72] writes=12 blocked=0
+[1211月2026 01:53:42.566] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 69] writes=2675 blocked=0
+[1211月2026 01:53:42.581] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 73] writes=4 blocked=0
+[1211月2026 01:53:42.600] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 74] writes=91 blocked=0
+[1211月2026 01:53:42.623] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 75] writes=835 blocked=0
+[1211月2026 01:53:42.784] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 47] writes=6 blocked=0
+[1211月2026 01:53:42.785] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 47] writes=16 blocked=0
+[1211月2026 01:53:42.789] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 47] writes=12 blocked=0
+[1211月2026 01:53:42.810] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 47] writes=158 blocked=0
+[1211月2026 01:53:42.831] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 47] writes=197 blocked=0
+[1211月2026 01:53:42.860] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 47] writes=22 blocked=0
+[1211月2026 01:53:42.862] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 47] writes=92 blocked=0
+[1211月2026 01:53:43.005] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 77] writes=50 blocked=0
+[1211月2026 01:53:43.006] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 77] writes=34 blocked=0
+[1211月2026 01:53:43.009] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 77] writes=34 blocked=0
+[1211月2026 01:53:43.110] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 77] writes=36 blocked=0
+[1211月2026 01:53:43.113] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 77] writes=49 blocked=0
+[1211月2026 01:53:43.116] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 77] writes=24 blocked=0
+[1211月2026 01:53:43.144] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 77] writes=16 blocked=0
+[1211月2026 01:53:43.175] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 52] writes=6 blocked=0
+[1211月2026 01:53:43.177] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 53] writes=8 blocked=0
+[1211月2026 01:53:43.179] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 54] writes=2 blocked=0
+[1211月2026 01:53:43.193] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 51] writes=8 blocked=0
+[1211月2026 01:53:43.208] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 50] writes=18 blocked=0
+[1211月2026 01:53:43.243] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 48] writes=2 blocked=0
+[1211月2026 01:53:43.245] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 49] writes=8 blocked=0
+[1211月2026 01:53:43.304] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[62, 47] writes=5419 blocked=0
+[1211月2026 01:53:43.747] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[63, 47] writes=10 blocked=0
+[1211月2026 01:53:43.751] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[64, 47] writes=18 blocked=0
+[1211月2026 01:53:43.754] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[65, 47] writes=15 blocked=0
+[1211月2026 01:53:43.770] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 47] writes=52 blocked=0
+[1211月2026 01:53:43.803] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 47] writes=8 blocked=0
+[1211月2026 01:53:43.805] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 47] writes=269 blocked=0
+[1211月2026 01:53:43.950] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 54] writes=24 blocked=0
+[1211月2026 01:53:43.953] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 55] writes=46 blocked=0
+[1211月2026 01:53:43.955] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 56] writes=30 blocked=0
+[1211月2026 01:53:43.984] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 57] writes=30 blocked=0
+[1211月2026 01:53:44.010] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 53] writes=28 blocked=0
+[1211月2026 01:53:44.033] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 52] writes=22 blocked=0
+[1211月2026 01:53:44.053] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 51] writes=8 blocked=0
+[1211月2026 01:53:44.089] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 77] writes=38 blocked=0
+[1211月2026 01:53:44.127] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 77] writes=42 blocked=0
+[1211月2026 01:53:44.158] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 77] writes=36 blocked=0
+[1211月2026 01:53:44.182] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 77] writes=22 blocked=0
+[1211月2026 01:53:44.251] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[52, 77] writes=2511 blocked=0
+[1211月2026 01:53:44.254] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[53, 77] writes=1078 blocked=0
+[1211月2026 01:53:44.256] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[54, 77] writes=707 blocked=0
+[1211月2026 01:53:44.275] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[55, 47] writes=6 blocked=0
+[1211月2026 01:53:44.289] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 50] writes=27 blocked=0
+[1211月2026 01:53:44.305] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[56, 47] writes=0 blocked=0
+[1211月2026 01:53:44.364] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 47] writes=2 blocked=0
+[1211月2026 01:53:44.378] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 47] writes=10 blocked=0
+[1211月2026 01:53:44.423] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[66, 77] writes=14 blocked=0
+[1211月2026 01:53:44.424] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[67, 77] writes=6 blocked=0
+[1211月2026 01:53:44.454] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 76] writes=669 blocked=0
+[1211月2026 01:53:44.468] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 65] writes=10 blocked=0
+[1211月2026 01:53:44.491] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[68, 77] writes=46 blocked=0
+[1211月2026 01:53:44.492] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[69, 77] writes=10 blocked=0
+[1211月2026 01:53:44.494] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[70, 77] writes=16 blocked=0
+[1211月2026 01:53:44.545] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 64] writes=12 blocked=0
+[1211月2026 01:53:44.589] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 61] writes=10 blocked=0
+[1211月2026 01:53:44.591] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 62] writes=10 blocked=0
+[1211月2026 01:53:44.592] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 63] writes=6 blocked=0
+[1211月2026 01:53:44.615] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 60] writes=16 blocked=0
+[1211月2026 01:53:44.616] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 59] writes=12 blocked=0
+[1211月2026 01:53:44.621] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 58] writes=18 blocked=0
+[1211月2026 01:53:44.663] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[57, 47] writes=5860 blocked=0
+[1211月2026 01:53:44.676] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[58, 47] writes=17562 blocked=0
+[1211月2026 01:53:44.706] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[59, 47] writes=19965 blocked=0
+[1211月2026 01:53:44.730] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[71, 47] writes=4 blocked=0
+[1211月2026 01:53:44.732] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[72, 47] writes=0 blocked=0
+[1211月2026 01:53:44.748] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[73, 47] writes=2 blocked=0
+[1211月2026 01:53:44.777] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[61, 47] writes=16102 blocked=0
+[1211月2026 01:53:44.788] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[60, 47] writes=15146 blocked=0
+[1211月2026 01:53:44.830] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[51, 77] writes=2739 blocked=0
+[1211月2026 01:53:44.923] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[48, 77] writes=582 blocked=0
+[1211月2026 01:53:44.926] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[49, 77] writes=717 blocked=0
+[1211月2026 01:53:44.931] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[50, 77] writes=2618 blocked=0
+[1211月2026 01:53:44.962] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 77] writes=685 blocked=0
+[1211月2026 01:53:45.032] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[74, 47] writes=2 blocked=0
+[1211月2026 01:53:45.045] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[75, 47] writes=8 blocked=0
+[1211月2026 01:53:45.065] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[76, 47] writes=6 blocked=0
+[1211月2026 01:53:45.095] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 48] writes=336 blocked=0
+[1211月2026 01:53:45.097] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 49] writes=2 blocked=0
+[1211月2026 01:53:45.112] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[77, 47] writes=256 blocked=0
+[1211月2026 01:53:45.158] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[47, 47] writes=21 blocked=0
+[1211月2026 01:53:51.654] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-READY player=minecraft:the_nether@BlockPos{x=1000, y=100, z=1000} loaded=49
+[1211月2026 01:53:51.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 已将Dev传送至6664.500000, 130.000000, 6664.500000
+[1211月2026 01:53:51.694] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] CMD execute in minecraft:the_nether run tp @a 6664 130 6664 -> [true:1]
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-8192 -> minecraft:plains
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-7680 -> minecraft:plains
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-7168 -> minecraft:plains
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-6656 -> minecraft:plains
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-6144 -> minecraft:plains
+[1211月2026 01:53:51.698] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server: 已将Dev传送至6664.500000, 130.000000, 6664.500000]
+[1211月2026 01:53:51.698] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BIOME-SAMPLE -8192,-5632 -> minecraft:plains
+[1211月2026 01:53:51.700] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] FROSTYARD-SPOT center=null
+[1211月2026 01:53:59.160] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 424] writes=768 blocked=0
+[1211月2026 01:53:59.169] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 425] writes=1478 blocked=0
+[1211月2026 01:53:59.174] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 426] writes=1650 blocked=0
+[1211月2026 01:53:59.262] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 427] writes=1684 blocked=0
+[1211月2026 01:53:59.335] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 428] writes=1812 blocked=0
+[1211月2026 01:53:59.399] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 429] writes=1216 blocked=0
+[1211月2026 01:53:59.802] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 430] writes=3001 blocked=0
+[1211月2026 01:54:00.231] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 413] writes=28 blocked=0
+[1211月2026 01:54:00.240] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 414] writes=87 blocked=0
+[1211月2026 01:54:00.245] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 415] writes=889 blocked=0
+[1211月2026 01:54:00.325] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 416] writes=487 blocked=0
+[1211月2026 01:54:00.410] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 412] writes=34 blocked=0
+[1211月2026 01:54:00.498] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 411] writes=30 blocked=0
+[1211月2026 01:54:00.561] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 410] writes=60 blocked=0
+[1211月2026 01:54:00.681] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 431] writes=2123 blocked=0
+[1211月2026 01:54:00.686] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[402, 431] writes=1982 blocked=0
+[1211月2026 01:54:00.690] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[403, 431] writes=1095 blocked=0
+[1211月2026 01:54:00.742] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[404, 431] writes=886 blocked=0
+[1211月2026 01:54:00.791] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[405, 431] writes=642 blocked=0
+[1211月2026 01:54:00.837] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[406, 431] writes=1422 blocked=0
+[1211月2026 01:54:00.870] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[407, 431] writes=881 blocked=0
+[1211月2026 01:54:01.236] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[424, 431] writes=40 blocked=0
+[1211月2026 01:54:01.401] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[422, 431] writes=32 blocked=0
+[1211月2026 01:54:01.407] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[423, 431] writes=32 blocked=0
+[1211月2026 01:54:01.543] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[421, 431] writes=36 blocked=0
+[1211月2026 01:54:01.628] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[420, 431] writes=30 blocked=0
+[1211月2026 01:54:01.713] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[419, 431] writes=26 blocked=0
+[1211月2026 01:54:01.788] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[418, 431] writes=47 blocked=0
+[1211月2026 01:54:01.828] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[408, 431] writes=1745 blocked=0
+[1211月2026 01:54:01.885] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[409, 431] writes=2329 blocked=0
+[1211月2026 01:54:01.966] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[410, 431] writes=1107 blocked=0
+[1211月2026 01:54:02.059] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 417] writes=258 blocked=0
+[1211月2026 01:54:02.149] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[425, 431] writes=18838 blocked=0
+[1211月2026 01:54:02.239] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[426, 431] writes=42946 blocked=0
+[1211月2026 01:54:02.385] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[411, 431] writes=992 blocked=0
+[1211月2026 01:54:02.388] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[412, 431] writes=1079 blocked=0
+[1211月2026 01:54:02.458] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[413, 431] writes=943 blocked=0
+[1211月2026 01:54:02.583] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[414, 431] writes=720 blocked=0
+[1211月2026 01:54:02.653] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[415, 431] writes=230 blocked=0
+[1211月2026 01:54:02.656] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[416, 431] writes=43 blocked=0
+[1211月2026 01:54:02.659] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[417, 431] writes=24 blocked=0
+[1211月2026 01:54:02.763] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 409] writes=163 blocked=0
+[1211月2026 01:54:02.847] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 408] writes=764 blocked=0
+[1211月2026 01:54:03.150] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[427, 431] writes=37869 blocked=0
+[1211月2026 01:54:03.207] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[428, 431] writes=40195 blocked=0
+[1211月2026 01:54:03.238] [Worker-Main-4/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[429, 431] writes=38849 blocked=0
+[1211月2026 01:54:03.336] [Worker-Main-5/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 407] writes=306 blocked=0
+[1211月2026 01:54:03.497] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 420] writes=2198 blocked=0
+[1211月2026 01:54:03.501] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 421] writes=3263 blocked=0
+[1211月2026 01:54:03.503] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 422] writes=1038 blocked=0
+[1211月2026 01:54:03.505] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 423] writes=1119 blocked=0
+[1211月2026 01:54:03.534] [Worker-Main-3/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[430, 431] writes=26794 blocked=0
+[1211月2026 01:54:03.612] [Worker-Main-1/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 406] writes=28 blocked=0
+[1211月2026 01:54:03.718] [Worker-Main-6/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 405] writes=22 blocked=0
+[1211月2026 01:54:03.728] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 418] writes=301 blocked=0
+[1211月2026 01:54:03.732] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 419] writes=1443 blocked=0
+[1211月2026 01:54:03.816] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 404] writes=24 blocked=0
+[1211月2026 01:54:03.909] [Worker-Main-7/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 403] writes=28 blocked=0
+[1211月2026 01:54:03.929] [Worker-Main-2/INFO] [goetyrevelation-probe/]: [PROBE] CHURCH-DECORATE chunk=[401, 402] writes=187 blocked=0
+[1211月2026 01:54:31.637] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] BOSS-NEG no-loaded-chunk
+[1211月2026 01:54:34.639] [Server thread/INFO] [goetyrevelation-probe/]: [PROBE] CONTAINER-TICKET chunk=312,312

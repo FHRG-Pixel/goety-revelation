@@ -1,0 +1,51 @@
+原作 34 项解码依据
+================
+原作文件: _decompiled\revelationfix-4.8\com\mega\revelationfix\common\apollyon\common\DeathPerformance.java
+该文件为 1.21.1 SRG 名（m_/f_），故用以下两份官方映射离线还原为可读名：
+  C:\Users\1\.gradle\caches\minecraftforge\forgegradle\mavenizer\caches\minecraft_tasks\1.21.1\client_mappings.txt   (official <-> obf)
+  C:\Users\1\.gradle\caches\minecraftforge\forgegradle\mavenizer\caches\mcp\de\oceanlabs\mcp\mcp_config\1.21.1-20240808.132146\joined\data\mappings\joined.tsrg (obf <-> SRG)
+
+解码结果（顺序即原作数组顺序）:
+ 1  damageSources().anvil(source)                    -> FALLING_ANVIL
+ 2  DamageTypes.CACTUS                                -> CACTUS
+ 3  DamageTypes.CRAMMING                              -> CRAMMING
+ 4  DamageTypes.DRAGON_BREATH                         -> DRAGON_BREATH
+ 5  DamageTypes.DROWN                                 -> DROWN
+ 6  DamageTypes.DRY_OUT                               -> DRY_OUT
+ 7  damageSources().explosion(source, source)         -> EXPLOSION
+ 8  DamageTypes.FREEZE                                -> FREEZE
+ 9  DamageTypes.FALL                                  -> FALL
+10  damageSources().fallingStalactite(source)         -> FALLING_STALACTITE
+11  DamageTypes.FELL_OUT_OF_WORLD                     -> FELL_OUT_OF_WORLD
+12  DamageTypes.FLY_INTO_WALL                         -> FLY_INTO_WALL
+13  DamageTypes.GENERIC                               -> GENERIC
+14  DamageTypes.GENERIC_KILL                          -> GENERIC_KILL
+15  DamageTypes.HOT_FLOOR                             -> HOT_FLOOR
+16  DamageTypes.IN_FIRE                               -> IN_FIRE
+17  DamageTypes.IN_WALL                               -> IN_WALL
+18  damageSources().indirectMagic(source, source)     -> INDIRECT_MAGIC
+19  DamageTypes.LAVA                                  -> LAVA
+20  DamageTypes.LIGHTNING_BOLT                        -> LIGHTNING_BOLT
+21  damageSources().mobProjectile(source, source)     -> MOB_PROJECTILE
+22  DamageTypes.MAGIC                                 -> MAGIC
+23  damageSources().mobAttack(source)                 -> MOB_ATTACK
+24  damageSources().noAggroMobAttack(source)          -> MOB_ATTACK_NO_AGGRO
+25  DamageTypes.ON_FIRE                               -> ON_FIRE
+26  DamageTypes.OUTSIDE_BORDER                        -> OUTSIDE_BORDER
+27  DamageTypes.STALAGMITE                            -> STALAGMITE
+28  DamageTypes.STARVE                                -> STARVE
+29  damageSources().sonicBoom(source)                 -> SONIC_BOOM
+30  damageSources().sting(source)                     -> STING
+31  DamageTypes.SWEET_BERRY_BUSH                      -> SWEET_BERRY_BUSH
+32  damageSources().thorns(source)                    -> THORNS
+33  damageSources().trident(source, source)           -> TRIDENT
+34  DamageTypes.WITHER                                -> WITHER
+
+修复前移植版与上表的差异（5 项替换 + 顺序不同）:
+  falling_block   (22)  <- 应为 FALLING_ANVIL
+  wind_charge     (29)  <- 应为 EXPLOSION
+  campfire        (30)  <- 应为 FELL_OUT_OF_WORLD
+  arrow           (32)  <- 应为 MOB_ATTACK_NO_AGGRO
+  thrown          (34)  <- 应为 OUTSIDE_BORDER
+
+修复后移植版 barrierDamageSources() 与上表逐项一致（顺序也一致）。

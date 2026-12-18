@@ -1,0 +1,4 @@
+curios replace head 0 @s with goety_revelation:soul_of_obsidian
+kill @e[type=item]
+kill @e[type=minecraft:wither_skeleton]
+tellraw @a [{"text":"EQUIPPED_AND_CLEARED"}]

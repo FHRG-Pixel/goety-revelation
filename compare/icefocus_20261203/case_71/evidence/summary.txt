@@ -1,0 +1,15 @@
+﻿case=7.1 ice_focus
+world=at_ice71_v2
+base_in_hp=20000 base_in_frost=0 base_out_hp=20000
+hold_ms=5000
+post_in_hp=18129 post_in_frost=4600 post_in_rem=0
+post_out_hp=20000 post_out_frost=0
+probe_frost=4600 probe_rem=0
+maxdropA_100=295 maxdropC_100=295 maxspear=37
+effects=[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:18,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:145,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+out_effects=[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+nbt=[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:15,goetyrevelation_frost_value:46.0f}
+frozen=[00:57:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=298
+post2_in_hp=17929 post2_in_frost=4400 post2_in_rem=0
+post2_effects=[00:57:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{duration:20,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:47,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+counts drop=0 snap=3 spike_seen=0 first_frost=0 first_slow=0 first_freezing=0

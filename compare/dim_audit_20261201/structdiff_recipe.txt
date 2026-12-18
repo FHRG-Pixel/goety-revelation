@@ -1,0 +1,625 @@
+﻿### goety_revelation|aeglos_0  [data/goety_revelation/recipes/aeglos_0.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:the_tip_of_the_aeglos
+.result.item : ORIG=goety_revelation:the_tip_of_the_aeglos | PORT=<<MISSING>>
+
+### goety_revelation|aeglos_1  [data/goety_revelation/recipes/aeglos_1.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.key.B.item : ORIG=enigmaticlegacy:abyssal_heart | PORT=enigmaticlegacyplus:abyssal_heart
+.key.R.item : ORIG=enigmaticlegacy:evil_ingot | PORT=enigmaticlegacyplus:evil_ingot
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=2
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.neoforge:conditions[1]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[1].modid : ORIG=<<MISSING>> | PORT=enigmaticlegacyplus
+.neoforge:conditions[1].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:the_tip_of_the_aeglos
+.result.item : ORIG=goety_revelation:the_tip_of_the_aeglos | PORT=<<MISSING>>
+
+### goety_revelation|aeglos_2  [data/goety_revelation/recipes/aeglos_2.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.key.B.item : ORIG=enigmaticlegacy:cosmic_heart | PORT=enigmaticlegacyplus:cosmic_heart
+.key.R.item : ORIG=enigmaticlegacy:astral_dust | PORT=enigmaticlegacyplus:astral_dust
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=2
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.neoforge:conditions[1]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[1].modid : ORIG=<<MISSING>> | PORT=enigmaticlegacyplus
+.neoforge:conditions[1].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:the_tip_of_the_aeglos
+.result.item : ORIG=goety_revelation:the_tip_of_the_aeglos | PORT=<<MISSING>>
+
+### goety_revelation|apocalyptium_boots_transform  [data/goety_revelation/recipes/apocalyptium_boots_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_boots_transform
+
+### goety_revelation|apocalyptium_boots_transform_reverse  [data/goety_revelation/recipes/apocalyptium_boots_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_boots_transform_reverse
+
+### goety_revelation|apocalyptium_chestplate_transform  [data/goety_revelation/recipes/apocalyptium_chestplate_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_chestplate_transform
+
+### goety_revelation|apocalyptium_chestplate_transform_reverse  [data/goety_revelation/recipes/apocalyptium_chestplate_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_chestplate_transform_reverse
+
+### goety_revelation|apocalyptium_helmet_transform  [data/goety_revelation/recipes/apocalyptium_helmet_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_helmet_transform
+
+### goety_revelation|apocalyptium_helmet_transform_reverse  [data/goety_revelation/recipes/apocalyptium_helmet_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_helmet_transform_reverse
+
+### goety_revelation|apocalyptium_leggings_transform  [data/goety_revelation/recipes/apocalyptium_leggings_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_leggings_transform
+
+### goety_revelation|apocalyptium_leggings_transform_reverse  [data/goety_revelation/recipes/apocalyptium_leggings_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:apocalyptium_leggings_transform_reverse
+
+### goety_revelation|apollyon_disc_convert_0  [data/goety_revelation/recipes/apollyon_disc_convert_0.json]
+.result : ORIG=goety_revelation:disc_arch_illager_remix | PORT=<<MISSING>>
+.result#keys : ORIG=<<MISSING>> | PORT=count,id
+.result.count : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:disc_arch_illager_remix
+
+### goety_revelation|apollyon_disc_convert_1  [data/goety_revelation/recipes/apollyon_disc_convert_1.json]
+.result : ORIG=goety_revelation:disc_decisive_moment_disc | PORT=<<MISSING>>
+.result#keys : ORIG=<<MISSING>> | PORT=count,id
+.result.count : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:disc_decisive_moment_disc
+
+### goety_revelation|apollyon_robe  [data/goety_revelation/recipes/apollyon_robe.json]
+.result : ORIG=goety_revelation:apollyon_robe | PORT=<<MISSING>>
+.result#keys : ORIG=<<MISSING>> | PORT=count,id
+.result.count : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:apollyon_robe
+
+### goety_revelation|apollyon_robe_reverse  [data/goety_revelation/recipes/apollyon_robe_reverse.json]
+.result : ORIG=goety:unholy_robe | PORT=<<MISSING>>
+.result#keys : ORIG=<<MISSING>> | PORT=count,id
+.result.count : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=goety:unholy_robe
+
+### goety_revelation|arcane_debris  [data/goety_revelation/recipes/arcane_debris.json]
+#keys : ORIG=cookingTime,ingredient,result,type | PORT=cookingTime,ingredient,neoforge:conditions,result,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=2
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.neoforge:conditions[1]#keys : ORIG=<<MISSING>> | PORT=item,type
+.neoforge:conditions[1].item : ORIG=<<MISSING>> | PORT=irons_spellbooks:arcane_debris
+.neoforge:conditions[1].type : ORIG=<<MISSING>> | PORT=c:item_exists
+.result : ORIG=irons_spellbooks:arcane_debris | PORT=<<MISSING>>
+.result#keys : ORIG=<<MISSING>> | PORT=count,id
+.result.count : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=irons_spellbooks:arcane_debris
+
+### goety_revelation|blessing_scroll  [data/goety_revelation/recipes/blessing_scroll.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.key.H.item : ORIG=enigmaticlegacy:earth_heart | PORT=enigmaticlegacyplus:earth_heart
+.key.X.item : ORIG=enigmaticlegacy:darkest_scroll | PORT=enigmaticlegacyplus:darkest_scroll
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=enigmaticlegacyplus
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:blessing_scroll
+.result.item : ORIG=goety_revelation:blessing_scroll | PORT=<<MISSING>>
+
+### goety_revelation|enchant/reality_piercer  [data/goety_revelation/recipes/enchant/reality_piercer.json]
+#keys : ORIG=activation_item,craftType,duration,enchant,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost | PORT=activation_item,craftType,duration,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost
+.activation_item#len : ORIG=2 | PORT=3
+.activation_item[1]#keys : ORIG=enchantment,level,type | PORT=components,items,type
+.activation_item[1].components#keys : ORIG=<<MISSING>> | PORT=minecraft:stored_enchantments
+.activation_item[1].components.minecraft:stored_enchantments#keys : ORIG=<<MISSING>> | PORT=levels
+.activation_item[1].components.minecraft:stored_enchantments.levels#keys : ORIG=<<MISSING>> | PORT=goety_revelation:reality_piercer
+.activation_item[1].components.minecraft:stored_enchantments.levels.goety_revelation:reality_piercer : ORIG=<<MISSING>> | PORT=1
+.activation_item[1].enchantment : ORIG=goety_revelation:reality_piercer | PORT=<<MISSING>>
+.activation_item[1].items#len : ORIG=<<MISSING>> | PORT=1
+.activation_item[1].items[0] : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.activation_item[1].level#keys : ORIG=max,min | PORT=<<MISSING>>
+.activation_item[1].level.max : ORIG=2 | PORT=<<MISSING>>
+.activation_item[1].level.min : ORIG=0 | PORT=<<MISSING>>
+.activation_item[1].type : ORIG=goety_revelation:enchantment | PORT=c:components
+.activation_item[2]#keys : ORIG=<<MISSING>> | PORT=components,items,type
+.activation_item[2].components#keys : ORIG=<<MISSING>> | PORT=minecraft:stored_enchantments
+.activation_item[2].components.minecraft:stored_enchantments#keys : ORIG=<<MISSING>> | PORT=levels
+.activation_item[2].components.minecraft:stored_enchantments.levels#keys : ORIG=<<MISSING>> | PORT=goety_revelation:reality_piercer
+.activation_item[2].components.minecraft:stored_enchantments.levels.goety_revelation:reality_piercer : ORIG=<<MISSING>> | PORT=2
+.activation_item[2].items#len : ORIG=<<MISSING>> | PORT=1
+.activation_item[2].items[0] : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.activation_item[2].type : ORIG=<<MISSING>> | PORT=c:components
+.enchant#keys : ORIG=level | PORT=<<MISSING>>
+.enchant.level#keys : ORIG=max,min | PORT=<<MISSING>>
+.enchant.level.max : ORIG=2 | PORT=<<MISSING>>
+.enchant.level.min : ORIG=0 | PORT=<<MISSING>>
+.ingredients[1]#keys : ORIG=item,nbt,type | PORT=components,items,type
+.ingredients[1].components#keys : ORIG=<<MISSING>> | PORT=minecraft:potion_contents
+.ingredients[1].components.minecraft:potion_contents#keys : ORIG=<<MISSING>> | PORT=potion
+.ingredients[1].components.minecraft:potion_contents.potion : ORIG=<<MISSING>> | PORT=goety_revelation:strong_counterspell
+.ingredients[1].item : ORIG=minecraft:potion | PORT=<<MISSING>>
+.ingredients[1].items#len : ORIG=<<MISSING>> | PORT=1
+.ingredients[1].items[0] : ORIG=<<MISSING>> | PORT=minecraft:potion
+.ingredients[1].nbt : ORIG={"Potion":"goety_revelation:strong_counterspell"} | PORT=<<MISSING>>
+.ingredients[1].type : ORIG=c:nbt | PORT=c:components
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.result.item : ORIG=minecraft:enchanted_book | PORT=<<MISSING>>
+
+### goety_revelation|enchant/reality_piercer_lvl4  [data/goety_revelation/recipes/enchant/reality_piercer_lvl4.json]
+#keys : ORIG=activation_item,craftType,duration,enchant,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost | PORT=activation_item,craftType,duration,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost
+.activation_item#keys : ORIG=enchantment,level,type | PORT=components,items,type
+.activation_item.components#keys : ORIG=<<MISSING>> | PORT=minecraft:stored_enchantments
+.activation_item.components.minecraft:stored_enchantments#keys : ORIG=<<MISSING>> | PORT=levels
+.activation_item.components.minecraft:stored_enchantments.levels#keys : ORIG=<<MISSING>> | PORT=goety_revelation:reality_piercer
+.activation_item.components.minecraft:stored_enchantments.levels.goety_revelation:reality_piercer : ORIG=<<MISSING>> | PORT=3
+.activation_item.enchantment : ORIG=goety_revelation:reality_piercer | PORT=<<MISSING>>
+.activation_item.items#len : ORIG=<<MISSING>> | PORT=1
+.activation_item.items[0] : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.activation_item.level : ORIG=3 | PORT=<<MISSING>>
+.activation_item.type : ORIG=goety_revelation:enchantment | PORT=c:components
+.enchant#keys : ORIG=level | PORT=<<MISSING>>
+.enchant.level : ORIG=3 | PORT=<<MISSING>>
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.result.item : ORIG=minecraft:enchanted_book | PORT=<<MISSING>>
+
+### goety_revelation|enchant/reality_piercer_lvl5  [data/goety_revelation/recipes/enchant/reality_piercer_lvl5.json]
+#keys : ORIG=activation_item,craftType,duration,enchant,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost | PORT=activation_item,craftType,duration,enchantment,ingredients,result,ritual_type,soulCost,type,xpLevelCost
+.activation_item#keys : ORIG=enchantment,level,type | PORT=components,items,type
+.activation_item.components#keys : ORIG=<<MISSING>> | PORT=minecraft:stored_enchantments
+.activation_item.components.minecraft:stored_enchantments#keys : ORIG=<<MISSING>> | PORT=levels
+.activation_item.components.minecraft:stored_enchantments.levels#keys : ORIG=<<MISSING>> | PORT=goety_revelation:reality_piercer
+.activation_item.components.minecraft:stored_enchantments.levels.goety_revelation:reality_piercer : ORIG=<<MISSING>> | PORT=4
+.activation_item.enchantment : ORIG=goety_revelation:reality_piercer | PORT=<<MISSING>>
+.activation_item.items#len : ORIG=<<MISSING>> | PORT=1
+.activation_item.items[0] : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.activation_item.level : ORIG=4 | PORT=<<MISSING>>
+.activation_item.type : ORIG=goety_revelation:enchantment | PORT=c:components
+.enchant#keys : ORIG=level | PORT=<<MISSING>>
+.enchant.level : ORIG=4 | PORT=<<MISSING>>
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.result.item : ORIG=minecraft:enchanted_book | PORT=<<MISSING>>
+
+### goety_revelation|eternal_waystone_clone  [data/goety_revelation/recipes/eternal_waystone_clone.json]
+#keys : ORIG=ingredients,result,type | PORT=category,ingredients,result,type
+.category : ORIG=<<MISSING>> | PORT=misc
+.result#keys : ORIG=count,item | PORT=count,id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:eternal_waystone
+.result.item : ORIG=goety_revelation:eternal_waystone | PORT=<<MISSING>>
+
+### goety_revelation|frostbloom_staff_el  [data/goety_revelation/recipes/frostbloom_staff_el.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.ingredients[0].item : ORIG=enigmaticaddons:forgotten_ice | PORT=enigmaticlegacyplus:forgotten_ice
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=enigmaticlegacyplus
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:frostbloom_staff
+.result.item : ORIG=goety_revelation:frostbloom_staff | PORT=<<MISSING>>
+
+### goety_revelation|gold_crown  [data/goety_revelation/recipes/gold_crown.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=irons_spellbooks:gold_crown
+.result.item : ORIG=irons_spellbooks:gold_crown | PORT=<<MISSING>>
+
+### goety_revelation|gungnir_transform  [data/goety_revelation/recipes/gungnir_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:gungnir_transform
+
+### goety_revelation|gungnir_transform_reverse  [data/goety_revelation/recipes/gungnir_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:gungnir_transform_reverse
+
+### goety_revelation|ice_focus_el  [data/goety_revelation/recipes/ice_focus_el.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.activation_item.item : ORIG=enigmaticaddons:forgotten_ice | PORT=enigmaticlegacyplus:forgotten_ice
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=enigmaticlegacyplus
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:ice_focus
+.result.item : ORIG=goety_revelation:ice_focus | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spectre_darkmage_boots  [data/goety_revelation/recipes/irons_spellbooks/spectre_darkmage_boots.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_boots
+.result.item : ORIG=goety_revelation:spectre_darkmage_boots | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spectre_darkmage_chestplate  [data/goety_revelation/recipes/irons_spellbooks/spectre_darkmage_chestplate.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_chestplate
+.result.item : ORIG=goety_revelation:spectre_darkmage_chestplate | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spectre_darkmage_helmet  [data/goety_revelation/recipes/irons_spellbooks/spectre_darkmage_helmet.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_helmet
+.result.item : ORIG=goety_revelation:spectre_darkmage_helmet | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spectre_darkmage_legging  [data/goety_revelation/recipes/irons_spellbooks/spectre_darkmage_legging.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_leggings
+.result.item : ORIG=goety_revelation:spectre_darkmage_leggings | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spider_darkmage_boots  [data/goety_revelation/recipes/irons_spellbooks/spider_darkmage_boots.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_boots
+.result.item : ORIG=goety_revelation:spider_darkmage_boots | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spider_darkmage_chestplate  [data/goety_revelation/recipes/irons_spellbooks/spider_darkmage_chestplate.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_chestplate
+.result.item : ORIG=goety_revelation:spider_darkmage_chestplate | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spider_darkmage_helmet  [data/goety_revelation/recipes/irons_spellbooks/spider_darkmage_helmet.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_helmet
+.result.item : ORIG=goety_revelation:spider_darkmage_helmet | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|irons_spellbooks/spider_darkmage_legging  [data/goety_revelation/recipes/irons_spellbooks/spider_darkmage_legging.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_leggings
+.result.item : ORIG=goety_revelation:spider_darkmage_leggings | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|mystery_fragment_0  [data/goety_revelation/recipes/mystery_fragment_0.json]
+.result#keys : ORIG=item,nbt | PORT=components,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment_variant,minecraft:custom_model_data
+.result.components.goety_revelation:mystery_fragment_variant : ORIG=<<MISSING>> | PORT=0
+.result.components.minecraft:custom_model_data : ORIG=<<MISSING>> | PORT=0
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment
+.result.item : ORIG=goety_revelation:mystery_fragment | PORT=<<MISSING>>
+.result.nbt : ORIG={"fragment": 0} | PORT=<<MISSING>>
+
+### goety_revelation|mystery_fragment_1  [data/goety_revelation/recipes/mystery_fragment_1.json]
+.result#keys : ORIG=item,nbt | PORT=components,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment_variant,minecraft:custom_model_data
+.result.components.goety_revelation:mystery_fragment_variant : ORIG=<<MISSING>> | PORT=1
+.result.components.minecraft:custom_model_data : ORIG=<<MISSING>> | PORT=1
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment
+.result.item : ORIG=goety_revelation:mystery_fragment | PORT=<<MISSING>>
+.result.nbt : ORIG={"fragment": 1} | PORT=<<MISSING>>
+
+### goety_revelation|mystery_fragment_2  [data/goety_revelation/recipes/mystery_fragment_2.json]
+.result#keys : ORIG=item,nbt | PORT=components,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment_variant,minecraft:custom_model_data
+.result.components.goety_revelation:mystery_fragment_variant : ORIG=<<MISSING>> | PORT=2
+.result.components.minecraft:custom_model_data : ORIG=<<MISSING>> | PORT=2
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment
+.result.item : ORIG=goety_revelation:mystery_fragment | PORT=<<MISSING>>
+.result.nbt : ORIG={"fragment": 2} | PORT=<<MISSING>>
+
+### goety_revelation|mystery_fragment_3  [data/goety_revelation/recipes/mystery_fragment_3.json]
+.result#keys : ORIG=item,nbt | PORT=components,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment_variant,minecraft:custom_model_data
+.result.components.goety_revelation:mystery_fragment_variant : ORIG=<<MISSING>> | PORT=3
+.result.components.minecraft:custom_model_data : ORIG=<<MISSING>> | PORT=3
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:mystery_fragment
+.result.item : ORIG=goety_revelation:mystery_fragment | PORT=<<MISSING>>
+.result.nbt : ORIG={"fragment": 3} | PORT=<<MISSING>>
+
+### goety_revelation|schematics_aeglos  [data/goety_revelation/recipes/schematics_aeglos.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.key.D#keys : ORIG=enchantment,type | PORT=components,items,type
+.key.D.components#keys : ORIG=<<MISSING>> | PORT=minecraft:stored_enchantments
+.key.D.components.minecraft:stored_enchantments#keys : ORIG=<<MISSING>> | PORT=levels
+.key.D.components.minecraft:stored_enchantments.levels#keys : ORIG=<<MISSING>> | PORT=minecraft:vanishing_curse
+.key.D.components.minecraft:stored_enchantments.levels.minecraft:vanishing_curse : ORIG=<<MISSING>> | PORT=1
+.key.D.enchantment : ORIG=minecraft:vanishing_curse | PORT=<<MISSING>>
+.key.D.items#len : ORIG=<<MISSING>> | PORT=1
+.key.D.items[0] : ORIG=<<MISSING>> | PORT=minecraft:enchanted_book
+.key.D.type : ORIG=goety_revelation:enchantment | PORT=c:components
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=count,item,nbt | PORT=components,count,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=tetra:legacy_tag
+.result.components.tetra:legacy_tag#keys : ORIG=<<MISSING>> | PORT=BlockEntityTag
+.result.components.tetra:legacy_tag.BlockEntityTag#keys : ORIG=<<MISSING>> | PORT=data
+.result.components.tetra:legacy_tag.BlockEntityTag.data#len : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0]#keys : ORIG=<<MISSING>> | PORT=details,glyphs,intricate,key,material,ribbon,schematics
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].details : ORIG=<<MISSING>> | PORT=sword/aeglos
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs#len : ORIG=<<MISSING>> | PORT=4
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[0] : ORIG=<<MISSING>> | PORT=2
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[1] : ORIG=<<MISSING>> | PORT=7
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[2] : ORIG=<<MISSING>> | PORT=5
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[3] : ORIG=<<MISSING>> | PORT=8
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].intricate : ORIG=<<MISSING>> | PORT=True
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].key : ORIG=<<MISSING>> | PORT=sword/aeglos
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].material : ORIG=<<MISSING>> | PORT=2
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].ribbon : ORIG=<<MISSING>> | PORT=c3c3c3
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].schematics#len : ORIG=<<MISSING>> | PORT=2
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].schematics[0] : ORIG=<<MISSING>> | PORT=tetra:sword/longinus
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].schematics[1] : ORIG=<<MISSING>> | PORT=tetra:sword/aeglos
+.result.id : ORIG=<<MISSING>> | PORT=tetra:scroll_rolled
+.result.item : ORIG=tetra:scroll_rolled | PORT=<<MISSING>>
+.result.nbt#keys : ORIG=BlockEntityTag | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag#keys : ORIG=data | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data#len : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0]#keys : ORIG=details,glyphs,intricate,key,material,ribbon,schematics | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].details : ORIG=sword/aeglos | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs#len : ORIG=4 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[0] : ORIG=2 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[1] : ORIG=7 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[2] : ORIG=5 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[3] : ORIG=8 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].intricate : ORIG=True | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].key : ORIG=sword/aeglos | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].material : ORIG=2 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].ribbon : ORIG=c3c3c3 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].schematics#len : ORIG=2 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].schematics[0] : ORIG=tetra:sword/longinus | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].schematics[1] : ORIG=tetra:sword/aeglos | PORT=<<MISSING>>
+
+### goety_revelation|schematics_longinus  [data/goety_revelation/recipes/schematics_longinus.json]
+#keys : ORIG=key,pattern,result,type | PORT=key,neoforge:conditions,pattern,result,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=count,item,nbt | PORT=components,count,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=tetra:legacy_tag
+.result.components.tetra:legacy_tag#keys : ORIG=<<MISSING>> | PORT=BlockEntityTag
+.result.components.tetra:legacy_tag.BlockEntityTag#keys : ORIG=<<MISSING>> | PORT=data
+.result.components.tetra:legacy_tag.BlockEntityTag.data#len : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0]#keys : ORIG=<<MISSING>> | PORT=details,glyphs,intricate,key,material,ribbon,schematics
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].details : ORIG=<<MISSING>> | PORT=sword/longinus
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs#len : ORIG=<<MISSING>> | PORT=4
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[0] : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[1] : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[2] : ORIG=<<MISSING>> | PORT=0
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[3] : ORIG=<<MISSING>> | PORT=9
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].intricate : ORIG=<<MISSING>> | PORT=False
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].key : ORIG=<<MISSING>> | PORT=sword/longinus
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].material : ORIG=<<MISSING>> | PORT=0
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].ribbon : ORIG=<<MISSING>> | PORT=ff0000
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].schematics#len : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].schematics[0] : ORIG=<<MISSING>> | PORT=tetra:sword/longinus
+.result.id : ORIG=<<MISSING>> | PORT=tetra:scroll_rolled
+.result.item : ORIG=tetra:scroll_rolled | PORT=<<MISSING>>
+.result.nbt#keys : ORIG=BlockEntityTag | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag#keys : ORIG=data | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data#len : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0]#keys : ORIG=details,glyphs,intricate,key,material,ribbon,schematics | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].details : ORIG=sword/longinus | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs#len : ORIG=4 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[0] : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[1] : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[2] : ORIG=0 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[3] : ORIG=9 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].intricate : ORIG=False | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].key : ORIG=sword/longinus | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].material : ORIG=0 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].ribbon : ORIG=ff0000 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].schematics#len : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].schematics[0] : ORIG=tetra:sword/longinus | PORT=<<MISSING>>
+
+### goety_revelation|spectre_darkmage_boots  [data/goety_revelation/recipes/spectre_darkmage_boots.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_boots
+.result.item : ORIG=goety_revelation:spectre_darkmage_boots | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spectre_darkmage_chestplate  [data/goety_revelation/recipes/spectre_darkmage_chestplate.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_chestplate
+.result.item : ORIG=goety_revelation:spectre_darkmage_chestplate | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spectre_darkmage_helmet  [data/goety_revelation/recipes/spectre_darkmage_helmet.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_helmet
+.result.item : ORIG=goety_revelation:spectre_darkmage_helmet | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spectre_darkmage_leggings  [data/goety_revelation/recipes/spectre_darkmage_leggings.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spectre_darkmage_leggings
+.result.item : ORIG=goety_revelation:spectre_darkmage_leggings | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spider_darkmage_boots  [data/goety_revelation/recipes/spider_darkmage_boots.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_boots
+.result.item : ORIG=goety_revelation:spider_darkmage_boots | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spider_darkmage_chestplate  [data/goety_revelation/recipes/spider_darkmage_chestplate.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_chestplate
+.result.item : ORIG=goety_revelation:spider_darkmage_chestplate | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spider_darkmage_helmet  [data/goety_revelation/recipes/spider_darkmage_helmet.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_helmet
+.result.item : ORIG=goety_revelation:spider_darkmage_helmet | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|spider_darkmage_leggings  [data/goety_revelation/recipes/spider_darkmage_leggings.json]
+#keys : ORIG=activation_item,craftType,duration,ingredients,result,ritual_type,soulCost,type | PORT=activation_item,craftType,duration,ingredients,neoforge:conditions,result,ritual_type,soulCost,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=type,value
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:not
+.neoforge:conditions[0].value#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].value.modid : ORIG=<<MISSING>> | PORT=irons_spellbooks
+.neoforge:conditions[0].value.type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=item,keepingNBT | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety_revelation:spider_darkmage_leggings
+.result.item : ORIG=goety_revelation:spider_darkmage_leggings | PORT=<<MISSING>>
+.result.keepingNBT : ORIG=True | PORT=<<MISSING>>
+
+### goety_revelation|summon_apostle_servant  [data/goety_revelation/recipes/summon_apostle_servant.json]
+.ingredients[2].tag : ORIG=c:tools/bows | PORT=c:tools/bow
+.result#keys : ORIG=item | PORT=id
+.result.id : ORIG=<<MISSING>> | PORT=goety:jei_dummy/none
+.result.item : ORIG=goety:jei_dummy/none | PORT=<<MISSING>>
+
+### goety_revelation|treatise_apocalyptium_ingot  [data/goety_revelation/recipes/treatise_apocalyptium_ingot.json]
+#keys : ORIG=ingredients,result,type | PORT=ingredients,neoforge:conditions,result,type
+.neoforge:conditions#len : ORIG=<<MISSING>> | PORT=1
+.neoforge:conditions[0]#keys : ORIG=<<MISSING>> | PORT=modid,type
+.neoforge:conditions[0].modid : ORIG=<<MISSING>> | PORT=tetra
+.neoforge:conditions[0].type : ORIG=<<MISSING>> | PORT=c:mod_loaded
+.result#keys : ORIG=count,item,nbt | PORT=components,count,id
+.result.components#keys : ORIG=<<MISSING>> | PORT=tetra:legacy_tag
+.result.components.tetra:legacy_tag#keys : ORIG=<<MISSING>> | PORT=BlockEntityTag
+.result.components.tetra:legacy_tag.BlockEntityTag#keys : ORIG=<<MISSING>> | PORT=data
+.result.components.tetra:legacy_tag.BlockEntityTag.data#len : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0]#keys : ORIG=<<MISSING>> | PORT=effects,glyphs,intricate,key,material,ribbon
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].effects#len : ORIG=<<MISSING>> | PORT=1
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].effects[0] : ORIG=<<MISSING>> | PORT=tetra:apocalyptium_ingot_expertise
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs#len : ORIG=<<MISSING>> | PORT=4
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[0] : ORIG=<<MISSING>> | PORT=4
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[1] : ORIG=<<MISSING>> | PORT=6
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[2] : ORIG=<<MISSING>> | PORT=6
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].glyphs[3] : ORIG=<<MISSING>> | PORT=5
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].intricate : ORIG=<<MISSING>> | PORT=False
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].key : ORIG=<<MISSING>> | PORT=apocalyptium_ingot_expertise
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].material : ORIG=<<MISSING>> | PORT=0
+.result.components.tetra:legacy_tag.BlockEntityTag.data[0].ribbon : ORIG=<<MISSING>> | PORT=ffffff
+.result.id : ORIG=<<MISSING>> | PORT=tetra:scroll_rolled
+.result.item : ORIG=tetra:scroll_rolled | PORT=<<MISSING>>
+.result.nbt#keys : ORIG=BlockEntityTag | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag#keys : ORIG=data | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data#len : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0]#keys : ORIG=effects,glyphs,intricate,key,material,ribbon | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].effects#len : ORIG=1 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].effects[0] : ORIG=tetra:apocalyptium_ingot_expertise | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs#len : ORIG=4 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[0] : ORIG=4 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[1] : ORIG=6 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[2] : ORIG=6 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].glyphs[3] : ORIG=5 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].intricate : ORIG=False | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].key : ORIG=apocalyptium_ingot_expertise | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].material : ORIG=0 | PORT=<<MISSING>>
+.result.nbt.BlockEntityTag.data[0].ribbon : ORIG=ffffff | PORT=<<MISSING>>
+
+### goety_revelation|valettein_transform  [data/goety_revelation/recipes/valettein_transform.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:valettein_transform
+
+### goety_revelation|valettein_transform_reverse  [data/goety_revelation/recipes/valettein_transform_reverse.json]
+#keys : ORIG=cookingTime,ingredient,transformed,type | PORT=cookingTime,id,ingredient,transformed,type
+.id : ORIG=<<MISSING>> | PORT=goety_revelation:valettein_transform_reverse
+

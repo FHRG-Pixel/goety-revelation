@@ -1,0 +1,1 @@
+cmd:/kill @e[type=wither_skeleton]|cmd:/kill @e[type=item,distance=..64]|cmd:/clear @s minecraft:wither_skeleton_skull 0|cmd:/tp @s 0 100 0|sleep:600|cmd:/data get entity @s Health|cmd:/attribute @s goety_revelation:soul_stealing get|cmd:/attribute @s goety_revelation:soul_decrease_reduction get|shot:s35_clean.png

@@ -1,0 +1,1 @@
+cmd:/attribute @s goety_revelation:soul_stealing get|cmd:/clear @s minecraft:wither_skeleton_skull 0|cmd:/clear @s minecraft:bone 0|shot:loot_on_20c.png

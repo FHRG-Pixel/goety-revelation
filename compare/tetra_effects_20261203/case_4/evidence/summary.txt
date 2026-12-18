@@ -1,0 +1,8 @@
+﻿case=4
+world=att_c4_v3
+item=[01:47:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":256,"tetra:legacy_tag":{id:"77672a04-d30b-47b7-bb08-40f6d54eb971","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/fuller":"sword/shadow_essence_fuller","sword/hilt":"sword/basic_hilt","sword/shadow_essence_fuller_material":"fuller/shadow_essence_fuller"}},count:1,id:"tetra:modular_sword"}
+max_hits=30 hits_done=30
+dmg_deltas=1.41,0.94,0.94,1.41,0.94,0.94,0.94,1.41,1.41,1.41,0.94,1.41,0.94,1.41,0.94,0.94,1.41,1.41,0.94,0.94,0.94,0.94,0.94,0.94,0.94,0.94,0.94,0.94,1.41,0.94
+dmg_min=0.94 dmg_max=1.41 spike_ratio=1.5
+expected_spike_ratio=1.5 (1.25 + amplifier/4, amplifier=1)
+p_eff=

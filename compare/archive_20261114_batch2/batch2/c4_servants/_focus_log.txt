@@ -1,0 +1,15 @@
+﻿[00:26:38.597] focus[startup] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:26:39.320] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:26:43.314] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:26:47.569] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:26:51.816] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:27:09.276] focus[startup] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:27:11.473] rcl  preFg='Minecraft NeoForge* 1.21.1 - 单人游戏' preMcFocused=True
+[00:27:13.831] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:27:45.999] focus[startup] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:27:49.462] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:28:09.648] focus[startup] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:28:10.539] lclick 427:281 preFg='Minecraft NeoForge* 1.21.1 - 单人游戏' preMcFocused=True
+[00:28:27.316] focus[startup] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:28:28.066] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True
+[00:28:32.298] focus[auto] before(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') setfg=True/skipped after(hwnd=0x60C5C pid=30652 title='Minecraft NeoForge* 1.21.1 - 单人游戏') mcFocused=True

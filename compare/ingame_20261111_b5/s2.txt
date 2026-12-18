@@ -1,0 +1,1 @@
+cmd:/curios list @s|cmd:/attribute @s goety_revelation:soul_stealing get|cmd:/attribute @s goety_revelation:soul_decrease_reduction get|shot:t2_state.png

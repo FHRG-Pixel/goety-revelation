@@ -1,0 +1,1 @@
+cmd:/summon minecraft:wither_skeleton ~ ~ ~2 {NoAI:1b,Silent:1b,PersistenceRequired:1b}|cmd:/damage @e[type=wither_skeleton,limit=1,sort=nearest] 100 minecraft:player_attack by @s|cmd:/execute if entity @e[type=item,distance=..10] run say items_nearby2|shot:dbg_kill.png

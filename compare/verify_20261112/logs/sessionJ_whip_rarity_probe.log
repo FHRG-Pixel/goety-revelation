@@ -1,0 +1,10 @@
+﻿[1211月2026 13:22:50.212] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] BOOT world=minecraft:the_nether
+[1211月2026 13:22:50.213] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY goety_revelation:venomous_spider_whip = COMMON
+[1211月2026 13:22:50.213] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY goety_revelation:spectre_whip = COMMON
+[1211月2026 13:22:50.213] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY goety_revelation:gungnir = UNCOMMON
+[1211月2026 13:22:50.213] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] RARITY goety_revelation:valettein = UNCOMMON
+[1211月2026 13:22:53.844] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PANEL goety_revelation:venomous_spider_whip attackDamage=5.5 attackSpeed=1.7999999523162842 entityReach=6.0 blockReach=5.0
+[1211月2026 13:22:54.202] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PANEL goety_revelation:spectre_whip attackDamage=6.0 attackSpeed=1.7999999523162842 entityReach=6.0 blockReach=5.0
+[1211月2026 13:22:54.579] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PANEL goety_revelation:gungnir attackDamage=22.0 attackSpeed=1.0999999046325684 entityReach=5.0 blockReach=5.0
+[1211月2026 13:22:54.948] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] PANEL goety_revelation:valettein attackDamage=16.0 attackSpeed=1.4000000953674316 entityReach=5.0 blockReach=5.0
+[1211月2026 13:22:55.095] [Server thread/INFO] [com.goetyrevelation.GoetyRevelation/]: [GRPROBE] READY-FOR-SHOT

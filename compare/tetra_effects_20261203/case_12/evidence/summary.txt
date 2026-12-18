@@ -1,0 +1,11 @@
+﻿case=12
+world=att_c12_v1
+item=[02:46:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"083f9f96-8afc-43a8-a639-5a63eedb15e8","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_soul_ruby"}},count:1,id:"tetra:modular_sword"}
+socket_hits=8
+socket_deltas=9.872,9.872,9.872,9.872,9.872,9.872,9.872,9.872
+socket_avg=9.872
+control_deltas=9.84,9.84,9.84
+control_avg=9.84
+extra_damage_vs_control=0.032
+servant_owner=[02:46:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] S_OWNER [I;0,0,0,0]
+servant_heal_observed=True hit=7 16->18

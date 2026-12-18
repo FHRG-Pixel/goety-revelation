@@ -1,0 +1,24 @@
+﻿10:49:41 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c4_guard_v1
+10:49:43 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case4_guard_mysterious\evidence\world_backup_before.zip
+10:49:43 LAUNCH case=4 world=reg_c4_guard_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case4_guard_mysterious\launch_logs\phaseA
+10:49:58 PID=14176
+10:50:00 HWND=10096316
+10:50:46 READY_A
+10:50:51 SHOT 00_ready
+10:50:56 SHOT 01_setup
+10:50:56 BLOCK_WARMUP_START
+10:50:57 FOCUS fg=10096316 own=10096316
+10:50:59 BLOCK_WARMUP_DONE
+10:51:05 FOCUS fg=10096316 own=10096316
+10:51:48 SHOT 02_cursed_blocked_40
+10:52:38 SHOT 03_cursed_unblocked
+10:52:49 FOCUS fg=10096316 own=10096316
+10:52:52 SHOT 04_mysterious_blocked
+10:53:07 SHOT 05_mysterious_lethal
+10:53:41 SHOT 06_death_screen
+10:54:13 SHOT 07_death_screen_after_scan
+10:54:45 STOP_GRACEFUL A
+10:54:52 COPIED latest.log A
+10:54:52 COPIED debug.log A
+10:54:52 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c4_guard_v1
+10:54:52 RUNNER_DONE

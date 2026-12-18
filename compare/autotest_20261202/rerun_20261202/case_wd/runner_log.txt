@@ -1,0 +1,44 @@
+﻿03:44:10 FOCUS no-process
+03:44:14 SNAP NO_PROCESS
+03:44:14 SHOT 01_build_done
+03:44:18 FOCUS no-process
+03:44:22 SNAP NO_PROCESS
+03:44:22 SHOT 03_watchdog_cleared
+03:44:25 FOCUS no-process
+03:44:29 SNAP NO_PROCESS
+03:44:29 SAW_DONE
+03:44:29 SAW_DONE
+03:44:29 MONITOR_END done=True
+03:44:31 COPIED latest.log
+03:44:31 COPIED debug.log
+03:44:31 RUNNER_DONE
+03:50:33 START tag=AT_WD world=at_wd_20261202
+03:50:46 LAUNCH_OUT RUNNING
+03:50:47 LAUNCH_OUT PID=28444 world=at_wd_20261202 cpEntries=107 args=59
+03:50:47 LAUNCH_OUT stdout=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\launch_logs\1.21.1-NeoForge_21.1.265_at_wd_20261202_stdout.txt
+03:50:47 LAUNCH_OUT stderr=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\launch_logs\1.21.1-NeoForge_21.1.265_at_wd_20261202_stderr.txt
+03:53:27 START tag=AT_WD world=at_wd_20261202
+03:53:42 PID=6720
+03:54:33 SHOT 04_done
+03:55:00 FOCUS target=6030308 foreground=6030308 match=True
+03:55:05 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\shots\04_done.png
+03:55:05 SNAP FG_PID=6720 IS_MC=True MINIMIZED=False
+03:55:05 SHOT 01_build_done
+03:55:09 FOCUS target=6030308 foreground=6030308 match=True
+03:55:13 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\shots\01_build_done.png
+03:55:13 SNAP FG_PID=6720 IS_MC=True MINIMIZED=False
+03:55:16 SHOT 02_shield_on
+03:55:20 FOCUS target=6030308 foreground=6030308 match=True
+03:55:25 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\shots\02_shield_on.png
+03:55:25 SNAP FG_PID=6720 IS_MC=True MINIMIZED=False
+03:55:25 SHOT 03_watchdog_cleared
+03:55:30 FOCUS target=6030308 foreground=6030308 match=True
+03:55:33 SNAP SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\autotest_20261202\rerun_20261202\case_wd\shots\03_watchdog_cleared.png
+03:55:33 SNAP FG_PID=6720 IS_MC=True MINIMIZED=False
+03:55:34 SAW_DONE
+03:55:34 SAW_DONE
+03:55:34 MONITOR_END done=True
+03:55:34 STOP_GRACEFUL
+03:55:40 COPIED latest.log
+03:55:40 COPIED debug.log
+03:55:40 RUNNER_DONE

@@ -1,0 +1,2 @@
+curios
+tellraw @a [{"text":"CURIOS_HELP"}]

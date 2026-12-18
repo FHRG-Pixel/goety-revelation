@@ -1,0 +1,37 @@
+﻿10:50:12 START tag=ATS world=at_stararrow_20261202
+10:50:27 PID=32660
+10:51:25 FOCUS target=19730710 foreground=19730710 match=True
+10:51:26 SHOT 01_setup 854x480
+10:51:31 FOCUS target=19730710 foreground=19730710 match=True
+10:51:32 SHOT 02_s1_spawn 854x480
+10:51:38 FOCUS target=19730710 foreground=19730710 match=True
+10:51:39 SHOT 03_s1_at101 854x480
+10:51:44 FOCUS target=19730710 foreground=19730710 match=True
+10:51:44 SHOT 04_s1_gone 854x480
+10:51:50 FOCUS target=19730710 foreground=19730710 match=True
+10:51:51 SHOT 05_s2_built 854x480
+10:51:55 FOCUS target=19730710 foreground=19730710 match=True
+10:51:56 SHOT 06_s2_effects 854x480
+10:52:01 FOCUS target=19730710 foreground=19730710 match=True
+10:52:02 SHOT 07_s2_aoe 854x480
+10:52:07 FOCUS target=19730710 foreground=19730710 match=True
+10:52:07 SHOT 08_s3_pig 854x480
+10:52:12 FOCUS target=19730710 foreground=19730710 match=True
+10:52:13 SHOT 09_s3_harm 854x480
+10:52:18 FOCUS target=19730710 foreground=19730710 match=True
+10:52:18 SHOT 10_s4_regen 854x480
+10:52:23 FOCUS target=19730710 foreground=19730710 match=True
+10:52:24 SHOT 11_s4_ban 854x480
+10:52:28 FOCUS target=19730710 foreground=19730710 match=True
+10:52:29 SHOT 12_s4_suppress 854x480
+10:52:34 FOCUS target=19730710 foreground=19730710 match=True
+10:52:34 SHOT 13_s4_resume 854x480
+10:52:39 FOCUS target=19730710 foreground=19730710 match=True
+10:52:39 SHOT 99_done 854x480
+10:52:39 SAW_DONE
+10:52:39 SAW_DONE
+10:52:43 MONITOR_END done=True
+10:52:43 STOP_GRACEFUL
+10:52:50 COPIED latest.log
+10:52:50 COPIED debug.log
+10:52:50 RUNNER_DONE

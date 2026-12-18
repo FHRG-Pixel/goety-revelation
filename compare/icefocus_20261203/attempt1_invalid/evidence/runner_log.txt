@@ -1,0 +1,65 @@
+﻿00:44:45 LAUNCH world=at_ice_20261203
+00:44:58 PID=8604
+00:45:00 HWND=7736318
+00:45:00 WAIT_READY
+00:45:26 READY
+00:45:34 SHOT 01_setup
+00:45:34 STAGE_BASELINE
+00:45:36 BASE in_hp=20000 in_frost=0 out_hp=20000 souls=100000
+00:45:36 BASE_EFF [00:45:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:45:36 SHOT 02_baseline
+00:45:36 STAGE_71_CAST
+00:45:42 SHOT 03_cast1
+00:45:45 HOLD_USE_MS=5000
+00:45:47 CAST1 in_hp=20000 in_frost=0 out_hp=20000 out_frost=0 maxdropA=0 maxdropC=394 maxspear=0 souls=100000
+00:45:47 CAST1_EFF [00:45:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:45:48 CAST1_OUT_EFF [00:45:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:45:48 CAST1_NBT [00:45:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={}
+00:45:48 SHOT 04_cast1_post
+00:45:52 CAST1B in_hp=20000
+00:45:52 CAST1B_EFF [00:45:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:45:52 CAST1_OK=False
+00:45:52 CAST1_FALLBACK_KEYU
+00:45:58 SHOT 03b_cast1_keyu
+00:46:02 HOLD_KEYU_MS=5000
+00:46:05 CAST1K in_hp=20000 in_frost=0 out_hp=20000 maxdropA=0 maxdropC=0 maxspear=0 souls=100000
+00:46:05 CAST1K_EFF [00:46:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:46:05 SHOT 04b_cast1_keyu_post
+00:46:05 CAST1K_OK=False
+00:46:05 STAGE_72_WAIT_RESET
+00:46:20 RESET in_hp=20000 in_frost=0 in_rem=0
+00:46:20 RESET_EFF [00:46:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:46:21 SHOT 05_reset
+00:46:21 STAGE_72_CAST
+00:46:27 SHOT 06_cast2
+00:46:40 HOLD_USE_MS=15000
+00:46:42 CAST2 in_hp=20000 in_frost=0 in_rem=0 out_hp=20000 out_frost=0 probe_frost=0 probe_rem=0 maxdropA=0 maxdropC=394 maxspear=0 souls=100000
+00:46:42 CAST2_EFF [00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:46:42 CAST2_OUT_EFF [00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:46:42 CAST2_NBT [00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={}
+00:46:42 CAST2_FROZEN [00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+00:46:43 SHOT 07_cast2_post
+00:46:47 CAST2B in_hp=20000 in_frost=0 in_rem=0 probe_frost=0
+00:46:50 SHOT 08_cast2b
+00:46:50 CLEANUP
+00:46:54 SHOT 09_cleanup
+00:46:54 STOP_GRACEFUL
+00:47:00 COPIED latest.log
+00:47:00 COPIED debug.log
+00:47:00 SUMMARY case=7.1/7.2 Ice Focus (absolute zero)
+00:47:00 SUMMARY boot_ok=1 method=key_u_fallback
+00:47:00 SUMMARY base_in_hp=20000 base_in_frost=0 base_out_hp=20000 base_souls=100000
+00:47:00 SUMMARY cast1_in_hp=20000 cast1_in_frost=0 cast1_out_hp=20000 cast1_out_frost=0
+00:47:00 SUMMARY cast1_maxdropA=0 cast1_maxdropC=0 cast1_maxspear=0 cast1_souls=100000
+00:47:00 SUMMARY cast1_effects=[00:46:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:47:00 SUMMARY cast1_out_effects=[00:46:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:47:00 SUMMARY reset_in_hp=20000 reset_in_frost=0 reset_in_rem=0
+00:47:00 SUMMARY cast2_in_hp=20000 cast2_in_frost=0 cast2_in_rem=0 cast2_out_hp=20000 cast2_out_frost=0
+00:47:00 SUMMARY cast2_probe_frost=0 cast2_probe_rem=0
+00:47:00 SUMMARY cast2_maxdropA=0 cast2_maxdropC=394 cast2_maxspear=0 cast2_souls=100000
+00:47:00 SUMMARY cast2_effects=[00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:47:00 SUMMARY cast2_out_effects=[00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:47:00 SUMMARY cast2_frozen=[00:46:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=
+00:47:00 SUMMARY cast2b_in_hp=20000 cast2b_in_frost=0 cast2b_in_rem=0 cast2b_probe_frost=0
+00:47:00 SUMMARY drop_events=0 snap_events=13 spike_seen_events=0
+00:47:00 RUNNER_DONE

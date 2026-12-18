@@ -1,0 +1,11 @@
+clear @s
+give @s goety_revelation:apocalyptium_helmet
+give @s goety_revelation:spectre_chestplate
+give @s goety_revelation:spider_leggings
+give @s goety_revelation:apocalyptium_boots
+clear @s #minecraft:head_armor 0
+clear @s #minecraft:chest_armor 0
+clear @s #minecraft:leg_armor 0
+clear @s #minecraft:foot_armor 0
+clear @s #c:armors 0
+clear @s #goety_revelation:armors/helmets 0

@@ -1,0 +1,44 @@
+﻿00:58:14 LAUNCH case=7.2 world=at_ice72_v2
+00:58:26 PID=13268
+00:58:28 HWND=10290180
+00:58:28 WAIT_READY
+00:58:51 READY
+00:59:01 SHOT 01_setup
+00:59:01 BASELINE
+00:59:02 BASE in_hp=20000 in_frost=0 out_hp=20000
+00:59:02 BASE_EFF [00:59:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=
+00:59:03 SHOT 02_baseline
+00:59:03 CAST case=7.2 hold_ms=15000
+00:59:09 SHOT 03_cast
+00:59:23 HOLD_USE_MS=15000
+00:59:25 POST in_hp=13451 in_frost=10000 in_rem=148 out_hp=20000 out_frost=0 probe_frost=10000 probe_rem=188 maxdropA=412 maxdropC=1240 maxspear=40
+00:59:25 POST_EFF [00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:12,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:12,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:148,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:12,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+00:59:25 POST_OUT_EFF [00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:59:25 POST_NBT [00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:20,goetyrevelation_frost_remaining:148,goetyrevelation_frost_value:100.0f}
+00:59:25 POST_FROZEN [00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+00:59:26 SHOT 04_post
+00:59:30 POST2 in_hp=13171 in_frost=10000 in_rem=50
+00:59:30 POST2_EFF [00:59:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:14,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:14,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:14,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:50,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:14,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+00:59:31 SHOT 05_post2
+00:59:33 CLEANUP
+00:59:36 SHOT 06_cleanup
+00:59:36 STOP_GRACEFUL
+00:59:42 COPIED latest.log
+00:59:42 COPIED debug.log
+00:59:42 SUMMARY case=7.2 ice_focus
+00:59:42 SUMMARY world=at_ice72_v2
+00:59:42 SUMMARY base_in_hp=20000 base_in_frost=0 base_out_hp=20000
+00:59:42 SUMMARY hold_ms=15000
+00:59:42 SUMMARY post_in_hp=13451 post_in_frost=10000 post_in_rem=148
+00:59:42 SUMMARY post_out_hp=20000 post_out_frost=0
+00:59:42 SUMMARY probe_frost=10000 probe_rem=188
+00:59:42 SUMMARY maxdropA_100=412 maxdropC_100=1240 maxspear=40
+00:59:42 SUMMARY effects=[00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:12,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:12,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:12,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:148,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:12,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+00:59:42 SUMMARY out_effects=[00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] OUT effects=
+00:59:42 SUMMARY nbt=[00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN nbt={goetyrevelation_frost_decay:20,goetyrevelation_frost_remaining:148,goetyrevelation_frost_value:100.0f}
+00:59:42 SUMMARY frozen=[00:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN frozen=545
+00:59:42 SUMMARY post2_in_hp=13171 post2_in_frost=10000 post2_in_rem=50
+00:59:42 SUMMARY post2_effects=[00:59:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATIC] IN effects=[{amplifier:1b,duration:14,id:"goety:sapped","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:14,id:"minecraft:weakness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:1b,duration:14,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b},{amplifier:2b,duration:50,id:"minecraft:slowness","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:14,id:"goety:cursed","neoforge:cures":["milk","protected_by_totem"],show_icon:1b,show_particles:0b}]
+00:59:42 SUMMARY counts drop=0 snap=4 spike_seen=0 first_frost=0 first_slow=0 first_freezing=0
+00:59:42 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\at_ice72_v2
+00:59:42 RUNNER_DONE

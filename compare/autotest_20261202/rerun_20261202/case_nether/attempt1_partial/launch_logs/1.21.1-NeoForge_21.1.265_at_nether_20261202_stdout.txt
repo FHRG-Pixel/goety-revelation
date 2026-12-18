@@ -1,0 +1,651 @@
+[03:56:58.212] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, at_nether_20261202] 
+[03:56:58.226] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS 
+[03:56:58.230] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0 
+[03:56:58.803] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[03:56:59.667] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[03:57:00.443] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[03:57:01.298] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel 
+[03:57:01.316] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT 
+[03:57:02.015] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client] 
+[03:57:02.076] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest] 
+[03:57:02.102] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.113] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.126] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.138] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.152] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.165] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.208] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.220] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.234] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.250] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.260] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.271] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.280] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.292] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[03:57:02.544] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection 
+[03:57:02.547] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[03:57:02.548] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[03:57:02.549] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[03:57:02.553] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config) 
+[03:57:03.561] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[03:57:03.657] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, at_nether_20261202] 
+[03:57:04.135] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.136] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.141] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.147] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.147] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.149] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.150] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.151] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.154] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[03:57:04.992] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu) 
+[03:57:04.998] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer) 
+[03:57:05.213] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen) 
+[03:57:05.412] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment) 
+[03:57:05.996] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[03:57:10] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 850 milliseconds
+[03:57:18] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[03:57:18] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[03:57:18] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[03:57:18] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[03:57:18] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[03:57:19] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[03:57:26] [Render thread/INFO] [se.mi.te.ut.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[03:57:28] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[03:57:28] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[03:57:28] [Worker-Main-1/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[03:57:28] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[03:57:28] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[03:57:28] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[03:57:28] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[03:57:28] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[03:57:28] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[03:57:28] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[03:57:28] [Worker-Main-5/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[03:57:28] [Worker-Main-7/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[03:57:28] [Worker-Main-5/INFO] [co.Po.Go.Goety/]: Loading compat module for mod patchouli
+[03:57:28] [Worker-Main-5/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[03:57:28] [Worker-Main-5/INFO] [co.go.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[03:57:29] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[03:57:29] [Worker-Main-3/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[03:57:29] [Worker-Main-4/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[03:57:29] [Worker-Main-4/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[03:57:29] [Worker-Main-4/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[03:57:31] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[03:57:33] [Worker-Main-5/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[03:57:34] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[03:57:34] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[03:57:34] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[03:57:34] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[03:57:35] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[03:57:35] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[03:57:35] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[03:57:35] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[03:57:35] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[03:57:35] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[03:57:35] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[03:57:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[03:57:36] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[03:57:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[03:57:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatIndicatorStore/]: Loaded 2 stat indicators
+[03:57:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatBarStore/]: Loaded 17 stat bars
+[03:57:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatSorterStore/]: Loaded 1 stat sorters
+[03:57:36] [Render thread/INFO] [se.mi.te.it.mo.im.ho.gu.cr.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[03:57:36] [Render thread/INFO] [se.mi.te.cl.ToolActionIconStore/]: Loaded 7 tool action icons
+[03:57:36] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[03:57:36] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[03:57:37] [Render thread/WARN] [ne.ne.ne.co.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[03:57:37] [Render thread/INFO] [minecraft/MinecraftServer]: Found new data pack file/autotest_nt, loading it automatically
+[03:57:39] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3393 recipes
+[03:57:40] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2181 advancements
+[03:57:40] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[03:57:40] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[03:57:40] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[03:57:40] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[03:57:42] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[03:57:42] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[03:57:42] [Server thread/INFO] [ne.be.lo.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[03:57:44] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[03:57:44] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: 准备生成区域中：0%
+[03:57:44] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: 准备生成区域中：0%
+[03:57:45] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[03:57:45] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 727 ms
+[03:57:45] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[03:57:45] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] LOADED wait_player
+[03:57:45] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[03:57:45] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[03:57:46] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[03:57:46] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[03:57:46] [ForkJoinPool.commonPool-worker-5/INFO] [io.re.ir.IronsLib/]: Loaded 286
+[03:57:46] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:64ed777b] logged in with entity id 71 at (2.5, 92.0, -9.5)
+[03:57:46] [Server thread/INFO] [minecraft/MinecraftServer]: Dev加入了游戏
+[03:57:46] [Render thread/INFO] [io.re.ir.IronsSpellbooks/]: Handling spell config sync 0 files
+[03:57:46] [Server thread/INFO] [se.mi.te.da.DataManager/]: Sending data to client: Dev
+[03:57:46] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[03:57:47] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[03:57:47] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[03:57:47] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[03:57:47] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[03:57:47] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 41 advancements
+[03:57:47] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 3.397 ms
+[03:57:47] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 5.090 ms
+[03:57:47] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.858 ms
+[03:57:47] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[Long Gone]
+[03:57:47] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[风雪纪事]
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 68.60 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 66.80 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 35.00 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 69.70 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 88.40 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 57.70 μs
+[03:57:48] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[03:57:48] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 95.50 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 139.3 μs
+[03:57:48] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 99.40 μs
+[03:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[Long Gone]
+[03:57:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[03:57:48] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 58 advancements
+[03:57:51] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2309ms or 46 ticks behind
+[03:57:53] [Worker-Main-4/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[03:57:53] [Worker-Main-4/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[03:57:53] [Worker-Main-4/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[03:57:53] [Worker-Main-4/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: minecraft:
+[03:57:58] [Server thread/INFO] [minecraft/MinecraftServer]: Dev取得了进度[勇往直下]
+[03:57:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] SETUP_DONE nether_platform
+[03:57:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 你的游戏模式已被更新为生存模式
+[03:57:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] BOSS_SPAWNED nether
+[03:57:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_NT] KILL_SENT generic_kill
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev取得了进度[勇往直下]
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] SETUP_DONE nether_platform
+[03:57:59] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 86 advancements
+[03:57:59] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 86 advancements
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] BOSS_SPAWNED nether
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_NT] KILL_SENT generic_kill
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=157
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=167
+[03:57:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=177
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=187
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=197
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=207
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=217
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=227
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=237
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=247
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=257
+[03:58:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=267
+[03:58:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=277
+[03:58:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=287
+[03:58:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=297
+[03:58:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=307
+[03:58:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=317
+[03:58:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=327
+[03:58:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=337
+[03:58:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=347
+[03:58:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=357
+[03:58:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=367
+[03:58:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=377
+[03:58:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=387
+[03:58:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=397
+[03:58:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=407
+[03:58:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=417
+[03:58:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=427
+[03:58:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=437
+[03:58:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=447
+[03:58:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=457
+[03:58:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=467
+[03:58:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=477
+[03:58:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=487
+[03:58:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=497
+[03:58:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=507
+[03:58:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=517
+[03:58:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=527
+[03:58:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=537
+[03:58:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=547
+[03:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=557
+[03:58:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=567
+[03:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=577
+[03:58:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=587
+[03:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=597
+[03:58:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=607
+[03:58:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=617
+[03:58:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=627
+[03:58:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=637
+[03:58:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=647
+[03:58:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=657
+[03:58:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=667
+[03:58:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=677
+[03:58:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=687
+[03:58:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=697
+[03:58:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1500 finalkill=0 t=707
+[03:58:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=717
+[03:58:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=727
+[03:58:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=737
+[03:58:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=747
+[03:58:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=757
+[03:58:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=767
+[03:58:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=777
+[03:58:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=787
+[03:58:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=797
+[03:58:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=807
+[03:58:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=817
+[03:58:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=827
+[03:58:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=837
+[03:58:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=847
+[03:58:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=857
+[03:58:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=867
+[03:58:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=877
+[03:58:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=887
+[03:58:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=897
+[03:58:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=907
+[03:58:32] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Apostle['亚波伦 末日终结'/314, l='ServerLevel[tabcheck]', x=0.50, y=100.00, z=0.50] died: 亚波伦 末日终结死了
+[03:58:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=917
+[03:58:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=927
+[03:58:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=937
+[03:58:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=947
+[03:58:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=957
+[03:58:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=967
+[03:58:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=977
+[03:58:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=987
+[03:58:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=997
+[03:58:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1007
+[03:58:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1017
+[03:58:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1027
+[03:58:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1037
+[03:58:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1047
+[03:58:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1057
+[03:58:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1067
+[03:58:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1077
+[03:58:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1087
+[03:58:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1097
+[03:58:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1107
+[03:58:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1117
+[03:58:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1127
+[03:58:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1137
+[03:58:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1147
+[03:58:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1157
+[03:58:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1167
+[03:58:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1177
+[03:58:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1187
+[03:58:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1197
+[03:58:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1207
+[03:58:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1217
+[03:58:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1227
+[03:58:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1237
+[03:58:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1247
+[03:58:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1257
+[03:58:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1267
+[03:58:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1277
+[03:58:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1287
+[03:58:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1297
+[03:58:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1307
+[03:58:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1317
+[03:58:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1327
+[03:58:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1337
+[03:58:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1347
+[03:58:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1357
+[03:58:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1367
+[03:58:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1377
+[03:58:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1387
+[03:58:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1397
+[03:58:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1407
+[03:58:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1417
+[03:58:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1427
+[03:58:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1437
+[03:58:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1447
+[03:59:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1457
+[03:59:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1467
+[03:59:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1477
+[03:59:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1487
+[03:59:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1497
+[03:59:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1507
+[03:59:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1517
+[03:59:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1527
+[03:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1537
+[03:59:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1547
+[03:59:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1557
+[03:59:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1567
+[03:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1577
+[03:59:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1587
+[03:59:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1597
+[03:59:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1607
+[03:59:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1617
+[03:59:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1627
+[03:59:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1637
+[03:59:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1647
+[03:59:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1657
+[03:59:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1667
+[03:59:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1677
+[03:59:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1687
+[03:59:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1697
+[03:59:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1707
+[03:59:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1717
+[03:59:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1727
+[03:59:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1737
+[03:59:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1747
+[03:59:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1757
+[03:59:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1767
+[03:59:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1777
+[03:59:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1787
+[03:59:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1797
+[03:59:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1807
+[03:59:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1817
+[03:59:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1827
+[03:59:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1837
+[03:59:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1847
+[03:59:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1857
+[03:59:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1867
+[03:59:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1877
+[03:59:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1887
+[03:59:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1897
+[03:59:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1907
+[03:59:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1917
+[03:59:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1927
+[03:59:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1937
+[03:59:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1947
+[03:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1957
+[03:59:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1967
+[03:59:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1977
+[03:59:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1987
+[03:59:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1997
+[03:59:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2007
+[03:59:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2017
+[03:59:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2027
+[03:59:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2037
+[03:59:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2047
+[03:59:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2057
+[03:59:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2067
+[03:59:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2077
+[03:59:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2087
+[03:59:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2097
+[03:59:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2107
+[03:59:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2117
+[03:59:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2127
+[03:59:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2137
+[03:59:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2147
+[03:59:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2157
+[03:59:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2167
+[03:59:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2177
+[03:59:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2187
+[03:59:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2197
+[03:59:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2207
+[03:59:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2217
+[03:59:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2227
+[03:59:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2237
+[03:59:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2247
+[03:59:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2257
+[03:59:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2267
+[03:59:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2277
+[03:59:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2287
+[03:59:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2297
+[03:59:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2307
+[03:59:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2317
+[03:59:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2327
+[03:59:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2337
+[03:59:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2347
+[03:59:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2357
+[03:59:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2367
+[03:59:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2377
+[03:59:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2387
+[03:59:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2397
+[03:59:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2407
+[03:59:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2417
+[03:59:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2427
+[03:59:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2437
+[03:59:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2447
+[03:59:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2457
+[03:59:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2467
+[03:59:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2477
+[03:59:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2487
+[03:59:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2497
+[03:59:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2507
+[03:59:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2517
+[03:59:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2527
+[03:59:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2537
+[03:59:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2547
+[03:59:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2557
+[03:59:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2567
+[03:59:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2577
+[03:59:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2587
+[03:59:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2597
+[03:59:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2607
+[03:59:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2617
+[03:59:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2627
+[03:59:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2637
+[03:59:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2647
+[04:00:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2657
+[04:00:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2667
+[04:00:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2677
+[04:00:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2687
+[04:00:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2697
+[04:00:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2707
+[04:00:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2717
+[04:00:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2727
+[04:00:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2737
+[04:00:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2747
+[04:00:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2757
+[04:00:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2767
+[04:00:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2777
+[04:00:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2787
+[04:00:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2797
+[04:00:07] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2807
+[04:00:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2817
+[04:00:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2827
+[04:00:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2837
+[04:00:09] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2847
+[04:00:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2857
+[04:00:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2867
+[04:00:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2877
+[04:00:11] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2887
+[04:00:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2897
+[04:00:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2907
+[04:00:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2917
+[04:00:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2927
+[04:00:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2937
+[04:00:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2947
+[04:00:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2957
+[04:00:15] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2967
+[04:00:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2977
+[04:00:16] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2987
+[04:00:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2997
+[04:00:17] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3007
+[04:00:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3017
+[04:00:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3027
+[04:00:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3037
+[04:00:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3047
+[04:00:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3057
+[04:00:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3067
+[04:00:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3077
+[04:00:21] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3087
+[04:00:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3097
+[04:00:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3107
+[04:00:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3117
+[04:00:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3127
+[04:00:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3137
+[04:00:24] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3147
+[04:00:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3157
+[04:00:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3167
+[04:00:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3177
+[04:00:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3187
+[04:00:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3197
+[04:00:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3207
+[04:00:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3217
+[04:00:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3227
+[04:00:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3237
+[04:00:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3247
+[04:00:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3257
+[04:00:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3267
+[04:00:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3277
+[04:00:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3287
+[04:00:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3297
+[04:00:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3307
+[04:00:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3317
+[04:00:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3327
+[04:00:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3337
+[04:00:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3347
+[04:00:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3357
+[04:00:35] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3367
+[04:00:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3377
+[04:00:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3387
+[04:00:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3397
+[04:00:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3407
+[04:00:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3417
+[04:00:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3427
+[04:00:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3437
+[04:00:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3447
+[04:00:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3457
+[04:00:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3467
+[04:00:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3477
+[04:00:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3487
+[04:00:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3497
+[04:00:42] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3507
+[04:00:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3517
+[04:00:43] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3527
+[04:00:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3537
+[04:00:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3547
+[04:00:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3557
+[04:00:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3567
+[04:00:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3577
+[04:00:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3587
+[04:00:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3597
+[04:00:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3607
+[04:00:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3617
+[04:00:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3627
+[04:00:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3637
+[04:00:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3647
+[04:00:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3657
+[04:00:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3667
+[04:00:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3677
+[04:00:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3687
+[04:00:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3697
+[04:00:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3707
+[04:00:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3717
+[04:00:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3727
+[04:00:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3737
+[04:00:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3747
+[04:00:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3757
+[04:00:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3767
+[04:00:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3777
+[04:00:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3787
+[04:00:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3797
+[04:00:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3807
+[04:00:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3817
+[04:00:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3827
+[04:00:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3837
+[04:00:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3847
+[04:01:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3857
+[04:01:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3867
+[04:01:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3877
+[04:01:01] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3887
+[04:01:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3897
+[04:01:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3907
+[04:01:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3917
+[04:01:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3927
+[04:01:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3937
+[04:01:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3947
+[04:01:05] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[04:01:05] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: 连接中断
+[04:01:05] [Server thread/INFO] [minecraft/MinecraftServer]: Dev退出了游戏
+[04:01:05] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[04:01:05] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[04:01:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[04:01:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[04:01:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:overworld
+[04:01:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[tabcheck]'/irons_spellbooks:pocket_dimension
+[04:01:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:the_end
+[04:01:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:the_nether
+[04:01:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (at_nether_20261202): All chunks are saved
+[04:01:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[04:01:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[04:01:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[04:01:08] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

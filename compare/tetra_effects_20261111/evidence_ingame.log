@@ -1,0 +1,41 @@
+Tetra 5 效果实机证据（实例 1.21.1-NeoForge_21.1.265，2026-11-11 19:26~19:33）
+测试武器：tetra:modular_sword，sword/blade=sword/basic_blade(basic_blade/iron)，sword/hilt=sword/basic_hilt(basic_hilt/iron)
+模块装配命令：/tetra module <slot> <module> <variant>（注意：该子命令没有 add 字面量）
+
+1) deicide（blade/longinus，deicide=20）
+[19:26:39.730] 凋灵拥有以下实体数据：293.675f
+[19:26:46.478] 凋灵拥有以下实体数据：264.63498f
+操作：/damage @e[type=minecraft:wither,limit=1] 10 minecraft:player_attack by @s
+读数：Δ=-29.04；凋灵护甲 4 按 3.2% 减免，反推事件内伤害 30 = 10 × (1 + 20/10)
+
+2) fading（blade/aeglos，fading=7）
+[19:27:13.023] 实体铁傀儡的属性最大生命值的值为100.0
+[19:27:18.329] 实体铁傀儡的属性最大生命值的值为93.0
+操作：左键攻击一次（AttackEntityEvent）
+读数：最大生命 100 → 93（-7%）
+
+3) mysterious_blade（测试改进 blade/gr_test_mystery，mysterious_blade=200）
+[19:28:16.985] 铁傀儡拥有以下实体数据：100.0f
+[19:28:20.719] 对象免疫指定的伤害类型
+[19:28:24.377] 铁傀儡拥有以下实体数据：80.0f
+操作：/damage @e[type=minecraft:iron_golem,limit=1] 10 minecraft:player_attack by @s
+读数：Δ=-20 = 10 × 200%（20 点魔法伤害先生效，原 10 点物理被无敌帧合并，故命令提示“免疫”）
+说明：为让 20% 概率分支与百分比分支可稳定观察，测试 datapack 用了 200 级临时改进；正式数据里效果值未改动。
+
+4) void_echo（测试改进 blade/gr_test_void，level=1，efficiency=100）
+[19:28:49.861] 铁傀儡拥有以下实体数据：[{duration: 37, show_icon: 1b, "neoforge:cures": ["milk", "protected_by_totem"], id: "goety:void_touched"}]
+操作：/damage ... 1 minecraft:player_attack by @s 后 /data get entity ... active_effects
+读数：目标身上出现 goety:void_touched（初始 100 tick，读取时余 37 tick）
+
+5) soul_repair（测试改进 blade/gr_test_soul，soul_repair=6）
+前置：/give @s goety:totem_of_souls → /goety soul set @s 1000
+[19:31:51.431] minecraft:damage = 200（新建武器时写入）
+[19:32:12.718] damage = 182
+[19:32:15.894] damage = 164
+[19:32:19.027] damage = 146
+[19:32:22.158] damage = 128
+[19:33:27.138] damage = 0
+读数：每秒 -6（等级 6），持续修复至 0；期间消耗灵魂能量。
+
+补充：/goety soul set 需要背包中存在“灵魂图腾”(goety:totem_of_souls)，否则提示“没有灵魂能量容器”。
+测试结束后已删除世界临时 datapack gr_effect_test，并清理测试生物。

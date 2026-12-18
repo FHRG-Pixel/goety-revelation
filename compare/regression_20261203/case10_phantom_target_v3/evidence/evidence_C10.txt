@@ -1,0 +1,41 @@
+﻿[14:17:35] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] READY1
+[14:17:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:setup]
+[14:17:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:setup
+[14:17:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] SETUP_DONE
+[14:17:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SETUP_PHANTOM_HP 20.0f ALLY_HP 20.0f PLAYER_HP 20.0f
+[14:17:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] SETUP_DONE
+[14:17:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:start_a]
+[14:17:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:start_a
+[14:17:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] A_STARTED
+[14:17:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] A_STARTED
+[14:17:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:start_b]
+[14:17:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:start_b
+[14:17:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] B_STARTED
+[14:17:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] B_STARTED
+[14:17:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] SETUP_DONE
+[14:17:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SETUP_PHANTOM_HP 20.0f ALLY_HP 20.0f PLAYER_HP 20.0f
+[14:17:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] SETUP_DONE
+[14:17:44] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] A_STARTED
+[14:17:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] A_STARTED
+[14:17:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=20 ENEMY_HP 20.0f ENEMY_POS [8.5d,100.0d,0.5d] ALLY_HP 20.0f ALLY_POS [4.5d,100.0d,4.5d] PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [3.0513872433480795d,100.51618020175525d,0.9548583474797452d]
+[14:17:47] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=60 ENEMY_HP 20.0f ENEMY_POS [7.143717903446912d,100.0d,1.8562975801802557d] ALLY_HP 20.0f ALLY_POS [4.5d,100.0d,4.5d] PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [-0.16855993064877564d,100.2283143289299d,2.57567277992523d]
+[14:17:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=100 ENEMY_HP 20.0f ENEMY_POS [5.121577454042333d,100.0d,3.8785089601049614d] ALLY_HP 14.119999f ALLY_POS [4.5d,100.0d,4.5d] PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [1.5771992777623345d,100.19666043214326d,4.4218173066587365d]
+[14:17:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=140 ENEMY_HP 20.0f ENEMY_POS [5.0863418354515d,100.0d,3.9140070300708647d] ALLY_HP 8.239998f ALLY_POS [4.5d,100.0d,4.5d] PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [3.6520960262789286d,100.18951510774437d,4.068737670824693d]
+[14:17:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=180 ENEMY_HP 20.0f ENEMY_POS [5.0881829235841005d,100.0d,3.9123997336825806d] ALLY_HP 2.3599977f ALLY_POS [4.5d,100.0d,4.5d] PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [7.029692061844819d,101.36770880178325d,-6.211029319468488d]
+[14:17:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=220 ENEMY_HP 20.0f ENEMY_POS [5.198611665029553d,100.0d,3.4756274635495767d] ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [-0.4749431158632871d,101.38841769167662d,-6.1725095372946726d]
+[14:17:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] A_END
+[14:17:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C10] A_END
+[14:17:59] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] B_STARTED
+[14:17:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] B_STARTED
+[14:18:00] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=20 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [6.466940210205726d,101.43921688930763d,11.32275914948851d]
+[14:18:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=60 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [10.739866038684061d,101.45322560083412d,0.5353682809192948d]
+[14:18:04] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=100 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [7.262566100247997d,100.0311111134711d,-1.0165751560151706d]
+[14:18:06] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=140 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [8.605905567728861d,100.0d,0.9358991228323511d]
+[14:18:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=180 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [8.421368011781581d,100.0d,-0.8850682342750408d]
+[14:18:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C10] SAMPLE t=220 ENEMY_GONE ALLY_HP  ALLY_POS  PLAYER_HP 20.0f PHANTOM_HP 20.0f PHANTOM_POS [7.457996424690879d,100.0d,0.31637687802574316d]
+[14:18:13] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C10] B_END
+[14:18:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C10] B_END
+[14:18:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c10:cleanup]
+[14:18:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c10:cleanup
+[14:18:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C10] CLEANUP_DONE
+[14:18:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C10] CLEANUP_DONE

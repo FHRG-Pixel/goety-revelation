@@ -1,0 +1,1486 @@
+﻿Compiled from "SoulEnergyEvents.java"
+public class com.Polarice3.Goety.common.events.SoulEnergyEvents {
+  public com.Polarice3.Goety.common.events.SoulEnergyEvents();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void onPlayerLogOff(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedOutEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #7                  // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedOutEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: astore_1
+       5: aload_1
+       6: ifnull        13
+       9: aload_1
+      10: invokestatic  #13                 // Method com/Polarice3/Goety/utils/SEHelper.saveGrimoireToWorld:(Lnet/minecraft/world/entity/player/Player;)V
+      13: return
+
+  public static void onPlayerTick(net.neoforged.neoforge.event.tick.PlayerTickEvent$Post);
+    Code:
+       0: aload_0
+       1: invokevirtual #19                 // Method net/neoforged/neoforge/event/tick/PlayerTickEvent$Post.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: astore_1
+       5: aload_1
+       6: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+       9: astore_2
+      10: aload_1
+      11: invokestatic  #28                 // Method com/Polarice3/Goety/utils/SEHelper.getCapability:(Lnet/minecraft/world/entity/player/Player;)Lcom/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy;
+      14: astore_3
+      15: aload_1
+      16: invokestatic  #32                 // Method com/Polarice3/Goety/utils/SEHelper.getFocusCoolDown:(Lnet/minecraft/world/entity/player/Player;)Lcom/Polarice3/Goety/common/capabilities/soulenergy/FocusCooldown;
+      19: aload_1
+      20: aload_2
+      21: invokevirtual #36                 // Method com/Polarice3/Goety/common/capabilities/soulenergy/FocusCooldown.tick:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/level/Level;)V
+      24: aload_1
+      25: invokevirtual #42                 // Method net/minecraft/world/entity/player/Player.onGround:()Z
+      28: ifeq          70
+      31: aload_1
+      32: invokestatic  #46                 // Method com/Polarice3/Goety/utils/SEHelper.getTicksInAir:(Lnet/minecraft/world/entity/player/Player;)I
+      35: ifle          43
+      38: aload_1
+      39: iconst_0
+      40: invokestatic  #50                 // Method com/Polarice3/Goety/utils/SEHelper.setTicksInAir:(Lnet/minecraft/world/entity/player/Player;I)V
+      43: aload_1
+      44: invokestatic  #54                 // Method com/Polarice3/Goety/utils/SEHelper.getAirJumps:(Lnet/minecraft/world/entity/player/Player;)I
+      47: ifle          55
+      50: aload_1
+      51: iconst_0
+      52: invokestatic  #57                 // Method com/Polarice3/Goety/utils/SEHelper.setAirJumps:(Lnet/minecraft/world/entity/player/Player;I)V
+      55: aload_1
+      56: invokestatic  #60                 // Method com/Polarice3/Goety/utils/SEHelper.getAirJumpCooldown:(Lnet/minecraft/world/entity/player/Player;)I
+      59: ifle          80
+      62: aload_1
+      63: iconst_0
+      64: invokestatic  #63                 // Method com/Polarice3/Goety/utils/SEHelper.setAirJumpCooldown:(Lnet/minecraft/world/entity/player/Player;I)V
+      67: goto          80
+      70: aload_1
+      71: aload_1
+      72: invokestatic  #46                 // Method com/Polarice3/Goety/utils/SEHelper.getTicksInAir:(Lnet/minecraft/world/entity/player/Player;)I
+      75: iconst_1
+      76: iadd
+      77: invokestatic  #50                 // Method com/Polarice3/Goety/utils/SEHelper.setTicksInAir:(Lnet/minecraft/world/entity/player/Player;I)V
+      80: aload_1
+      81: invokestatic  #60                 // Method com/Polarice3/Goety/utils/SEHelper.getAirJumpCooldown:(Lnet/minecraft/world/entity/player/Player;)I
+      84: ifle          97
+      87: aload_1
+      88: aload_1
+      89: invokestatic  #60                 // Method com/Polarice3/Goety/utils/SEHelper.getAirJumpCooldown:(Lnet/minecraft/world/entity/player/Player;)I
+      92: iconst_1
+      93: isub
+      94: invokestatic  #63                 // Method com/Polarice3/Goety/utils/SEHelper.setAirJumpCooldown:(Lnet/minecraft/world/entity/player/Player;I)V
+      97: aload_1
+      98: invokestatic  #66                 // Method com/Polarice3/Goety/utils/SEHelper.getRestPeriod:(Lnet/minecraft/world/entity/player/Player;)I
+     101: ifle          110
+     104: aload_1
+     105: iconst_1
+     106: invokestatic  #69                 // Method com/Polarice3/Goety/utils/SEHelper.decreaseRestPeriod:(Lnet/minecraft/world/entity/player/Player;I)Z
+     109: pop
+     110: aload_1
+     111: getstatic     #73                 // Field com/Polarice3/Goety/common/research/ResearchList.FORBIDDEN:Lcom/Polarice3/Goety/common/research/Research;
+     114: invokestatic  #79                 // Method com/Polarice3/Goety/utils/SEHelper.hasResearch:(Lnet/minecraft/world/entity/player/Player;Lcom/Polarice3/Goety/common/research/Research;)Z
+     117: ifeq          138
+     120: aload_1
+     121: getstatic     #83                 // Field com/Polarice3/Goety/common/research/ResearchList.BURIED:Lcom/Polarice3/Goety/common/research/Research;
+     124: invokestatic  #79                 // Method com/Polarice3/Goety/utils/SEHelper.hasResearch:(Lnet/minecraft/world/entity/player/Player;Lcom/Polarice3/Goety/common/research/Research;)Z
+     127: ifne          138
+     130: aload_1
+     131: getstatic     #83                 // Field com/Polarice3/Goety/common/research/ResearchList.BURIED:Lcom/Polarice3/Goety/common/research/Research;
+     134: invokestatic  #86                 // Method com/Polarice3/Goety/utils/SEHelper.addResearch:(Lnet/minecraft/world/entity/player/Player;Lcom/Polarice3/Goety/common/research/Research;)Z
+     137: pop
+     138: aload_3
+     139: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     144: ifne          199
+     147: aload_3
+     148: invokeinterface #94,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSoulEnergy:()I
+     153: ifle          199
+     156: aload_2
+     157: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+     160: ifne          199
+     163: aload_1
+     164: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+     167: dup
+     168: getstatic     #106                // Field com/Polarice3/Goety/common/effects/GoetyEffects.SOUL_HUNGER:Lnet/neoforged/neoforge/registries/DeferredHolder;
+     171: bipush        60
+     173: invokespecial #112                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;I)V
+     176: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     179: pop
+     180: aload_1
+     181: getfield      #119                // Field net/minecraft/world/entity/player/Player.tickCount:I
+     184: iconst_5
+     185: irem
+     186: ifne          199
+     189: aload_1
+     190: iconst_1
+     191: invokestatic  #123                // Method com/Polarice3/Goety/utils/SEHelper.decreaseSESouls:(Lnet/minecraft/world/entity/player/Player;I)Z
+     194: pop
+     195: aload_1
+     196: invokestatic  #126                // Method com/Polarice3/Goety/utils/SEHelper.sendSEUpdatePacket:(Lnet/minecraft/world/entity/player/Player;)V
+     199: aload_1
+     200: invokevirtual #129                // Method net/minecraft/world/entity/player/Player.isUsingItem:()Z
+     203: ifeq          216
+     206: aload_1
+     207: invokestatic  #132                // Method com/Polarice3/Goety/utils/WandUtil.getSpell:(Lnet/minecraft/world/entity/LivingEntity;)Lcom/Polarice3/Goety/api/magic/ISpell;
+     210: instanceof    #138                // class com/Polarice3/Goety/common/magic/spells/geomancy/BurrowingSpell
+     213: ifne          221
+     216: aload_2
+     217: aload_1
+     218: invokestatic  #140                // Method com/Polarice3/Goety/common/magic/spells/geomancy/BurrowingSpell.resetMiningProgress:(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;)V
+     221: aload_3
+     222: invokeinterface #144,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlock:()Lnet/minecraft/core/BlockPos;
+     227: ifnull        575
+     230: aload_3
+     231: invokeinterface #148,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlockDimension:()Lnet/minecraft/resources/ResourceKey;
+     236: aload_2
+     237: invokevirtual #152                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     240: if_acmpne     552
+     243: aload_2
+     244: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+     247: ifne          575
+     250: aload_2
+     251: checkcast     #155                // class net/minecraft/server/level/ServerLevel
+     254: astore        4
+     256: aload_3
+     257: invokeinterface #144,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlock:()Lnet/minecraft/core/BlockPos;
+     262: astore        5
+     264: aload_2
+     265: aload         5
+     267: invokevirtual #157                // Method net/minecraft/world/level/Level.getBlockEntity:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/entity/BlockEntity;
+     270: astore        6
+     272: aload         6
+     274: instanceof    #161                // class com/Polarice3/Goety/common/blocks/entities/ArcaBlockEntity
+     277: ifeq          529
+     280: aload         6
+     282: checkcast     #161                // class com/Polarice3/Goety/common/blocks/entities/ArcaBlockEntity
+     285: astore        7
+     287: aload         7
+     289: invokevirtual #163                // Method com/Polarice3/Goety/common/blocks/entities/ArcaBlockEntity.getPlayer:()Lnet/minecraft/world/entity/player/Player;
+     292: aload_1
+     293: if_acmpne     506
+     296: aload_2
+     297: getfield      #166                // Field net/minecraft/world/level/Level.random:Lnet/minecraft/util/RandomSource;
+     300: astore        8
+     302: aload         8
+     304: bipush        12
+     306: invokeinterface #170,  2          // InterfaceMethod net/minecraft/util/RandomSource.nextInt:(I)I
+     311: ifne          483
+     314: iconst_0
+     315: istore        9
+     317: iload         9
+     319: iconst_3
+     320: if_icmpge     483
+     323: aload         8
+     325: iconst_2
+     326: invokeinterface #170,  2          // InterfaceMethod net/minecraft/util/RandomSource.nextInt:(I)I
+     331: iconst_2
+     332: imul
+     333: iconst_1
+     334: isub
+     335: istore        10
+     337: aload         8
+     339: iconst_2
+     340: invokeinterface #170,  2          // InterfaceMethod net/minecraft/util/RandomSource.nextInt:(I)I
+     345: iconst_2
+     346: imul
+     347: iconst_1
+     348: isub
+     349: istore        11
+     351: aload         5
+     353: invokevirtual #176                // Method net/minecraft/core/BlockPos.getX:()I
+     356: i2d
+     357: ldc2_w        #181                // double 0.5d
+     360: dadd
+     361: ldc2_w        #183                // double 0.25d
+     364: iload         10
+     366: i2d
+     367: dmul
+     368: dadd
+     369: dstore        12
+     371: aload         5
+     373: invokevirtual #185                // Method net/minecraft/core/BlockPos.getY:()I
+     376: i2f
+     377: aload         8
+     379: invokeinterface #188,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     384: fadd
+     385: f2d
+     386: dstore        14
+     388: aload         5
+     390: invokevirtual #192                // Method net/minecraft/core/BlockPos.getZ:()I
+     393: i2d
+     394: ldc2_w        #181                // double 0.5d
+     397: dadd
+     398: ldc2_w        #183                // double 0.25d
+     401: iload         11
+     403: i2d
+     404: dmul
+     405: dadd
+     406: dstore        16
+     408: aload         8
+     410: invokeinterface #188,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     415: iload         10
+     417: i2f
+     418: fmul
+     419: f2d
+     420: dstore        18
+     422: aload         8
+     424: invokeinterface #188,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     429: f2d
+     430: ldc2_w        #181                // double 0.5d
+     433: dsub
+     434: ldc2_w        #195                // double 0.125d
+     437: dmul
+     438: dstore        20
+     440: aload         8
+     442: invokeinterface #188,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     447: iload         11
+     449: i2f
+     450: fmul
+     451: f2d
+     452: dstore        22
+     454: aload         4
+     456: getstatic     #197                // Field net/minecraft/core/particles/ParticleTypes.ENCHANT:Lnet/minecraft/core/particles/SimpleParticleType;
+     459: dload         12
+     461: dload         14
+     463: dload         16
+     465: iconst_0
+     466: dload         18
+     468: dload         20
+     470: dload         22
+     472: dconst_1
+     473: invokevirtual #203                // Method net/minecraft/server/level/ServerLevel.sendParticles:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     476: pop
+     477: iinc          9, 1
+     480: goto          317
+     483: aload_3
+     484: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     489: ifne          503
+     492: aload_3
+     493: iconst_1
+     494: invokeinterface #207,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setSEActive:(Z)V
+     499: aload_1
+     500: invokestatic  #126                // Method com/Polarice3/Goety/utils/SEHelper.sendSEUpdatePacket:(Lnet/minecraft/world/entity/player/Player;)V
+     503: goto          549
+     506: aload_3
+     507: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     512: ifeq          549
+     515: aload_3
+     516: iconst_0
+     517: invokeinterface #207,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setSEActive:(Z)V
+     522: aload_1
+     523: invokestatic  #126                // Method com/Polarice3/Goety/utils/SEHelper.sendSEUpdatePacket:(Lnet/minecraft/world/entity/player/Player;)V
+     526: goto          549
+     529: aload_3
+     530: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     535: ifeq          549
+     538: aload_3
+     539: iconst_0
+     540: invokeinterface #207,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setSEActive:(Z)V
+     545: aload_1
+     546: invokestatic  #126                // Method com/Polarice3/Goety/utils/SEHelper.sendSEUpdatePacket:(Lnet/minecraft/world/entity/player/Player;)V
+     549: goto          575
+     552: aload_3
+     553: invokeinterface #148,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlockDimension:()Lnet/minecraft/resources/ResourceKey;
+     558: ifnonnull     575
+     561: aload_3
+     562: aload_2
+     563: invokevirtual #152                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     566: invokeinterface #211,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setArcaBlockDimension:(Lnet/minecraft/resources/ResourceKey;)V
+     571: aload_1
+     572: invokestatic  #126                // Method com/Polarice3/Goety/utils/SEHelper.sendSEUpdatePacket:(Lnet/minecraft/world/entity/player/Player;)V
+     575: aload_2
+     576: instanceof    #155                // class net/minecraft/server/level/ServerLevel
+     579: ifeq          693
+     582: aload_3
+     583: invokeinterface #215,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getCameraUUID:()Ljava/util/UUID;
+     588: ifnull        659
+     591: aload_3
+     592: invokeinterface #215,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getCameraUUID:()Ljava/util/UUID;
+     597: invokestatic  #219                // Method com/Polarice3/Goety/utils/EntityFinder.getEntityByUuiD:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+     600: astore        4
+     602: aload         4
+     604: ifnull        654
+     607: aload         4
+     609: invokevirtual #225                // Method net/minecraft/world/entity/Entity.isAlive:()Z
+     612: ifeq          654
+     615: aload         4
+     617: invokevirtual #230                // Method net/minecraft/world/entity/Entity.level:()Lnet/minecraft/world/level/Level;
+     620: invokevirtual #152                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     623: aload_1
+     624: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+     627: invokevirtual #152                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     630: if_acmpne     654
+     633: aload_1
+     634: invokevirtual #231                // Method net/minecraft/world/entity/player/Player.isShiftKeyDown:()Z
+     637: ifne          654
+     640: aload_1
+     641: getfield      #234                // Field net/minecraft/world/entity/player/Player.hurtTime:I
+     644: ifgt          654
+     647: aload_1
+     648: invokevirtual #237                // Method net/minecraft/world/entity/player/Player.isAlive:()Z
+     651: ifne          659
+     654: aload_1
+     655: aconst_null
+     656: invokestatic  #238                // Method com/Polarice3/Goety/utils/SEHelper.setCamera:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)V
+     659: aload_3
+     660: invokeinterface #242,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.grudgeList:()Ljava/util/Set;
+     665: invokedynamic #246,  0            // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+     670: invokeinterface #250,  2          // InterfaceMethod java/util/Set.removeIf:(Ljava/util/function/Predicate;)Z
+     675: pop
+     676: aload_3
+     677: invokeinterface #256,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.allyList:()Ljava/util/Set;
+     682: invokedynamic #259,  0            // InvokeDynamic #1:test:()Ljava/util/function/Predicate;
+     687: invokeinterface #250,  2          // InterfaceMethod java/util/Set.removeIf:(Ljava/util/function/Predicate;)Z
+     692: pop
+     693: aload_3
+     694: invokeinterface #94,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSoulEnergy:()I
+     699: ifge          709
+     702: aload_3
+     703: iconst_0
+     704: invokeinterface #260,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setSoulEnergy:(I)V
+     709: aload_3
+     710: invokeinterface #264,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getGrappling:()Lnet/minecraft/world/entity/projectile/Projectile;
+     715: astore        5
+     717: aload         5
+     719: instanceof    #268                // class com/Polarice3/Goety/common/entities/projectiles/VineHook
+     722: ifeq          834
+     725: aload         5
+     727: checkcast     #268                // class com/Polarice3/Goety/common/entities/projectiles/VineHook
+     730: astore        4
+     732: aload         4
+     734: invokevirtual #270                // Method com/Polarice3/Goety/common/entities/projectiles/VineHook.isAttached:()Z
+     737: ifeq          834
+     740: aload         4
+     742: invokevirtual #273                // Method com/Polarice3/Goety/common/entities/projectiles/VineHook.isStaff:()Z
+     745: ifeq          752
+     748: aload_1
+     749: invokevirtual #276                // Method net/minecraft/world/entity/player/Player.resetFallDistance:()V
+     752: aload         4
+     754: invokevirtual #279                // Method com/Polarice3/Goety/common/entities/projectiles/VineHook.position:()Lnet/minecraft/world/phys/Vec3;
+     757: aload_1
+     758: invokevirtual #283                // Method net/minecraft/world/entity/player/Player.getEyePosition:()Lnet/minecraft/world/phys/Vec3;
+     761: invokevirtual #286                // Method net/minecraft/world/phys/Vec3.subtract:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     764: astore        5
+     766: aload         4
+     768: invokevirtual #292                // Method com/Polarice3/Goety/common/entities/projectiles/VineHook.getLength:()F
+     771: fstore        6
+     773: aload         5
+     775: invokevirtual #295                // Method net/minecraft/world/phys/Vec3.length:()D
+     778: dstore        7
+     780: dload         7
+     782: fload         6
+     784: f2d
+     785: dcmpl
+     786: ifle          834
+     789: dload         7
+     791: fload         6
+     793: f2d
+     794: ddiv
+     795: ldc2_w        #299                // double 0.1d
+     798: dmul
+     799: dstore        9
+     801: aload_1
+     802: aload_1
+     803: invokevirtual #301                // Method net/minecraft/world/entity/player/Player.getDeltaMovement:()Lnet/minecraft/world/phys/Vec3;
+     806: aload         5
+     808: dconst_1
+     809: dload         7
+     811: ddiv
+     812: invokevirtual #304                // Method net/minecraft/world/phys/Vec3.scale:(D)Lnet/minecraft/world/phys/Vec3;
+     815: dload         9
+     817: dload         9
+     819: ldc2_w        #308                // double 1.1d
+     822: dmul
+     823: dload         9
+     825: invokevirtual #310                // Method net/minecraft/world/phys/Vec3.multiply:(DDD)Lnet/minecraft/world/phys/Vec3;
+     828: invokevirtual #314                // Method net/minecraft/world/phys/Vec3.add:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     831: invokevirtual #317                // Method net/minecraft/world/entity/player/Player.setDeltaMovement:(Lnet/minecraft/world/phys/Vec3;)V
+     834: aload_1
+     835: invokestatic  #321                // Method com/Polarice3/Goety/utils/MobUtil.isSpellCasting:(Lnet/minecraft/world/entity/LivingEntity;)Z
+     838: ifne          864
+     841: aload_3
+     842: invokeinterface #327,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.maxWarding:()I
+     847: ifle          864
+     850: aload_3
+     851: iconst_0
+     852: invokeinterface #330,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setMaxWarding:(I)V
+     857: aload_3
+     858: iconst_0
+     859: invokeinterface #333,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setWarding:(I)V
+     864: return
+
+  public static boolean canWard(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: aload_0
+       1: invokestatic  #336                // Method com/Polarice3/Goety/utils/ModDamageSource.physicalAttacks:(Lnet/minecraft/world/damagesource/DamageSource;)Z
+       4: ifne          28
+       7: aload_0
+       8: invokevirtual #342                // Method net/minecraft/world/damagesource/DamageSource.getDirectEntity:()Lnet/minecraft/world/entity/Entity;
+      11: instanceof    #348                // class net/minecraft/world/entity/projectile/AbstractArrow
+      14: ifne          28
+      17: aload_0
+      18: invokevirtual #350                // Method net/minecraft/world/damagesource/DamageSource.getEntity:()Lnet/minecraft/world/entity/Entity;
+      21: ifnull        28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+
+  public static void onLivingAttack(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #352                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+       9: ifeq          48
+      12: aload_1
+      13: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+      16: astore_2
+      17: aload_2
+      18: invokestatic  #357                // Method com/Polarice3/Goety/utils/SEHelper.getWardingLeft:(Lnet/minecraft/world/entity/player/Player;)I
+      21: ifle          48
+      24: aload_0
+      25: invokevirtual #360                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      28: invokestatic  #364                // Method canWard:(Lnet/minecraft/world/damagesource/DamageSource;)Z
+      31: ifeq          48
+      34: aload_2
+      35: aload_0
+      36: invokevirtual #369                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getAmount:()F
+      39: f2i
+      40: invokestatic  #372                // Method com/Polarice3/Goety/utils/SEHelper.damageWarding:(Lnet/minecraft/world/entity/player/Player;I)V
+      43: aload_0
+      44: iconst_1
+      45: invokevirtual #375                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.setCanceled:(Z)V
+      48: return
+
+  public static void onLivingHurt(net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #352                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+       9: ifeq          46
+      12: aload_1
+      13: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+      16: astore_2
+      17: aload_2
+      18: invokestatic  #357                // Method com/Polarice3/Goety/utils/SEHelper.getWardingLeft:(Lnet/minecraft/world/entity/player/Player;)I
+      21: ifle          46
+      24: aload_0
+      25: invokevirtual #360                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      28: invokestatic  #364                // Method canWard:(Lnet/minecraft/world/damagesource/DamageSource;)Z
+      31: ifne          46
+      34: aload_0
+      35: aload_0
+      36: invokevirtual #369                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.getAmount:()F
+      39: ldc_w         #378                // float 0.96f
+      42: fmul
+      43: invokevirtual #379                // Method net/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent.setAmount:(F)V
+      46: return
+
+  public static void onPlayerEntersWorld(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedInEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #383                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedInEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+       7: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+      10: ifne          21
+      13: aload_0
+      14: invokevirtual #383                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedInEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      17: aconst_null
+      18: invokestatic  #238                // Method com/Polarice3/Goety/utils/SEHelper.setCamera:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)V
+      21: return
+
+  public static void onPlayerLeavesWorld(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerLoggedOutEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #7                  // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedOutEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+       7: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+      10: ifne          21
+      13: aload_0
+      14: invokevirtual #7                  // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedOutEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      17: aconst_null
+      18: invokestatic  #238                // Method com/Polarice3/Goety/utils/SEHelper.setCamera:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)V
+      21: return
+
+  public static void onPlayerChangeDimensions(net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerChangedDimensionEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #386                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerChangedDimensionEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+       7: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+      10: ifne          21
+      13: aload_0
+      14: invokevirtual #386                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerChangedDimensionEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      17: aconst_null
+      18: invokestatic  #238                // Method com/Polarice3/Goety/utils/SEHelper.setCamera:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)V
+      21: return
+
+  public static void onPlayerStopTracking(net.neoforged.neoforge.event.entity.player.PlayerEvent$StopTracking);
+    Code:
+       0: aload_0
+       1: invokevirtual #389                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$StopTracking.getEntity:()Lnet/minecraft/world/entity/player/Player;
+       4: invokestatic  #28                 // Method com/Polarice3/Goety/utils/SEHelper.getCapability:(Lnet/minecraft/world/entity/player/Player;)Lcom/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy;
+       7: astore_1
+       8: aload_0
+       9: invokevirtual #389                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$StopTracking.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      12: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+      15: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+      18: ifne          56
+      21: aload_1
+      22: invokeinterface #215,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getCameraUUID:()Ljava/util/UUID;
+      27: ifnull        56
+      30: aload_1
+      31: invokeinterface #215,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getCameraUUID:()Ljava/util/UUID;
+      36: invokestatic  #219                // Method com/Polarice3/Goety/utils/EntityFinder.getEntityByUuiD:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      39: astore_2
+      40: aload_2
+      41: aload_0
+      42: invokevirtual #392                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$StopTracking.getTarget:()Lnet/minecraft/world/entity/Entity;
+      45: if_acmpne     56
+      48: aload_0
+      49: invokevirtual #389                // Method net/neoforged/neoforge/event/entity/player/PlayerEvent$StopTracking.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      52: aconst_null
+      53: invokestatic  #238                // Method com/Polarice3/Goety/utils/SEHelper.setCamera:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;)V
+      56: return
+
+  public static void onLivingInteract(net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$EntityInteract);
+    Code:
+       0: aload_0
+       1: invokevirtual #395                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getLevel:()Lnet/minecraft/world/level/Level;
+       4: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+       7: ifne          74
+      10: aload_0
+      11: invokevirtual #400                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getItemStack:()Lnet/minecraft/world/item/ItemStack;
+      14: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      17: instanceof    #410                // class com/Polarice3/Goety/common/items/magic/GrudgeGrimoire
+      20: ifeq          74
+      23: aload_0
+      24: invokevirtual #412                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getTarget:()Lnet/minecraft/world/entity/Entity;
+      27: instanceof    #413                // class net/minecraft/world/item/trading/Merchant
+      30: ifeq          74
+      33: aload_0
+      34: invokevirtual #412                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getTarget:()Lnet/minecraft/world/entity/Entity;
+      37: astore_2
+      38: aload_2
+      39: instanceof    #415                // class net/minecraft/world/entity/LivingEntity
+      42: ifeq          74
+      45: aload_2
+      46: checkcast     #415                // class net/minecraft/world/entity/LivingEntity
+      49: astore_1
+      50: aload_0
+      51: invokevirtual #400                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getItemStack:()Lnet/minecraft/world/item/ItemStack;
+      54: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      57: aload_0
+      58: invokevirtual #400                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getItemStack:()Lnet/minecraft/world/item/ItemStack;
+      61: aload_0
+      62: invokevirtual #417                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getEntity:()Lnet/minecraft/world/entity/player/Player;
+      65: aload_1
+      66: aload_0
+      67: invokevirtual #418                // Method net/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract.getHand:()Lnet/minecraft/world/InteractionHand;
+      70: invokevirtual #422                // Method net/minecraft/world/item/Item.interactLivingEntity:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;
+      73: pop
+      74: return
+
+  public static void onLivingDeathEvent(net.neoforged.neoforge.event.entity.living.LivingDeathEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+       4: invokevirtual #350                // Method net/minecraft/world/damagesource/DamageSource.getEntity:()Lnet/minecraft/world/entity/Entity;
+       7: astore_1
+       8: aload_0
+       9: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      12: invokevirtual #342                // Method net/minecraft/world/damagesource/DamageSource.getDirectEntity:()Lnet/minecraft/world/entity/Entity;
+      15: astore_2
+      16: aload_0
+      17: invokevirtual #431                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      20: astore_3
+      21: aload_3
+      22: instanceof    #415                // class net/minecraft/world/entity/LivingEntity
+      25: ifeq          485
+      28: aload_3
+      29: checkcast     #415                // class net/minecraft/world/entity/LivingEntity
+      32: astore        4
+      34: aload_1
+      35: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+      38: ifeq          108
+      41: aload_1
+      42: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+      45: astore        5
+      47: aload         5
+      49: instanceof    #432                // class net/neoforged/neoforge/common/util/FakePlayer
+      52: ifne          108
+      55: aload_2
+      56: instanceof    #434                // class com/Polarice3/Goety/common/entities/projectiles/Fangs
+      59: ifeq          97
+      62: aload_2
+      63: checkcast     #434                // class com/Polarice3/Goety/common/entities/projectiles/Fangs
+      66: astore        6
+      68: aload_2
+      69: checkcast     #434                // class com/Polarice3/Goety/common/entities/projectiles/Fangs
+      72: invokevirtual #436                // Method com/Polarice3/Goety/common/entities/projectiles/Fangs.isTotemSpawned:()Z
+      75: ifeq          97
+      78: aload         5
+      80: aload         4
+      82: aload         6
+      84: invokevirtual #439                // Method com/Polarice3/Goety/common/entities/projectiles/Fangs.getSoulEater:()I
+      87: aload_0
+      88: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      91: invokestatic  #442                // Method com/Polarice3/Goety/utils/SEHelper.rawHandleKill:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;ILnet/minecraft/world/damagesource/DamageSource;)V
+      94: goto          108
+      97: aload         5
+      99: aload         4
+     101: aload_0
+     102: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+     105: invokestatic  #446                // Method com/Polarice3/Goety/utils/SEHelper.handleKill:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)V
+     108: aload_1
+     109: instanceof    #415                // class net/minecraft/world/entity/LivingEntity
+     112: ifeq          157
+     115: aload_1
+     116: checkcast     #415                // class net/minecraft/world/entity/LivingEntity
+     119: astore        7
+     121: aload         7
+     123: instanceof    #450                // class com/Polarice3/Goety/api/entities/ally/illager/ICharmUser
+     126: ifeq          157
+     129: aload         7
+     131: checkcast     #450                // class com/Polarice3/Goety/api/entities/ally/illager/ICharmUser
+     134: astore        6
+     136: aload         6
+     138: invokeinterface #452,  1          // InterfaceMethod com/Polarice3/Goety/api/entities/ally/illager/ICharmUser.getCharm:()Lnet/minecraft/world/item/ItemStack;
+     143: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+     146: instanceof    #455                // class com/Polarice3/Goety/api/items/magic/ISoulContainer
+     149: ifeq          157
+     152: aload         7
+     154: goto          158
+     157: aconst_null
+     158: astore        5
+     160: aload_1
+     161: invokestatic  #457                // Method com/Polarice3/Goety/utils/MobUtil.getOwner:(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/LivingEntity;
+     164: astore        6
+     166: aconst_null
+     167: astore        7
+     169: aload         6
+     171: ifnull        219
+     174: aload         6
+     176: invokestatic  #457                // Method com/Polarice3/Goety/utils/MobUtil.getOwner:(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/LivingEntity;
+     179: astore        9
+     181: aload         9
+     183: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+     186: ifeq          200
+     189: aload         9
+     191: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+     194: astore        8
+     196: aload         8
+     198: astore        7
+     200: aload         6
+     202: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+     205: ifeq          219
+     208: aload         6
+     210: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+     213: astore        8
+     215: aload         8
+     217: astore        7
+     219: aload         7
+     221: ifnull        321
+     224: getstatic     #461                // Field com/Polarice3/Goety/config/MobsConfig.ServantsAlwaysGiveSE:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     227: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     230: checkcast     #473                // class java/lang/Boolean
+     233: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     236: ifne          289
+     239: aload         7
+     241: invokestatic  #478                // Method com/Polarice3/Goety/utils/CuriosFinder.hasDarkRobe:(Lnet/minecraft/world/entity/LivingEntity;)Z
+     244: ifne          289
+     247: aload         7
+     249: invokestatic  #483                // Method com/Polarice3/Goety/utils/CuriosFinder.hasUndeadSet:(Lnet/minecraft/world/entity/LivingEntity;)Z
+     252: ifne          289
+     255: aload         6
+     257: getstatic     #486                // Field com/Polarice3/Goety/common/items/armor/ModArmorMaterials.BLACK_IRON:Lnet/minecraft/core/Holder;
+     260: invokestatic  #492                // Method com/Polarice3/Goety/utils/ItemHelper.armorSet:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/core/Holder;)Z
+     263: ifne          289
+     266: aload         7
+     268: getstatic     #498                // Field com/Polarice3/Goety/common/items/armor/ModArmorMaterials.DARK:Lnet/minecraft/core/Holder;
+     271: invokestatic  #492                // Method com/Polarice3/Goety/utils/ItemHelper.armorSet:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/core/Holder;)Z
+     274: ifne          289
+     277: aload_1
+     278: instanceof    #501                // class com/Polarice3/Goety/common/entities/ally/illager/raider/RaiderServant
+     281: ifne          289
+     284: aload         5
+     286: ifnull        337
+     289: aload         7
+     291: instanceof    #432                // class net/neoforged/neoforge/common/util/FakePlayer
+     294: ifne          337
+     297: aload         5
+     299: ifnull        307
+     302: aload         5
+     304: goto          309
+     307: aload         7
+     309: aload         4
+     311: aload_0
+     312: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+     315: invokestatic  #446                // Method com/Polarice3/Goety/utils/SEHelper.handleKill:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)V
+     318: goto          337
+     321: aload         5
+     323: ifnull        337
+     326: aload         5
+     328: aload         4
+     330: aload_0
+     331: invokevirtual #428                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+     334: invokestatic  #446                // Method com/Polarice3/Goety/utils/SEHelper.handleKill:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/damagesource/DamageSource;)V
+     337: aload         4
+     339: aload_1
+     340: if_acmpeq     387
+     343: aload_1
+     344: instanceof    #415                // class net/minecraft/world/entity/LivingEntity
+     347: ifeq          387
+     350: aload         4
+     352: invokedynamic #503,  0            // InvokeDynamic #2:test:()Ljava/util/function/Predicate;
+     357: invokestatic  #504                // Method com/Polarice3/Goety/utils/CuriosFinder.hasCurio:(Lnet/minecraft/world/entity/LivingEntity;Ljava/util/function/Predicate;)Z
+     360: ifeq          387
+     363: aload         4
+     365: invokedynamic #508,  0            // InvokeDynamic #3:test:()Ljava/util/function/Predicate;
+     370: invokestatic  #509                // Method com/Polarice3/Goety/utils/CuriosFinder.findCurio:(Lnet/minecraft/world/entity/LivingEntity;Ljava/util/function/Predicate;)Lnet/minecraft/world/item/ItemStack;
+     373: astore        8
+     375: aload         8
+     377: aload         4
+     379: invokestatic  #513                // Method com/Polarice3/Goety/utils/SEHelper.getSoulGiven:(Lnet/minecraft/world/entity/LivingEntity;)I
+     382: iconst_2
+     383: imul
+     384: invokestatic  #517                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.increaseSouls:(Lnet/minecraft/world/item/ItemStack;I)V
+     387: aload         4
+     389: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+     392: ifeq          410
+     395: getstatic     #523                // Field com/Polarice3/Goety/config/MainConfig.TotemUndying:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     398: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     401: checkcast     #473                // class java/lang/Boolean
+     404: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     407: ifne          485
+     410: aload         4
+     412: invokevirtual #528                // Method net/minecraft/world/entity/LivingEntity.getMainHandItem:()Lnet/minecraft/world/item/ItemStack;
+     415: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+     418: instanceof    #518                // class com/Polarice3/Goety/api/items/magic/ITotem
+     421: ifeq          449
+     424: aload         4
+     426: invokevirtual #528                // Method net/minecraft/world/entity/LivingEntity.getMainHandItem:()Lnet/minecraft/world/item/ItemStack;
+     429: astore        8
+     431: aload         8
+     433: aload         4
+     435: invokestatic  #531                // Method revive:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;)Z
+     438: ifeq          446
+     441: aload_0
+     442: iconst_1
+     443: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+     446: goto          485
+     449: aload         4
+     451: invokevirtual #536                // Method net/minecraft/world/entity/LivingEntity.getOffhandItem:()Lnet/minecraft/world/item/ItemStack;
+     454: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+     457: instanceof    #518                // class com/Polarice3/Goety/api/items/magic/ITotem
+     460: ifeq          485
+     463: aload         4
+     465: invokevirtual #536                // Method net/minecraft/world/entity/LivingEntity.getOffhandItem:()Lnet/minecraft/world/item/ItemStack;
+     468: astore        8
+     470: aload         8
+     472: aload         4
+     474: invokestatic  #531                // Method revive:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;)Z
+     477: ifeq          485
+     480: aload_0
+     481: iconst_1
+     482: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+     485: aload_3
+     486: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+     489: ifeq          1510
+     492: aload_3
+     493: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+     496: astore        4
+     498: aload_1
+     499: aload         4
+     501: invokestatic  #539                // Method bindArcaCompass:(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/player/Player;)V
+     504: aload         4
+     506: invokestatic  #28                 // Method com/Polarice3/Goety/utils/SEHelper.getCapability:(Lnet/minecraft/world/entity/player/Player;)Lcom/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy;
+     509: astore        5
+     511: getstatic     #543                // Field com/Polarice3/Goety/config/MainConfig.LichArcaRemove:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     514: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     517: checkcast     #473                // class java/lang/Boolean
+     520: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     523: ifeq          560
+     526: aload         5
+     528: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     533: ifeq          546
+     536: aload         5
+     538: invokeinterface #144,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlock:()Lnet/minecraft/core/BlockPos;
+     543: ifnonnull     560
+     546: aload         4
+     548: invokestatic  #546                // Method com/Polarice3/Goety/utils/LichdomHelper.isLich:(Lnet/minecraft/world/entity/player/Player;)Z
+     551: ifeq          560
+     554: aload         4
+     556: iconst_0
+     557: invokestatic  #552                // Method com/Polarice3/Goety/utils/LichdomHelper.setLich:(Lnet/minecraft/world/entity/player/Player;Z)V
+     560: aload_1
+     561: instanceof    #556                // class com/Polarice3/Goety/common/entities/hostile/Wight
+     564: ifeq          640
+     567: aload_1
+     568: checkcast     #556                // class com/Polarice3/Goety/common/entities/hostile/Wight
+     571: astore        6
+     573: aload         6
+     575: invokevirtual #558                // Method com/Polarice3/Goety/common/entities/hostile/Wight.level:()Lnet/minecraft/world/level/Level;
+     578: astore        8
+     580: aload         8
+     582: instanceof    #155                // class net/minecraft/server/level/ServerLevel
+     585: ifeq          640
+     588: aload         8
+     590: checkcast     #155                // class net/minecraft/server/level/ServerLevel
+     593: astore        7
+     595: aload         4
+     597: sipush        1000
+     600: invokestatic  #559                // Method com/Polarice3/Goety/utils/SEHelper.decreaseSoulsNoDiscount:(Lnet/minecraft/world/entity/player/Player;I)V
+     603: ldc_w         #562                // float 50.0f
+     606: fconst_0
+     607: aload         4
+     609: invokestatic  #563                // Method com/Polarice3/Goety/utils/SEHelper.getSoulAmountInt:(Lnet/minecraft/world/entity/player/Player;)I
+     612: i2f
+     613: invokestatic  #566                // Method java/lang/Math.min:(FF)F
+     616: ldc_w         #572                // float 1000.0f
+     619: fdiv
+     620: fmul
+     621: fstore        8
+     623: aload         6
+     625: fload         8
+     627: invokevirtual #573                // Method com/Polarice3/Goety/common/entities/hostile/Wight.heal:(F)V
+     630: aload         7
+     632: getstatic     #576                // Field net/minecraft/core/particles/ParticleTypes.SCULK_SOUL:Lnet/minecraft/core/particles/SimpleParticleType;
+     635: aload         6
+     637: invokestatic  #579                // Method com/Polarice3/Goety/utils/ServerParticleUtil.addParticlesAroundMiddleSelf:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/world/entity/Entity;)V
+     640: aload_1
+     641: instanceof    #585                // class net/minecraft/world/entity/monster/AbstractIllager
+     644: ifeq          677
+     647: aload         5
+     649: aload         5
+     651: invokeinterface #587,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getRestPeriod:()I
+     656: getstatic     #589                // Field com/Polarice3/Goety/config/MobsConfig.IllagerAssaultRestDeath:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     659: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     662: checkcast     #592                // class java/lang/Integer
+     665: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+     668: invokestatic  #597                // Method com/Polarice3/Goety/utils/MathHelper.minecraftDayToTicks:(I)I
+     671: iadd
+     672: invokeinterface #602,  2          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.setRestPeriod:(I)V
+     677: aload         5
+     679: invokeinterface #89,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSEActive:()Z
+     684: ifeq          1375
+     687: aload         5
+     689: invokeinterface #144,  1          // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getArcaBlock:()Lnet/minecraft/core/BlockPos;
+     694: ifnull        1510
+     697: getstatic     #605                // Field com/Polarice3/Goety/config/MainConfig.ArcaUndying:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     700: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     703: checkcast     #473                // class java/lang/Boolean
+     706: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     709: ifne          735
+     712: getstatic     #608                // Field com/Polarice3/Goety/config/MainConfig.ArcaLichUndying:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     715: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     718: checkcast     #473                // class java/lang/Boolean
+     721: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     724: ifeq          1510
+     727: aload         4
+     729: invokestatic  #546                // Method com/Polarice3/Goety/utils/LichdomHelper.isLich:(Lnet/minecraft/world/entity/player/Player;)Z
+     732: ifeq          1510
+     735: aload         4
+     737: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+     740: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+     743: ifne          1510
+     746: aload         4
+     748: invokestatic  #546                // Method com/Polarice3/Goety/utils/LichdomHelper.isLich:(Lnet/minecraft/world/entity/player/Player;)Z
+     751: ifeq          1224
+     754: getstatic     #611                // Field com/Polarice3/Goety/config/MainConfig.LichNoSERemove:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     757: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     760: checkcast     #473                // class java/lang/Boolean
+     763: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     766: ifeq          1067
+     769: aload         5
+     771: invokeinterface #94,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSoulEnergy:()I
+     776: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     779: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     782: checkcast     #592                // class java/lang/Integer
+     785: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+     788: if_icmplt     900
+     791: aload         4
+     793: invokestatic  #617                // Method com/Polarice3/Goety/utils/SEHelper.teleportToArca:(Lnet/minecraft/world/entity/player/Player;)Z
+     796: pop
+     797: aload         4
+     799: fconst_1
+     800: invokevirtual #620                // Method net/minecraft/world/entity/player/Player.setHealth:(F)V
+     803: aload         4
+     805: invokevirtual #623                // Method net/minecraft/world/entity/player/Player.removeAllEffects:()Z
+     808: pop
+     809: aload         4
+     811: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+     814: dup
+     815: getstatic     #626                // Field net/minecraft/world/effect/MobEffects.ABSORPTION:Lnet/minecraft/core/Holder;
+     818: bipush        100
+     820: iconst_1
+     821: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+     824: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     827: pop
+     828: aload         4
+     830: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+     833: dup
+     834: getstatic     #634                // Field net/minecraft/world/effect/MobEffects.FIRE_RESISTANCE:Lnet/minecraft/core/Holder;
+     837: sipush        800
+     840: iconst_0
+     841: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+     844: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     847: pop
+     848: aload         4
+     850: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+     853: fconst_1
+     854: fconst_1
+     855: invokevirtual #643                // Method net/minecraft/world/entity/player/Player.playSound:(Lnet/minecraft/sounds/SoundEvent;FF)V
+     858: aload         4
+     860: new           #647                // class com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket
+     863: dup
+     864: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+     867: fconst_1
+     868: fconst_1
+     869: invokespecial #649                // Method com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket."<init>":(Lnet/minecraft/sounds/SoundEvent;FF)V
+     872: invokestatic  #651                // Method com/Polarice3/Goety/common/network/ModNetwork.sendTo:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/Object;)V
+     875: aload         4
+     877: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     880: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     883: checkcast     #592                // class java/lang/Integer
+     886: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+     889: invokestatic  #559                // Method com/Polarice3/Goety/utils/SEHelper.decreaseSoulsNoDiscount:(Lnet/minecraft/world/entity/player/Player;I)V
+     892: aload_0
+     893: iconst_1
+     894: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+     897: goto          1510
+     900: getstatic     #657                // Field com/Polarice3/Goety/config/MainConfig.LichModeSounds:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+     903: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+     906: checkcast     #473                // class java/lang/Boolean
+     909: invokevirtual #475                // Method java/lang/Boolean.booleanValue:()Z
+     912: ifeq          966
+     915: aload         4
+     917: invokevirtual #660                // Method net/minecraft/world/entity/player/Player.position:()Lnet/minecraft/world/phys/Vec3;
+     920: astore        6
+     922: aload         4
+     924: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+     927: aconst_null
+     928: aload         6
+     930: getfield      #661                // Field net/minecraft/world/phys/Vec3.x:D
+     933: aload         6
+     935: getfield      #665                // Field net/minecraft/world/phys/Vec3.y:D
+     938: aload         6
+     940: getfield      #668                // Field net/minecraft/world/phys/Vec3.z:D
+     943: getstatic     #671                // Field com/Polarice3/Goety/init/ModSounds.LICH_DEATH:Lnet/neoforged/neoforge/registries/DeferredHolder;
+     946: invokevirtual #676                // Method net/neoforged/neoforge/registries/DeferredHolder.get:()Ljava/lang/Object;
+     949: checkcast     #679                // class net/minecraft/sounds/SoundEvent
+     952: aload         4
+     954: invokevirtual #681                // Method net/minecraft/world/entity/player/Player.getSoundSource:()Lnet/minecraft/sounds/SoundSource;
+     957: fconst_1
+     958: aload         4
+     960: invokevirtual #685                // Method net/minecraft/world/entity/player/Player.getVoicePitch:()F
+     963: invokevirtual #688                // Method net/minecraft/world/level/Level.playSound:(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+     966: aload         4
+     968: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+     971: astore        7
+     973: aload         7
+     975: instanceof    #155                // class net/minecraft/server/level/ServerLevel
+     978: ifeq          1050
+     981: aload         7
+     983: checkcast     #155                // class net/minecraft/server/level/ServerLevel
+     986: astore        6
+     988: new           #691                // class com/Polarice3/Goety/utils/ColorUtil
+     991: dup
+     992: ldc_w         #693                // int 3597334
+     995: invokespecial #694                // Method com/Polarice3/Goety/utils/ColorUtil."<init>":(I)V
+     998: astore        7
+    1000: aload         6
+    1002: new           #696                // class com/Polarice3/Goety/client/particles/LichShockwaveParticleOption
+    1005: dup
+    1006: aload         7
+    1008: ldc_w         #698                // float 40.0f
+    1011: ldc_w         #699                // float 20.0f
+    1014: iconst_1
+    1015: bipush        100
+    1017: invokespecial #700                // Method com/Polarice3/Goety/client/particles/LichShockwaveParticleOption."<init>":(Lcom/Polarice3/Goety/utils/ColorUtil;FFII)V
+    1020: aload         4
+    1022: invokevirtual #703                // Method net/minecraft/world/entity/player/Player.getX:()D
+    1025: aload         4
+    1027: invokevirtual #705                // Method net/minecraft/world/entity/player/Player.getY:()D
+    1030: ldc2_w        #181                // double 0.5d
+    1033: dadd
+    1034: aload         4
+    1036: invokevirtual #707                // Method net/minecraft/world/entity/player/Player.getZ:()D
+    1039: iconst_0
+    1040: dconst_0
+    1041: dconst_0
+    1042: dconst_0
+    1043: ldc2_w        #181                // double 0.5d
+    1046: invokevirtual #203                // Method net/minecraft/server/level/ServerLevel.sendParticles:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+    1049: pop
+    1050: aload         4
+    1052: invokestatic  #546                // Method com/Polarice3/Goety/utils/LichdomHelper.isLich:(Lnet/minecraft/world/entity/player/Player;)Z
+    1055: ifeq          1510
+    1058: aload         4
+    1060: iconst_0
+    1061: invokestatic  #552                // Method com/Polarice3/Goety/utils/LichdomHelper.setLich:(Lnet/minecraft/world/entity/player/Player;Z)V
+    1064: goto          1510
+    1067: aload         4
+    1069: invokestatic  #617                // Method com/Polarice3/Goety/utils/SEHelper.teleportToArca:(Lnet/minecraft/world/entity/player/Player;)Z
+    1072: pop
+    1073: aload         4
+    1075: fconst_1
+    1076: invokevirtual #620                // Method net/minecraft/world/entity/player/Player.setHealth:(F)V
+    1079: aload         4
+    1081: invokevirtual #623                // Method net/minecraft/world/entity/player/Player.removeAllEffects:()Z
+    1084: pop
+    1085: aload         5
+    1087: invokeinterface #94,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSoulEnergy:()I
+    1092: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+    1095: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+    1098: checkcast     #592                // class java/lang/Integer
+    1101: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+    1104: if_icmplt     1149
+    1107: aload         4
+    1109: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1112: dup
+    1113: getstatic     #626                // Field net/minecraft/world/effect/MobEffects.ABSORPTION:Lnet/minecraft/core/Holder;
+    1116: bipush        100
+    1118: iconst_1
+    1119: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1122: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1125: pop
+    1126: aload         4
+    1128: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1131: dup
+    1132: getstatic     #634                // Field net/minecraft/world/effect/MobEffects.FIRE_RESISTANCE:Lnet/minecraft/core/Holder;
+    1135: sipush        800
+    1138: iconst_0
+    1139: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1142: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1145: pop
+    1146: goto          1172
+    1149: aload         4
+    1151: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1154: dup
+    1155: getstatic     #106                // Field com/Polarice3/Goety/common/effects/GoetyEffects.SOUL_HUNGER:Lnet/neoforged/neoforge/registries/DeferredHolder;
+    1158: iconst_2
+    1159: invokestatic  #709                // Method com/Polarice3/Goety/utils/MathHelper.minutesToTicks:(I)I
+    1162: iconst_4
+    1163: iconst_0
+    1164: iconst_0
+    1165: invokespecial #712                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;IIZZ)V
+    1168: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1171: pop
+    1172: aload         4
+    1174: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+    1177: fconst_1
+    1178: fconst_1
+    1179: invokevirtual #643                // Method net/minecraft/world/entity/player/Player.playSound:(Lnet/minecraft/sounds/SoundEvent;FF)V
+    1182: aload         4
+    1184: new           #647                // class com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket
+    1187: dup
+    1188: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+    1191: fconst_1
+    1192: fconst_1
+    1193: invokespecial #649                // Method com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket."<init>":(Lnet/minecraft/sounds/SoundEvent;FF)V
+    1196: invokestatic  #651                // Method com/Polarice3/Goety/common/network/ModNetwork.sendTo:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/Object;)V
+    1199: aload         4
+    1201: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+    1204: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+    1207: checkcast     #592                // class java/lang/Integer
+    1210: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+    1213: invokestatic  #559                // Method com/Polarice3/Goety/utils/SEHelper.decreaseSoulsNoDiscount:(Lnet/minecraft/world/entity/player/Player;I)V
+    1216: aload_0
+    1217: iconst_1
+    1218: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+    1221: goto          1510
+    1224: aload         5
+    1226: invokeinterface #94,  1           // InterfaceMethod com/Polarice3/Goety/common/capabilities/soulenergy/ISoulEnergy.getSoulEnergy:()I
+    1231: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+    1234: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+    1237: checkcast     #592                // class java/lang/Integer
+    1240: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+    1243: if_icmplt     1510
+    1246: aload         4
+    1248: invokestatic  #617                // Method com/Polarice3/Goety/utils/SEHelper.teleportToArca:(Lnet/minecraft/world/entity/player/Player;)Z
+    1251: pop
+    1252: aload         4
+    1254: fconst_1
+    1255: invokevirtual #620                // Method net/minecraft/world/entity/player/Player.setHealth:(F)V
+    1258: aload         4
+    1260: invokevirtual #623                // Method net/minecraft/world/entity/player/Player.removeAllEffects:()Z
+    1263: pop
+    1264: aload         4
+    1266: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1269: dup
+    1270: getstatic     #715                // Field net/minecraft/world/effect/MobEffects.REGENERATION:Lnet/minecraft/core/Holder;
+    1273: sipush        900
+    1276: iconst_1
+    1277: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1280: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1283: pop
+    1284: aload         4
+    1286: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1289: dup
+    1290: getstatic     #626                // Field net/minecraft/world/effect/MobEffects.ABSORPTION:Lnet/minecraft/core/Holder;
+    1293: bipush        100
+    1295: iconst_1
+    1296: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1299: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1302: pop
+    1303: aload         4
+    1305: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1308: dup
+    1309: getstatic     #634                // Field net/minecraft/world/effect/MobEffects.FIRE_RESISTANCE:Lnet/minecraft/core/Holder;
+    1312: sipush        800
+    1315: iconst_0
+    1316: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1319: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1322: pop
+    1323: aload         4
+    1325: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+    1328: fconst_1
+    1329: fconst_1
+    1330: invokevirtual #643                // Method net/minecraft/world/entity/player/Player.playSound:(Lnet/minecraft/sounds/SoundEvent;FF)V
+    1333: aload         4
+    1335: new           #647                // class com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket
+    1338: dup
+    1339: getstatic     #637                // Field net/minecraft/sounds/SoundEvents.WITHER_DEATH:Lnet/minecraft/sounds/SoundEvent;
+    1342: fconst_1
+    1343: fconst_1
+    1344: invokespecial #649                // Method com/Polarice3/Goety/common/network/server/SPlayPlayerSoundPacket."<init>":(Lnet/minecraft/sounds/SoundEvent;FF)V
+    1347: invokestatic  #651                // Method com/Polarice3/Goety/common/network/ModNetwork.sendTo:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/Object;)V
+    1350: aload         4
+    1352: getstatic     #614                // Field com/Polarice3/Goety/config/MainConfig.MaxSouls:Lnet/neoforged/neoforge/common/ModConfigSpec$ConfigValue;
+    1355: invokevirtual #467                // Method net/neoforged/neoforge/common/ModConfigSpec$ConfigValue.get:()Ljava/lang/Object;
+    1358: checkcast     #592                // class java/lang/Integer
+    1361: invokevirtual #594                // Method java/lang/Integer.intValue:()I
+    1364: invokestatic  #559                // Method com/Polarice3/Goety/utils/SEHelper.decreaseSoulsNoDiscount:(Lnet/minecraft/world/entity/player/Player;I)V
+    1367: aload_0
+    1368: iconst_1
+    1369: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+    1372: goto          1510
+    1375: aload         4
+    1377: invokestatic  #718                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.UndyingEffect:(Lnet/minecraft/world/entity/player/Player;)Z
+    1380: ifeq          1510
+    1383: aload         4
+    1385: invokevirtual #22                 // Method net/minecraft/world/entity/player/Player.level:()Lnet/minecraft/world/level/Level;
+    1388: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+    1391: ifne          1505
+    1394: aload         4
+    1396: fconst_1
+    1397: invokevirtual #620                // Method net/minecraft/world/entity/player/Player.setHealth:(F)V
+    1400: aload         4
+    1402: invokevirtual #623                // Method net/minecraft/world/entity/player/Player.removeAllEffects:()Z
+    1405: pop
+    1406: aload         4
+    1408: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1411: dup
+    1412: getstatic     #715                // Field net/minecraft/world/effect/MobEffects.REGENERATION:Lnet/minecraft/core/Holder;
+    1415: sipush        900
+    1418: iconst_1
+    1419: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1422: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1425: pop
+    1426: aload         4
+    1428: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1431: dup
+    1432: getstatic     #626                // Field net/minecraft/world/effect/MobEffects.ABSORPTION:Lnet/minecraft/core/Holder;
+    1435: bipush        100
+    1437: iconst_1
+    1438: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1441: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1444: pop
+    1445: aload         4
+    1447: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+    1450: dup
+    1451: getstatic     #634                // Field net/minecraft/world/effect/MobEffects.FIRE_RESISTANCE:Lnet/minecraft/core/Holder;
+    1454: sipush        800
+    1457: iconst_0
+    1458: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+    1461: invokevirtual #115                // Method net/minecraft/world/entity/player/Player.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+    1464: pop
+    1465: aload         4
+    1467: new           #721                // class com/Polarice3/Goety/common/network/server/TotemDeathPacket
+    1470: dup
+    1471: aload         4
+    1473: invokevirtual #723                // Method net/minecraft/world/entity/player/Player.getUUID:()Ljava/util/UUID;
+    1476: invokespecial #726                // Method com/Polarice3/Goety/common/network/server/TotemDeathPacket."<init>":(Ljava/util/UUID;)V
+    1479: invokestatic  #651                // Method com/Polarice3/Goety/common/network/ModNetwork.sendTo:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/Object;)V
+    1482: aload         4
+    1484: aload         4
+    1486: invokestatic  #729                // Method com/Polarice3/Goety/utils/TotemFinder.FindTotem:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+    1489: invokestatic  #735                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.currentSouls:(Lnet/minecraft/world/item/ItemStack;)I
+    1492: ineg
+    1493: invokestatic  #739                // Method com/Polarice3/Goety/utils/SEHelper.sendSoulChange:(Lnet/minecraft/world/entity/player/Player;I)V
+    1496: aload         4
+    1498: invokestatic  #729                // Method com/Polarice3/Goety/utils/TotemFinder.FindTotem:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+    1501: iconst_0
+    1502: invokestatic  #742                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.setSoulsamount:(Lnet/minecraft/world/item/ItemStack;I)V
+    1505: aload_0
+    1506: iconst_1
+    1507: invokevirtual #535                // Method net/neoforged/neoforge/event/entity/living/LivingDeathEvent.setCanceled:(Z)V
+    1510: return
+
+  public static boolean revive(net.minecraft.world.item.ItemStack, net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: invokevirtual #745                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+       4: ifne          202
+       7: aload_0
+       8: invokestatic  #748                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.tag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+      11: astore_2
+      12: aload_2
+      13: invokevirtual #752                // Method net/minecraft/nbt/CompoundTag.isEmpty:()Z
+      16: ifne          202
+      19: aload_2
+      20: ldc_w         #755                // String Souls
+      23: invokevirtual #757                // Method net/minecraft/nbt/CompoundTag.getInt:(Ljava/lang/String;)I
+      26: invokestatic  #761                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.maxSouls:()I
+      29: if_icmpne     202
+      32: aload_1
+      33: invokevirtual #764                // Method net/minecraft/world/entity/LivingEntity.level:()Lnet/minecraft/world/level/Level;
+      36: getfield      #98                 // Field net/minecraft/world/level/Level.isClientSide:Z
+      39: ifne          200
+      42: aload_1
+      43: fconst_1
+      44: invokevirtual #765                // Method net/minecraft/world/entity/LivingEntity.setHealth:(F)V
+      47: aload_1
+      48: invokevirtual #766                // Method net/minecraft/world/entity/LivingEntity.removeAllEffects:()Z
+      51: pop
+      52: aload_1
+      53: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+      56: dup
+      57: getstatic     #715                // Field net/minecraft/world/effect/MobEffects.REGENERATION:Lnet/minecraft/core/Holder;
+      60: sipush        900
+      63: iconst_1
+      64: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+      67: invokevirtual #767                // Method net/minecraft/world/entity/LivingEntity.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      70: pop
+      71: aload_1
+      72: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+      75: dup
+      76: getstatic     #626                // Field net/minecraft/world/effect/MobEffects.ABSORPTION:Lnet/minecraft/core/Holder;
+      79: bipush        100
+      81: iconst_1
+      82: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+      85: invokevirtual #767                // Method net/minecraft/world/entity/LivingEntity.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      88: pop
+      89: aload_1
+      90: new           #104                // class net/minecraft/world/effect/MobEffectInstance
+      93: dup
+      94: getstatic     #634                // Field net/minecraft/world/effect/MobEffects.FIRE_RESISTANCE:Lnet/minecraft/core/Holder;
+      97: sipush        800
+     100: iconst_0
+     101: invokespecial #631                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/core/Holder;II)V
+     104: invokevirtual #767                // Method net/minecraft/world/entity/LivingEntity.addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     107: pop
+     108: aload_1
+     109: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+     112: ifeq          136
+     115: aload_1
+     116: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+     119: new           #721                // class com/Polarice3/Goety/common/network/server/TotemDeathPacket
+     122: dup
+     123: aload_1
+     124: invokevirtual #768                // Method net/minecraft/world/entity/LivingEntity.getUUID:()Ljava/util/UUID;
+     127: invokespecial #726                // Method com/Polarice3/Goety/common/network/server/TotemDeathPacket."<init>":(Ljava/util/UUID;)V
+     130: invokestatic  #651                // Method com/Polarice3/Goety/common/network/ModNetwork.sendTo:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/Object;)V
+     133: goto          162
+     136: aload_1
+     137: invokevirtual #764                // Method net/minecraft/world/entity/LivingEntity.level:()Lnet/minecraft/world/level/Level;
+     140: checkcast     #155                // class net/minecraft/server/level/ServerLevel
+     143: astore_3
+     144: aload_3
+     145: invokevirtual #769                // Method net/minecraft/server/level/ServerLevel.getChunkSource:()Lnet/minecraft/server/level/ServerChunkCache;
+     148: aload_1
+     149: new           #773                // class net/minecraft/network/protocol/game/ClientboundEntityEventPacket
+     152: dup
+     153: aload_1
+     154: bipush        35
+     156: invokespecial #775                // Method net/minecraft/network/protocol/game/ClientboundEntityEventPacket."<init>":(Lnet/minecraft/world/entity/Entity;B)V
+     159: invokevirtual #778                // Method net/minecraft/server/level/ServerChunkCache.broadcast:(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/network/protocol/Packet;)V
+     162: aload_0
+     163: iconst_0
+     164: invokestatic  #742                // InterfaceMethod com/Polarice3/Goety/api/items/magic/ITotem.setSoulsamount:(Lnet/minecraft/world/item/ItemStack;I)V
+     167: aload_1
+     168: instanceof    #784                // class net/minecraft/world/entity/Mob
+     171: ifeq          200
+     174: aload_0
+     175: iconst_1
+     176: invokevirtual #786                // Method net/minecraft/world/item/ItemStack.shrink:(I)V
+     179: aload_1
+     180: new           #405                // class net/minecraft/world/item/ItemStack
+     183: dup
+     184: getstatic     #789                // Field com/Polarice3/Goety/common/items/ModItems.SPENT_TOTEM:Lnet/neoforged/neoforge/registries/DeferredHolder;
+     187: invokevirtual #676                // Method net/neoforged/neoforge/registries/DeferredHolder.get:()Ljava/lang/Object;
+     190: checkcast     #794                // class net/minecraft/world/level/ItemLike
+     193: invokespecial #796                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     196: invokevirtual #799                // Method net/minecraft/world/entity/LivingEntity.spawnAtLocation:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/entity/item/ItemEntity;
+     199: pop
+     200: iconst_1
+     201: ireturn
+     202: iconst_0
+     203: ireturn
+
+  public static void bindArcaCompass(net.minecraft.world.entity.Entity, net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_1
+       1: astore_2
+       2: aload_0
+       3: instanceof    #23                 // class net/minecraft/world/entity/player/Player
+       6: ifeq          16
+       9: aload_0
+      10: checkcast     #23                 // class net/minecraft/world/entity/player/Player
+      13: astore_3
+      14: aload_3
+      15: astore_2
+      16: getstatic     #803                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+      19: astore_3
+      20: aload_2
+      21: invokevirtual #807                // Method net/minecraft/world/entity/player/Player.getOffhandItem:()Lnet/minecraft/world/item/ItemStack;
+      24: getstatic     #808                // Field com/Polarice3/Goety/common/items/ModItems.ARCA_COMPASS:Lnet/neoforged/neoforge/registries/DeferredHolder;
+      27: invokevirtual #676                // Method net/neoforged/neoforge/registries/DeferredHolder.get:()Ljava/lang/Object;
+      30: checkcast     #423                // class net/minecraft/world/item/Item
+      33: invokevirtual #811                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/world/item/Item;)Z
+      36: ifeq          47
+      39: aload_2
+      40: invokevirtual #807                // Method net/minecraft/world/entity/player/Player.getOffhandItem:()Lnet/minecraft/world/item/ItemStack;
+      43: astore_3
+      44: goto          71
+      47: aload_2
+      48: invokevirtual #815                // Method net/minecraft/world/entity/player/Player.getMainHandItem:()Lnet/minecraft/world/item/ItemStack;
+      51: getstatic     #808                // Field com/Polarice3/Goety/common/items/ModItems.ARCA_COMPASS:Lnet/neoforged/neoforge/registries/DeferredHolder;
+      54: invokevirtual #676                // Method net/neoforged/neoforge/registries/DeferredHolder.get:()Ljava/lang/Object;
+      57: checkcast     #423                // class net/minecraft/world/item/Item
+      60: invokevirtual #811                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/world/item/Item;)Z
+      63: ifeq          71
+      66: aload_2
+      67: invokevirtual #815                // Method net/minecraft/world/entity/player/Player.getMainHandItem:()Lnet/minecraft/world/item/ItemStack;
+      70: astore_3
+      71: aload_3
+      72: invokevirtual #745                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+      75: ifne          201
+      78: aload_2
+      79: invokevirtual #816                // Method net/minecraft/world/entity/player/Player.getAbilities:()Lnet/minecraft/world/entity/player/Abilities;
+      82: getfield      #820                // Field net/minecraft/world/entity/player/Abilities.instabuild:Z
+      85: ifne          100
+      88: aload_3
+      89: invokevirtual #825                // Method net/minecraft/world/item/ItemStack.getCount:()I
+      92: iconst_1
+      93: if_icmpne     100
+      96: iconst_1
+      97: goto          101
+     100: iconst_0
+     101: istore        4
+     103: iload         4
+     105: ifeq          121
+     108: aload_3
+     109: aload_1
+     110: invokedynamic #828,  0            // InvokeDynamic #4:accept:(Lnet/minecraft/world/entity/player/Player;)Ljava/util/function/Consumer;
+     115: invokestatic  #832                // Method com/Polarice3/Goety/common/items/ArcaCompassItem.updateTag:(Lnet/minecraft/world/item/ItemStack;Ljava/util/function/Consumer;)V
+     118: goto          201
+     121: new           #405                // class net/minecraft/world/item/ItemStack
+     124: dup
+     125: getstatic     #808                // Field com/Polarice3/Goety/common/items/ModItems.ARCA_COMPASS:Lnet/neoforged/neoforge/registries/DeferredHolder;
+     128: invokevirtual #676                // Method net/neoforged/neoforge/registries/DeferredHolder.get:()Ljava/lang/Object;
+     131: checkcast     #794                // class net/minecraft/world/level/ItemLike
+     134: iconst_1
+     135: invokespecial #838                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;I)V
+     138: astore        5
+     140: aload_3
+     141: invokestatic  #841                // Method com/Polarice3/Goety/common/items/ArcaCompassItem.tag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+     144: astore        6
+     146: aload_2
+     147: invokevirtual #816                // Method net/minecraft/world/entity/player/Player.getAbilities:()Lnet/minecraft/world/entity/player/Abilities;
+     150: getfield      #820                // Field net/minecraft/world/entity/player/Abilities.instabuild:Z
+     153: ifne          161
+     156: aload_3
+     157: iconst_1
+     158: invokevirtual #786                // Method net/minecraft/world/item/ItemStack.shrink:(I)V
+     161: aload_1
+     162: aload         6
+     164: invokestatic  #842                // Method com/Polarice3/Goety/common/items/ArcaCompassItem.addPlayer:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/nbt/CompoundTag;)V
+     167: aload         5
+     169: getstatic     #846                // Field net/minecraft/core/component/DataComponents.CUSTOM_DATA:Lnet/minecraft/core/component/DataComponentType;
+     172: aload         6
+     174: invokestatic  #852                // Method net/minecraft/world/item/component/CustomData.of:(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/item/component/CustomData;
+     177: invokevirtual #858                // Method net/minecraft/world/item/ItemStack.set:(Lnet/minecraft/core/component/DataComponentType;Ljava/lang/Object;)Ljava/lang/Object;
+     180: pop
+     181: aload_2
+     182: invokevirtual #862                // Method net/minecraft/world/entity/player/Player.getInventory:()Lnet/minecraft/world/entity/player/Inventory;
+     185: aload         5
+     187: invokevirtual #866                // Method net/minecraft/world/entity/player/Inventory.add:(Lnet/minecraft/world/item/ItemStack;)Z
+     190: ifne          201
+     193: aload_2
+     194: aload         5
+     196: iconst_0
+     197: invokevirtual #871                // Method net/minecraft/world/entity/player/Player.drop:(Lnet/minecraft/world/item/ItemStack;Z)Lnet/minecraft/world/entity/item/ItemEntity;
+     200: pop
+     201: return
+
+  private static void lambda$bindArcaCompass$4(net.minecraft.world.entity.player.Player, net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #842                // Method com/Polarice3/Goety/common/items/ArcaCompassItem.addPlayer:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/nbt/CompoundTag;)V
+       5: return
+
+  private static boolean lambda$onLivingDeathEvent$3(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+       4: instanceof    #518                // class com/Polarice3/Goety/api/items/magic/ITotem
+       7: ireturn
+
+  private static boolean lambda$onLivingDeathEvent$2(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #404                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+       4: instanceof    #518                // class com/Polarice3/Goety/api/items/magic/ITotem
+       7: ireturn
+
+  private static boolean lambda$onPlayerTick$1(java.util.UUID);
+    Code:
+       0: aload_0
+       1: invokestatic  #875                // Method com/Polarice3/Goety/utils/EntityFinder.getLivingEntityByUuiD:(Ljava/util/UUID;)Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: instanceof    #784                // class net/minecraft/world/entity/Mob
+       9: ifeq          35
+      12: aload_1
+      13: checkcast     #784                // class net/minecraft/world/entity/Mob
+      16: astore_2
+      17: aload_2
+      18: invokevirtual #879                // Method net/minecraft/world/entity/Mob.isAlive:()Z
+      21: ifeq          31
+      24: aload_2
+      25: invokevirtual #880                // Method net/minecraft/world/entity/Mob.isRemoved:()Z
+      28: ifeq          35
+      31: iconst_1
+      32: goto          36
+      35: iconst_0
+      36: ireturn
+
+  private static boolean lambda$onPlayerTick$0(java.util.UUID);
+    Code:
+       0: aload_0
+       1: invokestatic  #875                // Method com/Polarice3/Goety/utils/EntityFinder.getLivingEntityByUuiD:(Ljava/util/UUID;)Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: instanceof    #784                // class net/minecraft/world/entity/Mob
+       9: ifeq          35
+      12: aload_1
+      13: checkcast     #784                // class net/minecraft/world/entity/Mob
+      16: astore_2
+      17: aload_2
+      18: invokevirtual #879                // Method net/minecraft/world/entity/Mob.isAlive:()Z
+      21: ifeq          31
+      24: aload_2
+      25: invokevirtual #880                // Method net/minecraft/world/entity/Mob.isRemoved:()Z
+      28: ifeq          35
+      31: iconst_1
+      32: goto          36
+      35: iconst_0
+      36: ireturn
+}

@@ -1,0 +1,9 @@
+# 备份时间 2026-11-11 阿波利昂维度/状态闭环审计
+ORIG=C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\mixin\ApostleApollyonMixin.java
+BACKUP=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\apollyon_audit_20261111\backup\java\com\goetyrevelation\mixin\ApostleApollyonMixin.java
+ORIG=C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\mixin\ApostleRendererMixin.java
+BACKUP=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\apollyon_audit_20261111\backup\java\com\goetyrevelation\mixin\ApostleRendererMixin.java
+ORIG=C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\mixin\BossBarApollyonMixin.java
+BACKUP=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\apollyon_audit_20261111\backup\java\com\goetyrevelation\mixin\BossBarApollyonMixin.java
+ORIG=C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\resources\goetyrevelation.mixins.json
+BACKUP=C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\apollyon_audit_20261111\backup\resources\goetyrevelation.mixins.json

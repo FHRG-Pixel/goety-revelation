@@ -1,0 +1,5 @@
+datapack enable "file/rev_order"
+kill @e[type=item]
+kill @e[type=minecraft:wither_skeleton]
+curios replace head 0 @s with goety_revelation:soul_of_obsidian
+tellraw @a [{"text":"REV_ENABLED_CLEARED"}]

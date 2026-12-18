@@ -1,0 +1,1 @@
+cmd:/effect give @s instant_health 10 10|sleep:600|cmd:/effect give @s instant_health 10 10|sleep:800|cmd:/data get entity @s Health|cmd:/data get entity @s Pos|shot:s29_heal.png

@@ -1,0 +1,29 @@
+﻿01:48:48 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c5_v1
+01:48:49 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_5\evidence\world_backup_before.zip
+01:48:49 LAUNCH case=5 world=att_c5_v1
+01:49:01 PID=25176
+01:49:03 HWND=30739992
+01:49:03 WAIT_READY
+01:49:27 READY
+01:49:30 SHOT 00_ready
+01:49:32 SHOT 01_setup
+01:49:32 ITEM [01:49:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"8b4a5732-d286-4f56-bb82-d82368dda586","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_heart_of_the_night"}},count:1,id:"tetra:modular_sword"}
+01:49:32 CASE5_DAYNIGHT
+01:49:38 SHOT 02_night
+01:49:44 SHOT 03_day
+01:49:44 C5 hp_pre_night=1000 hp_post_night=983.60065 dmg_night=16.39935
+01:49:44 C5 hp_pre_day=983.60065 hp_post_day=977.04034 dmg_day=6.56030999999996
+01:49:44 C5 ratio=2.49978278465501
+01:49:44 CLEANUP
+01:49:47 SHOT 04_cleanup
+01:49:47 STOP_GRACEFUL
+01:49:54 COPIED latest.log
+01:49:54 COPIED debug.log
+01:49:54 SUMMARY case=5
+01:49:54 SUMMARY world=att_c5_v1
+01:49:54 SUMMARY item=[01:49:31] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":397,"tetra:legacy_tag":{id:"8b4a5732-d286-4f56-bb82-d82368dda586","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_heart_of_the_night"}},count:1,id:"tetra:modular_sword"}
+01:49:54 SUMMARY hp_pre_night=1000 hp_post_night=983.60065 dmg_night=16.39935
+01:49:54 SUMMARY hp_pre_day=983.60065 hp_post_day=977.04034 dmg_day=6.56030999999996
+01:49:54 SUMMARY ratio=2.49978278465501
+01:49:54 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c5_v1
+01:49:54 RUNNER_DONE

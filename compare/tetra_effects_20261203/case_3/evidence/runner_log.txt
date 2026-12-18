@@ -1,0 +1,30 @@
+﻿01:31:16 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c3_v1
+01:31:17 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_3\evidence\world_backup_before.zip
+01:31:17 LAUNCH case=3 world=att_c3_v1
+01:31:29 PID=26132
+01:31:31 HWND=28184908
+01:31:31 WAIT_READY
+01:31:55 READY
+01:31:58 SHOT 00_ready
+01:32:00 SHOT 01_setup
+01:32:00 ITEM [01:31:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":168,"tetra:legacy_tag":{id:"be3491c0-2e7a-43b9-8d40-ecc2767be0b9","sword/basic_blade_material":"basic_blade/gr_venomous_fang","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:32:00 HIT_LOOP case=3 max=25 pattern=goety:acid_venom
+01:32:12 PROC hit=9
+01:32:12 SHOT 02_proc_9
+01:32:13 SHOT 03_final
+01:32:13 CLEANUP
+01:32:16 SHOT 04_cleanup
+01:32:16 STOP_GRACEFUL
+01:32:23 COPIED latest.log
+01:32:23 COPIED debug.log
+01:32:23 SUMMARY case=3
+01:32:23 SUMMARY world=att_c3_v1
+01:32:23 SUMMARY item=[01:31:59] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":168,"tetra:legacy_tag":{id:"be3491c0-2e7a-43b9-8d40-ecc2767be0b9","sword/basic_blade_material":"basic_blade/gr_venomous_fang","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+01:32:23 SUMMARY max_hits=25 hits_done=9
+01:32:23 SUMMARY proc_pattern=goety:acid_venom
+01:32:23 SUMMARY proc_found=True
+01:32:23 SUMMARY proc_line=[01:32:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:60,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+01:32:23 SUMMARY final_T_EFF=[01:32:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{duration:35,id:"goety:acid_venom","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+01:32:23 SUMMARY final_P_EFF=[01:32:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] P_EFF 
+01:32:23 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c3_v1
+01:32:23 RUNNER_DONE

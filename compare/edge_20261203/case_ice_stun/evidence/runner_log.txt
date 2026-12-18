@@ -1,0 +1,33 @@
+﻿04:40:08 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_stun_v1
+04:40:09 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\edge_20261203\case_ice_stun\evidence\world_backup_before.zip
+04:40:09 LAUNCH mode=stun world=edge_stun_v1
+04:40:22 PID=9288
+04:40:24 HWND=5705830
+04:40:24 WAIT_READY
+04:40:47 READY
+04:40:51 SHOT 00_ready
+04:40:53 SHOT 01_setup
+04:42:03 STUN hit=47
+04:42:03 SHOT 02_stun_47
+04:43:06 STUN hit=89
+04:43:06 SHOT 02_stun_89
+04:43:56 STUN hit=123
+04:43:56 SHOT 02_stun_123
+04:43:56 EARLY_STOP_STUN3
+04:43:58 SHOT 03_final
+04:43:58 CLEANUP
+04:44:00 SHOT 99_cleanup
+04:44:00 STOP_GRACEFUL
+04:44:07 COPIED latest.log
+04:44:07 COPIED debug.log
+04:44:08 SUMMARY mode=stun
+04:44:08 SUMMARY world=edge_stun_v1
+04:44:08 SUMMARY hits=123 max_hits=150
+04:44:08 SUMMARY stun_hits=3 freeze_hits=115
+04:44:08 SUMMARY expected_stun_chance=3.0% (level 60 * 0.05)
+04:44:08 SUMMARY stun_proc hit=47 [04:42:03] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+04:44:08 SUMMARY stun_proc hit=89 [04:43:05] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+04:44:08 SUMMARY stun_proc hit=123 [04:43:56] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:70,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:70,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+04:44:08 SUMMARY final_effects=[04:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] T_EFF [{duration:40,id:"goety:freezing","neoforge:cures":["milk","protected_by_totem"],show_icon:1b},{duration:40,id:"goety:stunned","neoforge:cures":["milk","protected_by_totem"],show_icon:1b}]
+04:44:08 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_stun_v1
+04:44:08 RUNNER_DONE

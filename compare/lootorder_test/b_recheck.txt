@@ -1,0 +1,7 @@
+clear @s
+give @s goety_revelation:eerie_axe
+give @s goety_revelation:valettein
+clear @s #c:tools 0
+clear @s #minecraft:axes 0
+clear @s #minecraft:swords 0
+clear @s #c:tools/melee_weapon 0

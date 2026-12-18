@@ -1,0 +1,650 @@
+[0212月2026 03:56:58.212] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, at_nether_20261202]
+[0212月2026 03:56:58.226] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS
+[0212月2026 03:56:58.230] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[0212月2026 03:56:58.803] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[0212月2026 03:56:59.667] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[0212月2026 03:57:00.443] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[0212月2026 03:57:01.298] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel
+[0212月2026 03:57:01.316] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT
+[0212月2026 03:57:02.015] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
+[0212月2026 03:57:02.076] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest]
+[0212月2026 03:57:02.102] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.113] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.126] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.138] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.152] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.165] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.208] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.220] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.234] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.250] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.260] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.271] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.280] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.292] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest]
+[0212月2026 03:57:02.544] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[0212月2026 03:57:02.547] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0212月2026 03:57:02.548] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[0212月2026 03:57:02.549] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest]
+[0212月2026 03:57:02.553] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config)
+[0212月2026 03:57:03.561] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[0212月2026 03:57:03.657] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, at_nether_20261202]
+[0212月2026 03:57:04.135] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.136] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.141] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.147] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.147] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.149] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.150] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.151] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.154] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[0212月2026 03:57:04.992] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu)
+[0212月2026 03:57:04.998] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer)
+[0212月2026 03:57:05.213] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen)
+[0212月2026 03:57:05.412] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[0212月2026 03:57:05.996] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[0212月2026 03:57:10.193] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 850 milliseconds
+[0212月2026 03:57:18.678] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[0212月2026 03:57:18.680] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[0212月2026 03:57:18.732] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[0212月2026 03:57:18.753] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[0212月2026 03:57:18.926] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[0212月2026 03:57:19.943] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[0212月2026 03:57:26.737] [Render thread/INFO] [se.mickelus.tetra.util.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[0212月2026 03:57:28.218] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[0212月2026 03:57:28.308] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[0212月2026 03:57:28.308] [Worker-Main-1/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[0212月2026 03:57:28.377] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[0212月2026 03:57:28.378] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[0212月2026 03:57:28.379] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[0212月2026 03:57:28.379] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[0212月2026 03:57:28.379] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[0212月2026 03:57:28.380] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[0212月2026 03:57:28.380] [Worker-Main-3/WARN] [se.mickelus.mutil.network.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[0212月2026 03:57:28.438] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[0212月2026 03:57:28.441] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[0212月2026 03:57:28.443] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[0212月2026 03:57:28.445] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[0212月2026 03:57:28.446] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[0212月2026 03:57:28.446] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[0212月2026 03:57:28.575] [Worker-Main-5/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod curios
+[0212月2026 03:57:28.606] [Worker-Main-7/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[0212月2026 03:57:28.635] [Worker-Main-5/INFO] [com.Polarice3.Goety.Goety/]: Loading compat module for mod patchouli
+[0212月2026 03:57:28.682] [Worker-Main-5/INFO] [com.goetyrevelation.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[0212月2026 03:57:28.683] [Worker-Main-5/INFO] [com.goetyrevelation.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[0212月2026 03:57:29.468] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[0212月2026 03:57:29.680] [Worker-Main-3/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[0212月2026 03:57:29.696] [Worker-Main-4/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[0212月2026 03:57:29.900] [Worker-Main-4/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[0212月2026 03:57:29.904] [Worker-Main-4/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[0212月2026 03:57:31.465] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[0212月2026 03:57:31.527] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[0212月2026 03:57:31.529] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[0212月2026 03:57:31.530] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[0212月2026 03:57:31.533] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[0212月2026 03:57:31.546] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[0212月2026 03:57:31.547] [Worker-Main-5/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[0212月2026 03:57:33.879] [Worker-Main-5/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[0212月2026 03:57:34.311] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[0212月2026 03:57:34.313] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[0212月2026 03:57:34.314] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[0212月2026 03:57:34.314] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[0212月2026 03:57:35.502] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[0212月2026 03:57:35.503] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[0212月2026 03:57:35.642] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[0212月2026 03:57:35.915] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[0212月2026 03:57:35.971] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[0212月2026 03:57:35.975] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[0212月2026 03:57:35.981] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[0212月2026 03:57:36.020] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[0212月2026 03:57:36.024] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[0212月2026 03:57:36.030] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[0212月2026 03:57:36.032] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[0212月2026 03:57:36.257] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[0212月2026 03:57:36.329] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[0212月2026 03:57:36.335] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[0212月2026 03:57:36.343] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[0212月2026 03:57:36.348] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[0212月2026 03:57:36.418] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[0212月2026 03:57:36.572] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[0212月2026 03:57:36.623] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[0212月2026 03:57:36.623] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[0212月2026 03:57:36.624] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[0212月2026 03:57:36.624] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[0212月2026 03:57:36.624] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[0212月2026 03:57:36.624] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[0212月2026 03:57:36.649] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatIndicatorStore/]: Loaded 2 stat indicators
+[0212月2026 03:57:36.670] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatBarStore/]: Loaded 17 stat bars
+[0212月2026 03:57:36.676] [Render thread/INFO] [se.mickelus.tetra.gui.stats.data.StatSorterStore/]: Loaded 1 stat sorters
+[0212月2026 03:57:36.680] [Render thread/INFO] [se.mickelus.tetra.items.modular.impl.holo.gui.craft.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[0212月2026 03:57:36.682] [Render thread/INFO] [se.mickelus.tetra.client.ToolActionIconStore/]: Loaded 7 tool action icons
+[0212月2026 03:57:36.812] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[0212月2026 03:57:36.869] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[0212月2026 03:57:37.158] [Render thread/WARN] [net.neoforged.neoforge.common.CommonHooks/WP]: The following mods have version differences that were not resolved:
+goety (version 3.2.1 -> 3.2.3)
+Things may not work well.
+[0212月2026 03:57:37.197] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack file/autotest_nt, loading it automatically
+[0212月2026 03:57:39.815] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 3393 recipes
+[0212月2026 03:57:40.144] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2181 advancements
+[0212月2026 03:57:40.159] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[0212月2026 03:57:40.164] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[0212月2026 03:57:40.172] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0212月2026 03:57:40.174] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0212月2026 03:57:40.181] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0212月2026 03:57:40.211] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0212月2026 03:57:40.297] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0212月2026 03:57:40.440] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[0212月2026 03:57:40.494] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0212月2026 03:57:40.494] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0212月2026 03:57:40.500] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0212月2026 03:57:40.511] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0212月2026 03:57:40.602] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0212月2026 03:57:40.636] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0212月2026 03:57:40.640] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0212月2026 03:57:40.643] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0212月2026 03:57:40.644] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0212月2026 03:57:40.644] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0212月2026 03:57:40.661] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0212月2026 03:57:42.010] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[0212月2026 03:57:42.012] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[0212月2026 03:57:42.498] [Server thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[0212月2026 03:57:44.481] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[0212月2026 03:57:44.958] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：0%
+[0212月2026 03:57:44.999] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: 准备生成区域中：0%
+[0212月2026 03:57:45.218] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[0212月2026 03:57:45.220] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 727 ms
+[0212月2026 03:57:45.247] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[0212月2026 03:57:45.384] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_NT] LOADED wait_player
+[0212月2026 03:57:45.440] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[0212月2026 03:57:45.440] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[0212月2026 03:57:46.097] [Render thread/INFO] [net.bettercombat.BetterCombatMod/]: Received config sync packet
+[0212月2026 03:57:46.146] [Render thread/INFO] [net.bettercombat.logic.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[0212月2026 03:57:46.409] [ForkJoinPool.commonPool-worker-5/INFO] [io.redspace.ironslib.IronsLib/]: Loaded 286
+[0212月2026 03:57:46.734] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:64ed777b] logged in with entity id 71 at (2.5, 92.0, -9.5)
+[0212月2026 03:57:46.903] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev加入了游戏
+[0212月2026 03:57:46.960] [Render thread/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Handling spell config sync 0 files
+[0212月2026 03:57:46.967] [Server thread/INFO] [se.mickelus.tetra.data.DataManager/]: Sending data to client: Dev
+[0212月2026 03:57:46.996] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[0212月2026 03:57:47.169] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[0212月2026 03:57:47.316] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[0212月2026 03:57:47.356] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[0212月2026 03:57:47.357] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[0212月2026 03:57:47.357] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[0212月2026 03:57:47.357] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[0212月2026 03:57:47.358] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[0212月2026 03:57:47.358] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[0212月2026 03:57:47.358] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[0212月2026 03:57:47.359] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[0212月2026 03:57:47.359] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[0212月2026 03:57:47.360] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[0212月2026 03:57:47.361] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[0212月2026 03:57:47.410] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 tiers
+[0212月2026 03:57:47.411] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   8 tweaks
+[0212月2026 03:57:47.414] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 126 materials
+[0212月2026 03:57:47.420] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded 162 improvements
+[0212月2026 03:57:47.434] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  80 modules
+[0212月2026 03:57:47.522] [Render thread/INFO] [se.mickelus.tetra.client.model.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[0212月2026 03:57:47.524] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 enchantments
+[0212月2026 03:57:47.525] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  25 synergies
+[0212月2026 03:57:47.527] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  10 replacements
+[0212月2026 03:57:47.531] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded 348 schematics
+[0212月2026 03:57:47.572] [Render thread/INFO] [se.mickelus.mutil.data.MergingDataStore/]: Loaded  49 crafting_effects
+[0212月2026 03:57:47.584] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  35 repairs
+[0212月2026 03:57:47.586] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   2 actions
+[0212月2026 03:57:47.587] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 unlocks
+[0212月2026 03:57:47.587] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   0 archetypes
+[0212月2026 03:57:47.588] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded   1 item_effects
+[0212月2026 03:57:47.589] [Render thread/INFO] [se.mickelus.mutil.data.DataStore/]: Loaded  28 modifier_effects
+[0212月2026 03:57:47.596] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 41 advancements
+[0212月2026 03:57:47.619] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 3.397 ms
+[0212月2026 03:57:47.638] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 5.090 ms
+[0212月2026 03:57:47.714] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.858 ms
+[0212月2026 03:57:47.848] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[Long Gone]
+[0212月2026 03:57:47.851] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[风雪纪事]
+[0212月2026 03:57:48.461] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 68.60 μs
+[0212月2026 03:57:48.462] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 66.80 μs
+[0212月2026 03:57:48.463] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 35.00 μs
+[0212月2026 03:57:48.464] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 69.70 μs
+[0212月2026 03:57:48.464] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 88.40 μs
+[0212月2026 03:57:48.465] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 57.70 μs
+[0212月2026 03:57:48.465] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[0212月2026 03:57:48.465] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[0212月2026 03:57:48.468] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 95.50 μs
+[0212月2026 03:57:48.468] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 139.3 μs
+[0212月2026 03:57:48.470] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 99.40 μs
+[0212月2026 03:57:48.852] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[Long Gone]
+[0212月2026 03:57:48.915] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[风雪纪事]
+[0212月2026 03:57:48.918] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 58 advancements
+[0212月2026 03:57:51.675] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2309ms or 46 ticks behind
+[0212月2026 03:57:53.496] [Worker-Main-4/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: minecraft:
+[0212月2026 03:57:53.551] [Worker-Main-4/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: minecraft:
+[0212月2026 03:57:53.575] [Worker-Main-4/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: minecraft:
+[0212月2026 03:57:53.576] [Worker-Main-4/WARN] [net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement/]: Empty or non-existent pool: minecraft:
+[0212月2026 03:57:58.845] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev取得了进度[勇往直下]
+[0212月2026 03:57:58.907] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_NT] SETUP_DONE nether_platform
+[0212月2026 03:57:58.985] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] 你的游戏模式已被更新为生存模式
+[0212月2026 03:57:59.414] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_NT] BOSS_SPAWNED nether
+[0212月2026 03:57:59.505] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] [Server] [AT_NT] KILL_SENT generic_kill
+[0212月2026 03:57:59.540] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev取得了进度[勇往直下]
+[0212月2026 03:57:59.542] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_NT] SETUP_DONE nether_platform
+[0212月2026 03:57:59.543] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 86 advancements
+[0212月2026 03:57:59.575] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 86 advancements
+[0212月2026 03:57:59.582] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_NT] BOSS_SPAWNED nether
+[0212月2026 03:57:59.585] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Server] [AT_NT] KILL_SENT generic_kill
+[0212月2026 03:57:59.765] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=157
+[0212月2026 03:57:59.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=167
+[0212月2026 03:57:59.987] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=100 finalkill=0 t=177
+[0212月2026 03:58:00.125] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=187
+[0212月2026 03:58:00.198] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=197
+[0212月2026 03:58:00.323] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=207
+[0212月2026 03:58:00.463] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=200 finalkill=0 t=217
+[0212月2026 03:58:00.571] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=227
+[0212月2026 03:58:00.672] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=237
+[0212月2026 03:58:00.773] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=247
+[0212月2026 03:58:00.870] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=300 finalkill=0 t=257
+[0212月2026 03:58:00.967] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=267
+[0212月2026 03:58:01.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=277
+[0212月2026 03:58:01.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=287
+[0212月2026 03:58:02.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=400 finalkill=0 t=297
+[0212月2026 03:58:02.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=307
+[0212月2026 03:58:03.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=317
+[0212月2026 03:58:03.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=327
+[0212月2026 03:58:04.386] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=500 finalkill=0 t=337
+[0212月2026 03:58:04.896] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=347
+[0212月2026 03:58:05.395] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=357
+[0212月2026 03:58:05.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=367
+[0212月2026 03:58:06.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=600 finalkill=0 t=377
+[0212月2026 03:58:06.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=387
+[0212月2026 03:58:07.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=397
+[0212月2026 03:58:07.892] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=407
+[0212月2026 03:58:08.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=700 finalkill=0 t=417
+[0212月2026 03:58:08.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=427
+[0212月2026 03:58:09.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=437
+[0212月2026 03:58:09.888] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=447
+[0212月2026 03:58:10.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=800 finalkill=0 t=457
+[0212月2026 03:58:10.911] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=467
+[0212月2026 03:58:11.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=477
+[0212月2026 03:58:11.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=487
+[0212月2026 03:58:12.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=900 finalkill=0 t=497
+[0212月2026 03:58:12.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=507
+[0212月2026 03:58:13.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=517
+[0212月2026 03:58:13.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=527
+[0212月2026 03:58:14.415] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1000 finalkill=0 t=537
+[0212月2026 03:58:14.893] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=547
+[0212月2026 03:58:15.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=557
+[0212月2026 03:58:15.893] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=567
+[0212月2026 03:58:16.388] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1100 finalkill=0 t=577
+[0212月2026 03:58:16.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=587
+[0212月2026 03:58:17.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=597
+[0212月2026 03:58:17.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=607
+[0212月2026 03:58:18.391] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1200 finalkill=0 t=617
+[0212月2026 03:58:18.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=627
+[0212月2026 03:58:19.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=637
+[0212月2026 03:58:19.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=647
+[0212月2026 03:58:20.388] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1300 finalkill=0 t=657
+[0212月2026 03:58:20.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=667
+[0212月2026 03:58:21.391] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=677
+[0212月2026 03:58:21.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=687
+[0212月2026 03:58:22.396] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1400 finalkill=0 t=697
+[0212月2026 03:58:22.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=1 hp_x100=1500 finalkill=0 t=707
+[0212月2026 03:58:23.387] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=717
+[0212月2026 03:58:23.888] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=727
+[0212月2026 03:58:24.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=737
+[0212月2026 03:58:24.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=747
+[0212月2026 03:58:25.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=757
+[0212月2026 03:58:25.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=767
+[0212月2026 03:58:26.394] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=777
+[0212月2026 03:58:26.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=787
+[0212月2026 03:58:27.419] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=797
+[0212月2026 03:58:27.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=807
+[0212月2026 03:58:28.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=817
+[0212月2026 03:58:28.886] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=827
+[0212月2026 03:58:29.393] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=837
+[0212月2026 03:58:29.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=847
+[0212月2026 03:58:30.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=857
+[0212月2026 03:58:30.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=867
+[0212月2026 03:58:31.386] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=877
+[0212月2026 03:58:31.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=887
+[0212月2026 03:58:32.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=897
+[0212月2026 03:58:32.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=907
+[0212月2026 03:58:32.978] [Server thread/INFO] [net.minecraft.world.entity.LivingEntity/]: Named entity Apostle['亚波伦 末日终结'/314, l='ServerLevel[tabcheck]', x=0.50, y=100.00, z=0.50] died: 亚波伦 末日终结死了
+[0212月2026 03:58:33.389] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=917
+[0212月2026 03:58:33.897] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=927
+[0212月2026 03:58:34.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=937
+[0212月2026 03:58:34.914] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=947
+[0212月2026 03:58:35.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=957
+[0212月2026 03:58:35.892] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=967
+[0212月2026 03:58:36.392] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=977
+[0212月2026 03:58:36.892] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=987
+[0212月2026 03:58:37.392] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=997
+[0212月2026 03:58:37.893] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1007
+[0212月2026 03:58:38.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1017
+[0212月2026 03:58:38.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1027
+[0212月2026 03:58:39.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1037
+[0212月2026 03:58:39.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1047
+[0212月2026 03:58:40.411] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1057
+[0212月2026 03:58:40.889] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1067
+[0212月2026 03:58:41.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1077
+[0212月2026 03:58:41.899] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1087
+[0212月2026 03:58:42.429] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1097
+[0212月2026 03:58:42.889] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1107
+[0212月2026 03:58:43.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1117
+[0212月2026 03:58:43.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1127
+[0212月2026 03:58:44.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1137
+[0212月2026 03:58:44.898] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1147
+[0212月2026 03:58:45.390] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1157
+[0212月2026 03:58:45.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1167
+[0212月2026 03:58:46.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1177
+[0212月2026 03:58:46.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1187
+[0212月2026 03:58:47.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1197
+[0212月2026 03:58:47.889] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1207
+[0212月2026 03:58:48.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1217
+[0212月2026 03:58:48.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1227
+[0212月2026 03:58:49.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1237
+[0212月2026 03:58:49.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1247
+[0212月2026 03:58:50.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1257
+[0212月2026 03:58:50.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1267
+[0212月2026 03:58:51.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1277
+[0212月2026 03:58:51.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1287
+[0212月2026 03:58:52.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1297
+[0212月2026 03:58:52.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1307
+[0212月2026 03:58:53.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1317
+[0212月2026 03:58:53.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1327
+[0212月2026 03:58:54.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1337
+[0212月2026 03:58:54.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1347
+[0212月2026 03:58:55.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1357
+[0212月2026 03:58:55.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1367
+[0212月2026 03:58:56.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1377
+[0212月2026 03:58:56.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1387
+[0212月2026 03:58:57.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1397
+[0212月2026 03:58:57.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1407
+[0212月2026 03:58:58.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1417
+[0212月2026 03:58:58.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1427
+[0212月2026 03:58:59.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1437
+[0212月2026 03:58:59.886] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1447
+[0212月2026 03:59:00.393] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1457
+[0212月2026 03:59:00.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1467
+[0212月2026 03:59:01.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1477
+[0212月2026 03:59:01.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1487
+[0212月2026 03:59:02.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1497
+[0212月2026 03:59:02.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1507
+[0212月2026 03:59:03.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1517
+[0212月2026 03:59:03.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1527
+[0212月2026 03:59:04.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1537
+[0212月2026 03:59:04.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1547
+[0212月2026 03:59:05.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1557
+[0212月2026 03:59:05.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1567
+[0212月2026 03:59:06.393] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1577
+[0212月2026 03:59:06.876] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1587
+[0212月2026 03:59:07.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1597
+[0212月2026 03:59:07.899] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1607
+[0212月2026 03:59:08.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1617
+[0212月2026 03:59:08.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1627
+[0212月2026 03:59:09.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1637
+[0212月2026 03:59:09.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1647
+[0212月2026 03:59:10.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1657
+[0212月2026 03:59:10.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1667
+[0212月2026 03:59:11.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1677
+[0212月2026 03:59:11.873] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1687
+[0212月2026 03:59:12.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1697
+[0212月2026 03:59:12.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1707
+[0212月2026 03:59:13.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1717
+[0212月2026 03:59:13.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1727
+[0212月2026 03:59:14.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1737
+[0212月2026 03:59:14.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1747
+[0212月2026 03:59:15.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1757
+[0212月2026 03:59:15.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1767
+[0212月2026 03:59:16.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1777
+[0212月2026 03:59:16.873] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1787
+[0212月2026 03:59:17.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1797
+[0212月2026 03:59:17.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1807
+[0212月2026 03:59:18.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1817
+[0212月2026 03:59:18.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1827
+[0212月2026 03:59:19.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1837
+[0212月2026 03:59:19.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1847
+[0212月2026 03:59:20.372] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1857
+[0212月2026 03:59:20.888] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1867
+[0212月2026 03:59:21.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1877
+[0212月2026 03:59:21.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1887
+[0212月2026 03:59:22.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1897
+[0212月2026 03:59:22.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1907
+[0212月2026 03:59:23.371] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1917
+[0212月2026 03:59:23.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1927
+[0212月2026 03:59:24.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1937
+[0212月2026 03:59:24.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1947
+[0212月2026 03:59:25.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1957
+[0212月2026 03:59:25.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1967
+[0212月2026 03:59:26.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1977
+[0212月2026 03:59:26.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1987
+[0212月2026 03:59:27.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=1997
+[0212月2026 03:59:27.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2007
+[0212月2026 03:59:28.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2017
+[0212月2026 03:59:28.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2027
+[0212月2026 03:59:29.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2037
+[0212月2026 03:59:29.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2047
+[0212月2026 03:59:30.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2057
+[0212月2026 03:59:30.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2067
+[0212月2026 03:59:31.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2077
+[0212月2026 03:59:31.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2087
+[0212月2026 03:59:32.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2097
+[0212月2026 03:59:32.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2107
+[0212月2026 03:59:33.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2117
+[0212月2026 03:59:33.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2127
+[0212月2026 03:59:34.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2137
+[0212月2026 03:59:34.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2147
+[0212月2026 03:59:35.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2157
+[0212月2026 03:59:35.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2167
+[0212月2026 03:59:36.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2177
+[0212月2026 03:59:36.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2187
+[0212月2026 03:59:37.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2197
+[0212月2026 03:59:37.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2207
+[0212月2026 03:59:38.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2217
+[0212月2026 03:59:38.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2227
+[0212月2026 03:59:39.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2237
+[0212月2026 03:59:39.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2247
+[0212月2026 03:59:40.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2257
+[0212月2026 03:59:40.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2267
+[0212月2026 03:59:41.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2277
+[0212月2026 03:59:41.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2287
+[0212月2026 03:59:42.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2297
+[0212月2026 03:59:42.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2307
+[0212月2026 03:59:43.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2317
+[0212月2026 03:59:43.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2327
+[0212月2026 03:59:44.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2337
+[0212月2026 03:59:44.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2347
+[0212月2026 03:59:45.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2357
+[0212月2026 03:59:45.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2367
+[0212月2026 03:59:46.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2377
+[0212月2026 03:59:46.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2387
+[0212月2026 03:59:47.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2397
+[0212月2026 03:59:47.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2407
+[0212月2026 03:59:48.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2417
+[0212月2026 03:59:48.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2427
+[0212月2026 03:59:49.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2437
+[0212月2026 03:59:49.872] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2447
+[0212月2026 03:59:50.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2457
+[0212月2026 03:59:50.889] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2467
+[0212月2026 03:59:51.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2477
+[0212月2026 03:59:51.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2487
+[0212月2026 03:59:52.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2497
+[0212月2026 03:59:52.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2507
+[0212月2026 03:59:53.372] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2517
+[0212月2026 03:59:53.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2527
+[0212月2026 03:59:54.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2537
+[0212月2026 03:59:54.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2547
+[0212月2026 03:59:55.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2557
+[0212月2026 03:59:55.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2567
+[0212月2026 03:59:56.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2577
+[0212月2026 03:59:57.051] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2587
+[0212月2026 03:59:57.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2597
+[0212月2026 03:59:57.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2607
+[0212月2026 03:59:58.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2617
+[0212月2026 03:59:58.873] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2627
+[0212月2026 03:59:59.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2637
+[0212月2026 03:59:59.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2647
+[0212月2026 04:00:00.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2657
+[0212月2026 04:00:00.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2667
+[0212月2026 04:00:01.796] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2677
+[0212月2026 04:00:01.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2687
+[0212月2026 04:00:02.388] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2697
+[0212月2026 04:00:02.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2707
+[0212月2026 04:00:03.388] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2717
+[0212月2026 04:00:03.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2727
+[0212月2026 04:00:04.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2737
+[0212月2026 04:00:04.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2747
+[0212月2026 04:00:05.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2757
+[0212月2026 04:00:05.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2767
+[0212月2026 04:00:06.730] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2777
+[0212月2026 04:00:06.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2787
+[0212月2026 04:00:07.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2797
+[0212月2026 04:00:07.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2807
+[0212月2026 04:00:08.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2817
+[0212月2026 04:00:08.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2827
+[0212月2026 04:00:09.393] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2837
+[0212月2026 04:00:09.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2847
+[0212月2026 04:00:10.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2857
+[0212月2026 04:00:10.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2867
+[0212月2026 04:00:11.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2877
+[0212月2026 04:00:11.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2887
+[0212月2026 04:00:12.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2897
+[0212月2026 04:00:12.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2907
+[0212月2026 04:00:13.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2917
+[0212月2026 04:00:13.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2927
+[0212月2026 04:00:14.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2937
+[0212月2026 04:00:14.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2947
+[0212月2026 04:00:15.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2957
+[0212月2026 04:00:15.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2967
+[0212月2026 04:00:16.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2977
+[0212月2026 04:00:16.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2987
+[0212月2026 04:00:17.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=2997
+[0212月2026 04:00:17.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3007
+[0212月2026 04:00:18.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3017
+[0212月2026 04:00:18.877] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3027
+[0212月2026 04:00:19.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3037
+[0212月2026 04:00:19.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3047
+[0212月2026 04:00:20.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3057
+[0212月2026 04:00:20.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3067
+[0212月2026 04:00:21.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3077
+[0212月2026 04:00:21.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3087
+[0212月2026 04:00:22.382] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3097
+[0212月2026 04:00:22.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3107
+[0212月2026 04:00:23.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3117
+[0212月2026 04:00:23.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3127
+[0212月2026 04:00:24.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3137
+[0212月2026 04:00:24.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3147
+[0212月2026 04:00:25.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3157
+[0212月2026 04:00:25.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3167
+[0212月2026 04:00:26.389] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3177
+[0212月2026 04:00:26.872] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3187
+[0212月2026 04:00:27.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3197
+[0212月2026 04:00:27.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3207
+[0212月2026 04:00:28.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3217
+[0212月2026 04:00:28.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3227
+[0212月2026 04:00:29.372] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3237
+[0212月2026 04:00:29.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3247
+[0212月2026 04:00:30.371] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3257
+[0212月2026 04:00:30.871] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3267
+[0212月2026 04:00:31.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3277
+[0212月2026 04:00:31.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3287
+[0212月2026 04:00:32.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3297
+[0212月2026 04:00:32.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3307
+[0212月2026 04:00:33.387] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3317
+[0212月2026 04:00:33.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3327
+[0212月2026 04:00:34.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3337
+[0212月2026 04:00:34.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3347
+[0212月2026 04:00:35.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3357
+[0212月2026 04:00:35.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3367
+[0212月2026 04:00:36.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3377
+[0212月2026 04:00:36.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3387
+[0212月2026 04:00:37.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3397
+[0212月2026 04:00:37.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3407
+[0212月2026 04:00:38.378] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3417
+[0212月2026 04:00:38.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3427
+[0212月2026 04:00:39.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3437
+[0212月2026 04:00:39.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3447
+[0212月2026 04:00:40.379] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3457
+[0212月2026 04:00:40.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3467
+[0212月2026 04:00:41.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3477
+[0212月2026 04:00:41.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3487
+[0212月2026 04:00:42.377] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3497
+[0212月2026 04:00:42.879] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3507
+[0212月2026 04:00:43.385] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3517
+[0212月2026 04:00:43.878] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3527
+[0212月2026 04:00:44.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3537
+[0212月2026 04:00:44.876] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3547
+[0212月2026 04:00:45.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3557
+[0212月2026 04:00:45.884] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3567
+[0212月2026 04:00:46.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3577
+[0212月2026 04:00:46.883] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3587
+[0212月2026 04:00:47.376] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3597
+[0212月2026 04:00:47.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3607
+[0212月2026 04:00:48.383] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3617
+[0212月2026 04:00:48.885] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3627
+[0212月2026 04:00:49.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3637
+[0212月2026 04:00:49.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3647
+[0212月2026 04:00:50.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3657
+[0212月2026 04:00:50.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3667
+[0212月2026 04:00:51.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3677
+[0212月2026 04:00:51.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3687
+[0212月2026 04:00:52.374] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3697
+[0212月2026 04:00:52.875] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3707
+[0212月2026 04:00:53.384] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3717
+[0212月2026 04:00:53.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3727
+[0212月2026 04:00:54.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3737
+[0212月2026 04:00:54.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3747
+[0212月2026 04:00:55.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3757
+[0212月2026 04:00:55.874] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3767
+[0212月2026 04:00:56.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3777
+[0212月2026 04:00:56.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3787
+[0212月2026 04:00:57.373] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3797
+[0212月2026 04:00:57.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3807
+[0212月2026 04:00:58.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3817
+[0212月2026 04:00:58.881] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3827
+[0212月2026 04:00:59.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3837
+[0212月2026 04:00:59.882] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3847
+[0212月2026 04:01:00.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3857
+[0212月2026 04:01:00.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3867
+[0212月2026 04:01:01.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3877
+[0212月2026 04:01:01.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3887
+[0212月2026 04:01:02.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3897
+[0212月2026 04:01:02.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3907
+[0212月2026 04:01:03.380] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3917
+[0212月2026 04:01:03.887] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3927
+[0212月2026 04:01:04.381] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3937
+[0212月2026 04:01:04.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [AT_NT] SAMPLE alive=0 hp_x100=-1 finalkill=-1 t=3947
+[0212月2026 04:01:05.071] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[0212月2026 04:01:05.124] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: 连接中断
+[0212月2026 04:01:05.125] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev退出了游戏
+[0212月2026 04:01:05.189] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[0212月2026 04:01:05.239] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[0212月2026 04:01:05.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[0212月2026 04:01:05.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[0212月2026 04:01:05.831] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:overworld
+[0212月2026 04:01:06.191] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tabcheck]'/irons_spellbooks:pocket_dimension
+[0212月2026 04:01:06.204] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:the_end
+[0212月2026 04:01:06.326] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tabcheck]'/minecraft:the_nether
+[0212月2026 04:01:08.295] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (at_nether_20261202): All chunks are saved
+[0212月2026 04:01:08.296] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[0212月2026 04:01:08.296] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[0212月2026 04:01:08.296] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[0212月2026 04:01:08.297] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

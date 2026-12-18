@@ -1,0 +1,564 @@
+[13:02:14.195] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Dev, --version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --assetIndex, 17, --uuid, 00000000-0000-0000-0000-000000000000, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlaySingleplayer, reg_c7_final_reload_v1] 
+[13:02:14.199] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS 
+[13:02:14.202] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0 
+[13:02:14.379] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[13:02:14.626] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[13:02:14.923] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[13:02:15.434] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.8509, Intel 
+[13:02:15.450] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/Desktop/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23175!/ Service=ModLauncher Env=CLIENT 
+[13:02:15.863] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client] 
+[13:02:15.897] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\1\Desktop\.minecraft\libraries\net\neoforged\neoforge\21.1.265\neoforge-21.1.265-universal.jar]], reader: mod manifest] 
+[13:02:15.915] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "bettercombat-neoforge-2.4.0+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.923] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "caelus-neoforge-7.0.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.930] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-15.0.140-neoforge.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.938] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.947] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "enigmaticlegacyplus-1.21.1-1.1.2.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.956] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.9.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.983] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-3.2.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:15.992] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "goety-revelation-0.1.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.000] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_lib-1.21.1-2.3.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.010] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "irons_spellbooks-1.21.1-3.16.3.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.015] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mutil-1.21.1-7.0.0-pre.0.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.023] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Patchouli-1.21.1-93-NEOFORGE.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.030] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "player-animation-lib-forge-2.0.4+1.21.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.037] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tetra-1.21.1-6.13.0-port.1.jar" [locator: {mods folder locator at C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods}, reader: mod manifest] 
+[13:02:16.188] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection 
+[13:02:16.189] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[13:02:16.190] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tiny-config-3.1.0-neoforge.jar" [parent: bettercombat-neoforge-2.4.0+1.21.1.jar, locator: jarinjar, reader: mod manifest] 
+[13:02:16.190] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.265.jar" [parent: neoforge-21.1.265-universal.jar, locator: jarinjar, reader: mod manifest] 
+[13:02:16.192] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Better Combat 2.4.0+1.21.1 (bettercombat)
+		Caelus API 7.0.1+1.21.1 (caelus)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Curios API 9.5.1+1.21.1 (curios)
+		EnigmaticLegacy+ 1.21.1-1.1.2 (enigmaticlegacyplus)
+		GeckoLib 4 4.9.3 (geckolib)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Iron's Lib 1.21.1-2.3.0 (irons_lib)
+		Iron's Spells 'n Spellbooks 1.21.1-3.16.3 (irons_spellbooks)
+		Minecraft 1.21.1 (minecraft)
+		mutil 7.0.0-pre.0 (mutil)
+		NeoForge 21.1.265 (neoforge)
+		Patchouli 1.21.1-93-NEOFORGE (patchouli)
+		Player Animator 2.0.4+1.21.1 (playeranimator)
+		Tetra 1.21.1-6.13.0-port.1 (tetra)
+		Tiny Config 3.1.0 (tiny_config) 
+[13:02:16.731] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[13:02:16.817] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.21.1-NeoForge_21.1.265, --gameDir, C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265, --assetsDir, C:\Users\1\Desktop\.minecraft\assets, --uuid, 00000000-0000-0000-0000-000000000000, --username, Dev, --assetIndex, 17, --accessToken, 鉂勨潉鉂勨潉鉂勨潉鉂勨潉, --clientId, 0, --xuid, 0, --userType, legacy, --versionType, release, --quickPlaySingleplayer, reg_c7_final_reload_v1] 
+[13:02:16.940] [main/WARN] [mixin/]: Reference map 'irons_spellbooks.refmap.json' for irons_spellbooks.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:16.994] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:16.998] [main/WARN] [mixin/]: Reference map 'irons_lib.refmap.json' for irons_lib.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.003] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.003] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.004] [main/WARN] [mixin/]: Reference map 'patchouli.refmap.json' for patchouli_xplat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.005] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.005] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.007] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message 
+[13:02:17.511] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu) 
+[13:02:17.514] [main/WARN] [mixin/]: Error loading class: dev/ghen/thirst/foundation/gui/ThirstBarRenderer (java.lang.ClassNotFoundException: dev.ghen.thirst.foundation.gui.ThirstBarRenderer) 
+[13:02:17.619] [main/WARN] [mixin/]: Error loading class: dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen (java.lang.ClassNotFoundException: dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen) 
+[13:02:17.707] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment) 
+[13:02:18.021] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[13:02:20] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 434 milliseconds
+[13:02:25] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/assets/.mcassetsroot' uses unexpected schema
+[13:02:25] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Desktop/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23202!/data/.mcassetsroot' uses unexpected schema
+[13:02:25] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[13:02:25] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[13:02:26] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[13:02:26] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[13:02:30] [Render thread/INFO] [se.mi.te.ut.ObjectHolderInjector/]: Injecting object holders into 47 classes
+[13:02:31] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/tetra, mod/irons_spellbooks, mod/tiny_config, mod/geckolib, mod/playeranimator, mod/irons_lib, mod/enigmaticlegacyplus, mod/cloth_config, mod/bettercombat, mod/caelus, mod/curios, mod/patchouli, mod/mutil, mod/goety, mod/goetyrevelation, mod/neoforge
+[13:02:31] [Worker-Main-2/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/casting_animations.json'
+[13:02:31] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/ice_block_animations.json'
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.container.ChangeCompartmentPacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonUpdatePacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.EquipToolbeltItemPacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.StoreToolbeltItemPacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.OpenToolbeltItemPacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.booster.UpdateBoosterPacket
+[13:02:32] [Worker-Main-3/WARN] [se.mi.mu.ne.PacketHandler/]: Attempted to register packet but packet is already in list: class se.mickelus.tetra.items.modular.impl.toolbelt.suspend.ToggleSuspendPacket
+[13:02:32] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/root_animations.json'
+[13:02:32] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/spectral_hammer.json'
+[13:02:32] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/summoned_weapon_animations.json'
+[13:02:32] [Worker-Main-4/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/void_tentacle_animations.json'
+[13:02:32] [Worker-Main-6/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_lib:animations/wizard_armor_animation.json'
+[13:02:32] [Worker-Main-5/WARN] [GeckoLib/]: Found animation file with improper file name format; animation files should end in .animation.json: 'irons_spellbooks:animations/wizard_armor_animation.json'
+[13:02:32] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[13:02:32] [Worker-Main-7/INFO] [co.Po.Go.Goety/]: Loading compat module for mod patchouli
+[13:02:32] [Worker-Main-5/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[13:02:32] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[13:02:32] [Worker-Main-7/INFO] [co.go.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[13:02:32] [Worker-Main-7/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[13:02:33] [Worker-Main-6/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[13:02:33] [Worker-Main-1/WARN] [minecraft/SpriteContents]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[13:02:33] [Worker-Main-1/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/combat/bow_of_revelation_full with size 24x24 limits mip level from 4 to 3
+[13:02:33] [Worker-Main-1/WARN] [minecraft/SpriteLoader]: Texture goety_revelation:item/doom_icon with size 18x18 limits mip level from 3 to 1
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/extra_scroll' referenced from: enigmaticlegacyplus:item/extra_scroll: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/extra_scroll.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/the_necklace' referenced from: enigmaticlegacyplus:item/the_necklace: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/the_necklace.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/spirit_crystal' referenced from: enigmaticlegacyplus:item/spirit_crystal: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/spirit_crystal.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'tetra:item/shootable_dummy' referenced from: tetra:item/shootable_dummy: java.io.FileNotFoundException: tetra:models/item/shootable_dummy.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacyplus:item/bless_item' referenced from: enigmaticlegacyplus:item/bless_item: java.io.FileNotFoundException: enigmaticlegacyplus:models/item/bless_item.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'irons_spellbooks:item/template_open_spell_book_model' referenced from: irons_spellbooks:item/template_open_spell_book_model: java.io.FileNotFoundException: irons_spellbooks:models/item/template_open_spell_book_model.json
+[13:02:33] [Worker-Main-5/WARN] [minecraft/ModelBakery]: Unable to load model: 'enigmaticlegacy:item/the_acknowledgment' referenced from: enigmaticlegacy:item/the_acknowledgment: java.io.FileNotFoundException: enigmaticlegacy:models/item/the_acknowledgment.json
+[13:02:35] [Worker-Main-4/INFO] [io.re.ir.IronsSpellbooks/]: Got IMC []
+[13:02:35] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[13:02:35] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[13:02:35] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.generic.swing_weird
+[13:02:35] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: irons_spellbooks:entity.dead_king.music.drum_loop
+[13:02:36] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on 扬声器 (Realtek(R) Audio)
+[13:02:36] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/chest.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x0 minecraft:textures/atlas/particles.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[13:02:36] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[13:02:36] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:hermit_ice_beam_warning
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:quietus_beam (4/4 uniforms)
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:rendertype_light_beacon_beam
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:bossbar_hit (2/2 uniforms)
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_2d (1/1 uniforms)
+[13:02:36] [Render thread/INFO] [goetyrevelation/CoreShaders/]: Registered core shader goety_revelation:dissolve_text (1/1 uniforms)
+[13:02:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatIndicatorStore/]: Loaded 2 stat indicators
+[13:02:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatBarStore/]: Loaded 17 stat bars
+[13:02:36] [Render thread/INFO] [se.mi.te.gu.st.da.StatSorterStore/]: Loaded 1 stat sorters
+[13:02:36] [Render thread/INFO] [se.mi.te.it.mo.im.ho.gu.cr.HolosphereEntryStore/]: Loaded 7 holosphere entries
+[13:02:36] [Render thread/INFO] [se.mi.te.cl.ToolActionIconStore/]: Loaded 7 tool action icons
+[13:02:37] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 2340 jsons
+[13:02:37] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[13:02:38] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 3393 recipes
+[13:02:39] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2181 advancements
+[13:02:39] [Render thread/INFO] [Curios API/]: Loaded 14 curio slots
+[13:02:39] [Render thread/INFO] [Curios API/]: Loaded 2 curio entities
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[13:02:39] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 0 items, let's get bakin'
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[13:02:39] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[13:02:40] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[13:02:40] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[13:02:40] [Server thread/INFO] [ne.be.lo.WeaponRegistry/]: Encoded Weapon Attribute registry size (with package overhead): 6127 bytes (in 1 string chunks with the size of 10000)
+[13:02:40] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[13:02:41] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: 准备生成区域中：0%
+[13:02:41] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[13:02:41] [Server thread/INFO] [io.re.ir.IronsLib/]: Successfully loaded Cache
+[13:02:41] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 298 ms
+[13:02:41] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[13:02:41] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C7] LOADED
+[13:02:41] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[13:02:41] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[13:02:42] [Render thread/INFO] [ne.be.BetterCombatMod/]: Received config sync packet
+[13:02:42] [Render thread/INFO] [ne.be.lo.WeaponRegistry/]: Decoded Weapon Attribute registry in 1 string chunks
+[13:02:42] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:189b22a4] logged in with entity id 21 at (0.5, 100.0, 20.5)
+[13:02:42] [Server thread/INFO] [minecraft/MinecraftServer]: Dev加入了游戏
+[13:02:42] [Server thread/INFO] [se.mi.te.da.DataManager/]: Sending data to client: Dev
+[13:02:42] [Render thread/INFO] [io.re.ir.IronsSpellbooks/]: Handling spell config sync 0 files
+[13:02:42] [Server thread/INFO] [EnigmaticLegacy/]: Granting starter gear to Dev
+[13:02:42] [Render thread/INFO] [goetyrevelation/PostEffect/]: Created post effect goety_revelation:shaders/post/gray.json
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/revival_leaf
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/forgotten_ice
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/ocean_stone
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/blazing_core
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/golem_heart
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/the_cube
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/etherium_core
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/lost_engine
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/eye_of_nebula
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/angel_blessing
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/illusion_lantern
+[13:02:42] [Render thread/WARN] [minecraft/ClientRecipeBook]: Unknown recipe category: enigmaticlegacyplus:spellstone_crafting/enigmaticlegacyplus:spellstone/void_pearl
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 tiers
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   8 tweaks
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 126 materials
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded 162 improvements
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  80 modules
+[13:02:42] [Render thread/INFO] [se.mi.te.cl.mo.ModularModelLoader/]: Clearing model cache for 8 items, let's get bakin'
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 enchantments
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  25 synergies
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  10 replacements
+[13:02:42] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded 348 schematics
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.MergingDataStore/]: Loaded  49 crafting_effects
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  35 repairs
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   2 actions
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 unlocks
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   0 archetypes
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded   1 item_effects
+[13:02:43] [Render thread/INFO] [se.mi.mu.da.DataStore/]: Loaded  28 modifier_effects
+[13:02:43] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 145 advancements
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.128 ms
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 2.279 ms
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 1.822 ms
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 53.00 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 30.00 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 17.80 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 51.70 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 49.30 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 35.50 μs
+[13:02:43] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:cryomancer_helmet (of type minecraft:crafting) not found
+[13:02:43] [Render thread/WARN] [patchouli/]: Recipe irons_spellbooks:pyromancer_helmet (of type minecraft:crafting) not found
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 68.50 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 52.10 μs
+[13:02:43] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 75.50 μs
+[13:02:46] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [C7] READY2
+[13:02:46] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [C7] READY2
+[13:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c7:read_boss]
+[13:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] BOSS_GONE
+[13:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_ADV_KILL
+[13:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] READ_DONE
+[13:02:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c7:read_boss
+[13:02:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] BOSS_GONE
+[13:02:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_ADV_KILL
+[13:02:48] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] READ_DONE
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c7:scan]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c7:scan
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] SCAN_BEGIN
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] SCAN_BEGIN
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] ITEM_COUNT 10
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"goety_revelation:revelation"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"goety_revelation:ascension_halo"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"goety_revelation:disc_arch_illager_remix"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {components:{"minecraft:custom_data":{isRealNeedle:1b}},count:1,id:"goety_revelation:the_needle"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {components:{"minecraft:custom_data":{Pure:1b}},count:1,id:"goety:unholy_blood"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"goety:night_beacon"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"goety_revelation:doom_medal"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:6,id:"minecraft:ancient_debris"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:4,id:"minecraft:book"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROP {count:1,id:"minecraft:brown_mushroom"}
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [3.2745527954264912d,100.0d,0.733556188430431d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [4.215663649707594d,100.0d,0.2689853364785926d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [4.074858980034543d,100.0d,1.1584502240887775d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [2.8555377277641436d,100.0d,0.7273484341081852d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [2.9858469478619742d,100.0d,0.9339572661645726d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [3.6198170571184454d,100.0d,0.20458269676847848d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [2.555251680137169d,100.0d,-0.4335329717373741d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [3.6533075289702266d,100.0d,-0.4289167909049586d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [3.313379787405218d,100.0d,-0.16908499513836123d]
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] DROPPOS [146.6519804182204d,100.0d,150.59517568097627d]
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_doom_medal
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_revelation
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] INV []
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_ascension_halo
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_doom_medal
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_revelation
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_disc_remix
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] HAS_the_needle
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] BOSS_GONE
+[13:02:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] SCAN_END
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_ascension_halo
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_disc_remix
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] HAS_the_needle
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] BOSS_GONE
+[13:02:50] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] SCAN_END
+[13:02:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c7:scan_counts]
+[13:02:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c7:scan_counts
+[13:02:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] COUNTS_BEGIN
+[13:02:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] COUNTS_BEGIN
+[13:02:51] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] COUNTS_END
+[13:02:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [C7] COUNTS H 1 R 1 M 1 X 1 D 0 N 1
+[13:02:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] COUNTS_END
+[13:02:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Dev: 正在运行函数c7:cleanup]
+[13:02:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] 正在运行函数c7:cleanup
+[13:02:53] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [C7] CLEANUP_DONE
+[13:02:53] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [C7] CLEANUP_DONE
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/honey_block_slide
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/enter_the_end
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/follow_ender_eye
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/cure_zombie_villager
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/enter_the_nether
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/form_obsidian
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/lava_bucket
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/smelt_iron
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/upgrade_tools
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/mine_stone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:story/root
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:doom
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:kill_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:summon_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:broken
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:summon_apollyon but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/charge_respawn_anchor
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/loot_bastion
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/find_bastion
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/uneasy_alliance
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/return_to_sender
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/fast_travel
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/netherite_armor
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/use_lodestone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/obtain_ancient_debris
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/obtain_blaze_rod
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/get_wither_skull
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/find_fortress
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/charge_respawn_anchor
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/obtain_crying_obsidian
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/distract_piglin
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/explore_nether
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/ride_strider_in_overworld_lava
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/ride_strider
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:nether/root
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:gungnir
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_death_scythe
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:doom
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:kill_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:summon_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:broken
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_philosophers_mace
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/kill_a_apostle
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/get_wither_skull but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/enter_the_nether but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/uneasy_alliance but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/ol_betsy
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/cure_zombie_villager but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode_open
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/geode
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/refill_cell
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/hammer_fix
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:dark_ingot_hammer_improved
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_cell
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/sweeper
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/percussion_scanner
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_complete
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/schematic_pry
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/earthpiercer
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/stonecutter
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_bolt
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_latch
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_planar
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/chthonic_extractor
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/containers
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/ancient_ruins
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_howling
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_efficiency
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_gild
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_warforge
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_ruins_map
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_sturdy
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll_throwing
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/find_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement tetra:spelunking/root
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/ancient_ruins but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/mine_stone but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_death_scythe
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:doom
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:kill_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:summon_apollyon
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:broken
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/craft_philosophers_mace
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/kill_a_apostle
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/summon_apostle
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety:goety/kill_a_crone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/obtain_crying_obsidian but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:doom but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/forbidden_fruit
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/spellstone_table
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/all_spellstone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_spellstone
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/pure_heart
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/guardian_heart
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/twisted_heart
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/cursed_ring
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/escape_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/recall_potion
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/heaven_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/darkest_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/discover_scroll
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/ichor_droplet
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/infernal_cinder
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement enigmaticlegacyplus:main/root
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_throwing but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/escape_scroll but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/darkest_scroll but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/explore_nether but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/salvage_sherd
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety:goety/craft_death_scythe but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/totem_of_undying
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/schematic_pry but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/fast_travel but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/obtain_ancient_debris but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety:goety/summon_apostle but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/who_needs_rockets
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lighten_up
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/overoverkill
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/minecraft_trials_edition
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode_open but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/spellstone_table but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/follow_ender_eye but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/discover_scroll but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/brush_armadillo
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lightning_rod_with_villager_no_fire
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/avoid_vibration
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_mob_near_sculk_catalyst
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/throw_trident
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/shoot_arrow
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_all_mobs
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/totem_of_undying
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/kill_a_mob
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/who_needs_rockets
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/under_lock_and_key
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/lighten_up
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/blowback
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/overoverkill
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/minecraft_trials_edition
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/play_jukebox_in_meadows
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/adventuring_time
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/sleep_in_bed
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/honey_block_slide
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_ghast
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/spyglass_at_parrot
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:darkmage
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/crafters_crafting_crafters
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trim_with_any_armor_pattern
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/craft_decorated_pot_using_only_sherds
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/salvage_sherd
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:ender_keeper
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/fall_from_world_height
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/read_power_of_chiseled_bookshelf
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/two_birds_one_arrow
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/whos_the_pillager_now
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/ol_betsy
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/summon_iron_golem
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade_at_world_height
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/trade
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:valettein
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement goety_revelation:gungnir
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Forgot about advancement minecraft:adventure/root
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/spyglass_at_parrot but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/return_to_sender but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/crafters_crafting_crafters but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/containers but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/overoverkill but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/fall_from_world_height but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/walk_on_powder_snow_with_leather_boots but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/who_needs_rockets but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/whos_the_pillager_now but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/enter_the_end but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_efficiency but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_mob_near_sculk_catalyst but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/sweeper but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/loot_bastion but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_latch but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/use_lodestone but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_a_mob but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/twisted_heart but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/throw_trident but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_cell but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/all_spellstone but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/ride_strider_in_overworld_lava but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/distract_piglin but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/stonecutter but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/geode but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/brush_armadillo but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/percussion_scanner but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/lava_bucket but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/netherite_armor but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/find_fortress but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/form_obsidian but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_bolt but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/find_bastion but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/blowback but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety:goety/craft_philosophers_mace but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/kill_all_mobs but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/hammer_fix but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/smelt_iron but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/forbidden_fruit but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:story/upgrade_tools but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:darkmage but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/ride_strider but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/lightning_rod_with_villager_no_fire but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/earthpiercer but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/cursed_ring but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_howling but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/spyglass_at_ghast but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:kill_apollyon but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/lighten_up but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_planar but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement goety_revelation:ender_keeper but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/infernal_cinder but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trim_with_all_exclusive_armor_patterns but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement enigmaticlegacyplus:main/pure_heart but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/play_jukebox_in_meadows but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/two_birds_one_arrow but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/craft_decorated_pot_using_only_sherds but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:nether/obtain_blaze_rod but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll_sturdy but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement tetra:spelunking/find_scroll but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/trim_with_any_armor_pattern but I don't know what that is
+[13:02:53] [Render thread/WARN] [minecraft/AdvancementTree]: Told to remove advancement minecraft:adventure/sleep_in_bed but I don't know what that is
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 25 advancements
+[13:02:53] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 42 advancements
+[13:02:54] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[13:02:54] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: 连接中断
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Dev退出了游戏
+[13:02:54] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c7_final_reload_v1]'/minecraft:overworld
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c7_final_reload_v1]'/irons_spellbooks:pocket_dimension
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c7_final_reload_v1]'/minecraft:the_nether
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[reg_c7_final_reload_v1]'/minecraft:the_end
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (reg_c7_final_reload_v1): All chunks are saved
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (pocket_dimension): All chunks are saved
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:02:54] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

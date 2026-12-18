@@ -1,0 +1,25 @@
+﻿10:23:26 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c1_apollyon_v2
+10:23:28 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case1_apollyon_reload\evidence\world_backup_before.zip
+10:23:28 LAUNCH case=1 world=reg_c1_apollyon_v2 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case1_apollyon_reload\launch_logs\phaseA
+10:23:43 PID=8488
+10:23:45 HWND=77137660
+10:24:34 READY_A
+10:24:38 SHOT 00_ready
+10:24:51 SHOT 01_summon
+10:24:56 SHOT 02_performance_start
+10:24:57 SHOT 03_no_loot_1s
+10:24:59 STOP_GRACEFUL A
+10:25:08 COPIED latest.log A
+10:25:08 COPIED debug.log A
+10:25:08 LAUNCH case=1 world=reg_c1_apollyon_v2 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case1_apollyon_reload\launch_logs\phaseB
+10:25:22 PID=4216
+10:25:24 HWND=23923684
+10:26:23 READY_B
+10:26:24 SHOT 04_reload
+10:26:30 SHOT 05_reload_state
+10:27:03 SHOT 06_final_drops
+10:27:06 STOP_GRACEFUL B
+10:27:15 COPIED latest.log B
+10:27:15 COPIED debug.log B
+10:27:16 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c1_apollyon_v2
+10:27:16 RUNNER_DONE

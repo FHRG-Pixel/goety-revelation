@@ -1,0 +1,76 @@
+第二块证据：亚波伦帽/袍下界纹理切换 + Boss 外观（四套贴图 / 发光层 / 客户端配置 / 末日幻影）
+时间：2026-11-11  测试世界：265 quicktest（主世界坐标 0.5,100,0；下界坐标 100.5,100,0）
+截图目录：_compare\apollyon_nether_20261111\shots
+
+================ 一、帽 / 袍 的第二套纹理（只读核对） ================
+原版（RF 4.8）：
+- ApollyonHatRenderer：level().dimension() == Level.NETHER ? revelationfix:...apollyon2.png : ...apollyon.png
+- ApollyonRobeRenderer：同一判据 → apollyon_robe_nether.png / apollyon_robe_normal.png
+移植：
+- ApollyonHatCurioRenderer / ApollyonRobeCurioRenderer 判据逐行一致
+- 纹理字节：port apollyon.png 4056B == RF revelationfix apollyon.png（SHA256 C786C732…A0FEA06F）
+              port apollyon_second.png 4673B == RF revelationfix apollyon2.png（SHA256 AB7A293AE…B65E12038）
+实机：49/50 主世界（黑帽+深紫袍）、51/52 下界（粉红帽+白红金袍），切换实时且只由维度决定。
+
+================ 二、Boss 外观改造（已改，按原作结构） ================
+备份（改前，完整路径见 backup\backup_paths.txt）：
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\mixin\ApostleRendererMixin.java
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\mixin\ApostleGlowLayerMixin.java
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\mixin\ApostleModelMixin.java
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\mixin\ApostleApollyonMixin.java
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\util\ApollyonAbilityHelper.java
+- _compare\apollyon_nether_20261111\backup\java\com\goetyrevelation\GoetyRevelation.java
+- _compare\apollyon_nether_20261111\backup\resources\goetyrevelation.mixins.json
+- _compare\apollyon_nether_20261111\backup\resources\assets\goety_revelation\textures\entity\apollyon\{apollyon,apollyon_glow,apollyon_second,apollyon_second_glow}.png
+
+改动：
+1) 贴图按原作命名空间归位（原件拷贝，未重绘）
+   - assets/goety_revelation/textures/entity/apollyon/apollyon.png（5554B，主世界一阶段）
+     apollyon_glow.png（500B）、apollyon_second.png（5681B，主世界二阶段）、apollyon_second_glow.png（496B）
+     manba_apollyon.png（2314B）、manba_apollyon_glow.png、manba_apollyon_second.png（2300B）、manba_apollyon_second_glow.png
+   - assets/revelationfix/textures/entity/apollyon/apollyon.png（4056B，下界一阶段）、apollyon_glow.png（642B）
+     apollyon2.png（4673B，下界二阶段）、apollyon2_glow.png（642B）
+2) 选择逻辑：client/render/ApostleTextures.java
+   manbaDay()（8/14–8/24）→ manba；isInNether() && ClientConfig.enable_new_nether_apollyon_texture → revelationfix；否则 goety_revelation
+   二阶段换第二套；发光层 = 基础贴图路径把 .png 换成 _glow.png
+3) 发光层：ApostleGlowLayerMixin 改为 ApostleTextures.glow(secondPhase, inNether)，随当前基础贴图成套切换
+4) 客户端配置：config/ClientConfig.java + GoetyRevelation 注册 CLIENT 配置
+   文件：.minecraft/versions/1.21.1-NeoForge_21.1.265/config/goety_revelation-client.toml
+   enable_new_nether_apollyon_texture 默认 true
+5) 末日幻影：ApostleApollyonMixin 增加 ILLUSION_MODE 同步数据 + NBT("IllusionMode") + 客户端四组偏移
+   条件：isApollyon && isSecondPhase && isInNether && 血量 ≤ 1/14（等价原作 SafeClass.isDoom）
+   ApostleRendererMixin：条件成立时取消原渲染，先画本体再按四组偏移画 4 个幻影；渲染期间临时关闭隐身以保证本体可见；
+   doom 本身不改变基础贴图
+6) 构建与同步：gradlew build 成功（build/libs/goety-revelation-0.1.0.jar，16152990B），已同步到
+   .minecraft/versions/1.21.1-NeoForge_21.1.265/mods 与 .minecraft/versions/1.21.1-NeoForge-1.0/mods
+   最终构建已移除临时调试日志，客户端已用最终 jar 重启（PID 86196）
+
+实机（配置 true，四套分流）：
+- 主世界一阶段 125（黑金，正）/126、135（背）；主世界二阶段 131（黑红，正）/132、136（背）
+- 下界一阶段 121（下界紫，正）/122、137（背）；下界二阶段 123（紫红，正）/124、138（背）
+- 最终构建复验：246_final_nether_p2.png（下界、二阶段、配置 true = 紫红下界套）
+
+客户端配置对照（必须重启客户端；见下方“配置热重载”说明）：
+- true：199（下界一阶段，粉白帽+深紫袍）、200（下界二阶段，紫红袍）
+- false：197（下界一阶段却为主世界黑金）、198（下界二阶段却为主世界黑红）
+- Boss 区域像素差（x370..490,y160..310）：p1 197 vs 199 = 4147/18000（23.0%）；p2 198 vs 200 = 6157/18000（34.2%）
+- 注意：244_final_nether_p2.png 实际拍于主世界（玩家死亡后重生到主世界，247 死亡界面），不作为对照，仅保留现场
+
+末日幻影（已取到）：
+- 现场：下界封闭石室，本体 NoAI 固定，血量 20/560（≤1/14），服务端有存活目标 → IllusionMode=1b
+- 调试日志（最终已移除）：
+  [APO_IL] doom=true mode=true hp=2.0/560.0 second=true
+  off=[(-2.0,0.0,2.0), (-1.0,0.0,-0.5), (-1.5,0.0,-3.0), (1.5,0.0,-3.0)]
+- 截图：235_il_doom_a.png / 236_il_doom_b.png / 237_il_doom_c.png；放大 c235.png
+  可见左侧 3 个独立幻影（粉帽、紫红下界二阶段袍）+ 右侧着火本体；第 4 个偏移 (1.5,0,-3) 被本体火焰遮挡
+- 说明：本体在 doom 下自身带火焰特效且被强制可见；幻影按偏移绘制，基础贴图仍为下界二阶段（未因 doom 换成别的套）
+
+配置热重载：
+- 直接改 toml 热重载不生效（139/140 无差异），必须重启客户端
+- 曾出现“改成 false 启动后仍生效 true”：原因是编辑工具写入 UTF-8 BOM，NightConfig 解析失败
+  （latest.log：Failed to load config goety_revelation-client.toml: Invalid bare key: '#Use' ... Attempting to recreate），
+  游戏按默认 true 重建；改为无 BOM 写入后，197/198 的 false 生效
+
+未取到 / 受限：
+- 197/198 的“下界”场景中本体被火焰/粒子部分遮挡（末日与二阶段火环），颜色判断依靠帽檐与袍身主色及像素差
+- 末日幻影第 4 个分身在截图角度被本体火焰遮挡；4 组偏移已由日志逐值确认

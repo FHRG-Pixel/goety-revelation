@@ -1,0 +1,41 @@
+﻿[05:06:43] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] LOADED wait_player
+[05:06:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] SETUP_DONE
+[05:06:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] SETUP_DONE
+[05:06:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] PLATFORM_BUILT
+[05:06:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] PLATFORM_OK
+[05:06:50] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] SPAWNED
+[05:06:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] PLATFORM_BUILT
+[05:06:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] PLATFORM_OK
+[05:06:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] SPAWNED
+[05:06:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=1 sub=5 phase=0 ritual=0 triggered=0 hp_x100=26800 active=0 enraged=0 pillars=0 px=50 py=15000 pz=50
+[05:06:51] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] EFF stage=1 sub=30 def_amp=1 def_dur=47 fro_amp=1 fro_dur=47 chi_amp=-1 chi_dur=-1
+[05:06:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] EFF stage=1 sub=50 def_amp=1 def_dur=47 fro_amp=1 fro_dur=47 chi_amp=-1 chi_dur=-1
+[05:06:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C41_DONE
+[05:06:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C41_DONE
+[05:06:52] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C42_ENRAGE_SET
+[05:06:52] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C42_ENRAGE_SET
+[05:06:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] EFF stage=2 sub=27 def_amp=1 def_dur=59 fro_amp=2 fro_dur=59 chi_amp=3 chi_dur=59
+[05:06:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C42_DONE
+[05:06:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=2 sub=28 phase=0 ritual=0 triggered=0 hp_x100=26800 active=68 enraged=1 pillars=0 px=149 py=15000 pz=-277
+[05:06:54] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C43_HP_SET_120
+[05:06:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C42_DONE
+[05:06:54] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C43_HP_SET_120
+[05:06:55] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=3 sub=20 phase=1 ritual=583 triggered=1 hp_x100=12000 active=72 enraged=1 pillars=4 px=260 py=15000 pz=-306
+[05:06:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=3 sub=30 phase=1 ritual=573 triggered=1 hp_x100=12000 active=72 enraged=1 pillars=4 px=294 py=15000 pz=-315
+[05:06:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=3 sub=31 phase=1 ritual=572 triggered=1 hp_x100=12000 active=72 enraged=1 pillars=4 px=294 py=15000 pz=-315
+[05:06:58] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C43_PLAYER_FAR
+[05:06:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C43_PLAYER_FAR
+[05:07:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=3 sub=625 phase=2 ritual=0 triggered=1 hp_x100=20100 active=72 enraged=1 pillars=0 px=84 py=5600 pz=11550
+[05:07:29] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C43_DONE
+[05:07:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C43_DONE
+[05:07:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C44_RESET_ENRAGED
+[05:07:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C44_RESET_ENRAGED
+[05:07:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] ATTR stage=4 sub=70 atk=15 armor=6 toughness=4
+[05:07:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=4 sub=75 phase=2 ritual=0 triggered=1 hp_x100=15000 active=141 enraged=0 pillars=0 px=-3 py=15000 pz=538
+[05:07:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [AT_H] STATE stage=4 sub=175 phase=2 ritual=0 triggered=1 hp_x100=15500 active=241 enraged=0 pillars=0 px=127 py=15000 pz=880
+[05:07:38] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] C44_DONE
+[05:07:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] CLEANUP_DONE
+[05:07:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] C44_DONE
+[05:07:39] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] CLEANUP_DONE
+[05:07:39] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] [AT_H] DONE
+[05:07:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server] [AT_H] DONE

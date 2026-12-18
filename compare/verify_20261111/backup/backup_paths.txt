@@ -1,0 +1,6 @@
+﻿C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\death\DeathPerformance.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\DeathPerformance.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\protection\ChurchGenerationProtection.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\ChurchGenerationProtection.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\protection\FrostyardGenerationProtection.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\FrostyardGenerationProtection.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\FrostyardPiece.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\FrostyardPiece.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\goety-revelation\src\main\java\com\goetyrevelation\structure\ChurchPieces.java -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\ChurchPieces.java
+C:\Users\1\Documents\Trae-CN\temp_20261103_02\_tmp_seq.ps1 -> C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\verify_20261111\backup\_tmp_seq.ps1

@@ -1,0 +1,15 @@
+﻿14:43:58 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c12_phantom_v1
+14:43:59 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case12_phantom_fix_v1\evidence\world_backup_before.zip
+14:43:59 LAUNCH case=12 world=reg_c12_phantom_v1 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case12_phantom_fix_v1\launch_logs\phaseA
+14:44:13 PID=18008
+14:44:15 HWND=26087178
+14:44:41 READY_A
+14:44:43 SHOT 00_ready
+14:44:46 SHOT 01_setup
+14:45:09 SCAN_DONE
+14:45:09 SHOT 02_after_scan
+14:45:10 STOP_GRACEFUL A
+14:45:18 COPIED latest.log A
+14:45:18 COPIED debug.log A
+14:45:18 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c12_phantom_v1
+14:45:18 RUNNER_DONE

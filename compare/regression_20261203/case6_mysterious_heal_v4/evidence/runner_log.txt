@@ -1,0 +1,20 @@
+﻿12:56:35 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c6_mysterious_heal_v4
+12:56:36 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case6_mysterious_heal_v4\evidence\world_backup_before.zip
+12:56:36 LAUNCH case=6 world=reg_c6_mysterious_heal_v4 log=C:\Users\1\Documents\Goety-Revelation\_compare\regression_20261203\case6_mysterious_heal_v4\launch_logs\phaseA
+12:56:49 PID=23052
+12:56:51 HWND=6557956
+12:57:15 READY_A
+12:57:18 SHOT 00_ready
+12:57:22 SHOT 01_setup
+12:57:26 FOCUS fg=6557956 own=6557956
+12:57:32 FOCUS fg=6557956 own=6557956
+12:57:34 BLOCK_ON
+12:58:13 BLOCKED_SEQ_DONE
+12:58:15 SHOT 02_blocked
+12:59:03 UNBLOCKED_SEQ_DONE
+12:59:05 SHOT 03_unblocked
+12:59:07 STOP_GRACEFUL A
+12:59:14 COPIED latest.log A
+12:59:14 COPIED debug.log A
+12:59:14 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\reg_c6_mysterious_heal_v4
+12:59:14 RUNNER_DONE

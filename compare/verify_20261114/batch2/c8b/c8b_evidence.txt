@@ -1,0 +1,67 @@
+C8 施法（生存模式）复验 — probe_verify
+=====================================
+时间：2026-11-14 17:27–17:41（游戏内）；存档 probe_verify；生存模式
+环境：1.21.1-NeoForge_21.1.265；jar 16,261,170 B / SHA1 54444E82398B3B872FACAC6241CCDA0C26E99B43（跑前跑后一致）
+通道：PostMessage 右键（rdown/rup）；读数用 /data get entity @s Inventory 写入 logs/latest.log
+
+装备（均为命令交付）
+-------------------
+- goety:dark_wand（快捷栏 2 / Slot 1b），components:
+  container=[{slot:0b,item:{id:"goety:leeching_focus",count:1}}]
+  custom_data: Soul Cost=8, Soul Use=8, Cooldown=0, Cool=0, Cast Time=72000, Duration=72000, Shots=0
+- 快捷栏 1（Slot 0b）另有一把空 dark_wand（Soul Cost=0）——误选它时施法不扣魂（已实测，见“无效档”）
+- goety:totem_of_souls：先 /item replace entity @s weapon.offhand 放入（Slot -106），随后被 Curios 接管，
+  Inventory 读数 Slot 102b；/clear 与 /item replace weapon.offhand 均无法移除，最终 /curios clear @s 清掉
+- 魂值基线：/goety soul set @s 1000（须先有图腾，否则报“没有灵魂能量容器”）
+
+有效档：0.7s 单次施法（松手后立即按 3→2 切槽强制释放）
+---------------------------------------------------
+1) 17:37:41 近身僵尸：Souls 1210→1202（−8，恰好等于 focus Soul Cost）；Seconds 15；
+   Cooldown/Cool/Shots 均为 0；随后玩家被该僵尸打死（见异常）
+2) 17:41:09 正前方牛（先 /tp @s ~ ~ ~ facing entity 对准）：Souls 1402→1394（−8）；Seconds 15→12；
+   牛 Health 10.0→8.0（真实命中）；2.5s 后再读仍 1394 / Seconds 12（无滞留扣魂）
+3) 结论：生存模式下施法扣魂成立，单次口径最小 −8，且能对真实目标造成伤害
+
+无效档（对照）
+--------------
+4) 17:36:51 0.7s 按压但目标不在视线（僵尸在头顶）：Souls 1210 不变；Seconds 0→18（仅蓄力/状态变化）
+5) 150ms 极短按压：Souls、Seconds 均不变（低于 PostMessage 右键有效按压阈值）
+6) 选中空法杖（Slot 0b，Soul Cost=0）时 0.7s 按压：Souls 1402 不变、牛 Health 10.0 不变
+
+已知陷阱与观测事实
+------------------
+7) 长按档（单独记）：2.5s/0.7s 长按在“松手→切槽”窗口内会多次扣魂——
+   本轮 0.7s 档：1000→992（−8）→978（再 −14）；978→954（−24）→946（再 −8）；
+   切槽后停在 946，空闲期 946→940（−6 残余）
+8) Seconds 为非单调观测值：16→15→14→9→7→0（另见 18、12），不能按“累加”理解；
+   Cooldown/Cool/Shots 全程为 0（leeching 单目标不产生 Shots）
+9) 干净单次读数以“松手后立即切槽、1s 内首读、2.5s 后复读不变”为准
+
+异常与命令交付标注
+------------------
+- 所有目标均由 /summon 生成；无自然生成怪物参与
+- 玩家于 17:37:47 被近身僵尸杀死（死亡界面 c8b_21_death.png）；死亡瞬间 Souls 1202→1402（+200），
+  日志无其它实体死亡记录，原因未定性，疑似与玩家自身灵魂价值相关；不影响上述单次读数
+- 重生后背包保留（keepInventory 生效），灵魂读数延续
+
+截图索引
+--------
+c8b_14_selected.png                      选中聚晶法杖（SelectedItem 读数）
+c8b_15_before_cast.png                   17:36 施法前
+c8b_16_cast07_immediate.png              17:36 松手瞬间
+c8b_16_cast07_read1.png                  17:36 首读（Souls 1210，无扣）
+c8b_17_cast07_stable.png                 17:36 稳定复读
+c8b_18_target_front.png                  17:37 目标移到准星前
+c8b_19_cast07_immediate.png              17:37 松手瞬间
+c8b_19_cast07_read1.png                  17:37 首读（Souls 1202 / HUD 1202/10000 / Seconds 15）
+c8b_20_cast07_stable.png                 17:37 稳定复读
+c8b_20_target_hp.png                     僵尸血量
+c8b_21_death.png                         玩家死亡界面（分数 602）
+c8b_22_respawn.png                       重生后 HUD（Souls 1402/10000）
+c8b_22_respawn_read.png                  重生后背包读数
+c8b_26_cow_aimed.png                     牛对准 + 选中聚晶法杖
+c8b_27_cow_cast07_immediate.png          牛档松手瞬间
+c8b_27_cow_cast07_read1.png              牛档首读（Souls 1394 / HUD 1394/10000 / Seconds 12）
+c8b_28_cow_cast07_stable.png             牛档稳定复读（仍 1394）
+c8b_28_cow_hp.png                        牛 Health 8.0
+c2b_05_cleanup.png / c2b_21_clean3.png / c2b_22_verified_empty.png   清场过程

@@ -1,0 +1,5 @@
+备份目录: C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\damage34_20261111\backup
+DeathPerformance.java                <- src\main\java\com\goetyrevelation\death\DeathPerformance.java
+LivingEntityApollyonMixin.java      <- src\main\java\com\goetyrevelation\mixin\LivingEntityApollyonMixin.java
+ApollyonConfig.java                 <- src\main\java\com\goetyrevelation\config\ApollyonConfig.java
+ORIGINAL_DeathPerformance.java      <- _decompiled\revelationfix-4.8\...\common\apollyon\common\DeathPerformance.java (原作参考)

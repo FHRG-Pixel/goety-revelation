@@ -1,0 +1,238 @@
+﻿Compiled from "ModCreativeTabs.java"
+public final class com.goetyrevelation.ModCreativeTabs {
+  public static final net.neoforged.neoforge.registries.DeferredRegister<net.minecraft.world.item.CreativeModeTab> CREATIVE_MODE_TABS;
+
+  public static final net.neoforged.neoforge.registries.DeferredHolder<net.minecraft.world.item.CreativeModeTab, net.minecraft.world.item.CreativeModeTab> REVELATION;
+
+  private com.goetyrevelation.ModCreativeTabs();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$2();
+    Code:
+       0: invokestatic  #7                  // Method net/minecraft/world/item/CreativeModeTab.builder:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+       3: ldc           #13                 // String itemGroup.goety_revelation.revelation
+       5: invokestatic  #15                 // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       8: invokevirtual #21                 // Method net/minecraft/world/item/CreativeModeTab$Builder.title:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      11: invokedynamic #27,  0             // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+      16: invokevirtual #31                 // Method net/minecraft/world/item/CreativeModeTab$Builder.icon:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      19: invokedynamic #35,  0             // InvokeDynamic #1:accept:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      24: invokevirtual #39                 // Method net/minecraft/world/item/CreativeModeTab$Builder.displayItems:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      27: invokevirtual #43                 // Method net/minecraft/world/item/CreativeModeTab$Builder.build:()Lnet/minecraft/world/item/CreativeModeTab;
+      30: areturn
+
+  private static void lambda$static$1(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: aload_1
+       1: getstatic     #47                 // Field com/goetyrevelation/RevelationItems.APOCALYPSE_CRYSTAL:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+       9: aload_1
+      10: getstatic     #58                 // Field com/goetyrevelation/RevelationLegacyItems.ICE_CHARM:Lnet/neoforged/neoforge/registries/DeferredItem;
+      13: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      18: aload_1
+      19: getstatic     #63                 // Field com/goetyrevelation/RevelationLegacyItems.FROSTBLOOM_STAFF:Lnet/neoforged/neoforge/registries/DeferredItem;
+      22: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      27: aload_1
+      28: getstatic     #66                 // Field com/goetyrevelation/RevelationLegacyItems.DISC_ICE_DISC:Lnet/neoforged/neoforge/registries/DeferredItem;
+      31: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      36: aload_1
+      37: getstatic     #69                 // Field com/goetyrevelation/RevelationLegacyItems.DISC_ARCH_ILLAGER:Lnet/neoforged/neoforge/registries/DeferredItem;
+      40: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      45: aload_1
+      46: getstatic     #72                 // Field com/goetyrevelation/RevelationLegacyItems.DISC_ARCH_ILLAGER_REMIX:Lnet/neoforged/neoforge/registries/DeferredItem;
+      49: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      54: aload_1
+      55: getstatic     #75                 // Field com/goetyrevelation/RevelationLegacyItems.DISC_DECISIVE_MOMENT:Lnet/neoforged/neoforge/registries/DeferredItem;
+      58: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      63: aload_1
+      64: getstatic     #78                 // Field com/goetyrevelation/RevelationLegacyItems.APOLLYON_HAT:Lnet/neoforged/neoforge/registries/DeferredItem;
+      67: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      72: aload_1
+      73: getstatic     #81                 // Field com/goetyrevelation/RevelationLegacyItems.APOLLYON_ROBE:Lnet/neoforged/neoforge/registries/DeferredItem;
+      76: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      81: aload_1
+      82: getstatic     #84                 // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_INGOT:Lnet/neoforged/neoforge/registries/DeferredItem;
+      85: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      90: aload_1
+      91: getstatic     #87                 // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+      94: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+      99: aload_1
+     100: getstatic     #90                 // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     103: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     108: aload_1
+     109: getstatic     #93                 // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     112: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     117: aload_1
+     118: getstatic     #96                 // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     121: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     126: aload_1
+     127: getstatic     #99                 // Field com/goetyrevelation/RevelationLegacyItems.SPIDER_DARKMAGE_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     130: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     135: aload_1
+     136: getstatic     #102                // Field com/goetyrevelation/RevelationLegacyItems.SPIDER_DARKMAGE_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     139: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     144: aload_1
+     145: getstatic     #105                // Field com/goetyrevelation/RevelationLegacyItems.SPIDER_DARKMAGE_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     148: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     153: aload_1
+     154: getstatic     #108                // Field com/goetyrevelation/RevelationLegacyItems.SPIDER_DARKMAGE_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     157: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     162: aload_1
+     163: getstatic     #111                // Field com/goetyrevelation/RevelationLegacyItems.SPECTRE_DARKMAGE_HELMET:Lnet/neoforged/neoforge/registries/DeferredItem;
+     166: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     171: aload_1
+     172: getstatic     #114                // Field com/goetyrevelation/RevelationLegacyItems.SPECTRE_DARKMAGE_CHESTPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     175: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     180: aload_1
+     181: getstatic     #117                // Field com/goetyrevelation/RevelationLegacyItems.SPECTRE_DARKMAGE_LEGGINGS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     184: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     189: aload_1
+     190: getstatic     #120                // Field com/goetyrevelation/RevelationLegacyItems.SPECTRE_DARKMAGE_BOOTS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     193: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     198: aload_1
+     199: getstatic     #123                // Field com/goetyrevelation/RevelationLegacyItems.ENDER_KEEPER_SWORD:Lnet/neoforged/neoforge/registries/DeferredItem;
+     202: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     207: aload_1
+     208: getstatic     #126                // Field com/goetyrevelation/RevelationLegacyItems.BROKEN_ENDER_KEEPER:Lnet/neoforged/neoforge/registries/DeferredItem;
+     211: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     216: aload_1
+     217: getstatic     #129                // Field com/goetyrevelation/RevelationLegacyItems.GUNGNIR:Lnet/neoforged/neoforge/registries/DeferredItem;
+     220: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     225: aload_1
+     226: getstatic     #132                // Field com/goetyrevelation/RevelationLegacyItems.GUNGNIR_TRANSFORMED:Lnet/neoforged/neoforge/registries/DeferredItem;
+     229: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     234: aload_1
+     235: getstatic     #135                // Field com/goetyrevelation/RevelationLegacyItems.EERIE_AXE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     238: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     243: aload_1
+     244: getstatic     #138                // Field com/goetyrevelation/RevelationLegacyItems.BOW_OF_REVELATION:Lnet/neoforged/neoforge/registries/DeferredItem;
+     247: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     252: aload_1
+     253: getstatic     #141                // Field com/goetyrevelation/RevelationLegacyItems.VALETTEIN:Lnet/neoforged/neoforge/registries/DeferredItem;
+     256: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     261: aload_1
+     262: getstatic     #144                // Field com/goetyrevelation/RevelationLegacyItems.APOCALYPTIUM_UPGRADE_SMITHING_TEMPLATE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     265: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     270: aload_1
+     271: getstatic     #147                // Field com/goetyrevelation/RevelationLegacyItems.QUIETUS_STAR:Lnet/neoforged/neoforge/registries/DeferredItem;
+     274: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     279: aload_1
+     280: getstatic     #150                // Field com/goetyrevelation/RevelationLegacyItems.REVELATION:Lnet/neoforged/neoforge/registries/DeferredItem;
+     283: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     288: aload_1
+     289: getstatic     #153                // Field com/goetyrevelation/RevelationLegacyItems.ATONEMENT_VOUCHER:Lnet/neoforged/neoforge/registries/DeferredItem;
+     292: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     297: aload_1
+     298: getstatic     #156                // Field com/goetyrevelation/RevelationLegacyItems.ETERNAL_WAYSTONE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     301: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     306: aload_1
+     307: getstatic     #159                // Field com/goetyrevelation/RevelationLegacyItems.REVELATION_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     310: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     315: aload_1
+     316: getstatic     #162                // Field com/goetyrevelation/RevelationLegacyItems.DIMENSIONAL_WILL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     319: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     324: aload_1
+     325: getstatic     #165                // Field com/goetyrevelation/RevelationLegacyItems.ETERNAL_WATCH:Lnet/neoforged/neoforge/registries/DeferredItem;
+     328: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     333: new           #168                // class net/minecraft/world/item/ItemStack
+     336: dup
+     337: getstatic     #170                // Field com/goetyrevelation/RevelationLegacyItems.THE_NEEDLE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     340: invokevirtual #173                // Method net/neoforged/neoforge/registries/DeferredItem.get:()Ljava/lang/Object;
+     343: checkcast     #178                // class net/minecraft/world/level/ItemLike
+     346: invokespecial #180                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+     349: astore_2
+     350: aload_2
+     351: invokestatic  #182                // Method com/goetyrevelation/item/RevelationCurios$TheNeedleItem.markReal:(Lnet/minecraft/world/item/ItemStack;)V
+     354: aload_1
+     355: aload_2
+     356: invokeinterface #188,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/item/ItemStack;)V
+     361: aload_1
+     362: getstatic     #190                // Field com/goetyrevelation/RevelationLegacyItems.ASCENSION_HARD_CANDY:Lnet/neoforged/neoforge/registries/DeferredItem;
+     365: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     370: aload_1
+     371: getstatic     #193                // Field com/goetyrevelation/RevelationLegacyItems.MYSTERY_FRAGMENT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     374: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     379: aload_1
+     380: getstatic     #196                // Field com/goetyrevelation/RevelationLegacyItems.HAUNTED_WHIP_HILT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     383: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     388: aload_1
+     389: getstatic     #199                // Field com/goetyrevelation/RevelationLegacyItems.THE_TIP_OF_THE_LONGINUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     392: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     397: aload_1
+     398: getstatic     #202                // Field com/goetyrevelation/RevelationLegacyItems.THE_TIP_OF_THE_AEGLOS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     401: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     406: aload_1
+     407: getstatic     #205                // Field com/goetyrevelation/RevelationLegacyItems.APOLLYON_STAFF:Lnet/neoforged/neoforge/registries/DeferredItem;
+     410: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     415: aload_1
+     416: getstatic     #208                // Field com/goetyrevelation/RevelationLegacyItems.BLESSING_SCROLL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     419: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     424: aload_1
+     425: getstatic     #211                // Field com/goetyrevelation/RevelationLegacyItems.EDEN_SCROLL:Lnet/neoforged/neoforge/registries/DeferredItem;
+     428: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     433: aload_1
+     434: getstatic     #214                // Field com/goetyrevelation/RevelationLegacyItems.HALO_OF_THE_END:Lnet/neoforged/neoforge/registries/DeferredItem;
+     437: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     442: aload_1
+     443: getstatic     #217                // Field com/goetyrevelation/RevelationLegacyItems.ICE_HERMIT_SPAWN_EGG:Lnet/neoforged/neoforge/registries/DeferredItem;
+     446: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     451: aload_1
+     452: getstatic     #220                // Field com/goetyrevelation/RevelationLegacyItems.APOSTLE_SERVANT_SPAWN_EGG:Lnet/neoforged/neoforge/registries/DeferredItem;
+     455: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     460: aload_1
+     461: getstatic     #223                // Field com/goetyrevelation/RevelationLegacyItems.ICE_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     464: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     469: aload_1
+     470: getstatic     #226                // Field com/goetyrevelation/RevelationLegacyItems.DEMENTOR_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     473: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     478: aload_1
+     479: getstatic     #229                // Field com/goetyrevelation/block/ModBlocks.RUNE_REACTOR_ITEM:Lnet/neoforged/neoforge/registries/DeferredItem;
+     482: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     487: aload_1
+     488: getstatic     #234                // Field com/goetyrevelation/block/ModBlocks.RUNESTONE_ENGRAVED_TABLE_ITEM:Lnet/neoforged/neoforge/registries/DeferredItem;
+     491: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     496: aload_1
+     497: getstatic     #237                // Field com/goetyrevelation/RevelationLegacyItems.DRAGON_NIRVANA_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     500: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     505: aload_1
+     506: getstatic     #240                // Field com/goetyrevelation/RevelationLegacyItems.DRAGON_SKYROCKET_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     509: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     514: aload_1
+     515: getstatic     #243                // Field com/goetyrevelation/RevelationLegacyItems.SHADOW_CLONE_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     518: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     523: aload_1
+     524: getstatic     #246                // Field com/goetyrevelation/RevelationLegacyItems.NETHER_METEOR_FOCUS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     527: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     532: aload_1
+     533: getstatic     #249                // Field com/goetyrevelation/RevelationLegacyItems.RANDOM_DISPLAY:Lnet/neoforged/neoforge/registries/DeferredItem;
+     536: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     541: aload_1
+     542: getstatic     #252                // Field com/goetyrevelation/RevelationLegacyItems.PUZZLE_DISPLAY:Lnet/neoforged/neoforge/registries/DeferredItem;
+     545: invokeinterface #53,  2           // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.accept:(Lnet/minecraft/world/level/ItemLike;)V
+     550: return
+
+  private static net.minecraft.world.item.ItemStack lambda$static$0();
+    Code:
+       0: new           #168                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #150                // Field com/goetyrevelation/RevelationLegacyItems.REVELATION:Lnet/neoforged/neoforge/registries/DeferredItem;
+       7: invokevirtual #173                // Method net/neoforged/neoforge/registries/DeferredItem.get:()Ljava/lang/Object;
+      10: checkcast     #178                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #180                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: areturn
+
+  static {};
+    Code:
+       0: getstatic     #255                // Field net/minecraft/core/registries/Registries.CREATIVE_MODE_TAB:Lnet/minecraft/resources/ResourceKey;
+       3: ldc_w         #263                // String goety_revelation
+       6: invokestatic  #265                // Method net/neoforged/neoforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister;
+       9: putstatic     #271                // Field CREATIVE_MODE_TABS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+      12: getstatic     #271                // Field CREATIVE_MODE_TABS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+      15: ldc_w         #277                // String revelation
+      18: invokedynamic #279,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      23: invokevirtual #280                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+      26: putstatic     #284                // Field REVELATION:Lnet/neoforged/neoforge/registries/DeferredHolder;
+      29: return
+}

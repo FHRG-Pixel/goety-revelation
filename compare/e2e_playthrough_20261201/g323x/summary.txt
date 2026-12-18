@@ -1,0 +1,80 @@
+Summary for C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\mods\goety-3.2.3.jar
+Decompiled with CFR 0.152
+
+
+com.Polarice3.Goety.client.render.WearRenderer
+----------------------------
+
+render(net.minecraft.world.entity.LivingEntity net.minecraft.world.item.ItemStack com.mojang.blaze3d.vertex.PoseStack net.minecraft.client.renderer.MultiBufferSource int )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.blocks.entities.HauntedJugBlockEntity
+----------------------------
+
+tick()
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.entities.hostile.cultists.Heresiarch
+----------------------------
+
+aiStep()
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.entities.projectiles.SteamMissile
+----------------------------
+
+onHitEntity(net.minecraft.world.phys.EntityHitResult )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.entities.vehicle.HauntedBroom
+----------------------------
+
+hurt(net.minecraft.world.damagesource.DamageSource float )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.events.ServantEvents
+----------------------------
+
+DeathEvent(net.neoforged.neoforge.event.entity.living.LivingDeathEvent )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.Polarice3.Goety.common.events.SoulEnergyEvents
+----------------------------
+
+onLivingDeathEvent(net.neoforged.neoforge.event.entity.living.LivingDeathEvent )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.items.equipment.RevolverCrossbowItem
+----------------------------
+
+tryLoadProjectiles(net.minecraft.world.entity.LivingEntity net.minecraft.world.item.ItemStack )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.common.ritual.Ritual
+----------------------------
+
+consumeAdditionalIngredientFromPedestal(net.minecraft.world.level.Level com.Polarice3.Goety.common.blocks.entities.PedestalBlockEntity net.minecraft.world.item.crafting.Ingredient java.util.List<net.minecraft.world.item.ItemStack> )
+  Unable to fully structure code
+
+
+com.Polarice3.Goety.utils.MobUtil
+----------------------------
+
+convertTo(net.minecraft.world.entity.Entity net.minecraft.world.entity.EntityType<?> boolean boolean net.minecraft.world.entity.player.Player )
+  Unable to fully structure code
+
+
+com.Vivideru.Goety.common.entities.ally.Warg
+----------------------------
+
+updateAnimationStates()
+  Unable to fully structure code

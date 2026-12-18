@@ -1,0 +1,5 @@
+datapack disable "file/rev_order"
+kill @e[type=item]
+setblock 0 101 3 minecraft:torch
+tp @s 0 101 0 0 26
+tellraw @a [{"text":"READY_BLOCK_NORMAL2"}]

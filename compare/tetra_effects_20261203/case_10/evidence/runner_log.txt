@@ -1,0 +1,24 @@
+﻿02:18:49 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c10_v1
+02:18:51 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_10\evidence\world_backup_before.zip
+02:18:51 LAUNCH case=10 world=att_c10_v1
+02:19:06 PID=28204
+02:19:08 HWND=18091340
+02:19:08 WAIT_READY
+02:19:52 READY
+02:19:56 SHOT 00_ready
+02:19:59 SHOT 01_setup
+02:19:59 ITEM [02:19:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"8cce92ab-296f-4646-8555-8b3ea002b832","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/blade:blade/longinus":0,"sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+02:20:03 ATTEMPT 1 hp=270.96
+02:20:03 SHOT 02_attempt_1
+02:20:04 SHOT 03_final
+02:20:04 CLEANUP
+02:20:08 SHOT 04_cleanup
+02:20:08 STOP_GRACEFUL
+02:20:16 COPIED latest.log
+02:20:16 COPIED debug.log
+02:20:16 SUMMARY case=10
+02:20:16 SUMMARY world=att_c10_v1
+02:20:16 SUMMARY item=[02:19:58] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":231,"tetra:legacy_tag":{id:"8cce92ab-296f-4646-8555-8b3ea002b832","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/blade:blade/longinus":0,"sword/hilt":"sword/basic_hilt"}},count:1,id:"tetra:modular_sword"}
+02:20:16 SUMMARY attempts=1 hp_before=300 hp_after=270.96 delta=29.04
+02:20:16 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c10_v1
+02:20:16 RUNNER_DONE

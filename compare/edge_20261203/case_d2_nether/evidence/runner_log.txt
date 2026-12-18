@@ -1,0 +1,59 @@
+﻿04:36:28 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_nether_v2
+04:36:29 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\edge_20261203\case_d2_nether\evidence\world_backup_before.zip
+04:36:29 LAUNCH mode=nether world=edge_nether_v2
+04:36:42 PID=11532
+04:36:44 HWND=6754114
+04:36:44 WAIT_READY
+04:37:10 READY
+04:37:14 SHOT 00_ready
+04:37:22 SHOT 01_summon
+04:37:30 SHOT 02_drops_1s
+04:37:53 SHOT 03_drops_21s
+04:38:14 SHOT 04_drops_41s
+04:38:14 CLEANUP
+04:38:17 SHOT 99_cleanup
+04:38:17 STOP_GRACEFUL
+04:38:24 COPIED latest.log
+04:38:24 COPIED debug.log
+04:38:24 SUMMARY mode=nether
+04:38:24 SUMMARY world=edge_nether_v2
+04:38:24 SUMMARY afterhit [04:37:25] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] AFTER_HIT GONE
+04:38:24 SUMMARY afterhit [04:37:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] AFTER_HIT GONE
+04:38:24 SUMMARY t1 [04:37:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_BEGIN
+04:38:24 SUMMARY t1 [04:37:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_BEGIN
+04:38:24 SUMMARY t1 [04:37:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:brown_mushroom"}
+04:38:24 SUMMARY t1 [04:37:30] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_END
+04:38:24 SUMMARY t1 [04:37:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] INV []
+04:38:24 SUMMARY t1 [04:37:30] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_END
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_BEGIN
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_BEGIN
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:brown_mushroom"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:doom_medal"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:revelation"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:8,id:"minecraft:paper"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:book"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:enchanted_golden_apple"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"minecraft:netherite_ingot"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:7,id:"minecraft:ancient_debris"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {components:{"minecraft:custom_data":{Pure:1b}},count:1,id:"goety:unholy_blood"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety:night_beacon"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:ascension_halo"}
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {count:1,id:"goety_revelation:disc_arch_illager_remix"}
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_doom_medal
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] DROP {components:{"minecraft:custom_data":{isRealNeedle:1b}},count:1,id:"goety_revelation:the_needle"}
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_revelation
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_ascension_halo
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [EDGE] INV []
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_doom_medal
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_revelation
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_ascension_halo
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_disc_remix
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] HAS_the_needle
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] BOSS_GONE
+04:38:24 SUMMARY final [04:38:14] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Dev] [EDGE] SCAN_END
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_disc_remix
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] HAS_the_needle
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] BOSS_GONE
+04:38:24 SUMMARY final [04:38:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Dev] [EDGE] SCAN_END
+04:38:24 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\edge_nether_v2
+04:38:24 RUNNER_DONE

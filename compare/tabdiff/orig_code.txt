@@ -1,0 +1,368 @@
+﻿Compiled from "ModCreativeTab.java"
+public class com.Polarice3.Goety.init.ModCreativeTab {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.CreativeModeTab> CREATIVE_MODE_TABS;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> TAB;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> BLOCK_TAB;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> FOCUS_TAB;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> SERVANT_TAB;
+
+  private static final java.util.Comparator<net.minecraft.core.Holder<net.minecraft.world.entity.decoration.PaintingVariant>> PAINTING_COMPARATOR;
+
+  public com.Polarice3.Goety.init.ModCreativeTab();
+    Code:
+       0: aload_0
+       1: invokespecial #61                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static void generatePresetPaintings(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.core.HolderLookup$RegistryLookup<net.minecraft.world.entity.decoration.PaintingVariant>, java.util.function.Predicate<net.minecraft.core.Holder<net.minecraft.world.entity.decoration.PaintingVariant>>, net.minecraft.world.item.CreativeModeTab$TabVisibility);
+    Code:
+       0: aload_1
+       1: invokeinterface #70,  1           // InterfaceMethod net/minecraft/core/HolderLookup$RegistryLookup.m_214062_:()Ljava/util/stream/Stream;
+       6: aload_2
+       7: invokeinterface #76,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      12: getstatic     #78                 // Field PAINTING_COMPARATOR:Ljava/util/Comparator;
+      15: invokeinterface #82,  2           // InterfaceMethod java/util/stream/Stream.sorted:(Ljava/util/Comparator;)Ljava/util/stream/Stream;
+      20: aload_0
+      21: aload_3
+      22: invokedynamic #102,  0            // InvokeDynamic #0:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;)Ljava/util/function/Consumer;
+      27: invokeinterface #106,  2          // InterfaceMethod java/util/stream/Stream.forEach:(Ljava/util/function/Consumer;)V
+      32: return
+
+  private static void lambda$generatePresetPaintings$20(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.world.item.CreativeModeTab$TabVisibility, net.minecraft.core.Holder$Reference);
+    Code:
+       0: new           #118                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #123                // Field com/Polarice3/Goety/common/items/ModItems.HAUNTED_PAINTING:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #134                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: astore_3
+      17: aload_3
+      18: ldc           #136                // String EntityTag
+      20: invokevirtual #140                // Method net/minecraft/world/item/ItemStack.m_41698_:(Ljava/lang/String;)Lnet/minecraft/nbt/CompoundTag;
+      23: astore        4
+      25: aload         4
+      27: aload_2
+      28: invokestatic  #146                // Method net/minecraft/world/entity/decoration/Painting.m_269220_:(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/Holder;)V
+      31: aload_0
+      32: aload_3
+      33: aload_1
+      34: invokeinterface #150,  3          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246267_:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;)V
+      39: return
+
+  private static int lambda$static$19(net.minecraft.world.entity.decoration.PaintingVariant);
+    Code:
+       0: aload_0
+       1: invokevirtual #164                // Method net/minecraft/world/entity/decoration/PaintingVariant.m_218909_:()I
+       4: aload_0
+       5: invokevirtual #167                // Method net/minecraft/world/entity/decoration/PaintingVariant.m_218908_:()I
+       8: imul
+       9: ireturn
+
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$18();
+    Code:
+       0: invokestatic  #175                // Method net/minecraft/world/item/CreativeModeTab.builder:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+       3: invokedynamic #185,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+       8: invokevirtual #189                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257737_:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      11: ldc           #191                // String itemGroup.goety.servant
+      13: invokestatic  #197                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      16: invokevirtual #201                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257941_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      19: invokevirtual #204                // Method net/minecraft/world/item/CreativeModeTab$Builder.withSearchBar:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      22: invokedynamic #214,  0            // InvokeDynamic #2:m_257865_:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      27: invokevirtual #218                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257501_:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      30: invokevirtual #221                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257652_:()Lnet/minecraft/world/item/CreativeModeTab;
+      33: areturn
+
+  private static void lambda$static$17(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: getstatic     #226                // Field com/Polarice3/Goety/common/items/ServantSpawnEggs.ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+       3: invokevirtual #232                // Method net/minecraftforge/registries/DeferredRegister.getEntries:()Ljava/util/Collection;
+       6: aload_1
+       7: invokedynamic #242,  0            // InvokeDynamic #3:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+      12: invokeinterface #245,  2          // InterfaceMethod java/util/Collection.forEach:(Ljava/util/function/Consumer;)V
+      17: return
+
+  private static void lambda$static$16(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+    Code:
+       0: aload_1
+       1: invokevirtual #252                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+       4: ifeq          20
+       7: aload_0
+       8: aload_1
+       9: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      12: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      15: invokeinterface #255,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      20: return
+
+  private static net.minecraft.world.item.ItemStack lambda$static$15();
+    Code:
+       0: getstatic     #259                // Field com/Polarice3/Goety/common/items/ModItems.SOUL_JAR:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #261                // class net/minecraft/world/item/Item
+       9: invokevirtual #264                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: areturn
+
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$14();
+    Code:
+       0: invokestatic  #175                // Method net/minecraft/world/item/CreativeModeTab.builder:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+       3: invokedynamic #270,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+       8: invokevirtual #189                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257737_:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      11: ldc_w         #272                // String itemGroup.goety.focus
+      14: invokestatic  #197                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      17: invokevirtual #201                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257941_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      20: invokedynamic #277,  0            // InvokeDynamic #5:m_257865_:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      25: invokevirtual #218                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257501_:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      28: invokevirtual #221                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257652_:()Lnet/minecraft/world/item/CreativeModeTab;
+      31: areturn
+
+  private static void lambda$static$13(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: getstatic     #278                // Field com/Polarice3/Goety/common/items/ModItems.ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+       3: invokevirtual #232                // Method net/minecraftforge/registries/DeferredRegister.getEntries:()Ljava/util/Collection;
+       6: aload_1
+       7: invokedynamic #283,  0            // InvokeDynamic #6:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+      12: invokeinterface #245,  2          // InterfaceMethod java/util/Collection.forEach:(Ljava/util/function/Consumer;)V
+      17: return
+
+  private static void lambda$static$12(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+    Code:
+       0: aload_1
+       1: invokevirtual #252                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+       4: ifeq          33
+       7: aload_1
+       8: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      11: checkcast     #261                // class net/minecraft/world/item/Item
+      14: invokestatic  #287                // Method com/Polarice3/Goety/common/items/ModItems.isFocus:(Lnet/minecraft/world/item/Item;)Z
+      17: ifeq          33
+      20: aload_0
+      21: aload_1
+      22: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      25: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      28: invokeinterface #255,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      33: return
+
+  private static net.minecraft.world.item.ItemStack lambda$static$11();
+    Code:
+       0: getstatic     #290                // Field com/Polarice3/Goety/common/items/ModItems.FOCUS_BAG:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #261                // class net/minecraft/world/item/Item
+       9: invokevirtual #264                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: areturn
+
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$10();
+    Code:
+       0: invokestatic  #175                // Method net/minecraft/world/item/CreativeModeTab.builder:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+       3: invokedynamic #296,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+       8: invokevirtual #189                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257737_:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      11: ldc_w         #298                // String itemGroup.goety.block
+      14: invokestatic  #197                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      17: invokevirtual #201                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257941_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      20: invokevirtual #204                // Method net/minecraft/world/item/CreativeModeTab$Builder.withSearchBar:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      23: invokedynamic #303,  0            // InvokeDynamic #8:m_257865_:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      28: invokevirtual #218                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257501_:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      31: invokevirtual #221                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257652_:()Lnet/minecraft/world/item/CreativeModeTab;
+      34: areturn
+
+  private static void lambda$static$9(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: getstatic     #278                // Field com/Polarice3/Goety/common/items/ModItems.ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+       3: invokevirtual #232                // Method net/minecraftforge/registries/DeferredRegister.getEntries:()Ljava/util/Collection;
+       6: aload_1
+       7: invokedynamic #308,  0            // InvokeDynamic #9:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+      12: invokeinterface #245,  2          // InterfaceMethod java/util/Collection.forEach:(Ljava/util/function/Consumer;)V
+      17: return
+
+  private static void lambda$static$8(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+    Code:
+       0: aload_1
+       1: invokevirtual #252                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+       4: ifeq          30
+       7: aload_1
+       8: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      11: instanceof    #310                // class net/minecraft/world/item/BlockItem
+      14: ifeq          30
+      17: aload_0
+      18: aload_1
+      19: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      22: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      25: invokeinterface #255,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      30: return
+
+  private static net.minecraft.world.item.ItemStack lambda$static$7();
+    Code:
+       0: getstatic     #315                // Field com/Polarice3/Goety/common/blocks/ModBlocks.SHADE_STONE_CHISELED_BLOCK:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #317                // class net/minecraft/world/level/block/Block
+       9: invokevirtual #321                // Method net/minecraft/world/level/block/Block.m_5456_:()Lnet/minecraft/world/item/Item;
+      12: invokevirtual #264                // Method net/minecraft/world/item/Item.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      15: areturn
+
+  private static net.minecraft.world.item.CreativeModeTab lambda$static$6();
+    Code:
+       0: invokestatic  #175                // Method net/minecraft/world/item/CreativeModeTab.builder:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+       3: invokedynamic #327,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+       8: invokevirtual #189                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257737_:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      11: ldc_w         #329                // String itemGroup.goety
+      14: invokestatic  #197                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      17: invokevirtual #201                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257941_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      20: invokevirtual #204                // Method net/minecraft/world/item/CreativeModeTab$Builder.withSearchBar:()Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      23: invokedynamic #334,  0            // InvokeDynamic #11:m_257865_:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      28: invokevirtual #218                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257501_:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      31: invokevirtual #221                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257652_:()Lnet/minecraft/world/item/CreativeModeTab;
+      34: areturn
+
+  private static void lambda$static$5(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: getstatic     #340                // Field com/Polarice3/Goety/compat/patchouli/PatchouliLoaded.PATCHOULI:Lcom/Polarice3/Goety/compat/patchouli/PatchouliLoaded;
+       3: invokevirtual #343                // Method com/Polarice3/Goety/compat/patchouli/PatchouliLoaded.isLoaded:()Z
+       6: ifeq          27
+       9: aload_1
+      10: invokestatic  #348                // Method com/Polarice3/Goety/compat/patchouli/PatchouliIntegration.getBlackBook:()Lnet/minecraft/world/item/ItemStack;
+      13: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      18: aload_1
+      19: invokestatic  #355                // Method com/Polarice3/Goety/compat/patchouli/PatchouliIntegration.getWitchesBrew:()Lnet/minecraft/world/item/ItemStack;
+      22: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      27: aload_1
+      28: getstatic     #358                // Field com/Polarice3/Goety/common/items/ModItems.TOTEM_OF_SOULS:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #360                // class com/Polarice3/Goety/common/items/magic/TotemOfSouls
+      37: invokevirtual #363                // Method com/Polarice3/Goety/common/items/magic/TotemOfSouls.getEmptyTotem:()Lnet/minecraft/world/item/ItemStack;
+      40: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      45: aload_1
+      46: getstatic     #358                // Field com/Polarice3/Goety/common/items/ModItems.TOTEM_OF_SOULS:Lnet/minecraftforge/registries/RegistryObject;
+      49: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      52: checkcast     #360                // class com/Polarice3/Goety/common/items/magic/TotemOfSouls
+      55: invokevirtual #366                // Method com/Polarice3/Goety/common/items/magic/TotemOfSouls.getFilledTotem:()Lnet/minecraft/world/item/ItemStack;
+      58: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      63: aload_1
+      64: getstatic     #369                // Field com/Polarice3/Goety/common/items/ModItems.TOTEM_OF_ROOTS:Lnet/minecraftforge/registries/RegistryObject;
+      67: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      70: checkcast     #371                // class com/Polarice3/Goety/common/items/magic/FullSpentTotem
+      73: invokevirtual #372                // Method com/Polarice3/Goety/common/items/magic/FullSpentTotem.getEmptyTotem:()Lnet/minecraft/world/item/ItemStack;
+      76: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      81: aload_1
+      82: getstatic     #369                // Field com/Polarice3/Goety/common/items/ModItems.TOTEM_OF_ROOTS:Lnet/minecraftforge/registries/RegistryObject;
+      85: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      88: checkcast     #371                // class com/Polarice3/Goety/common/items/magic/FullSpentTotem
+      91: invokevirtual #373                // Method com/Polarice3/Goety/common/items/magic/FullSpentTotem.getFilledTotem:()Lnet/minecraft/world/item/ItemStack;
+      94: invokeinterface #352,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246342_:(Lnet/minecraft/world/item/ItemStack;)V
+      99: getstatic     #278                // Field com/Polarice3/Goety/common/items/ModItems.ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     102: invokevirtual #232                // Method net/minecraftforge/registries/DeferredRegister.getEntries:()Ljava/util/Collection;
+     105: aload_1
+     106: invokedynamic #378,  0            // InvokeDynamic #12:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+     111: invokeinterface #245,  2          // InterfaceMethod java/util/Collection.forEach:(Ljava/util/function/Consumer;)V
+     116: aload_0
+     117: invokevirtual #382                // Method net/minecraft/world/item/CreativeModeTab$ItemDisplayParameters.f_268485_:()Lnet/minecraft/core/HolderLookup$Provider;
+     120: getstatic     #388                // Field net/minecraft/core/registries/Registries.f_256836_:Lnet/minecraft/resources/ResourceKey;
+     123: invokeinterface #392,  2          // InterfaceMethod net/minecraft/core/HolderLookup$Provider.m_254861_:(Lnet/minecraft/resources/ResourceKey;)Ljava/util/Optional;
+     128: aload_1
+     129: invokedynamic #400,  0            // InvokeDynamic #13:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+     134: invokevirtual #405                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+     137: getstatic     #408                // Field com/Polarice3/Goety/common/items/ModSpawnEggs.ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     140: invokevirtual #232                // Method net/minecraftforge/registries/DeferredRegister.getEntries:()Ljava/util/Collection;
+     143: aload_1
+     144: invokedynamic #413,  0            // InvokeDynamic #14:accept:(Lnet/minecraft/world/item/CreativeModeTab$Output;)Ljava/util/function/Consumer;
+     149: invokeinterface #245,  2          // InterfaceMethod java/util/Collection.forEach:(Ljava/util/function/Consumer;)V
+     154: return
+
+  private static void lambda$static$4(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+    Code:
+       0: aload_1
+       1: invokevirtual #252                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+       4: ifeq          20
+       7: aload_0
+       8: aload_1
+       9: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      12: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      15: invokeinterface #255,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      20: return
+
+  private static void lambda$static$3(net.minecraft.world.item.CreativeModeTab$Output, net.minecraft.core.HolderLookup$RegistryLookup);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #425,  0            // InvokeDynamic #15:test:()Ljava/util/function/Predicate;
+       7: getstatic     #428                // Field net/minecraft/world/item/CreativeModeTab$TabVisibility.PARENT_AND_SEARCH_TABS:Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;
+      10: invokestatic  #430                // Method generatePresetPaintings:(Lnet/minecraft/world/item/CreativeModeTab$Output;Lnet/minecraft/core/HolderLookup$RegistryLookup;Ljava/util/function/Predicate;Lnet/minecraft/world/item/CreativeModeTab$TabVisibility;)V
+      13: return
+
+  private static boolean lambda$static$2(net.minecraft.core.Holder);
+    Code:
+       0: aload_0
+       1: getstatic     #435                // Field com/Polarice3/Goety/init/ModTags$Paintings.MODDED_PAINTINGS:Lnet/minecraft/tags/TagKey;
+       4: invokeinterface #439,  2          // InterfaceMethod net/minecraft/core/Holder.m_203656_:(Lnet/minecraft/tags/TagKey;)Z
+       9: ireturn
+
+  private static void lambda$static$1(net.minecraft.world.item.CreativeModeTab$Output, net.minecraftforge.registries.RegistryObject);
+    Code:
+       0: aload_1
+       1: invokevirtual #252                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+       4: ifeq          56
+       7: aload_1
+       8: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      11: checkcast     #261                // class net/minecraft/world/item/Item
+      14: invokestatic  #444                // Method com/Polarice3/Goety/common/items/ModItems.shouldSkipCreativeModTab:(Lnet/minecraft/world/item/Item;)Z
+      17: ifne          56
+      20: aload_1
+      21: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      24: instanceof    #310                // class net/minecraft/world/item/BlockItem
+      27: ifne          56
+      30: aload_1
+      31: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #261                // class net/minecraft/world/item/Item
+      37: invokestatic  #287                // Method com/Polarice3/Goety/common/items/ModItems.isFocus:(Lnet/minecraft/world/item/Item;)Z
+      40: ifne          56
+      43: aload_0
+      44: aload_1
+      45: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      48: checkcast     #131                // class net/minecraft/world/level/ItemLike
+      51: invokeinterface #255,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      56: return
+
+  private static net.minecraft.world.item.ItemStack lambda$static$0();
+    Code:
+       0: getstatic     #358                // Field com/Polarice3/Goety/common/items/ModItems.TOTEM_OF_SOULS:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #129                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #360                // class com/Polarice3/Goety/common/items/magic/TotemOfSouls
+       9: invokevirtual #445                // Method com/Polarice3/Goety/common/items/magic/TotemOfSouls.m_7968_:()Lnet/minecraft/world/item/ItemStack;
+      12: areturn
+
+  static {};
+    Code:
+       0: getstatic     #449                // Field net/minecraft/core/registries/Registries.f_279569_:Lnet/minecraft/resources/ResourceKey;
+       3: ldc_w         #451                // String goety
+       6: invokestatic  #455                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+       9: putstatic     #457                // Field CREATIVE_MODE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      12: getstatic     #457                // Field CREATIVE_MODE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      15: ldc_w         #451                // String goety
+      18: invokedynamic #462,  0            // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+      23: invokevirtual #466                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      26: putstatic     #468                // Field TAB:Lnet/minecraftforge/registries/RegistryObject;
+      29: getstatic     #457                // Field CREATIVE_MODE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      32: ldc_w         #470                // String goety_block
+      35: invokedynamic #474,  0            // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+      40: invokevirtual #466                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      43: putstatic     #476                // Field BLOCK_TAB:Lnet/minecraftforge/registries/RegistryObject;
+      46: getstatic     #457                // Field CREATIVE_MODE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      49: ldc_w         #478                // String goety_focus
+      52: invokedynamic #482,  0            // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+      57: invokevirtual #466                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      60: putstatic     #484                // Field FOCUS_TAB:Lnet/minecraftforge/registries/RegistryObject;
+      63: getstatic     #457                // Field CREATIVE_MODE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      66: ldc_w         #486                // String goety_servants
+      69: invokedynamic #490,  0            // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+      74: invokevirtual #466                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      77: putstatic     #492                // Field SERVANT_TAB:Lnet/minecraftforge/registries/RegistryObject;
+      80: invokedynamic #504,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+      85: invokedynamic #514,  0            // InvokeDynamic #21:applyAsInt:()Ljava/util/function/ToIntFunction;
+      90: invokestatic  #520                // InterfaceMethod java/util/Comparator.comparingInt:(Ljava/util/function/ToIntFunction;)Ljava/util/Comparator;
+      93: invokedynamic #524,  0            // InvokeDynamic #22:apply:()Ljava/util/function/Function;
+      98: invokeinterface #528,  2          // InterfaceMethod java/util/Comparator.thenComparing:(Ljava/util/function/Function;)Ljava/util/Comparator;
+     103: invokestatic  #532                // InterfaceMethod java/util/Comparator.comparing:(Ljava/util/function/Function;Ljava/util/Comparator;)Ljava/util/Comparator;
+     106: putstatic     #78                 // Field PAINTING_COMPARATOR:Ljava/util/Comparator;
+     109: return
+}

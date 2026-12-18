@@ -1,0 +1,86 @@
+霜原箱子「取走一件」自动化复测与实证 — chest_take
+====================================================
+时间：2026-11-14 20:42–21:07；frostyard_probe2（`minecraft:overworld`）；客户端 854×480
+环境：1.21.1-NeoForge_21.1.265；jar 16,261,687 B / SHA1 9D038C43D2E3B3F253F3A55E5155C5CA6BCC2ACE（未变）
+玩家：Dev；`/data get entity @s playerGameType` → 1（创造模式；本轮全程未改）
+选项：`options.txt` 中 `guiScale:0`（自动）→ 854×480 下实际 GUI Scale = 2（见下校准）
+
+一、坐标映射校准
+----------------
+- GUI 面板：352×332 px = 176×166 逻辑 ×2；GUI 左上角 (251,74)；槽距 36 px。
+- 箱子槽位中心公式（校准用）：x = 283 + col*36，y = 126 + row*36。
+- 玩家主背包首格 (283,258)；快捷栏首格 (283,374)。
+- `GetCursorPos` 实测：同一进程内 `SetCursorPos(客户端 283,374)` 后回读
+  `cursorClient = 283,374`、全局 `(1296,1034)`；客户端 854×480、客户区原点 `(1013,660)`
+  → 映射无偏移。
+- 对照动作（GUI 内，玩家物品栏）：快捷栏木棍 `(283,374)` 单击拾起（槽位变空，cf_15）→
+  主背包首格 `(283,258)` 单击放下（木棍出现在主格，cf_16）→ 再拾起（cf_17）→
+  放回快捷栏（cf_18），服务端回读一致。点击通道与坐标均正常。
+
+二、首次尝试（原定目标 8194）
+----------------------------
+- 目标：同结构同表兄弟箱 `(8194,85,11229)`，`LootTable=goety_revelation:chests/frostyard`。
+- 用 `rcl`（物理右键：SetCursorPos + mouse_event）开箱后出现异常：
+  - cf_00：箱子在准星下；快捷栏仅有本轮新给的木棍/火把。
+  - cf_01（1.2 s 后）：箱子方块消失，快捷栏出现 12 堆战利品；未捕获到 GUI。
+  - cf_02 / cf_07：`/data get block 8194 85 11229` → “不是方块实体”；
+    3×4 区域 `execute if block … goety:windswept_chest` 全部不匹配，仅 `AIR_8194_85_11229` 成立。
+  - cf_03 / cf_23 / cf_24：玩家背包出现与 8.11 中 J_51 `Items` 完全一致的 12 堆战利品。
+  - cf_05：`/kill @e[type=item,x=8194,y=85,z=11229,distance=..8]` → 未找到实体（物品已直接进背包）。
+- 结论：`(8194,85,11229)` 在本次物理右击后被清空并变空气，12 堆战利品进入玩家背包。
+  机制未定（推测与创造模式下该输入通道被判为破坏有关），本轮不再复现，仅记录；该箱未复原
+  （内容物已不可逆转移，方块现场保留为空气）。
+
+三、复测（另一同表兄弟箱 8222）
+------------------------------
+- 目标：`(8222,85,11229)`，探测为 `goety:windswept_chest`，`LootTable=goety_revelation:chests/frostyard`、
+  `LootTableSeed` 存在、`Items` 尚未生成（未开启，cf_11）。
+- 开箱：改用 `rmsg`（PostMessage 右键，不移动物理光标）→ GUI 正常打开（cf_13）。
+- 手法一（单击取起 → 移到空槽单击放下）：
+  - `cl:283:126`（箱内第 1 格，`packed_ice`）→ 该格变空（cf_20）；
+  - `cl:283:258`（玩家主背包首格）→ 物品落入（cf_21）；
+  - 关闭 GUI 后回读：
+    - `/data get block 8222 85 11229 Items[{Slot:0b}]` → “没有与 … 相匹配的元素”（cf_25）；
+    - `/data get entity @s Inventory[{Slot:9b}]` → `{count:1, Slot:9b, id:"minecraft:packed_ice"}`（cf_24）。
+  - **结论：箱内 Slot 0 的 1×packed_ice 被成功取到玩家背包 Slot 9，恰好一件。**
+- 手法二（双击收集同种）与手法三（Shift 快速转移）：手法一已成功，按“只试一轮、避免多消耗战利品”
+  原则未继续执行；三种手法的点击通道、映射与手法一同源，无需再破坏证据。
+- 复核帧：cf_26 / cf_27 重开 8222，箱内第 1 格为空、玩家主背包首格为 packed_ice；cf_28 为同一进程内
+  校准截图（Set/Get 均为 283,374）。
+
+四、清场与回读
+--------------
+- `/clear` → 已移除玩家 Dev 的 **28** 个物品（含 8194 的 12 堆、取出的 1 个 packed_ice、木棍/火把）；
+- `/curios clear @s` → 已清除玩家 Dev 的所有栏位；
+- `/kill @e[type=item,x=8222,y=85,z=11229,distance=..16]` 与 `…x=8194…distance=..16` → 未找到实体；
+- `/data get entity @s Inventory` → `[]`；
+- 两个掉落物选择器均“测试失败”；保存退出，无 java 残留；本轮未新建临时 jar。
+
+五、环境核对
+------------
+- 四处 jar 一致：16,261,687 B / SHA1 `9D038C43D2E3B3F253F3A55E5155C5CA6BCC2ACE`
+  （build/libs、两实例 mods、run/mods）；
+- mods 数量：`versions/1.21.1-NeoForge-1.0` 38、`versions/1.21.1-NeoForge_21.1.265` 14；
+- 本轮改动仅世界状态：`(8194,85,11229)` 箱子变空气（见第二节），`(8222,85,11229)` 少 1×packed_ice。
+
+六、截图索引
+------------
+cf_00_aim.png                 8194 开箱前（箱在准星下，背包仅有木棍/火把）
+cf_01_open.png                rcl 之后：8194 箱子消失、12 堆战利品进快捷栏
+cf_02_block.png / cf_07_probe.png   8194 变空气的方块探测
+cf_03_inv.png / cf_23_inv_after_take.png / cf_24_slot9.png   背包回读
+cf_04_gm.png                  玩家 gameType=1（创造）
+cf_05_killnear.png            8194 附近无掉落物实体
+cf_06_f3_target.png           F3 目标方块（视角漂移参考）
+cf_08_probe2.png              8222/8228 探测
+cf_09_chk8222.png / cf_10_data8222.png / cf_11_control.png   8222 未开启 + 对照箱语法校验
+cf_12_aim8222.png             准星落在 8222 箱上
+cf_13_open8222.png            8222 GUI 打开（GUI Scale 2）
+cf_14~cf_18                   玩家栏位校准：悬停/拾起/放下/再拾起/放回
+cf_19~cf_21                   手法一：悬停/取起（箱格空）/放下（背包有）
+cf_22_nbt_after_take.png      取物后箱子 Items 全量
+cf_25_chestslot0.png          箱子 Slot 0b 不存在
+cf_26_reopen.png / cf_27_map_check.png   复核：箱格空 + 玩家格有 packed_ice
+cf_28_map_check2.png          SetCursorPos/GetCursorPos 同进程校准（283,374）
+cf_29_clear.png / cf_30_curios.png / cf_31_killitems.png / cf_32_inv_empty.png / cf_33_noitems.png   清场回读
+cf_34~cf_35                   退出菜单导航（含误入模组界面后返回）

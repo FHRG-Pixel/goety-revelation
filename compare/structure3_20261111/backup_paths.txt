@@ -1,0 +1,13 @@
+备份目录: C:\Users\1\Documents\Trae-CN\temp_20261103_02\_compare\structure3_20261111\backup
+ChurchPieces.java                   <- src\main\java\com\goetyrevelation\structure\ChurchPieces.java
+FrostyardPiece.java                 <- src\main\java\com\goetyrevelation\structure\FrostyardPiece.java
+新增: com\goetyrevelation\structure\protection\ChurchGenerationProtection.java
+新增: com\goetyrevelation\structure\protection\ChurchStructureProtection.java
+新增: com\goetyrevelation\structure\protection\FrostyardGenerationProtection.java
+新增: com\goetyrevelation\structure\protection\FrostyardStructureProtection.java
+新增: com\goetyrevelation\mixin\WorldGenRegionProtectionMixin.java
+新增: com\goetyrevelation\mixin\ChunkWriteProtectionMixin.java
+新增: com\goetyrevelation\mixin\ChunkGeneratorProtectionMixin.java
+新增: com\goetyrevelation\mixin\StructureManagerAccessor.java
+新增: com\goetyrevelation\mixin\StructureTemplatePalettesAccessor.java
+修改: src\main\resources\goetyrevelation.mixins.json

@@ -1,0 +1,38 @@
+﻿03:12:24 MKWORLD WORLD_OK C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c13_v4
+03:12:26 BACKUP C:\Users\1\Documents\Goety-Revelation\_compare\tetra_effects_20261203\case_13\evidence\world_backup_before.zip
+03:12:26 LAUNCH case=13 world=att_c13_v4
+03:12:38 PID=2168
+03:12:40 HWND=11012328
+03:12:40 WAIT_READY
+03:13:04 READY
+03:13:07 SHOT 00_ready
+03:13:09 SHOT 01_setup
+03:13:09 ITEM [03:13:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":171,"tetra:legacy_tag":{id:"e265fbc0-6e26-4eab-9abf-00b500b96c95","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_void_echo"}},count:1,id:"tetra:modular_sword"}
+03:13:10 DIAG [03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_SLOW [{duration:200,id:"minecraft:slowness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:13:10 DIAG [03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_VOID [{duration:200,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:13:10 DIAG [03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] FULL {AbsorptionAmount:0.0f,Air:300s,ArmorDropChances:[0.085f,0.085f,0.085f,0.085f],ArmorItems:[{},{},{},{}],Brain:{memories:{}},CanBreakDoors:0b,CanPickUpLoot:0b,DeathTime:0s,DrownedConversionTime:-1,FallDistance:0.0f,FallFlying:0b,Fire:0s,HandDropChances:[0.085f,0.085f],HandItems:[{},{}],Health:1000.0f,HurtByTimestamp:0,HurtTime:0s,InWaterTime:-1,Invulnerable:0b,IsBaby:0b,LeftHanded:0b,Motion:[0.0d,0.0d,0.0d],NeoForgeData:{},NoAI:1b,OnGround:0b,PersistenceRequired:1b,PortalCooldown:0,Pos:[4.5d,-60.0d,0.5d],Rotation:[0.0f,0.0f],Silent:1b,Tags:["att_t"],UUID:[I;1292981695,11816831,-1741172099,-969492532],attributes:[{base:0.1d,id:"caelus:fall_flying"},{base:0.23000000417232513d,id:"minecraft:generic.movement_speed"},{base:2.0d,id:"minecraft:generic.armor"},{base:0.0d,id:"minecraft:generic.armor_toughness"},{base:0.0d,id:"minecraft:generic.oxygen_bonus"},{base:35.0d,id:"minecraft:generic.follow_range"},{base:3.0d,id:"minecraft:generic.attack_damage"},{base:1000.0d,id:"minecraft:generic.max_health"}],"neoforge:attachments":{"enigmaticlegacyplus:enigmatic_data":{ElytraBoosting:0b,EtherealShield:0.0f,EtheriumShieldTick:0L,FireImmunityTimer:0,FireImmunityTimerLast:0,InBeaconRangeTick:0,MagnetRingEffect:0b,NebulaPower:0b,SpellstoneCooldown:0,UnlockedNarrator:0b,WitherKills:0,annihilatingTick:0,annihilationSweepData:[I;0,0,0],isForbiddenCursed:0b,isThirstForbiddenCursed:0b,reviveCooldown:0,timeWithCurses:0L,timeWithoutCurses:46L},"enigmaticlegacyplus:ichor_permeation":{IchorPermeation:0b},"goety:misc":{ambientSoundTime:0,clientTargetID:0,customSpinTexture:"textures/entity/trident_riptide.png",enchanterID:0,freezeLevel:0,mobTargetID:0,shakeTime:0,shieldCool:0,shieldTime:0,shields:0}}}
+03:14:15 SHOT 03_final
+03:14:18 DIAG_BLADE_CURSED_PROC hit=1 [03:14:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:14:23 DIAG_BLADE_CURSED_PROC hit=2 [03:14:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:14:25 DIAG_BLADE_CURSED_PROC hit=3 [03:14:25] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:14:27 DIAG_BLADE_CURSED_PROC hit=4 [03:14:27] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:14:30 DIAG_BLADE_CURSED_PROC hit=5 [03:14:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:14:33 DIAG_BLADE_CURSED_PROC hit=6 [03:14:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] T_EFF [{id:"goety:cursed","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:15:56 CLEANUP
+03:16:02 SHOT 04_cleanup
+03:16:02 STOP_GRACEFUL
+03:16:09 COPIED latest.log
+03:16:09 COPIED debug.log
+03:16:09 SUMMARY case=13
+03:16:09 SUMMARY world=att_c13_v4
+03:16:09 SUMMARY item=[03:13:08] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] ITEM {components:{"minecraft:damage":0,"minecraft:max_damage":171,"tetra:legacy_tag":{id:"e265fbc0-6e26-4eab-9abf-00b500b96c95","sword/basic_blade_material":"basic_blade/iron","sword/basic_hilt_material":"basic_hilt/oak","sword/blade":"sword/basic_blade","sword/guard":"sword/socket","sword/hilt":"sword/basic_hilt","sword/socket_material":"sword_socket/socket_gr_void_echo"}},count:1,id:"tetra:modular_sword"}
+03:16:09 SUMMARY diag_slow=[03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_SLOW [{duration:200,id:"minecraft:slowness","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:16:09 SUMMARY diag_void=[03:13:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [ATT] EFF_VOID [{duration:200,id:"goety:void_touched","neoforge:cures":["protected_by_totem","milk"],show_icon:1b}]
+03:16:09 SUMMARY hit_deltas=1.88,0.94,1.88,0.94,1.88,0.94,0.94,0.94,1.88,0.94,0.94,0.94,0.94,0.94,1.88,1.88,0.94,1.88,1.88,1.88,1.88,1.88,1.88
+03:16:09 SUMMARY proc_hit=0
+03:16:09 SUMMARY proc_line=
+03:16:09 SUMMARY diag_blade_100pct_void_proc_hit=0
+03:16:09 SUMMARY diag_blade_100pct_cursed_proc_hit=6
+03:16:09 SUMMARY diag_shard_30pct_proc_hit=0
+03:16:09 DELETED_WORLD C:\Users\1\Desktop\.minecraft\versions\1.21.1-NeoForge_21.1.265\saves\att_c13_v4
+03:16:09 RUNNER_DONE
