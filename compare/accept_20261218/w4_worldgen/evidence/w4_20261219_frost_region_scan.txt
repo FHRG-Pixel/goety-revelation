@@ -1,0 +1,27 @@
+frostyard chests 24
+CHEST goety:chest -4621 88 -7552 goety_revelation:chests/frostyard
+CHEST goety:chest -4621 88 -7546 goety_revelation:chests/frostyard
+CHEST goety:chest -4637 88 -7524 goety_revelation:chests/frostyard
+CHEST goety:chest -4637 88 -7518 goety_revelation:chests/frostyard
+CHEST goety:chest -4637 88 -7490 goety_revelation:chests/frostyard
+CHEST goety:chest -4637 88 -7484 goety_revelation:chests/frostyard
+CHEST goety:chest -4621 88 -7462 goety_revelation:chests/frostyard
+CHEST goety:chest -4621 88 -7456 goety_revelation:chests/frostyard
+CHEST goety:chest -4596 88 -7565 goety_revelation:chests/frostyard
+CHEST goety:chest -4590 88 -7565 goety_revelation:chests/frostyard
+CHEST goety:chest -4562 88 -7565 goety_revelation:chests/frostyard
+CHEST goety:chest -4556 88 -7565 goety_revelation:chests/frostyard
+CHEST goety:chest -4534 88 -7549 goety_revelation:chests/frostyard
+CHEST goety:chest -4528 88 -7549 goety_revelation:chests/frostyard
+CHEST goety:chest -4515 88 -7524 goety_revelation:chests/frostyard
+CHEST goety:chest -4515 88 -7518 goety_revelation:chests/frostyard
+CHEST goety:chest -4515 88 -7490 goety_revelation:chests/frostyard
+CHEST goety:chest -4515 88 -7484 goety_revelation:chests/frostyard
+CHEST goety:chest -4534 88 -7459 goety_revelation:chests/frostyard
+CHEST goety:chest -4528 88 -7459 goety_revelation:chests/frostyard
+CHEST goety:chest -4596 88 -7443 goety_revelation:chests/frostyard
+CHEST goety:chest -4590 88 -7443 goety_revelation:chests/frostyard
+CHEST goety:chest -4562 88 -7443 goety_revelation:chests/frostyard
+CHEST goety:chest -4556 88 -7443 goety_revelation:chests/frostyard
+chunks_with_frostyard_blocks 80
+bounds -291 -282 -474 -465

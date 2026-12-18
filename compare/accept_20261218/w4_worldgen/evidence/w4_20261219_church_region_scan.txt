@@ -1,0 +1,106 @@
+BE minecraft:barrel -19 130 -26 goety_revelation:chests/church_bastion_other
+BE minecraft:barrel -8 113 -28 goety_revelation:chests/church_materials
+BE goety:lofty_chest -13 153 -20 goety_revelation:chests/church_bastion_treasure
+BE minecraft:barrel -4 131 -26 goety_revelation:chests/church_bastion_bridge
+BE minecraft:barrel -15 113 -11 goety_revelation:chests/church_materials
+BE minecraft:barrel -22 131 15 goety_revelation:chests/church_food
+BE minecraft:barrel -22 130 15 goety_revelation:chests/church_food
+BE minecraft:barrel -21 131 15 goety_revelation:chests/church_food
+BE minecraft:barrel -21 130 15 goety_revelation:chests/church_food
+BE minecraft:barrel -20 130 15 goety_revelation:chests/church_food_2
+BE minecraft:barrel -10 129 6 goety_revelation:chests/church_bastion_bridge
+BE minecraft:barrel -22 130 27 goety_revelation:chests/church_food
+BE minecraft:barrel -22 130 29 goety_revelation:chests/church_food
+BE minecraft:barrel -21 130 29 goety_revelation:chests/church_food
+BE minecraft:barrel -20 130 29 goety_revelation:chests/church_food_2
+BE minecraft:barrel -22 131 29 goety_revelation:chests/church_food_2
+BE minecraft:barrel -21 131 29 goety_revelation:chests/church_food
+BE minecraft:barrel -22 130 16 goety_revelation:chests/church_food_2
+BE minecraft:barrel -21 130 16 goety_revelation:chests/church_food_2
+BE minecraft:barrel -22 130 26 goety_revelation:chests/church_food_2
+BE minecraft:barrel -22 130 28 goety_revelation:chests/church_food_2
+BE minecraft:barrel -21 130 28 goety_revelation:chests/church_food
+BE minecraft:barrel -25 120 27 goety_revelation:chests/church_materials
+BE minecraft:barrel -22 131 16 goety_revelation:chests/church_food
+BE minecraft:barrel -22 131 28 goety_revelation:chests/church_food_2
+BE minecraft:barrel -22 130 17 goety_revelation:chests/church_food_2
+BE minecraft:chest -3 133 29 goety_revelation:chests/church_nether_bridge
+BE minecraft:chest -2 133 29 goety_revelation:chests/church_nether_bridge
+BE minecraft:barrel 29 116 -33 goety_revelation:chests/church_materials
+BE minecraft:barrel 6 116 -27 goety_revelation:chests/church_materials
+BE minecraft:barrel 23 104 -32 goety_revelation:chests/church_materials
+BE goety:lofty_chest 19 153 -20 goety_revelation:chests/church_bastion_treasure
+BE minecraft:barrel 19 130 -26 goety_revelation:chests/church_bastion_other
+BE minecraft:barrel 37 104 -22 goety_revelation:chests/church_materials
+BE minecraft:barrel 20 112 -13 goety_revelation:chests/church_materials
+BE minecraft:barrel 24 109 -1 goety_revelation:chests/church_materials
+BE minecraft:barrel 33 101 -11 goety_revelation:chests/church_materials
+BE minecraft:barrel 15 113 38 goety_revelation:chests/church_materials
+BE minecraft:barrel 19 116 35 goety_revelation:chests/church_materials
+BE minecraft:chest 20 120 32 goety_revelation:chests/church_bastion_treasure
+BLOCK goety:lofty_chest 679 138 621
+BE minecraft:barrel 627 131 635 goety_revelation:chests/church_food
+BE minecraft:barrel 627 130 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 629 130 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 627 130 636 goety_revelation:chests/church_food
+BE minecraft:barrel 628 130 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 630 130 634 goety_revelation:chests/church_food
+BE minecraft:barrel 629 120 631 goety_revelation:chests/church_materials
+BE minecraft:barrel 639 130 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 628 131 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 627 131 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 628 130 635 goety_revelation:chests/church_food_2
+BE minecraft:barrel 627 130 635 goety_revelation:chests/church_food
+BLOCK goety:lofty_chest 627 114 630
+BLOCK goety:lofty_chest 631 114 630
+BE minecraft:barrel 641 130 634 goety_revelation:chests/church_food
+BE minecraft:barrel 641 131 635 goety_revelation:chests/church_food_2
+BE minecraft:barrel 640 130 635 goety_revelation:chests/church_food_2
+BE minecraft:barrel 641 131 634 goety_revelation:chests/church_food_2
+BE minecraft:barrel 640 130 634 goety_revelation:chests/church_food
+BE minecraft:barrel 641 130 636 goety_revelation:chests/church_food_2
+BE minecraft:barrel 641 130 635 goety_revelation:chests/church_food
+BE minecraft:barrel 640 131 634 goety_revelation:chests/church_food
+BE minecraft:barrel 682 130 637 goety_revelation:chests/church_bastion_bridge
+BE minecraft:chest 627 133 654 goety_revelation:chests/church_nether_bridge
+BE minecraft:chest 627 133 653 goety_revelation:chests/church_nether_bridge
+BE minecraft:barrel 650 129 646 goety_revelation:chests/church_bastion_bridge
+BLOCK goety:lofty_chest 647 107 651
+BLOCK goety:lofty_chest 647 107 652
+BE minecraft:barrel 667 113 641 goety_revelation:chests/church_materials
+BE minecraft:barrel 682 131 652 goety_revelation:chests/church_bastion_treasure
+BE goety:lofty_chest 676 153 643 goety_revelation:chests/church_ancient_city
+BE minecraft:barrel 684 113 648 goety_revelation:chests/church_materials
+BLOCK goety:lofty_chest 676 142 643
+BLOCK goety:lofty_chest 676 153 643
+BE minecraft:barrel 618 113 671 goety_revelation:chests/church_materials
+BE minecraft:chest 627 133 658 goety_revelation:chests/church_nether_bridge
+BE minecraft:chest 627 133 659 goety_revelation:chests/church_nether_bridge
+BE minecraft:barrel 683 116 662 goety_revelation:chests/church_materials
+BE minecraft:barrel 621 116 675 goety_revelation:chests/church_materials
+BLOCK goety:lofty_chest 623 134 672
+BLOCK goety:lofty_chest 615 148 687
+BE minecraft:chest 624 120 676 goety_revelation:chests/church_bastion_treasure
+BE minecraft:barrel 634 129 677 goety_revelation:chests/church_bastion_other
+BLOCK goety:dark_altar 634 131 673
+BLOCK minecraft:crying_obsidian 633 130 672
+BLOCK minecraft:crying_obsidian 634 130 672
+BLOCK minecraft:crying_obsidian 635 130 672
+BLOCK minecraft:crying_obsidian 633 130 673
+BLOCK minecraft:crying_obsidian 635 130 673
+BLOCK minecraft:crying_obsidian 633 130 674
+BLOCK minecraft:crying_obsidian 634 130 674
+BLOCK minecraft:crying_obsidian 635 130 674
+BE minecraft:barrel 641 114 675 goety_revelation:chests/church_materials
+BE minecraft:barrel 641 114 685 goety_revelation:chests/church_materials
+BE minecraft:barrel 657 109 680 goety_revelation:chests/church_materials
+BE minecraft:barrel 669 112 676 goety_revelation:chests/church_materials
+BLOCK goety:dark_altar 657 116 685
+BE goety:lofty_chest 676 153 675 goety_revelation:chests/church_bastion_treasure
+BE minecraft:barrel 682 130 675 goety_revelation:chests/church_bastion_bridge
+BLOCK goety:lofty_chest 682 142 675
+BLOCK goety:lofty_chest 676 153 675
+BE minecraft:barrel 689 116 685 goety_revelation:chests/church_materials
+BE minecraft:barrel 688 104 679 goety_revelation:chests/church_materials
+BE minecraft:barrel 667 101 689 goety_revelation:chests/church_materials
+BE minecraft:barrel 678 104 693 goety_revelation:chests/church_materials

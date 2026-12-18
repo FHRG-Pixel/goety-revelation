@@ -1,0 +1,82 @@
+# W4 命令记录
+
+## 环境
+
+```bash
+cd /home/trae/reprotest/run_w4_church   # 或 run_w4_frost
+mapfile -t ARGS < /tmp/grw1_run_jar_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw4_<world>_console.log
+```
+
+- 固定 jar 在 classpath，classpath 不含 `build/classes` / `build/resources`。
+- 世界种子 `20261218`；`online-mode=false`；无玩家。
+- 命令均在服务端控制台执行；涉及下界的命令必须带 `execute in minecraft:the_nether run`。
+
+## 教堂
+
+```mcfunction
+execute in minecraft:the_nether run locate structure goety_revelation:church
+execute in minecraft:the_nether positioned 656 90 656 run locate structure goety_revelation:church
+
+execute in minecraft:the_nether run forceload add 624 624 688 688
+execute in minecraft:the_nether run forceload add -32 -32 32 32
+execute in minecraft:the_nether run place structure goety_revelation:church 0 90 0
+
+execute in minecraft:the_nether run execute if block 28 131 28 goety:dark_altar run say W4_ALTAR_HIT
+execute in minecraft:the_nether run execute if block 16 134 33 goety:lofty_chest run say W4_CHEST_HIT
+execute in minecraft:the_nether run execute if block 27 130 27 minecraft:crying_obsidian run say W4_RING_HIT
+execute in minecraft:the_nether run data get block 16 134 33
+
+execute in minecraft:the_nether run loot spawn 16 135 33 loot goety_revelation:chests/church_supplies
+execute in minecraft:the_nether run loot spawn 16 135 33 loot goety_revelation:chests/church_materials
+execute in minecraft:the_nether run loot spawn 16 135 33 loot goety_revelation:chests/church_bonus
+execute in minecraft:the_nether run loot spawn 16 135 33 loot goety_revelation:chests/frostyard
+```
+
+### 说明
+
+- `/place` 前必须把 `-32..32` 的 3×3 区块加载，否则报 `That position is not loaded`。
+- `/place` 的坐标是结构包围盒最小角，不是 `ChurchStructure` 的 origin；断言点使用实际世界坐标。
+- 首次断言误在**主世界**执行（没有 `execute in the_nether`），命中失败；补上下界维度后才 3/3 命中。日志中保留了这次失败，作为“命令维度必须显式”的记录。
+- 教堂 `/locate` 在候选区块生成前后都失败；`/place` 仍可装配，说明是定位发现层问题。
+
+## 霜原
+
+```mcfunction
+locate structure goety_revelation:frostyard
+forceload add -4624 -7552 -4528 -7456
+```
+
+- 定位返回 `[-4576, ~, -7504]`，耗时约 32.8 秒。
+- forceload 后无死锁；出现约 7.3 秒 `Can't keep up`。
+- 进度触发需要玩家，服务端未执行。
+
+## 停止
+
+```bash
+tmux send-keys -t grw4 'stop' Enter
+tmux send-keys -t grw4f 'stop' Enter
+```
+
+两个服务端均正常保存并退出。
+
+## 日志/区域扫描
+
+```bash
+# 服务端日志
+grep -nE "Could not find a structure|The nearest|Can't keep up|Deadlock|Exception" logs/latest.log
+
+# 区域文件扫描（纯 Python NBT/Anvil 解析，无模组改动）
+python3 /tmp/anvil.py  # 由证据目录中的扫描结果文件保存输出
+```
+
+区域扫描文件：
+
+- `w4_20261219_church_region_scan.txt`
+- `w4_20261219_frost_region_scan.txt`
+
+## 约束
+
+- 未使用 `/give`、`/setblock` 改生存状态。
+- `/place`、`/loot spawn` 是服务端结构/战利品探针；测试世界结束后废弃。
+- 没有高频轮询；`/locate` 一次、forceload 后等待固定时间再检查。

@@ -1,0 +1,9 @@
+>=> execute if block 16 134 33 goety:lofty_chest run say W4_CHEST_HIT
+>=> execute if block 27 130 27 minecraft:crying_obsidian run say W4_RING_HIT
+Mar run say W4_ALTAR_HIT
+>[00:04:05] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] W4_ALTAR_HIT
+Mest run say W4_CHEST_HIT
+>[00:04:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] W4_CHEST_HIT
+Mng_obsidian run say W4_RING_HIT
+>[00:04:06] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] W4_RING_HIT
+>[00:04:07] [Server thread/INFO] [minecraft/MinecraftServer]: 16, 134, 33 has the following block data: {LootTable: "minecraft:chests/ancient_city", x: 16, y: 134, z: 33, id: "goety:lofty_chest", LootTableSeed: -3514576188363478196L}

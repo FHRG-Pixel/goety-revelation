@@ -1,0 +1,6 @@
+>[23:57:41] [Server thread/INFO] [minecraft/MinecraftServer]: Could not find a structure of type "goety_revelation:church" nearby
+>[23:58:08] [Server thread/INFO] [minecraft/MinecraftServer]: Could not find a structure of type "minecraft:fortress" nearby
+>=> [23:58:47] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest goety_revelation:frostyard is at [-4576, ~, -7504] (8789 blocks away)
+[23:58:47] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest minecraft:fortress is at [32, ~, 32] (45 blocks away)
+[00:12:28] [Server thread/INFO] [minecraft/MinecraftServer]: Could not find a structure of type "goety_revelation:church" nearby
+>=> [00:09:09] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest goety_revelation:frostyard is at [-4576, ~, -7504] (8789 blocks away)

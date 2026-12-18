@@ -1,0 +1,4 @@
+>[00:07:31] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 2 items
+>[00:07:32] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 13 items
+>[00:07:33] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 6 items
+>[00:07:34] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 4 items
