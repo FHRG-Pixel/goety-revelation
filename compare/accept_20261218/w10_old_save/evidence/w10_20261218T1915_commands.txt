@@ -1,0 +1,112 @@
+# W10 旧存档兼容 — 命令与操作记录
+
+环境：Linux 无头专用服务器（MDG `forgeserverdev`，jar-on-classpath）
+Minecraft 1.21.1 / NeoForge 21.1.265 / JDK 21.0.13.1
+Goety 3.2.3、Curios 9.5.1+1.21.1、Goety Revelation 0.1.0
+游戏目录：`/home/trae/reprotest/run_w10_old`
+启动脚本：`/tmp/grw10_run.sh`（读 `/tmp/grw10_args.txt`，classpath 首位为 `mods/goety-revelation-0.1.0.jar`，不含 build/classes、build/resources、-Dfml.modFolders）
+
+## jar 对照
+
+| 角色 | 文件 | 字节 | SHA-256 |
+|---|---|---|---|
+| 旧版（建存档） | `/home/trae/reprotest/run_w6/mods/goety-revelation-0.1.0.jar` | 16,347,770 | `c8cdd17cccde093be1e5290152fb46cd0d95faa0bf3da88fc8d3aedbe9e9726b` |
+| 新版（加载） | `/trae/shared/agv2_08f65e08dca56abfaa5ac61511b77b84f7330bc3/latest/goety-revelation-0.1.0.jar` | 16,347,952 | `be646bff106459b8aaad5a154150554d69b660fdabf8b0e991dc5871b7994327` |
+
+替换动作：`cp <latest> /home/trae/reprotest/run_w10_old/mods/goety-revelation-0.1.0.jar`，替换后 `sha256sum` 复核为 `be646bff...`。
+
+---
+
+## 第一轮：旧 jar 建存档 → latest 加载（P2 主证据）
+
+### 旧 jar 阶段（16,347,770，03:10:38 `Done (12.208s)`，全新世界）
+
+```mcfunction
+forceload add 0 0
+summon goety_revelation:ice_hermit 0 100 0 {HermitPhase:2,HermitEnraged:1b,RitualTriggered:1b,Health:100.0f,NoAI:1b,NoGravity:1b,PersistenceRequired:1b,Tags:["w10_hermit"],active_effects:[{id:"minecraft:slowness",amplifier:1b,duration:20000}]}
+summon goety_revelation:star_arrow 4 100 0 {StarTrailLife:53,StarDissolved:1b,NoGravity:1b,PersistenceRequired:1b,Tags:["w10_star"]}
+summon goety_revelation:revelation_cage 8 100 0 {CageEnding:17,NoGravity:1b,PersistenceRequired:1b,Tags:["w10_cage"]}
+setblock 12 100 0 goety_revelation:rune_reactor
+setblock 14 100 0 goety_revelation:runestone_engraved_table
+summon minecraft:item 16 100 0 {Item:{id:"goety_revelation:spectre_whip",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w10_item_spectre"]}
+summon minecraft:item 18 100 0 {Item:{id:"goety_revelation:venomous_spider_whip",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spider"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w10_item_spider"]}
+
+execute in minecraft:the_nether run forceload add -32 -32 32 32
+execute in minecraft:the_nether run place structure goety_revelation:church 0 90 0
+execute in minecraft:the_nether run forceload add 128 0
+execute in minecraft:the_nether run summon goety:apostle 128 100 0 {isApollyon:1b,Health:560.0f,PersistenceRequired:1b,NoGravity:1b,NoAI:1b}
+execute in minecraft:the_nether run data merge entity @e[type=goety:apostle,limit=1] {Health:20.0f}
+execute in minecraft:the_nether run damage @e[type=goety:apostle,limit=1] 10000 minecraft:generic
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] deathPerformance
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] Health
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] ApollyonDeathFlags
+stop
+```
+
+停服前读数：`deathPerformance=519`、`Health=3.0f`、`ApollyonDeathFlags=0b`（演出进行中，尚未掉落）。
+停服时间 03:11:22，正常保存三个维度。
+
+### latest 阶段（16,347,952，03:11:54 `Done (2.696s)`，加载同一世界）
+
+```mcfunction
+data get entity @e[type=goety_revelation:ice_hermit,limit=1] HermitPhase
+data get block 12 100 0
+data get block 14 100 0
+execute in minecraft:the_nether run data get block 16 134 33
+data get entity @e[type=minecraft:item,tag=w10_item_spectre,limit=1] Item
+data get entity @e[type=minecraft:item,tag=w10_item_spider,limit=1] Item
+execute if entity @e[type=minecraft:item,tag=w10_item_spectre] run say W10_SPECTRE_PRESENT
+execute if entity @e[type=minecraft:item,tag=w10_item_spider] run say W10_SPIDER_PRESENT
+scoreboard objectives add w10_items dummy
+execute in minecraft:the_nether store result score #items w10_items if entity @e[type=minecraft:item]
+save-all flush
+stop
+```
+
+### 补充：重新加载第一轮存档枚举掉落（latest，03:18:55 `Done (2.835s)`）
+
+```mcfunction
+scoreboard objectives add w10_items dummy
+execute in minecraft:the_nether store result score #n w10_items if entity @e[type=minecraft:item]
+execute in minecraft:the_nether run execute positioned 128 100 0 as @e[type=minecraft:item,distance=..256] run data get entity @s Item.id
+execute in minecraft:the_nether as @e[type=minecraft:item] run data get entity @s Item
+scoreboard players get #n w10_items
+stop
+```
+
+---
+
+## 第二轮：专门复测"短寿命实体"与"稀有度组件"（16,347,770 → 16,347,952）
+
+目的：第一轮里 `star_arrow` / `revelation_cage` 在 latest 加载后已不可见，需分清"跨版本丢失"还是"自身寿命到期"。
+
+### 旧 jar 阶段（全新世界，`Done (12.119s)`）
+
+```mcfunction
+forceload add 0 0
+summon minecraft:item 16 100 0 {Item:{id:"goety_revelation:spectre_whip",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spectre"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w10b_item_spectre"]}
+summon minecraft:item 18 100 0 {Item:{id:"goety_revelation:venomous_spider_whip",count:1,components:{"minecraft:rarity":"goetyrevelation:gr_spider"}},NoGravity:1b,PickupDelay:32767,Age:-32768,Tags:["w10b_item_spider"]}
+summon goety_revelation:star_arrow 4 100 0 {StarTrailLife:100000,StarDissolved:1b,NoGravity:1b,PersistenceRequired:1b,StarColor:16711680,StarSize:1.5f,DamageMultiplier:2.0f,Tags:["w10b_star"]}
+data get entity @e[type=minecraft:item,tag=w10b_item_spectre,limit=1] Item
+data get entity @e[type=minecraft:item,tag=w10b_item_spider,limit=1] Item
+data get entity @e[type=goety_revelation:star_arrow,limit=1]
+stop
+```
+
+### latest 阶段（同一世界，`Done (2.382s)`）
+
+```mcfunction
+data get entity @e[type=minecraft:item,tag=w10b_item_spectre,limit=1] Item
+data get entity @e[type=minecraft:item,tag=w10b_item_spider,limit=1] Item
+execute if entity @e[type=goety_revelation:star_arrow] run say W10B_STAR_PRESENT
+data get entity @e[type=goety_revelation:star_arrow,limit=1]
+stop
+```
+
+---
+
+## 清理
+
+- 三轮运行均以控制台 `stop` 正常停服。
+- 第一轮、第二轮测试世界（`world`、`world_run1_discard`、`world_run2_discard`）在取证后整体删除，未混入任何正式存档。
+- 未修改仓库源码/资源；仅使用实例目录内的 `mods/` 与测试世界。

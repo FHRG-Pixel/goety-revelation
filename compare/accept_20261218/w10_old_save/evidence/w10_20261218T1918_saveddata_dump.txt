@@ -1,0 +1,9 @@
+# W10 SavedData 转储：killed_apollyon_in_nether
+# 源文件：run_w10_old/world/DIM-1/data/killed_apollyon_in_nether.dat（第一轮旧存档，latest jar 收尾结算后 save-all 落盘）
+# 大小：87 字节；gzip 后 NBT 长度 71
+# DataVersion：3955
+
+{
+ "BannedCurios": [],
+ "ApollyonIsDropped": 1
+}

@@ -1,0 +1,40 @@
+# W10 日志关键字扫描（第一轮 latest 加载）
+
+日志：run_w10_old/logs/latest.log → w10_20261218T1915_run1_latest_server.log.gz
+
+Missing registry         0
+Unknown entity           0
+Failed to load           0
+Mixin apply failed       0
+InvalidInjection         0
+NoSuchMethodError        0
+ClassNotFoundException   1
+Exception                3
+
+命中明细：
+41:[1912月2026 03:11:39.344] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+208:com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+219:Caused by: java.net.SocketTimeoutException: Connect timed out
+
+# W10 日志关键字扫描（第二轮 latest 加载）
+
+日志：run_w10_old/logs/latest.log → w10_20261218T1918_run2_latest_server.log.gz
+
+Missing registry         0
+Unknown entity           0
+Failed to load           0
+Mixin apply failed       0
+InvalidInjection         0
+NoSuchMethodError        0
+ClassNotFoundException   1
+Exception                3
+
+命中明细：
+41:[1912月2026 03:17:16.243] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+215:com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connect timed out
+226:Caused by: java.net.SocketTimeoutException: Connect timed out
+
+## 说明
+- ClassNotFoundException 仅 1 条：io/github/strikerrocker/vt/enchantments/SiphonEnchantment，属于 Goety 自身 goety.mixins.json 对可选模组 Vt 的软引用，本实例未装 Vt，属预期告警。
+- Exception 另 2 条为离线专用服务器连不上 api.minecraftservices.com 的 authlib 超时，与本模组无关。
+- goetyrevelation.mixins.json 准备条目数 76（59 common + 17 client），无 apply failed。

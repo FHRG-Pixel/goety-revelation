@@ -1,0 +1,155 @@
+# W10 旧存档兼容 — NBT / 聊天栏读数原文
+
+来源：第一轮与第二轮控制台（已去 ANSI 控制符，原文顺序保留）。时间戳为服务器本地时间。
+
+## 1. 第一轮：旧 jar 停服前（16,347,770）
+
+```text
+> execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] deathPerformance
+[03:11:16] Apollyon the Apocalypse has the following entity data: 519
+> execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] Health
+[03:11:17] Apollyon the Apocalypse has the following entity data: 3.0f
+> execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] ApollyonDeathFlags
+[03:11:18] Apollyon the Apocalypse has the following entity data: 0b
+```
+
+说明：`deathPerformance`（演出剩余 tick，起始 560）已从 560 递减到 519，`ApollyonDeathFlags=0b`（未复活、未掉落）；此时重进前未产生任何战利品。
+
+## 2. 第一轮：latest 加载后（16,347,952，03:11:54 `Done (2.696s)`）
+
+### 2.1 实体：寒冰隐士（保留）
+
+```text
+> data get entity @e[type=goety_revelation:ice_hermit,limit=1] HermitPhase
+[03:12:12] Ice Hermit has the following entity data: 2
+> data get entity @e[type=goety_revelation:ice_hermit,limit=1] HermitEnraged
+[03:12:12] Ice Hermit has the following entity data: 1b
+> data get entity @e[type=goety_revelation:ice_hermit,limit=1] RitualTriggered
+[03:12:13] Ice Hermit has the following entity data: 1b
+```
+
+03:15:12 再次读取 `HermitPhase` 仍为 `2`，实体在 latest 下持续存活（未被删除/替换为未知实体）。
+
+### 2.2 方块与方块实体
+
+```text
+> data get block 12 100 0
+[03:12:15] 12, 100, 0 has the following block data: {x: 12, y: 100, z: 0, spellUseTimeRemaining: -1, StructureCode4: 0, id: "goety_revelation:rune_reactor", StructureCode3: 0, RunestonesPoses: [{X: 0, Y: 0, Z: 0}, {X: 0, Y: 0, Z: 0}, {X: 0, Y: 0, Z: 0}, {X: 0, Y: 0, Z: 0}], StructureCode2: 0, StructureCode1: 0}
+> data get block 14 100 0
+[03:12:16] The target block is not a block entity
+```
+
+说明：`rune_reactor` 的方块实体数据完整保留；`runestone_engraved_table` 本身不是方块实体，报 "not a block entity" 属预期，不代表方块丢失。
+
+### 2.3 结构内的容器（教堂，下界 0,90,0 放置）
+
+```text
+> execute in minecraft:the_nether run data get block 16 134 33
+[03:12:29] 16, 134, 33 has the following block data: {LootTable: "minecraft:chests/ancient_city", x: 16, y: 134, z: 33, id: "goety:lofty_chest", LootTableSeed: 3433960168832556228L}
+```
+
+说明：教堂结构与 Goety 容器方块保留，战利品表引用可解析。
+
+### 2.4 自定义稀有度物品（物品本体保留）
+
+```text
+> data get entity @e[type=minecraft:item,tag=w10_item_spectre,limit=1] Item
+[03:13:48] Spectre Whip has the following entity data: {count: 1, id: "goety_revelation:spectre_whip"}
+> data get entity @e[type=minecraft:item,tag=w10_item_spider,limit=1] Item
+[03:13:50] Venomous Spider Whip has the following entity data: {count: 1, id: "goety_revelation:venomous_spider_whip"}
+> execute if entity @e[type=minecraft:item,tag=w10_item_spectre] run say W10_SPECTRE_PRESENT
+[03:13:52] [Server] W10_SPECTRE_PRESENT
+> execute if entity @e[type=minecraft:item,tag=w10_item_spider] run say W10_SPIDER_PRESENT
+[03:13:54] [Server] W10_SPIDER_PRESENT
+```
+
+```text
+> data get entity @e[type=minecraft:item,tag=w10_item_spectre,limit=1] Item.components
+[03:12:30] Found no elements matching Item.components
+```
+
+说明：`components` 缺失不是丢失。这两个物品的**默认稀有度**就是 `gr_spectre` / `gr_spider`（`SpectreWhipItem`、`VenomousSpiderWhipItem` 构造时 `.rarity(RevelationRarities.spectre()/spider())`），1.21.1 的 `PatchedDataComponentMap` 会把"等于默认值"的组件补丁省略，因此序列化后不出现 `components`。第二轮用同一命令在**旧 jar**上复现了完全相同的输出（见 3.1），排除"新版丢组件"。
+
+### 2.5 Boss 演出续跑与最终掉落
+
+latest 加载后，`@e[type=goety:apostle]` 已无实体；下界 `128,100,0` 附近出现 13 个 item 实体，包含 `goety_revelation:doom_medal` 与 `goety_revelation:revelation`（仅最终死亡分支发放）。
+
+```text
+> execute in minecraft:the_nether store result score #n w10_items if entity @e[type=minecraft:item]
+[03:19:15] Test passed, count: 15
+> scoreboard players get #n w10_items
+[03:19:22] #n has 15 [w10_items]
+```
+
+说明：全体 `minecraft:item` 共 15 个 = 主世界 2 个测试物品（`w10_item_spectre` / `w10_item_spider`）+ 下界 13 个 Boss 掉落。以 `positioned 128 100 0 ... distance=..256` 限定到下界后读取到的 13 个 ID 原文：
+
+```text
+[03:19:18] Haunted Painting has the following entity data: "goety:haunted_painting"
+[03:19:18] Ancient Debris has the following entity data: "minecraft:ancient_debris"
+[03:19:18] Book has the following entity data: "minecraft:book"
+[03:19:18] Seven Seals has the following entity data: "goety_revelation:revelation"
+[03:19:18] Night Beacon has the following entity data: "goety:night_beacon"
+[03:19:18] Paper has the following entity data: "minecraft:paper"
+[03:19:18] Halo of Ascension has the following entity data: "goety_revelation:ascension_halo"
+[03:19:18] The Needle has the following entity data: "goety_revelation:the_needle"
+[03:19:18] Pure Unholy Blood has the following entity data: "goety:unholy_blood"
+[03:19:18] Medal of Doom has the following entity data: "goety_revelation:doom_medal"
+[03:19:18] Blaze Rod has the following entity data: "minecraft:blaze_rod"
+[03:19:18] Book has the following entity data: "minecraft:book"
+[03:19:18] Music Disc has the following entity data: "goety_revelation:disc_arch_illager_remix"
+```
+
+### 2.6 未在 latest 加载后找到的两类实体
+
+```text
+> execute if entity @e[type=goety_revelation:star_arrow] run say W10_STAR_PRESENT
+（无输出）
+> execute if entity @e[type=goety_revelation:revelation_cage] run say W10_CAGE_PRESENT
+（无输出）
+```
+
+原因（源码 + 第二轮实测双重确认，非兼容丢失）：
+
+- `StarArrowEntity#tick`：当 `StarDissolved=1b` 时每 tick 递减 `StarTrailLife`，`<0` 即 `discard()`。第一轮布置值为 `StarTrailLife=53`，加载后约 2.6 秒自行消失。
+- `RevelationCageEntity#tick`：`getOwner()` 为 null 或 owner 不是 `Player` 时立即 `discard()`。第一轮用 `/summon` 生成、无 owner，无论 `CageEnding` 多大都必被清除。
+
+## 3. 第二轮：短寿命实体与稀有度组件专项（16,347,770 → 16,347,952）
+
+### 3.1 旧 jar 阶段（16,347,770）
+
+```text
+> data get entity @e[type=minecraft:item,tag=w10b_item_spectre,limit=1] Item
+[03:16:54] Spectre Whip has the following entity data: {count: 1, id: "goety_revelation:spectre_whip"}
+> data get entity @e[type=minecraft:item,tag=w10b_item_spider,limit=1] Item
+[03:16:56] Venomous Spider Whip has the following entity data: {count: 1, id: "goety_revelation:venomous_spider_whip"}
+> data get entity @e[type=goety_revelation:star_arrow,limit=1]
+[03:16:58] Star Arrow has the following entity data: {NoGravity: 1b, Motion: [0.0d, 0.0d, 0.0d], dangerous: 0b, Invulnerable: 0b, Air: 300s, OnGround: 0b, PortalCooldown: 0, Rotation: [0.0f, 0.0f], TargetId: 0, StarColor: 16711680, FallDistance: 0.0f, DamageMultiplier: 2.0f, Pos: [4.5d, 100.0d, 0.5d], HasBeenShot: 0b, Fire: 0s, StarDissolved: 1b, StarSize: 1.5f, UUID: [I; -93107740, -1797435571, -1577988656, -113105152], acceleration_power: 0.1d, NeoForgeData: {}, Tags: ["w10b_star"], StarTrailLife: 99858}
+```
+
+### 3.2 latest 阶段（16,347,952，03:17:30 `Done (2.382s)`）
+
+```text
+> data get entity @e[type=minecraft:item,tag=w10b_item_spectre,limit=1] Item
+[03:17:54] Spectre Whip has the following entity data: {count: 1, id: "goety_revelation:spectre_whip"}
+> data get entity @e[type=minecraft:item,tag=w10b_item_spider,limit=1] Item
+[03:17:56] Venomous Spider Whip has the following entity data: {count: 1, id: "goety_revelation:venomous_spider_whip"}
+> execute if entity @e[type=goety_revelation:star_arrow] run say W10B_STAR_PRESENT
+[03:17:58] [Server] W10B_STAR_PRESENT
+> data get entity @e[type=goety_revelation:star_arrow,limit=1]
+[03:18:00] Star Arrow has the following entity data: {NoGravity: 1b, Motion: [0.0d, 0.0d, 0.0d], dangerous: 0b, Invulnerable: 0b, Air: 300s, OnGround: 0b, PortalCooldown: 0, Rotation: [0.0f, 0.0f], TargetId: 0, StarColor: 16711680, FallDistance: 0.0f, DamageMultiplier: 2.0f, Pos: [4.5d, 100.0d, 0.5d], HasBeenShot: 0b, Fire: 0s, StarDissolved: 1b, StarSize: 1.5f, UUID: [I; -93107740, -1797435571, -1577988656, -113105152], acceleration_power: 0.1d, NeoForgeData: {}, Tags: ["w10b_star"], StarTrailLife: 99052}
+```
+
+比对结论：`UUID`、`StarColor`、`StarSize`、`DamageMultiplier`、`StarDissolved`、`Pos`、`Tags` 全部一致；`StarTrailLife` 由 99858 继续递减到 99052，说明该实体是跨版本原样读档并继续 tick，而非重新生成。
+
+## 4. SavedData 转储
+
+`world/DIM-1/data/killed_apollyon_in_nether.dat`（87 字节，gzip 后 NBT 71 字节，DataVersion 3955）：
+
+```json
+{
+ "BannedCurios": [],
+ "ApollyonIsDropped": 1
+}
+```
+
+说明：`ApollyonIsDropped=1` 与本次观测到的 `doom_medal` + `revelation` 掉落一致；`BannedCurios` 为空是因为本环境无玩家、未触发饰品夺取。
