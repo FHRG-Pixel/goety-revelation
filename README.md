@@ -59,6 +59,20 @@ Goety 附属模组 **诡厄巫法：启示录（Goety Revelation）** 从 1.20.1
 
 构建：NeoForge 1.21.1（`build.gradle` + `settings.gradle` + `gradle.properties`），`jei` / `jade` 两个兼容 sourceset；模组元数据 `src/main/resources/META-INF/neoforge.mods.toml`，Mixin 配置 `src/main/resources/goetyrevelation.mixins.json`。
 
+**构建前置步骤（必做）**：打包前先补出两个空目录，否则产物会比基线少 306 B、SHA-256 不一致。
+
+```bash
+# Linux / macOS
+mkdir -p src/main/resources/data/goety_revelation/loot_tables/blocks
+```
+
+```bat
+:: Windows（cmd / PowerShell 均可，会自动创建中间目录）
+mkdir src\main\resources\data\goety_revelation\loot_tables\blocks
+```
+
+原因：`loot_tables`（复数）是 1.20.1 目录命名，1.21.1 已改为单数 `loot_table`，这两个空文件夹只是原 Windows 工作区的历史遗留；`processResources` 会把空目录一并打成 zip 目录条目，而 **git 不保存空目录**，从仓库 clone 后不存在，产物就会少 `data/goety_revelation/loot_tables/` 与 `data/goety_revelation/loot_tables/blocks/` 两个条目（146 B + 160 B = 306 B）。补齐后 `gradlew build` 产物为 **16,341,842 B / SHA-256 `8B70610C8028020FB1977A2B6B6A450015E892DAB4EA3C39454C7D91B6E5E664`**，与基线逐位一致。
+
 `src/main/java/com/goetyrevelation/` 按功能分包（主要包与 `.java` 数量）：
 
 | 包 | 数量 | 说明 |
