@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "irons_spellbooks:arcane_debris"
+    }
+  ],
+  "type": "goety:cursed_infuser_recipes",
+  "ingredient": {
+    "item": "irons_spellbooks:raw_mithril"
+  },
+  "result": {
+    "id": "irons_spellbooks:arcane_debris",
+    "count": 1
+  },
+  "cookingTime": 20
+}

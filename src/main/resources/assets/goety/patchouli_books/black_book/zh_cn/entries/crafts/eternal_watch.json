@@ -1,0 +1,19 @@
+{
+  "name": "永恒怀表",
+  "icon": "goety_revelation:eternal_watch",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:puzzle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在得到了永恒物品之后，你设法对它进行了一些测试，并且理解了它的本质。在一些尝试过后，你终于理解了如何完全发挥它的作用。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:eternal_watch"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:eternal_watch": 1
+  }
+}

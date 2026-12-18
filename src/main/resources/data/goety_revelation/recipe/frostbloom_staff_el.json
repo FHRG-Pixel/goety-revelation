@@ -1,0 +1,22 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:frost_staff"
+  },
+  "craftType": "frost",
+  "soulCost": 5,
+  "duration": 10,
+  "ingredients": [
+    { "item": "enigmaticlegacyplus:forgotten_ice" }
+  ],
+  "result": {
+    "id": "goety_revelation:frostbloom_staff"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enigmaticlegacyplus"
+    }
+  ]
+}

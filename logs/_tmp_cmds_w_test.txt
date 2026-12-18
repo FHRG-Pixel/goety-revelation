@@ -1,0 +1,2 @@
+/tp @s 50 -60 60 0 0
+/data get entity @s Pos

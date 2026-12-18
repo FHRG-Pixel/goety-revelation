@@ -1,0 +1,1584 @@
+﻿Compiled from "TetraCommand.java"
+public class se.mickelus.tetra.module.TetraCommand {
+  public se.mickelus.tetra.module.TetraCommand();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void register(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack>, net.minecraft.commands.CommandBuildContext);
+    Code:
+       0: ldc           #7                  // String tetra
+       2: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+       5: invokedynamic #15,  0             // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+      10: invokevirtual #19                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.requires:(Ljava/util/function/Predicate;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      13: checkcast     #20                 // class com/mojang/brigadier/builder/LiteralArgumentBuilder
+      16: astore_2
+      17: aload_2
+      18: ldc           #25                 // String hone
+      20: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      23: invokedynamic #27,  0             // InvokeDynamic #1:run:()Lcom/mojang/brigadier/Command;
+      28: invokevirtual #31                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      31: checkcast     #20                 // class com/mojang/brigadier/builder/LiteralArgumentBuilder
+      34: ldc           #35                 // String progress
+      36: iconst_0
+      37: bipush        100
+      39: invokestatic  #37                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:(II)Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+      42: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      45: invokedynamic #47,  0             // InvokeDynamic #2:run:()Lcom/mojang/brigadier/Command;
+      50: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      53: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      56: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      59: pop
+      60: aload_2
+      61: ldc           #55                 // String module
+      63: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      66: ldc           #57                 // String slot
+      68: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+      71: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      74: invokedynamic #65,  0             // InvokeDynamic #3:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+      79: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      82: ldc           #73                 // String remove
+      84: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      87: invokedynamic #75,  0             // InvokeDynamic #4:run:()Lcom/mojang/brigadier/Command;
+      92: invokevirtual #31                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      95: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      98: checkcast     #49                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     101: ldc           #55                 // String module
+     103: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     106: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     109: invokedynamic #77,  0             // InvokeDynamic #5:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     114: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     117: ldc           #78                 // String variant
+     119: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     122: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     125: invokedynamic #80,  0             // InvokeDynamic #6:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     130: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     133: invokedynamic #81,  0             // InvokeDynamic #7:run:()Lcom/mojang/brigadier/Command;
+     138: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     141: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     144: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     147: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     150: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     153: pop
+     154: aload_2
+     155: ldc           #82                 // String improvement
+     157: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     160: ldc           #57                 // String slot
+     162: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     165: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     168: invokedynamic #84,  0             // InvokeDynamic #8:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     173: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     176: ldc           #85                 // String clear
+     178: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     181: invokedynamic #87,  0             // InvokeDynamic #9:run:()Lcom/mojang/brigadier/Command;
+     186: invokevirtual #31                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     189: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     192: checkcast     #49                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     195: ldc           #73                 // String remove
+     197: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     200: ldc           #82                 // String improvement
+     202: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     205: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     208: invokedynamic #88,  0             // InvokeDynamic #10:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     213: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     216: invokedynamic #89,  0             // InvokeDynamic #11:run:()Lcom/mojang/brigadier/Command;
+     221: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     224: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     227: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     230: checkcast     #49                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     233: ldc           #90                 // String add
+     235: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     238: ldc           #82                 // String improvement
+     240: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     243: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     246: invokedynamic #92,  0             // InvokeDynamic #12:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     251: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     254: ldc           #93                 // String level
+     256: invokestatic  #95                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+     259: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     262: invokedynamic #98,  0             // InvokeDynamic #13:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     267: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     270: invokedynamic #99,  0             // InvokeDynamic #14:run:()Lcom/mojang/brigadier/Command;
+     275: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     278: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     281: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     284: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     287: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     290: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     293: pop
+     294: aload_2
+     295: ldc           #100                // String enchantment
+     297: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     300: ldc           #57                 // String slot
+     302: invokestatic  #59                 // Method com/mojang/brigadier/arguments/StringArgumentType.string:()Lcom/mojang/brigadier/arguments/StringArgumentType;
+     305: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     308: invokedynamic #84,  0             // InvokeDynamic #8:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     313: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     316: ldc           #85                 // String clear
+     318: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     321: invokedynamic #102,  0            // InvokeDynamic #15:run:()Lcom/mojang/brigadier/Command;
+     326: invokevirtual #31                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     329: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     332: checkcast     #49                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     335: ldc           #73                 // String remove
+     337: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     340: ldc           #100                // String enchantment
+     342: aload_1
+     343: getstatic     #103                // Field net/minecraft/core/registries/Registries.ENCHANTMENT:Lnet/minecraft/resources/ResourceKey;
+     346: invokestatic  #109                // Method net/minecraft/commands/arguments/ResourceArgument.resource:(Lnet/minecraft/commands/CommandBuildContext;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/commands/arguments/ResourceArgument;
+     349: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     352: invokedynamic #115,  0            // InvokeDynamic #16:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     357: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     360: invokedynamic #116,  0            // InvokeDynamic #17:run:()Lcom/mojang/brigadier/Command;
+     365: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     368: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     371: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     374: checkcast     #49                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     377: ldc           #90                 // String add
+     379: invokestatic  #9                  // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     382: ldc           #100                // String enchantment
+     384: aload_1
+     385: getstatic     #103                // Field net/minecraft/core/registries/Registries.ENCHANTMENT:Lnet/minecraft/resources/ResourceKey;
+     388: invokestatic  #109                // Method net/minecraft/commands/arguments/ResourceArgument.resource:(Lnet/minecraft/commands/CommandBuildContext;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/commands/arguments/ResourceArgument;
+     391: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     394: ldc           #93                 // String level
+     396: invokestatic  #95                 // Method com/mojang/brigadier/arguments/IntegerArgumentType.integer:()Lcom/mojang/brigadier/arguments/IntegerArgumentType;
+     399: invokestatic  #43                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     402: invokedynamic #117,  0            // InvokeDynamic #18:getSuggestions:()Lcom/mojang/brigadier/suggestion/SuggestionProvider;
+     407: invokevirtual #69                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.suggests:(Lcom/mojang/brigadier/suggestion/SuggestionProvider;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     410: invokedynamic #118,  0            // InvokeDynamic #19:run:()Lcom/mojang/brigadier/Command;
+     415: invokevirtual #48                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     418: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     421: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     424: invokevirtual #76                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     427: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     430: invokevirtual #51                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     433: pop
+     434: aload_0
+     435: aload_2
+     436: invokevirtual #119                // Method com/mojang/brigadier/CommandDispatcher.register:(Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;)Lcom/mojang/brigadier/tree/LiteralCommandNode;
+     439: pop
+     440: return
+
+  private static int runHone(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, int) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore_3
+      16: aload_3
+      17: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      20: astore        5
+      22: aload         5
+      24: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      27: ifeq          125
+      30: aload         5
+      32: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      35: astore        4
+      37: aload         4
+      39: aload_3
+      40: invokeinterface #151,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.canGainHoneProgress:(Lnet/minecraft/world/item/ItemStack;)Z
+      45: ifeq          107
+      48: aload         4
+      50: aload_3
+      51: bipush        100
+      53: iload_1
+      54: isub
+      55: i2f
+      56: ldc           #155                // float 100.0f
+      58: fdiv
+      59: aload         4
+      61: aload_3
+      62: invokeinterface #156,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getHoningLimit:(Lnet/minecraft/world/item/ItemStack;)I
+      67: i2f
+      68: fmul
+      69: f2d
+      70: invokestatic  #160                // Method java/lang/Math.ceil:(D)D
+      73: d2i
+      74: invokeinterface #166,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.setHoningProgress:(Lnet/minecraft/world/item/ItemStack;I)V
+      79: aload_0
+      80: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      83: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      86: iload_1
+      87: aload_3
+      88: invokedynamic #170,  0            // InvokeDynamic #20:get:(ILnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+      93: iconst_1
+      94: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      97: aload_2
+      98: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     101: aload_3
+     102: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     105: iconst_1
+     106: ireturn
+     107: aload_0
+     108: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     111: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     114: ldc           #190                // String Item cannot be honed
+     116: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     119: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     122: goto          140
+     125: aload_0
+     126: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     129: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     132: ldc           #201                // String Main hand item is not a modular item
+     134: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     137: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     140: iconst_0
+     141: ireturn
+
+  private static int runRemoveModule(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore_3
+      16: aload_3
+      17: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      20: astore        5
+      22: aload         5
+      24: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      27: ifeq          140
+      30: aload         5
+      32: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      35: astore        4
+      37: aload         4
+      39: aload_3
+      40: aload_1
+      41: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      46: astore        5
+      48: aload         5
+      50: ifnull        122
+      53: aload         5
+      55: invokevirtual #207                // Method se/mickelus/tetra/module/ItemModule.getKey:()Ljava/lang/String;
+      58: aload         5
+      60: aload_3
+      61: invokevirtual #213                // Method se/mickelus/tetra/module/ItemModule.getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+      64: getfield      #217                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+      67: invokedynamic #223,  0            // InvokeDynamic #21:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      72: astore        6
+      74: aload         5
+      76: aload_3
+      77: invokevirtual #227                // Method se/mickelus/tetra/module/ItemModule.removeModule:(Lnet/minecraft/world/item/ItemStack;)[Lnet/minecraft/world/item/ItemStack;
+      80: pop
+      81: aload         5
+      83: aload_3
+      84: aload_2
+      85: invokevirtual #231                // Method se/mickelus/tetra/module/ItemModule.postRemove:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;)V
+      88: aload_3
+      89: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+      92: aload_0
+      93: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      96: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      99: aload         6
+     101: aload_1
+     102: aload_3
+     103: invokedynamic #239,  0            // InvokeDynamic #22:get:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     108: iconst_1
+     109: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     112: aload_2
+     113: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     116: aload_3
+     117: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     120: iconst_1
+     121: ireturn
+     122: aload_0
+     123: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     126: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     129: ldc           #242                // String The provided slot is already empty
+     131: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     134: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     137: goto          155
+     140: aload_0
+     141: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     144: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     147: ldc           #201                // String Main hand item is not a modular item
+     149: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     152: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     155: iconst_0
+     156: ireturn
+
+  private static int runAddModule(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String, java.lang.String, java.lang.String) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore        4
+      12: aload         4
+      14: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      17: astore        5
+      19: aload         5
+      21: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      24: astore        7
+      26: aload         7
+      28: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      31: ifeq          139
+      34: aload         7
+      36: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      39: astore        6
+      41: getstatic     #244                // Field se/mickelus/tetra/module/ItemUpgradeRegistry.instance:Lse/mickelus/tetra/module/ItemUpgradeRegistry;
+      44: aload_2
+      45: invokevirtual #250                // Method se/mickelus/tetra/module/ItemUpgradeRegistry.getModule:(Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      48: astore        7
+      50: aload         7
+      52: ifnull        136
+      55: aload         6
+      57: aload         5
+      59: aload_1
+      60: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      65: astore        8
+      67: aload         8
+      69: ifnull        89
+      72: aload         8
+      74: aload         5
+      76: invokevirtual #227                // Method se/mickelus/tetra/module/ItemModule.removeModule:(Lnet/minecraft/world/item/ItemStack;)[Lnet/minecraft/world/item/ItemStack;
+      79: pop
+      80: aload         8
+      82: aload         5
+      84: aload         4
+      86: invokevirtual #231                // Method se/mickelus/tetra/module/ItemModule.postRemove:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;)V
+      89: aload         7
+      91: aload         5
+      93: aload_3
+      94: aload         4
+      96: invokevirtual #254                // Method se/mickelus/tetra/module/ItemModule.addModule:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;Lnet/minecraft/world/entity/player/Player;)V
+      99: aload         5
+     101: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+     104: aload_0
+     105: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     108: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     111: aload_2
+     112: aload_1
+     113: aload         5
+     115: invokedynamic #258,  0            // InvokeDynamic #23:get:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     120: iconst_1
+     121: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     124: aload         4
+     126: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     129: aload         5
+     131: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     134: iconst_1
+     135: ireturn
+     136: goto          154
+     139: aload_0
+     140: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     143: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     146: ldc           #201                // String Main hand item is not a modular item
+     148: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     151: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     154: iconst_0
+     155: ireturn
+
+  private static int runClearImprovements(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore_3
+      16: aload_3
+      17: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      20: astore        5
+      22: aload         5
+      24: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      27: ifeq          143
+      30: aload         5
+      32: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      35: astore        4
+      37: aload         4
+      39: aload_3
+      40: aload_1
+      41: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      46: astore        6
+      48: aload         6
+      50: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      53: ifeq          124
+      56: aload         6
+      58: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      61: astore        5
+      63: aload         5
+      65: aload_3
+      66: invokevirtual #261                // Method se/mickelus/tetra/module/ItemModuleMajor.getImprovements:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/ImprovementData;
+      69: astore        6
+      71: aload         6
+      73: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      76: aload         5
+      78: aload_3
+      79: invokedynamic #271,  0            // InvokeDynamic #24:accept:(Lse/mickelus/tetra/module/ItemModuleMajor;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Consumer;
+      84: invokeinterface #275,  2          // InterfaceMethod java/util/stream/Stream.forEach:(Ljava/util/function/Consumer;)V
+      89: aload_3
+      90: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+      93: aload_0
+      94: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      97: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     100: aload         6
+     102: aload_1
+     103: aload_3
+     104: invokedynamic #281,  0            // InvokeDynamic #25:get:([Lse/mickelus/tetra/module/data/ImprovementData;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     109: iconst_1
+     110: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     113: aload_2
+     114: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     117: aload_3
+     118: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     121: goto          160
+     124: aload_0
+     125: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     128: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     131: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     134: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     137: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     140: goto          160
+     143: aload_0
+     144: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     147: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     150: ldc           #201                // String Main hand item is not a modular item
+     152: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     155: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     158: iconst_0
+     159: ireturn
+     160: iconst_1
+     161: ireturn
+
+  private static int runRemoveImprovement(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String, java.lang.String) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_3
+      11: aload_3
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore        4
+      17: aload         4
+      19: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      22: astore        6
+      24: aload         6
+      26: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      29: ifeq          130
+      32: aload         6
+      34: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      37: astore        5
+      39: aload         5
+      41: aload         4
+      43: aload_1
+      44: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      49: astore        7
+      51: aload         7
+      53: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      56: ifeq          111
+      59: aload         7
+      61: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      64: astore        6
+      66: aload         6
+      68: aload         4
+      70: aload_2
+      71: invokevirtual #286                // Method se/mickelus/tetra/module/ItemModuleMajor.removeImprovement:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
+      74: aload         4
+      76: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+      79: aload_0
+      80: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      83: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      86: aload_2
+      87: aload_1
+      88: aload         4
+      90: invokedynamic #290,  0            // InvokeDynamic #26:get:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+      95: iconst_1
+      96: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      99: aload_3
+     100: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     103: aload         4
+     105: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     108: goto          147
+     111: aload_0
+     112: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     115: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     118: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     121: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     124: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     127: goto          147
+     130: aload_0
+     131: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     134: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     137: ldc           #201                // String Main hand item is not a modular item
+     139: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     142: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     145: iconst_0
+     146: ireturn
+     147: iconst_1
+     148: ireturn
+
+  private static int runAddImprovement(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String, java.lang.String, int) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore        4
+      12: aload         4
+      14: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      17: astore        5
+      19: aload         5
+      21: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      24: astore        7
+      26: aload         7
+      28: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      31: ifeq          144
+      34: aload         7
+      36: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      39: astore        6
+      41: aload         6
+      43: aload         5
+      45: aload_1
+      46: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      51: astore        8
+      53: aload         8
+      55: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      58: ifeq          125
+      61: aload         8
+      63: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      66: astore        7
+      68: aload         7
+      70: aload         5
+      72: aload_2
+      73: iload_3
+      74: invokevirtual #291                // Method se/mickelus/tetra/module/ItemModuleMajor.removeCollidingImprovements:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;I)V
+      77: aload         7
+      79: aload         5
+      81: aload_2
+      82: iload_3
+      83: invokevirtual #295                // Method se/mickelus/tetra/module/ItemModuleMajor.addImprovement:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;I)V
+      86: aload         5
+      88: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+      91: aload_0
+      92: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      95: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      98: aload_2
+      99: iload_3
+     100: aload_1
+     101: aload         5
+     103: invokedynamic #298,  0            // InvokeDynamic #27:get:(Ljava/lang/String;ILjava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     108: iconst_1
+     109: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     112: aload         4
+     114: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     117: aload         5
+     119: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     122: goto          161
+     125: aload_0
+     126: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     129: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     132: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     135: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     138: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     141: goto          161
+     144: aload_0
+     145: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     148: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     151: ldc           #201                // String Main hand item is not a modular item
+     153: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     156: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     159: iconst_0
+     160: ireturn
+     161: iconst_1
+     162: ireturn
+
+  private static int runClearEnchantments(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore_3
+      16: aload_3
+      17: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      20: astore        5
+      22: aload         5
+      24: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      27: ifeq          131
+      30: aload         5
+      32: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      35: astore        4
+      37: aload         4
+      39: aload_3
+      40: aload_1
+      41: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      46: astore        6
+      48: aload         6
+      50: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      53: ifeq          112
+      56: aload         6
+      58: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      61: astore        5
+      63: aload         5
+      65: aload_3
+      66: invokevirtual #301                // Method se/mickelus/tetra/module/ItemModuleMajor.getEnchantments:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/Map;
+      69: astore        6
+      71: aload         5
+      73: aload_3
+      74: invokevirtual #305                // Method se/mickelus/tetra/module/ItemModuleMajor.removeEnchantments:(Lnet/minecraft/world/item/ItemStack;)V
+      77: aload_3
+      78: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+      81: aload_0
+      82: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      85: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      88: aload         6
+      90: aload_1
+      91: aload_3
+      92: invokedynamic #308,  0            // InvokeDynamic #28:get:(Ljava/util/Map;Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+      97: iconst_1
+      98: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     101: aload_2
+     102: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     105: aload_3
+     106: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     109: goto          148
+     112: aload_0
+     113: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     116: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     119: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     122: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     125: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     128: goto          148
+     131: aload_0
+     132: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     135: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     138: ldc           #201                // String Main hand item is not a modular item
+     140: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     143: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     146: iconst_0
+     147: ireturn
+     148: iconst_1
+     149: ireturn
+
+  private static int runRemoveEnchantment(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String, net.minecraft.core.Holder<net.minecraft.world.item.enchantment.Enchantment>) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_3
+      11: aload_3
+      12: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      15: astore        4
+      17: aload         4
+      19: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      22: astore        6
+      24: aload         6
+      26: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      29: ifeq          160
+      32: aload         6
+      34: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      37: astore        5
+      39: aload         5
+      41: aload         4
+      43: aload_1
+      44: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      49: astore        7
+      51: aload         7
+      53: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      56: ifeq          141
+      59: aload         7
+      61: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      64: astore        6
+      66: aload_2
+      67: invokeinterface #311,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+      72: checkcast     #316                // class net/minecraft/world/item/enchantment/Enchantment
+      75: invokestatic  #318                // Method se/mickelus/tetra/aspect/TetraEnchantmentHelper.getEnchantmentKey:(Lnet/minecraft/world/item/enchantment/Enchantment;)Ljava/util/Optional;
+      78: invokedynamic #324,  0            // InvokeDynamic #29:apply:()Ljava/util/function/Function;
+      83: invokevirtual #328                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      86: ldc_w         #334                // String
+      89: invokevirtual #336                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      92: checkcast     #340                // class java/lang/String
+      95: astore        7
+      97: aload         4
+      99: aload         7
+     101: invokestatic  #342                // Method se/mickelus/tetra/aspect/TetraEnchantmentHelper.removeEnchantment:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
+     104: aload         4
+     106: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+     109: aload_0
+     110: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     113: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     116: aload         7
+     118: aload         4
+     120: invokedynamic #345,  0            // InvokeDynamic #30:get:(Ljava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     125: iconst_1
+     126: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     129: aload_3
+     130: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     133: aload         4
+     135: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     138: goto          177
+     141: aload_0
+     142: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     145: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     148: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     151: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     154: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     157: goto          177
+     160: aload_0
+     161: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     164: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     167: ldc           #201                // String Main hand item is not a modular item
+     169: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     172: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     175: iconst_0
+     176: ireturn
+     177: iconst_1
+     178: ireturn
+
+  private static int runAddEnchantment(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, java.lang.String, net.minecraft.core.Holder<net.minecraft.world.item.enchantment.Enchantment>, int) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #133                // Method net/minecraft/commands/CommandSourceStack.getPlayerOrException:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore        4
+      12: aload         4
+      14: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      17: astore        5
+      19: aload         5
+      21: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      24: astore        7
+      26: aload         7
+      28: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      31: ifeq          220
+      34: aload         7
+      36: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      39: astore        6
+      41: aload         6
+      43: aload         5
+      45: aload_1
+      46: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      51: astore        8
+      53: aload         8
+      55: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      58: ifeq          201
+      61: aload         8
+      63: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      66: astore        7
+      68: aload_2
+      69: invokeinterface #311,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+      74: checkcast     #316                // class net/minecraft/world/item/enchantment/Enchantment
+      77: astore        8
+      79: aload         8
+      81: invokestatic  #318                // Method se/mickelus/tetra/aspect/TetraEnchantmentHelper.getEnchantmentKey:(Lnet/minecraft/world/item/enchantment/Enchantment;)Ljava/util/Optional;
+      84: invokedynamic #324,  0            // InvokeDynamic #29:apply:()Ljava/util/function/Function;
+      89: invokevirtual #328                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      92: ldc_w         #334                // String
+      95: invokevirtual #336                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      98: checkcast     #340                // class java/lang/String
+     101: astore        9
+     103: aload_2
+     104: aload         5
+     106: invokestatic  #348                // Method net/minecraft/world/item/enchantment/EnchantmentHelper.getItemEnchantmentLevel:(Lnet/minecraft/core/Holder;Lnet/minecraft/world/item/ItemStack;)I
+     109: istore        10
+     111: aload         5
+     113: aload         9
+     115: invokestatic  #342                // Method se/mickelus/tetra/aspect/TetraEnchantmentHelper.removeEnchantment:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
+     118: aload         5
+     120: aload         7
+     122: invokevirtual #354                // Method se/mickelus/tetra/module/ItemModuleMajor.getSlot:()Ljava/lang/String;
+     125: aload         8
+     127: iload_3
+     128: invokestatic  #357                // Method se/mickelus/tetra/aspect/TetraEnchantmentHelper.applyEnchantment:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;Lnet/minecraft/world/item/enchantment/Enchantment;I)V
+     131: aload         5
+     133: invokestatic  #235                // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.updateIdentifier:(Lnet/minecraft/world/item/ItemStack;)V
+     136: iload         10
+     138: ifle          166
+     141: aload_0
+     142: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     145: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     148: aload         9
+     150: iload_3
+     151: aload_1
+     152: aload         5
+     154: invokedynamic #361,  0            // InvokeDynamic #31:get:(Ljava/lang/String;ILjava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     159: iconst_1
+     160: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     163: goto          188
+     166: aload_0
+     167: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     170: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     173: aload         9
+     175: iload_3
+     176: aload_1
+     177: aload         5
+     179: invokedynamic #362,  0            // InvokeDynamic #32:get:(Ljava/lang/String;ILjava/lang/String;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Supplier;
+     184: iconst_1
+     185: invokevirtual #174                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+     188: aload         4
+     190: getstatic     #178                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     193: aload         5
+     195: invokevirtual #184                // Method net/minecraft/server/level/ServerPlayer.setItemInHand:(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/item/ItemStack;)V
+     198: goto          237
+     201: aload_0
+     202: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     205: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     208: ldc_w         #284                // String The provided slot is empty (or not a major module slot)
+     211: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     214: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     217: goto          237
+     220: aload_0
+     221: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+     224: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+     227: ldc           #201                // String Main hand item is not a modular item
+     229: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     232: invokevirtual #197                // Method net/minecraft/commands/CommandSourceStack.sendFailure:(Lnet/minecraft/network/chat/Component;)V
+     235: iconst_0
+     236: ireturn
+     237: iconst_1
+     238: ireturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getMajorSlotSuggestions(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: ifnull        67
+      15: aload_2
+      16: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      19: astore_3
+      20: aload_3
+      21: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      24: astore        5
+      26: aload         5
+      28: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      31: ifeq          67
+      34: aload         5
+      36: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      39: astore        4
+      41: aload         4
+      43: aload_3
+      44: invokeinterface #366,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getMajorModuleKeys:(Lnet/minecraft/world/item/ItemStack;)[Ljava/lang/String;
+      49: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      52: invokedynamic #370,  0            // InvokeDynamic #33:apply:()Ljava/util/function/Function;
+      57: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      62: aload_1
+      63: invokestatic  #374                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/util/stream/Stream;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      66: areturn
+      67: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+      70: aload_1
+      71: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      74: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getAllSlotSuggestions(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+       7: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      10: astore_2
+      11: aload_2
+      12: ifnull        90
+      15: aload_2
+      16: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      19: astore_3
+      20: aload_3
+      21: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      24: astore        5
+      26: aload         5
+      28: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      31: ifeq          90
+      34: aload         5
+      36: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      39: astore        4
+      41: aload         4
+      43: aload_3
+      44: invokeinterface #366,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getMajorModuleKeys:(Lnet/minecraft/world/item/ItemStack;)[Ljava/lang/String;
+      49: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      52: aload         4
+      54: aload_3
+      55: invokeinterface #389,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getMinorModuleKeys:(Lnet/minecraft/world/item/ItemStack;)[Ljava/lang/String;
+      60: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      63: invokestatic  #392                // InterfaceMethod java/util/stream/Stream.concat:(Ljava/util/stream/Stream;Ljava/util/stream/Stream;)Ljava/util/stream/Stream;
+      66: invokedynamic #396,  0            // InvokeDynamic #34:apply:()Ljava/util/function/Function;
+      71: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      76: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+      81: astore        5
+      83: aload         5
+      85: aload_1
+      86: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      89: areturn
+      90: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+      93: aload_1
+      94: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      97: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getModuleSuggestions(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #57                 // String slot
+       3: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: getstatic     #244                // Field se/mickelus/tetra/module/ItemUpgradeRegistry.instance:Lse/mickelus/tetra/module/ItemUpgradeRegistry;
+      10: invokevirtual #404                // Method se/mickelus/tetra/module/ItemUpgradeRegistry.getAllModules:()Ljava/util/Collection;
+      13: invokeinterface #408,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      18: aload_2
+      19: invokedynamic #413,  0            // InvokeDynamic #35:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      24: invokeinterface #416,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      29: invokedynamic #420,  0            // InvokeDynamic #36:test:()Ljava/util/function/Predicate;
+      34: invokeinterface #416,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      39: invokedynamic #421,  0            // InvokeDynamic #37:apply:()Ljava/util/function/Function;
+      44: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      49: invokedynamic #422,  0            // InvokeDynamic #38:apply:()Ljava/util/function/Function;
+      54: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      59: invokedynamic #423,  0            // InvokeDynamic #39:apply:()Ljava/util/function/IntFunction;
+      64: invokeinterface #426,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      69: checkcast     #430                // class "[Ljava/lang/String;"
+      72: aload_1
+      73: invokestatic  #432                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:([Ljava/lang/String;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      76: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getVariantSuggestions(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: getstatic     #244                // Field se/mickelus/tetra/module/ItemUpgradeRegistry.instance:Lse/mickelus/tetra/module/ItemUpgradeRegistry;
+       3: aload_0
+       4: ldc           #55                 // String module
+       6: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       9: invokevirtual #250                // Method se/mickelus/tetra/module/ItemUpgradeRegistry.getModule:(Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      12: astore_2
+      13: aload_2
+      14: invokevirtual #435                // Method se/mickelus/tetra/module/ItemModule.getVariantData:()[Lse/mickelus/tetra/module/data/VariantData;
+      17: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      20: invokedynamic #438,  0            // InvokeDynamic #40:apply:()Ljava/util/function/Function;
+      25: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      30: invokedynamic #439,  0            // InvokeDynamic #41:apply:()Ljava/util/function/Function;
+      35: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      40: aload_1
+      41: invokestatic  #374                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/util/stream/Stream;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      44: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getAvailableImprovementSuggestion(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #57                 // String slot
+       3: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: aload_0
+       8: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      11: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      14: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      17: astore_3
+      18: aload_3
+      19: ifnull        119
+      22: aload_3
+      23: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      26: astore        4
+      28: aload         4
+      30: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      33: astore        7
+      35: aload         7
+      37: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      40: ifeq          119
+      43: aload         7
+      45: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      48: astore        5
+      50: aload         5
+      52: aload         4
+      54: aload_2
+      55: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      60: astore        7
+      62: aload         7
+      64: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      67: ifeq          119
+      70: aload         7
+      72: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      75: astore        6
+      77: aload         6
+      79: getfield      #440                // Field se/mickelus/tetra/module/ItemModuleMajor.improvements:[Lse/mickelus/tetra/module/data/ImprovementData;
+      82: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      85: invokedynamic #444,  0            // InvokeDynamic #42:apply:()Ljava/util/function/Function;
+      90: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      95: invokedynamic #445,  0            // InvokeDynamic #43:apply:()Ljava/util/function/Function;
+     100: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     105: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     110: astore        7
+     112: aload         7
+     114: aload_1
+     115: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     118: areturn
+     119: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+     122: aload_1
+     123: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     126: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getCurrentImprovementSuggestion(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #57                 // String slot
+       3: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: aload_0
+       8: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      11: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      14: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      17: astore_3
+      18: aload_3
+      19: ifnull        121
+      22: aload_3
+      23: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      26: astore        4
+      28: aload         4
+      30: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      33: astore        7
+      35: aload         7
+      37: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      40: ifeq          121
+      43: aload         7
+      45: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      48: astore        5
+      50: aload         5
+      52: aload         4
+      54: aload_2
+      55: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      60: astore        7
+      62: aload         7
+      64: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      67: ifeq          121
+      70: aload         7
+      72: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      75: astore        6
+      77: aload         6
+      79: aload         4
+      81: invokevirtual #261                // Method se/mickelus/tetra/module/ItemModuleMajor.getImprovements:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/ImprovementData;
+      84: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      87: invokedynamic #446,  0            // InvokeDynamic #44:apply:()Ljava/util/function/Function;
+      92: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      97: invokedynamic #447,  0            // InvokeDynamic #45:apply:()Ljava/util/function/Function;
+     102: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     107: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     112: astore        7
+     114: aload         7
+     116: aload_1
+     117: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     120: areturn
+     121: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+     124: aload_1
+     125: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     128: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getImprovementLevelSuggestion(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #57                 // String slot
+       3: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: aload_0
+       8: ldc           #82                 // String improvement
+      10: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      13: astore_3
+      14: aload_0
+      15: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      18: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      21: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      24: astore        4
+      26: aload         4
+      28: ifnull        140
+      31: aload         4
+      33: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      36: astore        5
+      38: aload         5
+      40: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      43: astore        8
+      45: aload         8
+      47: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      50: ifeq          140
+      53: aload         8
+      55: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      58: astore        6
+      60: aload         6
+      62: aload         5
+      64: aload_2
+      65: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      70: astore        8
+      72: aload         8
+      74: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      77: ifeq          140
+      80: aload         8
+      82: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      85: astore        7
+      87: aload         7
+      89: getfield      #440                // Field se/mickelus/tetra/module/ItemModuleMajor.improvements:[Lse/mickelus/tetra/module/data/ImprovementData;
+      92: invokestatic  #265                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      95: aload_3
+      96: invokedynamic #448,  0            // InvokeDynamic #46:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+     101: invokeinterface #416,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     106: invokedynamic #449,  0            // InvokeDynamic #47:apply:()Ljava/util/function/Function;
+     111: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     116: invokedynamic #450,  0            // InvokeDynamic #48:apply:()Ljava/util/function/Function;
+     121: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     126: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     131: astore        8
+     133: aload         8
+     135: aload_1
+     136: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     139: areturn
+     140: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+     143: aload_1
+     144: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     147: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getCurrentEnchantmentsSuggestion(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #57                 // String slot
+       3: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: aload_0
+       8: invokevirtual #125                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      11: checkcast     #131                // class net/minecraft/commands/CommandSourceStack
+      14: invokevirtual #363                // Method net/minecraft/commands/CommandSourceStack.getPlayer:()Lnet/minecraft/server/level/ServerPlayer;
+      17: astore_3
+      18: aload_3
+      19: ifnull        148
+      22: aload_3
+      23: invokestatic  #137                // Method getItemStackOrReplacement:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;
+      26: astore        4
+      28: aload         4
+      30: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      33: astore        7
+      35: aload         7
+      37: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      40: ifeq          148
+      43: aload         7
+      45: checkcast     #149                // class se/mickelus/tetra/items/modular/IModularItem
+      48: astore        5
+      50: aload         5
+      52: aload         4
+      54: aload_2
+      55: invokeinterface #203,  3          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getModuleFromSlot:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)Lse/mickelus/tetra/module/ItemModule;
+      60: astore        7
+      62: aload         7
+      64: instanceof    #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      67: ifeq          148
+      70: aload         7
+      72: checkcast     #259                // class se/mickelus/tetra/module/ItemModuleMajor
+      75: astore        6
+      77: aload         6
+      79: aload         4
+      81: invokevirtual #301                // Method se/mickelus/tetra/module/ItemModuleMajor.getEnchantments:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/Map;
+      84: invokeinterface #451,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      89: invokeinterface #457,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      94: invokedynamic #460,  0            // InvokeDynamic #49:apply:()Ljava/util/function/Function;
+      99: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     104: invokedynamic #461,  0            // InvokeDynamic #50:test:()Ljava/util/function/Predicate;
+     109: invokeinterface #416,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     114: invokedynamic #462,  0            // InvokeDynamic #51:apply:()Ljava/util/function/Function;
+     119: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     124: invokedynamic #324,  0            // InvokeDynamic #29:apply:()Ljava/util/function/Function;
+     129: invokeinterface #371,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     134: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     139: astore        7
+     141: aload         7
+     143: aload_1
+     144: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     147: areturn
+     148: invokestatic  #380                // Method java/util/Collections.emptyList:()Ljava/util/List;
+     151: aload_1
+     152: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+     155: areturn
+
+  private static java.util.concurrent.CompletableFuture<com.mojang.brigadier.suggestion.Suggestions> getEnchantmentLevelSuggestion(com.mojang.brigadier.context.CommandContext<net.minecraft.commands.CommandSourceStack>, com.mojang.brigadier.suggestion.SuggestionsBuilder) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: ldc           #100                // String enchantment
+       3: invokestatic  #463                // Method net/minecraft/commands/arguments/ResourceArgument.getEnchantment:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/core/Holder$Reference;
+       6: astore_2
+       7: aload_2
+       8: invokeinterface #311,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+      13: checkcast     #316                // class net/minecraft/world/item/enchantment/Enchantment
+      16: invokevirtual #467                // Method net/minecraft/world/item/enchantment/Enchantment.getMinLevel:()I
+      19: aload_2
+      20: invokeinterface #311,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+      25: checkcast     #316                // class net/minecraft/world/item/enchantment/Enchantment
+      28: invokevirtual #471                // Method net/minecraft/world/item/enchantment/Enchantment.getMaxLevel:()I
+      31: invokestatic  #474                // InterfaceMethod java/util/stream/IntStream.rangeClosed:(II)Ljava/util/stream/IntStream;
+      34: invokedynamic #480,  0            // InvokeDynamic #52:apply:()Ljava/util/function/IntFunction;
+      39: invokeinterface #481,  2          // InterfaceMethod java/util/stream/IntStream.mapToObj:(Ljava/util/function/IntFunction;)Ljava/util/stream/Stream;
+      44: invokeinterface #397,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+      49: astore_3
+      50: aload_3
+      51: aload_1
+      52: invokestatic  #386                // InterfaceMethod net/minecraft/commands/SharedSuggestionProvider.suggest:(Ljava/lang/Iterable;Lcom/mojang/brigadier/suggestion/SuggestionsBuilder;)Ljava/util/concurrent/CompletableFuture;
+      55: areturn
+
+  private static net.minecraft.world.item.ItemStack getItemStackOrReplacement(net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_0
+       1: invokevirtual #485                // Method net/minecraft/world/entity/player/Player.getMainHandItem:()Lnet/minecraft/world/item/ItemStack;
+       4: astore_1
+       5: aload_1
+       6: invokevirtual #143                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+       9: instanceof    #149                // class se/mickelus/tetra/items/modular/IModularItem
+      12: ifne          32
+      15: getstatic     #244                // Field se/mickelus/tetra/module/ItemUpgradeRegistry.instance:Lse/mickelus/tetra/module/ItemUpgradeRegistry;
+      18: aload_1
+      19: invokevirtual #491                // Method se/mickelus/tetra/module/ItemUpgradeRegistry.getReplacement:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/ItemStack;
+      22: astore_2
+      23: aload_2
+      24: invokevirtual #495                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+      27: ifne          32
+      30: aload_2
+      31: areturn
+      32: aload_1
+      33: areturn
+
+  private static java.lang.Integer lambda$getImprovementLevelSuggestion$35(se.mickelus.tetra.module.data.ImprovementData);
+    Code:
+       0: aload_0
+       1: getfield      #499                // Field se/mickelus/tetra/module/data/ImprovementData.level:I
+       4: invokestatic  #504                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       7: areturn
+
+  private static boolean lambda$getImprovementLevelSuggestion$34(java.lang.String, se.mickelus.tetra.module.data.ImprovementData);
+    Code:
+       0: aload_1
+       1: getfield      #510                // Field se/mickelus/tetra/module/data/ImprovementData.key:Ljava/lang/String;
+       4: aload_0
+       5: invokevirtual #511                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private static java.lang.String lambda$getCurrentImprovementSuggestion$33(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static java.lang.String lambda$getCurrentImprovementSuggestion$32(se.mickelus.tetra.module.data.ImprovementData);
+    Code:
+       0: aload_0
+       1: getfield      #510                // Field se/mickelus/tetra/module/data/ImprovementData.key:Ljava/lang/String;
+       4: areturn
+
+  private static java.lang.String lambda$getAvailableImprovementSuggestion$31(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static java.lang.String lambda$getAvailableImprovementSuggestion$30(se.mickelus.tetra.module.data.ImprovementData);
+    Code:
+       0: aload_0
+       1: getfield      #510                // Field se/mickelus/tetra/module/data/ImprovementData.key:Ljava/lang/String;
+       4: areturn
+
+  private static java.lang.String lambda$getVariantSuggestions$29(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static java.lang.String lambda$getVariantSuggestions$28(se.mickelus.tetra.module.data.VariantData);
+    Code:
+       0: aload_0
+       1: getfield      #217                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       4: areturn
+
+  private static java.lang.String[] lambda$getModuleSuggestions$27(int);
+    Code:
+       0: iload_0
+       1: anewarray     #340                // class java/lang/String
+       4: areturn
+
+  private static java.lang.String lambda$getModuleSuggestions$26(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static boolean lambda$getModuleSuggestions$25(se.mickelus.tetra.module.ItemModule);
+    Code:
+       0: aload_0
+       1: getfield      #518                // Field se/mickelus/tetra/module/ItemModule.perk:Z
+       4: ifne          11
+       7: iconst_1
+       8: goto          12
+      11: iconst_0
+      12: ireturn
+
+  private static boolean lambda$getModuleSuggestions$24(java.lang.String, se.mickelus.tetra.module.ItemModule);
+    Code:
+       0: aload_0
+       1: ifnull        15
+       4: aload_0
+       5: aload_1
+       6: invokevirtual #522                // Method se/mickelus/tetra/module/ItemModule.getSlot:()Ljava/lang/String;
+       9: invokevirtual #511                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  private static java.lang.String lambda$getAllSlotSuggestions$23(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static java.lang.String lambda$getMajorSlotSuggestions$22(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #515,  0            // InvokeDynamic #53:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runAddEnchantment$21(java.lang.String, int, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokedynamic #523,  0            // InvokeDynamic #54:makeConcatWithConstants:(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+       8: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      11: aload_3
+      12: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      15: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      18: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runAddEnchantment$20(java.lang.String, int, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokedynamic #536,  0            // InvokeDynamic #55:makeConcatWithConstants:(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+       8: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      11: aload_3
+      12: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      15: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      18: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runRemoveEnchantment$19(java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokedynamic #537,  0            // InvokeDynamic #56:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       9: aload_1
+      10: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      13: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      16: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runClearEnchantments$18(java.util.Map, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokeinterface #538,  1          // InterfaceMethod java/util/Map.size:()I
+       6: aload_1
+       7: invokedynamic #541,  0            // InvokeDynamic #57:makeConcatWithConstants:(ILjava/lang/String;)Ljava/lang/String;
+      12: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      15: aload_2
+      16: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      19: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      22: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runAddImprovement$17(java.lang.String, int, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokedynamic #544,  0            // InvokeDynamic #58:makeConcatWithConstants:(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+       8: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      11: aload_3
+      12: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      15: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      18: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runRemoveImprovement$16(java.lang.String, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #545,  0            // InvokeDynamic #59:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      10: aload_2
+      11: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      14: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      17: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runClearImprovements$15(se.mickelus.tetra.module.data.ImprovementData[], java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: arraylength
+       2: aload_1
+       3: invokedynamic #546,  0            // InvokeDynamic #60:makeConcatWithConstants:(ILjava/lang/String;)Ljava/lang/String;
+       8: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      11: aload_2
+      12: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      15: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      18: areturn
+
+  private static void lambda$runClearImprovements$14(se.mickelus.tetra.module.ItemModuleMajor, net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.ImprovementData);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: getfield      #510                // Field se/mickelus/tetra/module/data/ImprovementData.key:Ljava/lang/String;
+       6: invokevirtual #286                // Method se/mickelus/tetra/module/ItemModuleMajor.removeImprovement:(Lnet/minecraft/world/item/ItemStack;Ljava/lang/String;)V
+       9: return
+
+  private static net.minecraft.network.chat.Component lambda$runAddModule$13(java.lang.String, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #547,  0            // InvokeDynamic #61:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      10: aload_2
+      11: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      14: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      17: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runRemoveModule$12(java.lang.String, java.lang.String, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #548,  0            // InvokeDynamic #62:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      10: aload_2
+      11: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      14: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      17: areturn
+
+  private static net.minecraft.network.chat.Component lambda$runHone$11(int, net.minecraft.world.item.ItemStack);
+    Code:
+       0: iload_0
+       1: invokedynamic #549,  0            // InvokeDynamic #63:makeConcatWithConstants:(I)Ljava/lang/String;
+       6: invokestatic  #192                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       9: aload_1
+      10: invokevirtual #526                // Method net/minecraft/world/item/ItemStack.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      13: invokevirtual #530                // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      16: areturn
+
+  private static int lambda$register$10(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: ldc           #100                // String enchantment
+      10: invokestatic  #463                // Method net/minecraft/commands/arguments/ResourceArgument.getEnchantment:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/core/Holder$Reference;
+      13: aload_0
+      14: ldc           #93                 // String level
+      16: invokestatic  #552                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      19: invokestatic  #556                // Method runAddEnchantment:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/core/Holder;I)I
+      22: ireturn
+
+  private static int lambda$register$9(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: ldc           #100                // String enchantment
+      10: invokestatic  #463                // Method net/minecraft/commands/arguments/ResourceArgument.getEnchantment:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/core/Holder$Reference;
+      13: invokestatic  #560                // Method runRemoveEnchantment:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/core/Holder;)I
+      16: ireturn
+
+  private static int lambda$register$8(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #564                // Method runClearEnchantments:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      10: ireturn
+
+  private static int lambda$register$7(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: ldc           #82                 // String improvement
+      10: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      13: aload_0
+      14: ldc           #93                 // String level
+      16: invokestatic  #552                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      19: invokestatic  #567                // Method runAddImprovement:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Ljava/lang/String;I)I
+      22: ireturn
+
+  private static int lambda$register$6(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: ldc           #82                 // String improvement
+      10: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      13: invokestatic  #571                // Method runRemoveImprovement:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Ljava/lang/String;)I
+      16: ireturn
+
+  private static int lambda$register$5(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #575                // Method runClearImprovements:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      10: ireturn
+
+  private static int lambda$register$4(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: ldc           #55                 // String module
+      10: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      13: aload_0
+      14: ldc           #78                 // String variant
+      16: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+      19: invokestatic  #578                // Method runAddModule:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+      22: ireturn
+
+  private static int lambda$register$3(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #57                 // String slot
+       4: invokestatic  #400                // Method com/mojang/brigadier/arguments/StringArgumentType.getString:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #582                // Method runRemoveModule:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+      10: ireturn
+
+  private static int lambda$register$2(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: ldc           #35                 // String progress
+       4: invokestatic  #552                // Method com/mojang/brigadier/arguments/IntegerArgumentType.getInteger:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)I
+       7: invokestatic  #585                // Method runHone:(Lcom/mojang/brigadier/context/CommandContext;I)I
+      10: ireturn
+
+  private static int lambda$register$1(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: bipush        100
+       3: invokestatic  #585                // Method runHone:(Lcom/mojang/brigadier/context/CommandContext;I)I
+       6: ireturn
+
+  private static boolean lambda$register$0(net.minecraft.commands.CommandSourceStack);
+    Code:
+       0: aload_0
+       1: iconst_2
+       2: invokevirtual #589                // Method net/minecraft/commands/CommandSourceStack.hasPermission:(I)Z
+       5: ireturn
+}

@@ -1,0 +1,10 @@
+{
+  "type": "goety:brewing",
+  "ingredient": {
+    "item": "goety:empty_focus"
+  },
+  "effect": "goety_revelation:counterspell",
+  "soulCost": 50,
+  "capacityExtra": 4,
+  "duration": 900
+}

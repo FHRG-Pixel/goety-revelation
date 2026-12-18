@@ -1,0 +1,290 @@
+{
+  "apollyon_theme_overworld": {
+    "sounds": [
+      {
+        "name": "goety_revelation:apollyon_theme_overworld",
+        "stream": true
+      }
+    ]
+  },
+  "apollyon_theme_nether": {
+    "sounds": [
+      {
+        "name": "goety_revelation:apollyon_theme_nether_phase2",
+        "stream": true
+      }
+    ]
+  },
+  "apollyon_theme_post": {
+    "sounds": [
+      {
+        "name": "goety_revelation:apollyon_theme_post",
+        "stream": true
+      }
+    ]
+  },
+  "apollyon_new_nether_theme": {
+    "sounds": [
+      {
+        "name": "goety_revelation:apollyon_new_nether_theme",
+        "stream": true
+      }
+    ]
+  },
+  "ice_hermit_beam": {
+    "sounds": [
+      {
+        "name": "goety_revelation:ice_hermit_beam"
+      }
+    ]
+  },
+  "ice_hermit_post": {
+    "sounds": [
+      {
+        "name": "goety_revelation:ice_hermit_post"
+      }
+    ]
+  },
+  "ice_hermit_theme": {
+    "sounds": [
+      {
+        "name": "goety_revelation:ice_hermit_theme",
+        "stream": true
+      }
+    ]
+  },
+  "apocalyptium_equip": {
+    "subtitle": "subtitles.goety_revelation.apocalyptium_equip",
+    "sounds": [
+      {
+        "name": "goety_revelation:apocalyptium_equip"
+      }
+    ]
+  },
+  "apocalyptium_deflect": {
+    "subtitle": "subtitles.goety_revelation.apocalyptium_deflect",
+    "sounds": [
+      {
+        "name": "goety_revelation:apocalyptium_deflect"
+      }
+    ]
+  },
+  "apocalyptium_ward": {
+    "subtitle": "subtitles.goety_revelation.apocalyptium_ward",
+    "sounds": [
+      {
+        "name": "goety_revelation:apocalyptium_ward"
+      }
+    ]
+  },
+  "spider_darkmage_equip": {
+    "subtitle": "subtitles.goety_revelation.spider_darkmage_equip",
+    "sounds": [
+      {
+        "name": "goety_revelation:spider_darkmage_equip"
+      }
+    ]
+  },
+  "spectre_darkmage_equip": {
+    "subtitle": "subtitles.goety_revelation.spectre_darkmage_equip",
+    "sounds": [
+      {
+        "name": "goety_revelation:spectre_darkmage_equip"
+      }
+    ]
+  },
+  "darkmage_heal": {
+    "subtitle": "subtitles.goety_revelation.darkmage_heal",
+    "sounds": [
+      {
+        "name": "goety_revelation:darkmage_heal"
+      }
+    ]
+  },
+  "darkmage_shield": {
+    "subtitle": "subtitles.goety_revelation.darkmage_shield",
+    "sounds": [
+      {
+        "name": "goety_revelation:darkmage_shield"
+      }
+    ]
+  },
+  "ender_keeper_hit": {
+    "subtitle": "subtitles.goety_revelation.ender_keeper_hit",
+    "sounds": [
+      {
+        "name": "goety_revelation:ender_keeper_hit"
+      }
+    ]
+  },
+  "broken_ender_keeper_swing": {
+    "subtitle": "subtitles.goety_revelation.broken_ender_keeper_swing",
+    "sounds": [
+      {
+        "name": "goety_revelation:broken_ender_keeper_swing"
+      }
+    ]
+  },
+  "ender_keeper_kill": {
+    "subtitle": "subtitles.goety_revelation.ender_keeper_kill",
+    "sounds": [
+      {
+        "name": "goety_revelation:ender_keeper_kill"
+      }
+    ]
+  },
+  "gungnir_lightning": {
+    "subtitle": "subtitles.goety_revelation.gungnir_lightning",
+    "sounds": [
+      {
+        "name": "goety_revelation:gungnir_lightning"
+      }
+    ]
+  },
+  "eerie_axe_whisper": {
+    "subtitle": "subtitles.goety_revelation.eerie_axe_whisper",
+    "sounds": [
+      {
+        "name": "goety_revelation:eerie_axe_whisper"
+      }
+    ]
+  },
+  "bow_of_revelation_hit": {
+    "subtitle": "subtitles.goety_revelation.bow_of_revelation_hit",
+    "sounds": [
+      {
+        "name": "goety_revelation:bow_of_revelation_hit"
+      }
+    ]
+  },
+  "wither_quietus_beam": {
+    "subtitle": "subtitles.goety_revelation.wither_quietus_beam",
+    "sounds": [
+      {
+        "name": "goety_revelation:wither_quietus_beam"
+      }
+    ]
+  },
+  "wither_quietus_charge": {
+    "subtitle": "subtitles.goety_revelation.wither_quietus_charge",
+    "sounds": [
+      {
+        "name": "goety_revelation:wither_quietus_charge"
+      }
+    ]
+  },
+  "wither_quietus_impact": {
+    "subtitle": "subtitles.goety_revelation.wither_quietus_impact",
+    "sounds": [
+      {
+        "name": "goety_revelation:wither_quietus_impact"
+      }
+    ]
+  },
+  "gungnir_swing": {
+    "subtitle": "subtitles.goety_revelation.gungnir_swing",
+    "sounds": [
+      {
+        "name": "goety_revelation:gungnir_swing"
+      }
+    ]
+  },
+  "eerie_axe_swing": {
+    "subtitle": "subtitles.goety_revelation.eerie_axe_swing",
+    "sounds": [
+      {
+        "name": "goety_revelation:eerie_axe_swing"
+      }
+    ]
+  },
+  "bow_of_revelation_shoot": {
+    "subtitle": "subtitles.goety_revelation.bow_of_revelation_shoot",
+    "sounds": [
+      {
+        "name": "goety_revelation:bow_of_revelation_shoot"
+      }
+    ]
+  },
+  "valettein_hit": {
+    "subtitle": "subtitles.goety_revelation.valettein_hit",
+    "sounds": [
+      {
+        "name": "goety_revelation:valettein_hit"
+      }
+    ]
+  },
+  "valettein_dash": {
+    "subtitle": "subtitles.goety_revelation.valettein_dash",
+    "sounds": [
+      {
+        "name": "goety_revelation:valettein_dash"
+      }
+    ]
+  },
+  "valettein_swing": {
+    "subtitle": "subtitles.goety_revelation.valettein_swing",
+    "sounds": [
+      {
+        "name": "goety_revelation:valettein_swing"
+      }
+    ]
+  },
+  "valettein_quiescence": {
+    "subtitle": "subtitles.goety_revelation.valettein_quiescence",
+    "sounds": [
+      {
+        "name": "goety_revelation:valettein_quiescence"
+      }
+    ]
+  },
+  "halo_of_the_end_ambient": {
+    "subtitle": "subtitles.goety_revelation.halo_of_the_end_ambient",
+    "sounds": [
+      {
+        "name": "goety_revelation:halo_of_the_end_ambient",
+        "volume": 0.8,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "halo_of_the_end_activate": {
+    "subtitle": "subtitles.goety_revelation.halo_of_the_end_activate",
+    "sounds": [
+      {
+        "name": "goety_revelation:halo_of_the_end_activate",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "halo_of_the_end_revive": {
+    "subtitle": "subtitles.goety_revelation.halo_of_the_end_revive",
+    "sounds": [
+      {
+        "name": "goety_revelation:halo_of_the_end_revive",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "star_arrow_cast": {
+    "subtitle": "subtitles.goety_revelation.star_arrow_cast",
+    "sounds": [
+      {
+        "name": "goety_revelation:star_arrow_cast",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "star_arrow_explode": {
+    "subtitle": "subtitles.goety_revelation.star_arrow_explode",
+    "sounds": [
+      {
+        "name": "goety_revelation:star_arrow_explode",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  }
+}

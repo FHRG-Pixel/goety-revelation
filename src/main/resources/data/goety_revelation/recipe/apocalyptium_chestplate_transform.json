@@ -1,0 +1,9 @@
+{
+  "type": "goety_revelation:equipment_appearance",
+  "id": "goety_revelation:apocalyptium_chestplate_transform",
+  "ingredient": {
+    "item": "goety_revelation:apocalyptium_chestplate"
+  },
+  "transformed": true,
+  "cookingTime": 60
+}

@@ -1,0 +1,2 @@
+/execute if entity @s[x=7.5,y=99.9,z=7.5,dx=1,dy=0.6,dz=1] run say BASE_AT_100
+/data get entity @s ArmorItems

@@ -1,0 +1,40 @@
+﻿D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\forged\ForgedPillarBlock.java:26: error: codec() in ForgedPillarBlock cannot override codec() in RotatedPillarBlock
+    protected MapCodec<? extends ForgedPillarBlock> codec() {
+                                                    ^
+  attempting to assign weaker access privileges; was public
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\forged\chthonic\ExtractorProjectileEntity.java:156: error: cannot find symbol
+            int exp = breakEvent.getExpToDrop();
+                                ^
+  symbol:   method getExpToDrop()
+  location: variable breakEvent of type BreakEvent
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\geode\GeodeBlock.java:39: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\geode\GeodeBlock.java:41: error: incompatible types: BlockGetter cannot be converted to LevelReader
+        return Blocks.DEEPSLATE.getCloneItemStack(state, target, world, pos, player);
+                                                                 ^
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\salvage\InteractiveBlockOverlay.java:63: error: cannot find symbol
+                GuiGraphics graphics = event.getGuiGraphics();
+                                            ^
+  symbol:   method getGuiGraphics()
+  location: variable event of type Block
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\scroll\ScrollRenderer.java:185: error: no suitable method found for render(PoseStack,VertexConsumer,int,int,float,float,float,int)
+            ribbonModel.render(matrixStack, vertexBuilder, combinedLight, combinedOverlay, red, green, blue, 1);
+                       ^
+    method ModelPart.render(PoseStack,VertexConsumer,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method ModelPart.render(PoseStack,VertexConsumer,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\workbench\WorkbenchContainer.java:121: error: cannot assign a value to final variable x
+            materialSlots[i].x = 194 + getSlotOffsetY(i, numMaterialSlots);
+                            ^
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\workbench\action\ConfigActionImpl.java:45: error: cannot find symbol
+        return requirement != null && requirement.matches(itemStack);
+                                                 ^
+  symbol:   method matches(ItemStack)
+  location: variable requirement of type ItemPredicate
+D:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\blocks\workbench\gui\GuiModuleMajor.java:202: error: cannot find symbol
+            String enchantmentKey = "enchantment:" + BuiltInRegistries.ENCHANTMENT.getKey(enchantment).toString();
+                                                                      ^
+  symbol:   variable ENCHANTMENT
+  location: class BuiltInRegistries

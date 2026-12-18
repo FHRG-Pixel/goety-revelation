@@ -1,0 +1,37 @@
+{
+  "parent": "goety_revelation:gungnir",
+  "display": {
+    "icon": {
+      "id": "goety_revelation:valettein"
+    },
+    "title": {
+      "translate": "advancement.goety_revelation.valettein"
+    },
+    "description": {
+      "translate": "advancement.goety_revelation.valettein.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "goety_revelation:valettein"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sword"
+    ]
+  ]
+}

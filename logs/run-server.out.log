@@ -1,0 +1,103 @@
+﻿Starting a Gradle Daemon, 67 busy and 1 incompatible and 34 stopped Daemons could not be reused, use --status for details
+Reusing configuration cache.
+> Task :downloadAssets UP-TO-DATE
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :writeServerLegacyClasspath UP-TO-DATE
+> Task :prepareServerRun UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+
+> Task :runServer
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[12:45:57] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.265, --fml.neoFormVersion, 20240808.144430]
+[12:45:57] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS
+[12:45:57] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[12:45:57] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[12:45:57] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/1/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[12:45:59] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[12:45:59] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Curios API 9.5.1+1.21.1 (curios)
+		Goety 3.2.1 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+[12:46:00] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[12:46:00] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
+[12:46:00] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[12:46:00] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[12:46:00] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for goety.mixins.json could not be read. If this is a development environment you can ignore this message
+[12:46:00] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.mixins.json could not be read. If this is a development environment you can ignore this message
+[12:46:00] [main/WARN] [mixin/]: Reference map 'goety.refmap.json' for vivideru.compat.mixins.json could not be read. If this is a development environment you can ignore this message
+[12:46:01] [main/WARN] [mixin/]: Error loading class: io/github/strikerrocker/vt/enchantments/SiphonEnchantment (java.lang.ClassNotFoundException: io.github.strikerrocker.vt.enchantments.SiphonEnchantment)
+[12:46:03] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[12:46:11] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[12:46:11] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[12:46:11] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[12:46:11] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[12:46:11] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[12:46:11] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.265, for MC 1.21.1
+[12:46:15] [modloading-worker-0/INFO] [co.Po.Go.Goety/]: Loading compat module for mod curios
+[12:46:15] [modloading-worker-0/INFO] [co.go.GoetyRevelation/]: === Goety Revelation v0.1.0 (NeoForge) Loaded ===
+[12:46:15] [modloading-worker-0/INFO] [co.go.GoetyRevelation/]: 依赖 Goety 主模组的 API 进行扩展移植...
+[12:46:15] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[12:46:15] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Documents/Trae-CN/temp_20261103_02/goety-revelation/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[12:46:15] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/1/Documents/Trae-CN/temp_20261103_02/goety-revelation/build/moddev/artifacts/neoforge-21.1.265.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[12:46:18] [main/INFO] [minecraft/RecipeManager]: Loaded 2912 recipes
+[12:46:18] [main/INFO] [minecraft/AdvancementTree]: Loaded 1812 advancements
+[12:46:18] [main/INFO] [Curios API/]: Loaded 11 curio slots
+[12:46:18] [main/INFO] [Curios API/]: Loaded 2 curio entities
+[12:46:20] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.1
+[12:46:20] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[12:46:20] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[12:46:20] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[12:46:20] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[12:46:20] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[12:46:20] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[12:46:20] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[12:46:20] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[12:46:20] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[12:46:20] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world2"
+[12:46:25] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[12:46:25] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 100%
+[12:46:26] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 270 ms
+[12:46:26] [Server thread/INFO] [minecraft/DedicatedServer]: Done (5.325s)! For help, type "help"
+[12:46:26] [Server thread/INFO] [minecraft/DedicatedServer]: Starting remote control listener
+[12:46:26] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener started
+[12:46:26] [Server thread/INFO] [minecraft/RconThread]: RCON running on 0.0.0.0:25575
+[12:46:26] [Server thread/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: []
+[12:46:26] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[12:46:26] [Server thread/WARN] [ne.ne.ne.co.TagConventionLogWarning/]: 
+   Dev warning - Legacy Tags detected. Please migrate your 'forge' namespace tags to the 'c' namespace! See net.neoforged.neoforge.common.Tags.java for all tags.
+   NOTE: Many tags have been moved around or renamed. Some new ones were added so please review the new tags.
+    And make sure you follow tag conventions for new tags! The convention is `c` with nouns generally being plural and adjectives being singular.
+   You can disable this message in NeoForge's common config by setting `logLegacyTagWarnings` to "SILENCED" or see individual tags with "DEV_VERBOSE".
+
+[12:46:49] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[12:46:49] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Dementor Focus]
+[12:46:50] [RCON Client /127.0.0.1 #2/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[12:46:55] [RCON Listener #1/INFO] [minecraft/GenericThread]: Thread RCON Client /127.0.0.1 started
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Summoned new Random Item]
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Killed 2 entities]
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: [Rcon: Stopping the server]
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[12:46:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world2]'/minecraft:overworld
+[12:46:57] [RCON Client /127.0.0.1 #3/INFO] [minecraft/RconClient]: Thread RCON Client /127.0.0.1 shutting down
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world2]'/minecraft:the_end
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world2]'/minecraft:the_nether
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world2): All chunks are saved
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[12:46:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[12:46:57] [Server thread/INFO] [minecraft/GenericThread]: Thread RCON Listener stopped
+can't open file for write !
+
+
+BUILD SUCCESSFUL in 1m 29s
+7 actionable tasks: 2 executed, 5 up-to-date
+Configuration cache entry reused.

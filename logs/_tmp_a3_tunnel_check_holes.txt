@@ -1,0 +1,1 @@
+/execute if block 399 -59 60 goety:hole if block 400 -59 60 goety:hole if block 404 -59 60 goety:hole run say TUNNEL_HOLES_399_400_404_OK

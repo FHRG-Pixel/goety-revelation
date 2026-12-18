@@ -1,0 +1,4 @@
+/effect give @s minecraft:instant_health 1 15
+/attribute @s minecraft:generic.armor get
+/damage @s 1000 minecraft:mob_attack
+/data get entity @s Inventory[{Slot:102b}]

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goety_revelation:item/apocalyptium_ingot",
+    "layer1": "goety_revelation:item/apocalyptium_ingot_layer"
+  }
+}

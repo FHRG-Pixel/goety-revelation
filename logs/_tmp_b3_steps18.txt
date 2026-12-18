@@ -1,0 +1,1 @@
+cmd:/gamemode survival|cmd:/give @s minecraft:golden_apple|cmd:/effect give @s minecraft:hunger 120 10|cmd:/tp @s ~ ~ ~ 0 -90|hold:2500|cmd:/data get entity @s AbsorptionAmount|cmd:/data get entity @s foodLevel|shot:g1_apple.png

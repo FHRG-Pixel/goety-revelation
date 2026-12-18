@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "ritual_core=0,facing=east": {
+      "model": "goety_revelation:block/rune_reactor",
+      "y": 270
+    },
+    "ritual_core=0,facing=north": {
+      "model": "goety_revelation:block/rune_reactor",
+      "y": 180
+    },
+    "ritual_core=0,facing=south": {
+      "model": "goety_revelation:block/rune_reactor"
+    },
+    "ritual_core=0,facing=west": {
+      "model": "goety_revelation:block/rune_reactor",
+      "y": 90
+    },
+
+    "ritual_core=1,facing=east": {
+      "model": "goety_revelation:block/rune_reactor_root_core",
+      "y": 270
+    },
+    "ritual_core=1,facing=north": {
+      "model": "goety_revelation:block/rune_reactor_root_core",
+      "y": 180
+    },
+    "ritual_core=1,facing=south": {
+      "model": "goety_revelation:block/rune_reactor_root_core"
+    },
+    "ritual_core=1,facing=west": {
+      "model": "goety_revelation:block/rune_reactor_root_core",
+      "y": 90
+    },
+
+    "ritual_core=2,facing=east": {
+      "model": "goety_revelation:block/rune_reactor_soul_core",
+      "y": 270
+    },
+    "ritual_core=2,facing=north": {
+      "model": "goety_revelation:block/rune_reactor_soul_core",
+      "y": 180
+    },
+    "ritual_core=2,facing=south": {
+      "model": "goety_revelation:block/rune_reactor_soul_core"
+    },
+    "ritual_core=2,facing=west": {
+      "model": "goety_revelation:block/rune_reactor_soul_core",
+      "y": 90
+    },
+
+    "ritual_core=3,facing=east": {
+      "model": "goety_revelation:block/rune_reactor_transfer_core",
+      "y": 270
+    },
+    "ritual_core=3,facing=north": {
+      "model": "goety_revelation:block/rune_reactor_transfer_core",
+      "y": 180
+    },
+    "ritual_core=3,facing=south": {
+      "model": "goety_revelation:block/rune_reactor_transfer_core"
+    },
+    "ritual_core=3,facing=west": {
+      "model": "goety_revelation:block/rune_reactor_transfer_core",
+      "y": 90
+    }
+  }
+}

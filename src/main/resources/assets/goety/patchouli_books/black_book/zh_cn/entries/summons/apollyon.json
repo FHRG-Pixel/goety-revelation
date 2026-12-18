@@ -1,0 +1,72 @@
+{
+  "name": "天启之主",
+  "icon": "goety_revelation:ascension_halo",
+  "category": "goety:revelation/summons",
+  "advancement": "goety_revelation:broken",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "于禁书卷轴的解读之中，你发觉下界冥教在往昔岁月里，曾倾举全界之力，进行过一场妄图飞升的壮举。其规模之宏大，可谓夸张至极。只是，那结局显然是败落的，如今那处地方早已沦为一片焦土，处处彰显着毁灭的气息，鲜有人敢涉足其间。然而，像你这般敢于掀开那禁忌书页的魔法师，必定会对这种毁灭性的力量心生觊觎。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当你获取了破灭神性之后，你便有了十足的底气去谒见冥教教主——无底坑之王亚波伦，向其发起挑战，使祂认可你的意志，进而成为第十三位使徒。只是，这试炼之路必然不会顺遂，这必将是一场极为罕见的惨烈恶战。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:apostle{isApollyon:1}",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸运的是，受主世界维度壁垒的限制，祂的神性权能只能渗透些许，降临在主世界的使徒身上，化作代行意志的化身，以此来为你展开神选者的试炼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这场战斗虽与寻常的使徒有相似之处，可冥教之主哪怕仅有一丝权能渗透过来，也会让战斗变得非同寻常。那种纯粹的毁灭之力会将使徒强化到令人胆寒的程度，所以，倘若未曾做好万全的准备，切不可贸然开启这场试炼。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_revelation:ascension_halo",
+      "text": "若是你能在这场试炼中击败祂的化身，那么你就能获取真正的晋升之力，从而升格成为真正的使徒。"
+    },
+ 	{
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_apollyon2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_apollyon"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "切不可在下界开展这场神选者的试炼，失去了主世界维度壁垒的庇护之后，你将会领略到天启之主真正的恶意。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety_revelation:textures/ui/nether_apollyon.png"],
+      "border": true,
+      "text": "一篇在下界目击到亚波伦的报告。（由XinHai307提供）"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_revelation:revelation",
+      "text": "不过，倘若你能经受住这恒久苦痛的折磨，你将会收获意想不到的奖赏..."
+    },
+	{
+      "type": "patchouli:text",
+      "text": "仪式已成。$(br)禁书的咒言铭刻于狱髓之中。$(br)伟大存在借了使者的皮囊，睁开了猩红的眼瞳。$(br)渎神的巫师，踏步向前，拜谒那黑暗中的至尊。$(br)$(4)$(l)$(o)“你已踏遍荒芜的冥界，那心中的祈愿，终究落于何方？”。$(br)$(c)$(o)“我所追寻之物，$(br)乃是一切向上的通途，$(br)我乐见弱小者掷火向猎食者，",
+      "x": -1
+    },
+	{
+      "type": "patchouli:text",
+      "text": "$(c)$(o)$(l)我愿闻苦痛在人的脚下嚎哭，$(br)我希望有人高举圣火，为繁华进步，$(br)我幻想有人将残败的过往熔铸成无限的未来，$(br)我所在意的是，§6§l真理。$(br)哪怕前行之阶由人的灵魂堆砌，$(br)哪怕滴落的鲜血将我的脚步黏住，$(br)此类必要的牺牲，我将一人担负，$(br)$(4)$(l)$(o)我渴望的是，§b§l永恒，$(br)而你，黑法师$(0)$(l)$(o)$(playername)，",
+      "x": -1
+    },
+	{
+      "type": "patchouli:text",
+      "text": "$(4)$(l)$(o)无论你是胆怯是疯狂是智§4§l§o慧是庸俗，$(br)无论你冀图成功冀图泪水冀图幻梦，$(br)你能攫取我之使徒破碎的神性，便已将资格拥有，$(br)尘世的斥力巨大，你难见神明的真实，$(br)若你踏入下界，再呼唤吾之尊名，$(br)吾将以苦难涤荡汝之血肉，$(br)吾将把荣耀置于汝之脑后。$(br)届时，天启的印记将入汝手，$(br)司祭的名号将与汝相伴，永久传颂。”",
+      "x": -1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Master Forge Ritual",
+  "icon": "minecraft:smithing_table",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Requirements: $(li)1 Cauldron full of Lava $(li)1 Smithing Table $(li)1 Anvils $(li)1 Rune Engraved Table"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety:textures/gui/entries/master_forge_ritual.png"],
+      "border": true,
+      "text": "An example of how the ritual can be placed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ダーク アルターの周囲に偉大なダークメイジの鍛冶場を作ると、特定のアイテムを作成し、魔法の武器庫をアップグレードすることができます。"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+/data get entity @s SelectedItem
+/execute if block 5 208 5 minecraft:air run say TOP_AIR
+/execute if block 4 205 4 minecraft:air run say BRANCH_AIR

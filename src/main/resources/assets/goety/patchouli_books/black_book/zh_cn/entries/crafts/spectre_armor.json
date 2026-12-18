@@ -1,0 +1,47 @@
+{
+  "name": "幽魂套装",
+  "icon": "goety_revelation:spectre_helmet",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/craft_black_iron_armor",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "有些时候你会在想那些蓝色的幽灵是以何种形式呈现的在一些尝试后，你将精神与回响碎片融合，从而制作出了幽魂护甲."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "由于其材料的特殊性，幽魂头盔不会被失明影响，而幽魂靴子可以让你保持绝对的寂静."
+    },
+	{
+      "type": "patchouli:text",
+      "text": "当你穿戴全套幽魂套装之后，你的攻击会被附于彻骨之寒，会额外对敌人造成伤害."
+    },
+	{
+      "type": "patchouli:text",
+      "text": "当你手持幽魂长鞭时，你的攻击甚至能撕裂空气，引发音爆..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:spectre_helmet": 2,
+    "goety_revelation:spectre_chestplate": 3,
+    "goety_revelation:spectre_leggings": 4,
+    "goety_revelation:spectre_boots": 5
+  }
+}

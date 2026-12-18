@@ -1,0 +1,155 @@
+{
+  "source": "church.bp",
+  "sha256": "5777e613ac627b6bc2bc50524b62dc88311170ec03020b8b6e455660bd84a1f5",
+  "minimum": [
+    -45,
+    -55,
+    -50
+  ],
+  "size": [
+    91,
+    111,
+    101
+  ],
+  "bottom_y": 90,
+  "origin_y": 145,
+  "slice_width": 32,
+  "blocks": 633786,
+  "block_entities": 1325,
+  "entities": 111,
+  "air_policy": "Preserve explicit air; omit void_air; no extra excavation",
+  "templates": [
+    {
+      "name": "slice_0_0.nbt",
+      "offset": [
+        -45,
+        0,
+        -50
+      ],
+      "blocks": 64384,
+      "entities": 3,
+      "sha256": "a615217397cd1f6b7b48b9ec5f4a777627effa65f6ffdc0d67a49cee4cad1826"
+    },
+    {
+      "name": "slice_0_1.nbt",
+      "offset": [
+        -45,
+        0,
+        -18
+      ],
+      "blocks": 65280,
+      "entities": 4,
+      "sha256": "69960fb05fff703a1aeacc9f4262aa6438a67cb365694bc80e1bef1b3fd58115"
+    },
+    {
+      "name": "slice_0_2.nbt",
+      "offset": [
+        -45,
+        0,
+        14
+      ],
+      "blocks": 67968,
+      "entities": 1,
+      "sha256": "49d7fcb58347f702c2ea9f0f060081665a973ab5abd2a159f6898cd344bd8f94"
+    },
+    {
+      "name": "slice_0_3.nbt",
+      "offset": [
+        -45,
+        0,
+        46
+      ],
+      "blocks": 8640,
+      "entities": 0,
+      "sha256": "0347b0c706fa7a5a1858878a78313876d9daca9d0c7b8c8a3369de44858390ea"
+    },
+    {
+      "name": "slice_1_0.nbt",
+      "offset": [
+        -13,
+        0,
+        -50
+      ],
+      "blocks": 83360,
+      "entities": 41,
+      "sha256": "7afe67afbfc7d8005e5aac524150f909cb36f70bc7f29058c66af07d8acdf93e"
+    },
+    {
+      "name": "slice_1_1.nbt",
+      "offset": [
+        -13,
+        0,
+        -18
+      ],
+      "blocks": 87392,
+      "entities": 51,
+      "sha256": "b6ccd7ef77c10dc44ed4c6b11425a2714346fec15310964cf6483cdd3517f856"
+    },
+    {
+      "name": "slice_1_2.nbt",
+      "offset": [
+        -13,
+        0,
+        14
+      ],
+      "blocks": 79360,
+      "entities": 3,
+      "sha256": "ff24a3b582f10a8426172f845303d9caefc7ca89647bbc84f3f8a1917520ff7e"
+    },
+    {
+      "name": "slice_1_3.nbt",
+      "offset": [
+        -13,
+        0,
+        46
+      ],
+      "blocks": 8640,
+      "entities": 0,
+      "sha256": "2b9d9434024ebafa2a9b3a964bd0f245a5e6c9e3c8844e210aa70fb24f8d6688"
+    },
+    {
+      "name": "slice_2_0.nbt",
+      "offset": [
+        19,
+        0,
+        -50
+      ],
+      "blocks": 54976,
+      "entities": 6,
+      "sha256": "22e6b2114f659eb0760007498f7815de1ad89a76ef7ccdbd1a377bd05f969063"
+    },
+    {
+      "name": "slice_2_1.nbt",
+      "offset": [
+        19,
+        0,
+        -18
+      ],
+      "blocks": 55616,
+      "entities": 2,
+      "sha256": "0cf54e6245fb1f11890345ce76c50837b733d685549911e8ed004746d44b92e5"
+    },
+    {
+      "name": "slice_2_2.nbt",
+      "offset": [
+        19,
+        0,
+        14
+      ],
+      "blocks": 50880,
+      "entities": 0,
+      "sha256": "bdd98e031b7501bf545261391e23cba2cd81cb780a36107e0c650822ec68ea06"
+    },
+    {
+      "name": "slice_2_3.nbt",
+      "offset": [
+        19,
+        0,
+        46
+      ],
+      "blocks": 7290,
+      "entities": 0,
+      "sha256": "9c1249f38df1458e6012d679bbaa076e7520050e510a4e2d2e93e3f0b3d9efdb"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "神灵金属锭",
+  "icon": "goety_revelation:apocalyptium_ingot",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "借用着晋升的神性，你可以将这些金属变得更加...强大和亵渎！或许可以用来制作一些傀儡..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:apocalyptium_ingot"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:apocalyptium_ingot": 1
+  }
+}

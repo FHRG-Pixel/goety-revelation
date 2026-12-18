@@ -1,0 +1,18 @@
+{
+  "name": "冈格尼尔",
+  "icon": "goety_revelation:gungnir",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "经过了一些实验，你成功的复现了这把远古神器，作为冈格尼尔命名的神器，这把永恒之枪会将所有生物钉在原地接受地狱之火的炙烤！"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:gungnir"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:gungnir": 1
+  }
+}

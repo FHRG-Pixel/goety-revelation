@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.07
+        }
+      ],
+      "entries": [
+        {
+          "type": "goety_revelation:random_block_tag_item",
+          "tag": "goety:shade_blocks"
+        }
+      ]
+    }
+  ]
+}

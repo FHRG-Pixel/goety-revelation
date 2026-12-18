@@ -1,0 +1,2 @@
+/data get entity @s SelectedItem
+/fill 14 201 5 14 203 5 minecraft:air replace minecraft:oak_planks

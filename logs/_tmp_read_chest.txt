@@ -1,0 +1,1 @@
+/data get entity @s Inventory[{Slot:102b}]

@@ -1,0 +1,7 @@
+/clear @s
+/gamemode creative
+/give @s goety_revelation:spectre_whip
+/give @s goety_revelation:venomous_spider_whip
+/give @s goety_revelation:valettein
+/give @s minecraft:iron_sword
+/attribute @s minecraft:player.entity_interaction_range

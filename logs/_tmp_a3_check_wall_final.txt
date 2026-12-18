@@ -1,0 +1,5 @@
+/tp @s 405 -60 70 180 20
+/execute if blocks 399 -60 58 412 -57 62 399 80 58 all run say CLEAN_WALL_AIR_OK
+/execute unless blocks 399 -60 58 412 -57 62 399 80 58 all run say LEFTOVER_WALL_AIR
+/execute if block 399 -61 58 minecraft:grass_block if block 412 -61 62 minecraft:grass_block if block 405 -61 60 minecraft:grass_block run say CLEAN_WALL_GROUND_OK
+/execute if block 405 -59 60 goety:hole run say LEFTOVER_HOLE

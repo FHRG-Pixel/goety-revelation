@@ -1,0 +1,26 @@
+{
+  "name": "寒寂之花",
+  "icon": "goety_revelation:frostbloom_staff",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "冰之种若任其生长，终有一日也会长成这般模样，吸尽冰原的风暴，让那极寒的死神再也举不起镰刀。这本该是它的归宿。可惜，冰术士之首藏匿百年的冰核之种，就这么被生生剖出，杀鸡取卵般夺走。所幸这枚种子已近成熟，算是那老东西临终前献上的最后一件善事"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这甚至不必耗费多少力气。将手中的冰霜魔杖托付为种，寒寂之花便会在虚无中绽开。那是更强的冰霜权柄，这千百年来存储的寒冷被毫无殆尽的释放出来，冻结一切阻挡的活物。一切冰系法术尽数俯首，连施术者的冷却亦被冻结，全赖其中之种，甚至其威力强大到可以让霜冻魔法拥有冻结敌人的力量。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:frostbloom_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "冰术士们耗尽一切也要为冻土开辟的活路，就这样被一刀斩断。何其可悲。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:frostbloom_staff": 1
+  }
+}

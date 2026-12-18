@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goety_revelation:item/armor/apocalyptium_leggings"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_revelation:transformed": 1
+      },
+      "model": "goety_revelation:item/transform/apocalyptium_leggings"
+    }
+  ]
+}

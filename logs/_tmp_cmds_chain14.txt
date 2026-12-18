@@ -1,0 +1,3 @@
+/tp @s 29.5 201 0.5 -90 0
+/item replace entity @s hotbar.0 with goety_revelation:eerie_axe
+/data get entity @s Rotation

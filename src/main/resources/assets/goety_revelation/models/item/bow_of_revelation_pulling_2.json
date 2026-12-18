@@ -1,0 +1,6 @@
+{
+  "parent": "goety_revelation:item/base_bow",
+  "textures": {
+    "layer0": "goety_revelation:item/combat/bow_of_revelation_pulling_2"
+  }
+}

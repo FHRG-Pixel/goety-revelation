@@ -1,0 +1,3 @@
+/data get entity @s Pos
+/execute if entity @s[x=49,y=-57,z=49,dx=3,dy=1,dz=3] run say FEET_ABOVE_MINUS_58
+/execute if entity @s[x=49,y=-60.5,z=49,dx=3,dy=1,dz=3] run say FEET_NEAR_GROUND

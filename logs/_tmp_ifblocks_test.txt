@@ -1,0 +1,3 @@
+/execute if blocks 37 -60 57 43 -60 63 37 80 57 43 80 63 all run say A1
+/execute if blocks 37 -60 57 43 -60 63 37 80 57 43 80 63 masked run say A2
+/execute if blocks 37 -60 57 43 -60 63 37 80 57 43 80 63 run say A3

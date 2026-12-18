@@ -1,0 +1,7 @@
+{
+  "name": "最終的な噂",
+  "description": "パズル",
+  "icon": "minecraft:globe_banner_pattern",
+  "parent": "goety:revelation",
+  "sortnum": 7
+}

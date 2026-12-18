@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goety_revelation:item/mystery_fragment_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "goety_revelation:item/mystery_fragment_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "goety_revelation:item/mystery_fragment_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "goety_revelation:item/mystery_fragment_4"
+    }
+  ]
+}

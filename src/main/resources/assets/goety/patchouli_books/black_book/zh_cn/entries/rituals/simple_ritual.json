@@ -1,0 +1,19 @@
+{
+  "name": "简易仪式",
+  "icon": "goety:empty_focus",
+  "category": "goety:rituals",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "需要: $(li)1 个可以发动仪式的黑暗祭坛"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "因为这个祭坛什么都没有所以就不提供图例了"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "黑暗祭坛自己也拥有着些许奥术力量，尽管较为微弱，但是仍可催动仪式，并且发挥祭坛物品本身的能力"
+    }
+  ]
+}

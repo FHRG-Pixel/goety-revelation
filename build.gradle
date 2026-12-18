@@ -1,0 +1,207 @@
+// ============================================================
+// Goety Revelation (诡厄巫法：启示录) - Minecraft 1.21.1 NeoForge
+// ModDevGradle (MDG) 构建脚本
+// ============================================================
+
+plugins {
+    id 'java'
+    id 'idea'
+    id 'eclipse'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = '0.1.0'
+group = 'com.goetyrevelation'
+
+// NeoForge 1.21.1 要求 Java 21
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+neoForge {
+    // NeoForge 21.1.x 对应 Minecraft 1.21.1
+    version = '21.1.265'
+
+    validateAccessTransformers = true
+
+    runs {
+        client {
+            client()
+            // 实机验证用：-PquickPlayWorld=<存档目录名> 直接进入指定单人存档
+            if (project.hasProperty('quickPlayWorld')) {
+                programArguments.addAll '--quickPlaySingleplayer', project.property('quickPlayWorld').toString()
+            }
+            // 验收测试：-PquickPlayMultiplayer=host:port 直连服务器
+            if (project.hasProperty('quickPlayMultiplayer')) {
+                programArguments.addAll '--quickPlayMultiplayer',
+                        project.property('quickPlayMultiplayer').toString()
+            }
+        }
+        // 验收测试：第二个客户端（未指定用户名时默认 Dev），使用独立 gameDir 避免与首个客户端互相覆盖
+        client2 {
+            client()
+            gameDirectory = file('run2')
+            programArguments.addAll '--username', 'Dev2'
+            if (project.hasProperty('quickPlayMultiplayer')) {
+                programArguments.addAll '--quickPlayMultiplayer',
+                        project.property('quickPlayMultiplayer').toString()
+            }
+        }
+        server {
+            server()
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', 'goetyrevelation', '--all',
+                    '--output', file('src/generated/resources').absolutePath,
+                    '--existing', file('src/main/resources').absolutePath
+        }
+    }
+
+    mods {
+        goetyrevelation {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    // ---- 移除默认的 NeoForged 仓库（该域名在本机不可达），改用官方 CDN 镜像 ----
+    ['NeoForged Releases', 'Mojang Meta'].each { repoName ->
+        def repo = repositories.findByName(repoName)
+        if (repo != null) {
+            repositories.remove(repo)
+        }
+    }
+
+    maven {
+        name = 'NeoForgedReleasesMirror'
+        url = 'https://neoforged.forgecdn.net/releases'
+    }
+    maven {
+        name = 'NeoForgedMojangMetaMirror'
+        url = 'https://neoforged.forgecdn.net/mojang-meta'
+        content {
+            includeModule('net.neoforged', 'minecraft-dependencies')
+        }
+    }
+    mavenCentral()
+    maven {
+        name = 'CurseMaven'
+        url = 'https://cursemaven.com'
+        content {
+            includeGroup 'curse.maven'
+        }
+    }
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+// ---- 可选：JEI 编译期依赖 ----
+// JEI 隐藏标记的集成代码放在 src/jei/java，仅当本地能找到 JEI jar 时才参与编译。
+// 可用 -PjeiJarPath=<路径> 覆盖默认位置。
+def jeiJar = file(findProperty('jeiJarPath')
+        ?: 'C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge-1.0/mods/jei-1.21.1-neoforge-19.70.0.464.jar')
+if (jeiJar.exists()) {
+    sourceSets.main.java.srcDir 'src/jei/java'
+}
+
+// ---- 可选：Jade 编译期依赖 ----
+// Jade 提示集成代码放在 src/jade/java，仅当本地能找到 Jade jar 时才参与编译。
+// 可用 -PjadeJarPath=<路径> 覆盖默认位置。
+def jadeJar = file(findProperty('jadeJarPath')
+        ?: 'C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge-1.0/mods/Jade-1.21.1-NeoForge-15.10.6.jar')
+if (jadeJar.exists()) {
+    sourceSets.main.java.srcDir 'src/jade/java'
+}
+
+// ---- Tetra 1.21.1 移植版：仅编译期，用于黑暗锭锻造锤强化兼容 Mixin ----
+// 可用 -PtetraJarPath=<路径> 覆盖默认位置。
+def tetraJar = file(findProperty('tetraJarPath')
+        ?: 'C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge_21.1.265/mods/tetra-1.21.1-6.13.0-port.1.jar')
+if (!tetraJar.exists()) {
+    throw new GradleException("找不到 Tetra 1.21.1 移植版 jar：${tetraJar}\n请用 -PtetraJarPath=<路径> 指定。")
+}
+
+// ---- Tetra 前置 mutil：仅编译期，Tetra 客户端统计条 API 的父类依赖 ----
+// 可用 -PmutilJarPath=<路径> 覆盖默认位置。
+def mutilJar = file(findProperty('mutilJarPath')
+        ?: 'C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge_21.1.265/mods/mutil-1.21.1-7.0.0-pre.0.jar')
+if (!mutilJar.exists()) {
+    throw new GradleException("找不到 Tetra 前置 mutil jar：${mutilJar}\n请用 -PmutilJarPath=<路径> 指定。")
+}
+
+// ---- EpicFight 1.21.1 NeoForge：仅编译期，用于天启披风的骨骼动态碰撞兼容 ----
+// 运行期可选（未装时走原版静态三角碰撞），因此只做 compileOnly，不进入运行时依赖。
+// 可用 -PepicFightJarPath=<路径> 覆盖默认位置。
+def epicFightJar = file(findProperty('epicFightJarPath')
+        ?: 'libs/epicfight-21.17.3.1-mc1.21.1-neoforge.jar')
+if (!epicFightJar.exists()) {
+    throw new GradleException("找不到 EpicFight 1.21.1 jar：${epicFightJar}\n请用 -PepicFightJarPath=<路径> 指定。")
+}
+
+// ---- Patchouli 1.21.1 NeoForge：仅编译期，用于女巫酿造催化剂书页注入 Mixin ----
+// 运行期可选（未装时 Mixin 由插件跳过），因此只做 compileOnly，不进入运行时依赖。
+// 可用 -PpatchouliJarPath=<路径> 覆盖默认位置。
+def patchouliJar = file(findProperty('patchouliJarPath')
+        ?: 'C:/Users/1/Desktop/.minecraft/versions/1.21.1-NeoForge-1.0/mods/Patchouli-1.21.1-93-NEOFORGE.jar')
+if (!patchouliJar.exists()) {
+    throw new GradleException("找不到 Patchouli 1.21.1 jar：${patchouliJar}\n请用 -PpatchouliJarPath=<路径> 指定。")
+}
+
+dependencies {
+    // Goety (诡厄巫法) 3.2.3 - NeoForge 1.21.1
+    // https://www.curseforge.com/minecraft/mc-mods/goety/files/9668015
+    implementation "curse.maven:goety-586095:9668015"
+
+    // JEI（可选）：仅编译期，用于隐藏仪式产物
+    if (jeiJar.exists()) {
+        compileOnly files(jeiJar)
+    }
+
+    // Jade（可选）：仅编译期，用于反应堆 / 雕刻台的核心状态提示
+    if (jadeJar.exists()) {
+        compileOnly files(jadeJar)
+    }
+
+    // Curios - Goety 的必需前置 (>= 9.5.1)
+    // 验收测试：-PdropCuriosRuntime 仅在运行时去掉 curios（编译期仍保留），用于“缺模组”测试
+    if (project.hasProperty('dropCuriosRuntime')) {
+        compileOnly "maven.modrinth:curios:9.5.1+1.21.1"
+    } else {
+        implementation "maven.modrinth:curios:9.5.1+1.21.1"
+    }
+
+    // Tetra 1.21.1 移植版（运行时可选）：编译期依赖其 API 编写黑暗锭锻造锤兼容 Mixin
+    compileOnly files(tetraJar)
+    compileOnly files(mutilJar)
+
+    // EpicFight 1.21.1（运行时可选）：编译期依赖其 API 编写天启披风动态碰撞兼容
+    compileOnly files(epicFightJar)
+
+    // Patchouli 1.21.1（运行时可选）：编译期依赖其 API 编写酿造催化剂书页注入
+    compileOnly files(patchouliJar)
+
+    // 补全 NFRT 工具链：binarypatcher 不在 NeoForm 清单中，
+    // 默认会直接访问不可达的 maven.neoforged.net，这里改由 Gradle 解析
+    neoFormRuntimeDependenciesNeoForgeClasses "net.neoforged.installertools:binarypatcher:2.1.2:fatjar"
+
+    // 验收测试：-PextraRuntimeMods="a.jar;b.jar" 从本地 jar 追加运行期模组（如 Patchouli / Jade）
+    if (project.hasProperty('extraRuntimeMods')) {
+        runtimeOnly files(project.property('extraRuntimeMods').toString().split(';'))
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// 包含数据生成输出
+sourceSets.main.resources { srcDir 'src/generated/resources' }

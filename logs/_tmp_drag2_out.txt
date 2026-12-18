@@ -1,0 +1,6 @@
+FG_MATCH=True PTS=2 PATH=478:122>478:158
+SI_DOWN=1
+SI_MOVE=478,158
+SI_UP=1
+SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\verify_20261113\e2e_survival\600_stickdrag_after.png
+RESULT=PASS

@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "goety:item/focus/witherskull_spell"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "owner_halo_odamane": 1
+            },
+            "model": "goety:item/wither_skull_focus_1"
+        }
+    ]
+}

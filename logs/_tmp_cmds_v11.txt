@@ -1,0 +1,2 @@
+/data merge entity @s {SelectedItemSlot:1}
+/attribute @s minecraft:player.block_interaction_range get

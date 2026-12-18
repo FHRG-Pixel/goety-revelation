@@ -1,0 +1,2 @@
+/tp @s 5.5 201 8.5 180 15
+/data get entity @s Rotation

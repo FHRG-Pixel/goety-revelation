@@ -1,0 +1,42 @@
+{
+    "type":  "goety:ritual",
+    "ritual_type":  "goety:craft",
+    "activation_item":  {
+                            "item":  "goety_revelation:ice_heart"
+                        },
+    "craftType":  "frost",
+    "soulCost":  50,
+    "duration":  10,
+    "ingredients":  [
+                        {
+                            "item":  "goety:ice_cube"
+                        },
+                        {
+                            "item":  "goety:chilling_focus"
+                        },
+                        {
+                            "item":  "minecraft:blue_ice"
+                        },
+                        {
+                            "item":  "minecraft:packed_ice"
+                        },
+                        {
+                            "item":  "minecraft:blue_ice"
+                        },
+                        {
+                            "item":  "minecraft:packed_ice"
+                        },
+                        {
+                            "item":  "minecraft:ice"
+                        },
+                        {
+                            "item":  "minecraft:ice"
+                        },
+                        {
+                            "item":  "minecraft:ice"
+                        }
+                    ],
+    "result":  {
+                   "id":  "goety_revelation:ice_charm"
+               }
+}

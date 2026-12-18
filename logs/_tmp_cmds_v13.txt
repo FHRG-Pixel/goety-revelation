@@ -1,0 +1,1 @@
+/xp query @s points

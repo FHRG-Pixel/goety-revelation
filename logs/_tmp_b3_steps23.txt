@@ -1,0 +1,1 @@
+cmd:/tp Dev 7 129 9 0 -90|sleep:600|cmd:/data get entity Dev Health|cmd:/effect give Dev minecraft:instant_health 1 10|sleep:400|cmd:/data get entity Dev Health|key:31|rdown|sleep:1100|rup|sleep:250|cmd:/data get entity Dev Health|shot:sd3_hp1.png|cmd:/data get entity Dev SelectedItem|shot:sd3_item.png

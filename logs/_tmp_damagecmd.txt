@@ -1,0 +1,243 @@
+﻿Compiled from "DamageCommand.java"
+public class net.minecraft.server.commands.DamageCommand {
+  private static final com.mojang.brigadier.exceptions.SimpleCommandExceptionType ERROR_INVULNERABLE;
+
+  public net.minecraft.server.commands.DamageCommand();
+    Code:
+       0: aload_0
+       1: invokespecial #21                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void register(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack>, net.minecraft.commands.CommandBuildContext);
+    Code:
+       0: aload_0
+       1: ldc           #28                 // String damage
+       3: invokestatic  #34                 // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+       6: invokedynamic #53,  0             // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+      11: invokevirtual #59                 // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.requires:(Ljava/util/function/Predicate;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      14: checkcast     #55                 // class com/mojang/brigadier/builder/LiteralArgumentBuilder
+      17: ldc           #61                 // String target
+      19: invokestatic  #67                 // Method net/minecraft/commands/arguments/EntityArgument.entity:()Lnet/minecraft/commands/arguments/EntityArgument;
+      22: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      25: ldc           #73                 // String amount
+      27: fconst_0
+      28: invokestatic  #79                 // Method com/mojang/brigadier/arguments/FloatArgumentType.floatArg:(F)Lcom/mojang/brigadier/arguments/FloatArgumentType;
+      31: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      34: invokedynamic #89,  0             // InvokeDynamic #1:run:()Lcom/mojang/brigadier/Command;
+      39: invokevirtual #95                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      42: checkcast     #91                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+      45: ldc           #97                 // String damageType
+      47: aload_1
+      48: getstatic     #103                // Field net/minecraft/core/registries/Registries.DAMAGE_TYPE:Lnet/minecraft/resources/ResourceKey;
+      51: invokestatic  #109                // Method net/minecraft/commands/arguments/ResourceArgument.resource:(Lnet/minecraft/commands/CommandBuildContext;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/commands/arguments/ResourceArgument;
+      54: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      57: invokedynamic #114,  0            // InvokeDynamic #2:run:()Lcom/mojang/brigadier/Command;
+      62: invokevirtual #95                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      65: checkcast     #91                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+      68: ldc           #116                // String at
+      70: invokestatic  #34                 // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+      73: ldc           #118                // String location
+      75: invokestatic  #124                // Method net/minecraft/commands/arguments/coordinates/Vec3Argument.vec3:()Lnet/minecraft/commands/arguments/coordinates/Vec3Argument;
+      78: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+      81: invokedynamic #129,  0            // InvokeDynamic #3:run:()Lcom/mojang/brigadier/Command;
+      86: invokevirtual #95                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      89: invokevirtual #133                // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      92: invokevirtual #134                // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+      95: checkcast     #91                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+      98: ldc           #136                // String by
+     100: invokestatic  #34                 // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     103: ldc           #137                // String entity
+     105: invokestatic  #67                 // Method net/minecraft/commands/arguments/EntityArgument.entity:()Lnet/minecraft/commands/arguments/EntityArgument;
+     108: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     111: invokedynamic #142,  0            // InvokeDynamic #4:run:()Lcom/mojang/brigadier/Command;
+     116: invokevirtual #95                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     119: checkcast     #91                 // class com/mojang/brigadier/builder/RequiredArgumentBuilder
+     122: ldc           #144                // String from
+     124: invokestatic  #34                 // Method net/minecraft/commands/Commands.literal:(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+     127: ldc           #146                // String cause
+     129: invokestatic  #67                 // Method net/minecraft/commands/arguments/EntityArgument.entity:()Lnet/minecraft/commands/arguments/EntityArgument;
+     132: invokestatic  #71                 // Method net/minecraft/commands/Commands.argument:(Ljava/lang/String;Lcom/mojang/brigadier/arguments/ArgumentType;)Lcom/mojang/brigadier/builder/RequiredArgumentBuilder;
+     135: invokedynamic #151,  0            // InvokeDynamic #5:run:()Lcom/mojang/brigadier/Command;
+     140: invokevirtual #95                 // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.executes:(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     143: invokevirtual #133                // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     146: invokevirtual #134                // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     149: invokevirtual #133                // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     152: invokevirtual #134                // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     155: invokevirtual #134                // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     158: invokevirtual #134                // Method com/mojang/brigadier/builder/RequiredArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     161: invokevirtual #133                // Method com/mojang/brigadier/builder/LiteralArgumentBuilder.then:(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+     164: checkcast     #55                 // class com/mojang/brigadier/builder/LiteralArgumentBuilder
+     167: invokevirtual #156                // Method com/mojang/brigadier/CommandDispatcher.register:(Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;)Lcom/mojang/brigadier/tree/LiteralCommandNode;
+     170: pop
+     171: return
+
+  private static int damage(net.minecraft.commands.CommandSourceStack, net.minecraft.world.entity.Entity, float, net.minecraft.world.damagesource.DamageSource) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_1
+       1: aload_3
+       2: fload_2
+       3: invokevirtual #170                // Method net/minecraft/world/entity/Entity.hurt:(Lnet/minecraft/world/damagesource/DamageSource;F)Z
+       6: ifeq          23
+       9: aload_0
+      10: fload_2
+      11: aload_1
+      12: invokedynamic #183,  0            // InvokeDynamic #6:get:(FLnet/minecraft/world/entity/Entity;)Ljava/util/function/Supplier;
+      17: iconst_1
+      18: invokevirtual #189                // Method net/minecraft/commands/CommandSourceStack.sendSuccess:(Ljava/util/function/Supplier;Z)V
+      21: iconst_1
+      22: ireturn
+      23: getstatic     #191                // Field ERROR_INVULNERABLE:Lcom/mojang/brigadier/exceptions/SimpleCommandExceptionType;
+      26: invokevirtual #197                // Method com/mojang/brigadier/exceptions/SimpleCommandExceptionType.create:()Lcom/mojang/brigadier/exceptions/CommandSyntaxException;
+      29: athrow
+
+  private static net.minecraft.network.chat.Component lambda$damage$6(float, net.minecraft.world.entity.Entity);
+    Code:
+       0: ldc           #207                // String commands.damage.success
+       2: iconst_2
+       3: anewarray     #4                  // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: fload_0
+       9: invokestatic  #213                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      12: aastore
+      13: dup
+      14: iconst_1
+      15: aload_1
+      16: invokevirtual #216                // Method net/minecraft/world/entity/Entity.getDisplayName:()Lnet/minecraft/network/chat/Component;
+      19: aastore
+      20: invokestatic  #222                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      23: areturn
+
+  private static int lambda$register$5(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #61                 // String target
+      10: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      13: aload_0
+      14: ldc           #73                 // String amount
+      16: invokestatic  #237                // Method com/mojang/brigadier/arguments/FloatArgumentType.getFloat:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)F
+      19: new           #239                // class net/minecraft/world/damagesource/DamageSource
+      22: dup
+      23: aload_0
+      24: ldc           #97                 // String damageType
+      26: getstatic     #103                // Field net/minecraft/core/registries/Registries.DAMAGE_TYPE:Lnet/minecraft/resources/ResourceKey;
+      29: invokestatic  #243                // Method net/minecraft/commands/arguments/ResourceArgument.getResource:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Holder$Reference;
+      32: aload_0
+      33: ldc           #137                // String entity
+      35: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      38: aload_0
+      39: ldc           #146                // String cause
+      41: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      44: invokespecial #246                // Method net/minecraft/world/damagesource/DamageSource."<init>":(Lnet/minecraft/core/Holder;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;)V
+      47: invokestatic  #248                // Method damage:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/damagesource/DamageSource;)I
+      50: ireturn
+
+  private static int lambda$register$4(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #61                 // String target
+      10: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      13: aload_0
+      14: ldc           #73                 // String amount
+      16: invokestatic  #237                // Method com/mojang/brigadier/arguments/FloatArgumentType.getFloat:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)F
+      19: new           #239                // class net/minecraft/world/damagesource/DamageSource
+      22: dup
+      23: aload_0
+      24: ldc           #97                 // String damageType
+      26: getstatic     #103                // Field net/minecraft/core/registries/Registries.DAMAGE_TYPE:Lnet/minecraft/resources/ResourceKey;
+      29: invokestatic  #243                // Method net/minecraft/commands/arguments/ResourceArgument.getResource:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Holder$Reference;
+      32: aload_0
+      33: ldc           #137                // String entity
+      35: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      38: invokespecial #253                // Method net/minecraft/world/damagesource/DamageSource."<init>":(Lnet/minecraft/core/Holder;Lnet/minecraft/world/entity/Entity;)V
+      41: invokestatic  #248                // Method damage:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/damagesource/DamageSource;)I
+      44: ireturn
+
+  private static int lambda$register$3(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #61                 // String target
+      10: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      13: aload_0
+      14: ldc           #73                 // String amount
+      16: invokestatic  #237                // Method com/mojang/brigadier/arguments/FloatArgumentType.getFloat:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)F
+      19: new           #239                // class net/minecraft/world/damagesource/DamageSource
+      22: dup
+      23: aload_0
+      24: ldc           #97                 // String damageType
+      26: getstatic     #103                // Field net/minecraft/core/registries/Registries.DAMAGE_TYPE:Lnet/minecraft/resources/ResourceKey;
+      29: invokestatic  #243                // Method net/minecraft/commands/arguments/ResourceArgument.getResource:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Holder$Reference;
+      32: aload_0
+      33: ldc           #118                // String location
+      35: invokestatic  #258                // Method net/minecraft/commands/arguments/coordinates/Vec3Argument.getVec3:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/phys/Vec3;
+      38: invokespecial #261                // Method net/minecraft/world/damagesource/DamageSource."<init>":(Lnet/minecraft/core/Holder;Lnet/minecraft/world/phys/Vec3;)V
+      41: invokestatic  #248                // Method damage:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/damagesource/DamageSource;)I
+      44: ireturn
+
+  private static int lambda$register$2(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #61                 // String target
+      10: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      13: aload_0
+      14: ldc           #73                 // String amount
+      16: invokestatic  #237                // Method com/mojang/brigadier/arguments/FloatArgumentType.getFloat:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)F
+      19: new           #239                // class net/minecraft/world/damagesource/DamageSource
+      22: dup
+      23: aload_0
+      24: ldc           #97                 // String damageType
+      26: getstatic     #103                // Field net/minecraft/core/registries/Registries.DAMAGE_TYPE:Lnet/minecraft/resources/ResourceKey;
+      29: invokestatic  #243                // Method net/minecraft/commands/arguments/ResourceArgument.getResource:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Holder$Reference;
+      32: invokespecial #265                // Method net/minecraft/world/damagesource/DamageSource."<init>":(Lnet/minecraft/core/Holder;)V
+      35: invokestatic  #248                // Method damage:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/damagesource/DamageSource;)I
+      38: ireturn
+
+  private static int lambda$register$1(com.mojang.brigadier.context.CommandContext) throws com.mojang.brigadier.exceptions.CommandSyntaxException;
+    Code:
+       0: aload_0
+       1: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+       4: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+       7: aload_0
+       8: ldc           #61                 // String target
+      10: invokestatic  #233                // Method net/minecraft/commands/arguments/EntityArgument.getEntity:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)Lnet/minecraft/world/entity/Entity;
+      13: aload_0
+      14: ldc           #73                 // String amount
+      16: invokestatic  #237                // Method com/mojang/brigadier/arguments/FloatArgumentType.getFloat:(Lcom/mojang/brigadier/context/CommandContext;Ljava/lang/String;)F
+      19: aload_0
+      20: invokevirtual #229                // Method com/mojang/brigadier/context/CommandContext.getSource:()Ljava/lang/Object;
+      23: checkcast     #185                // class net/minecraft/commands/CommandSourceStack
+      26: invokevirtual #270                // Method net/minecraft/commands/CommandSourceStack.getLevel:()Lnet/minecraft/server/level/ServerLevel;
+      29: invokevirtual #276                // Method net/minecraft/server/level/ServerLevel.damageSources:()Lnet/minecraft/world/damagesource/DamageSources;
+      32: invokevirtual #282                // Method net/minecraft/world/damagesource/DamageSources.generic:()Lnet/minecraft/world/damagesource/DamageSource;
+      35: invokestatic  #248                // Method damage:(Lnet/minecraft/commands/CommandSourceStack;Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/damagesource/DamageSource;)I
+      38: ireturn
+
+  private static boolean lambda$register$0(net.minecraft.commands.CommandSourceStack);
+    Code:
+       0: aload_0
+       1: iconst_2
+       2: invokevirtual #287                // Method net/minecraft/commands/CommandSourceStack.hasPermission:(I)Z
+       5: ireturn
+
+  static {};
+    Code:
+       0: new           #193                // class com/mojang/brigadier/exceptions/SimpleCommandExceptionType
+       3: dup
+       4: ldc_w         #291                // String commands.damage.invulnerable
+       7: invokestatic  #294                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      10: invokespecial #297                // Method com/mojang/brigadier/exceptions/SimpleCommandExceptionType."<init>":(Lcom/mojang/brigadier/Message;)V
+      13: putstatic     #191                // Field ERROR_INVULNERABLE:Lcom/mojang/brigadier/exceptions/SimpleCommandExceptionType;
+      16: return
+}

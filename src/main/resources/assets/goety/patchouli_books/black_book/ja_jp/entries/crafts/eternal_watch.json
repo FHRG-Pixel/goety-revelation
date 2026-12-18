@@ -1,0 +1,19 @@
+{
+  "name": "Eternal Watch",
+  "icon": "goety_revelation:eternal_watch",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:puzzle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "永遠のアイテムを手に入れた後、あなたはいくつかのテストを行い、その本質を理解しました。そして何度か試行錯誤を繰り返し、ついにその機能を最大限に発揮する方法を習得しました。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:eternal_watch"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:eternal_watch": 1
+  }
+}

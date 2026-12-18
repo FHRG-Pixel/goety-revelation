@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "goety_revelation:item/haunted_whip_hilt"
+                 },
+    "parent":  "minecraft:item/generated"
+}

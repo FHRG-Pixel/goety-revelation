@@ -1,0 +1,2 @@
+/kill @e[type=goety:grave_golem]
+/tp @s 396.5 -60 60.5 -90 0

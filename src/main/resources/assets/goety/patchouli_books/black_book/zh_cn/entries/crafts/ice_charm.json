@@ -1,0 +1,22 @@
+{
+  "name": "至冷晶核",
+  "icon": "goety_revelation:ice_charm",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可笑，可怜。那老东西守了几百年的寒霜之心，终究不过是为他人作嫁衣。隐士一生精雕细琢，温养出这般神物，却至死不舍得解封其中真正的力量。若是他敢捏碎这颗心，整片雪原都将迎来绝对零度的降临，万物湮灭，无一幸免。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可他不敢。他舍不得。于是这一切，便落到了黑魔法使的手里。如今，每一道冰霜之术都将浸透刺骨之寒，被触及的一切生灵，无论血肉还是魂魄都将永远驻足于凝滞之中，去吧，向这个世界展示冰封的王座。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:ice_charm"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:ice_charm": 1
+  }
+}

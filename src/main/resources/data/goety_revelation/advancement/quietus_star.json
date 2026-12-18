@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:nether/summon_wither",
+  "display": {
+    "icon": {
+      "id": "goety_revelation:quietus_star"
+    },
+    "title": {
+      "translate": "advancement.goety_revelation.quietus_star"
+    },
+    "description": {
+      "translate": "advancement.goety_revelation.quietus_star.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "goety_revelation:quietus_star"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "star"
+    ]
+  ]
+}

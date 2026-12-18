@@ -1,0 +1,8 @@
+/execute if entity @e[type=goety:grave_golem,distance=..40] run say A3_GOLEM_ENTITY_OK
+/execute if block 40 -60 60 minecraft:air run say A3_SHADE_CENTER_AIR_OK
+/execute if block 40 -60 62 minecraft:air run say A3_SHADE_FRONT_AIR_OK
+/execute if block 42 -60 60 minecraft:air run say A3_SHADE_RIGHT_AIR_OK
+/execute if block 40 -61 62 goety:dark_dirt run say A3_GRAVESOIL_DARKDIRT_OK
+/execute if block 41 -61 61 minecraft:sand run say A3_SOULSAND_SAND_OK
+/execute if block 40 -60 61 minecraft:air run say A3_SKULLPILE_AIR_OK
+/execute if block 39 -60 63 minecraft:stone_bricks run say A3_BRICKS_KEPT_OK

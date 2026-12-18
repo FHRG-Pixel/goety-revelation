@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "goety_revelation:distinct_items",
+          "required_mod": "goetydelight",
+          "items": [
+            "goetydelight:rejected_dark_meat_soup",
+            "goetydelight:poached_nether_wart_egg",
+            "goetydelight:spider_egg_bubble_tea",
+            "goetydelight:nether_style_fried_egg_sandwich",
+            "goetydelight:cooked_shark_fin",
+            "goetydelight:cooked_bream",
+            "goetydelight:obsidian_thick_soup",
+            "goetydelight:frenzied_fungus_pop_rocks",
+            "goetydelight:poached_spider_egg",
+            "goetydelight:roast_laowang_block",
+            "goetydelight:possible_holy_representative",
+            "goetydelight:boiling_blood_brew"
+          ],
+          "min_count": 1,
+          "max_count": 4
+        }
+      ]
+    }
+  ]
+}

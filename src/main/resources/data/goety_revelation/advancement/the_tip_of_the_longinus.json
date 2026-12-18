@@ -1,0 +1,44 @@
+{
+  "parent": "goety_revelation:apocalyptium_ingot",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tetra"
+    }
+  ],
+  "criteria": {
+    "main": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "goety_revelation:the_tip_of_the_longinus"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.goety_revelation.the_tip_of_the_longinus.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "id": "goety_revelation:the_tip_of_the_longinus"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.goety_revelation.the_tip_of_the_longinus.title"
+    }
+  },
+  "requirements": [
+    [
+      "main"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

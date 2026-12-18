@@ -1,0 +1,3 @@
+/data get entity @s Rotation
+/execute if block 5 202 5 minecraft:air run say L202_AIR
+/execute if block 5 201 5 minecraft:oak_log run say L201_LOG

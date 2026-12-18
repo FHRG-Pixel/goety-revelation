@@ -1,0 +1,7 @@
+{
+  "parent": "builtin/entity",
+  "gui_light": "front",
+  "textures": {
+    "particle": "goety_revelation:item/combat/bow_of_revelation_icon"
+  }
+}

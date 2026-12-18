@@ -1,0 +1,9 @@
+/execute if block 420 -61 60 minecraft:grass_block run say REF_GROUND_GRASS_OK
+/fill 37 -60 57 43 -60 63 minecraft:air
+/fill 38 -61 58 42 -61 62 minecraft:grass_block
+/fill 399 -60 58 412 -57 62 minecraft:air
+/fill 399 -61 58 412 -61 62 minecraft:grass_block
+/item replace entity @s weapon.mainhand with minecraft:air
+/clear @s goety:void_staff
+/clear @s goety:animation_core
+/clear @s goety:tunnel_focus

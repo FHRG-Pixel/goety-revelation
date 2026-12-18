@@ -1,0 +1,7 @@
+{
+  "name": "召唤",
+  "description": "见证真实之路...",
+  "icon": "goety:unholy_blood",
+  "parent": "goety:revelation",
+  "sortnum": 3
+}

@@ -1,0 +1,2 @@
+/data get entity @s SelectedItem
+/fill 30 201 0 38 208 8 minecraft:air replace minecraft:oak_log

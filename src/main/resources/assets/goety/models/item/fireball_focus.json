@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "goety:item/focus/minor_fireball_spell"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "owner_halo_state": 1
+            },
+            "model": "goety:item/fireball_focus_1"
+        }
+    ]
+}

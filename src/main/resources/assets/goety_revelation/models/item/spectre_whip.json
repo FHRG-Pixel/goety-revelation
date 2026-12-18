@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "goety_revelation:item/combat/spectre_whip"
+  }
+}

@@ -1,0 +1,217 @@
+﻿Compiled from "ModuleData.java"
+public class se.mickelus.tetra.module.data.ModuleData {
+  private static final se.mickelus.tetra.module.data.ModuleData defaultValues;
+
+  public java.lang.String[] slots;
+
+  public java.lang.String[] slotSuffixes;
+
+  public net.minecraft.resources.ResourceLocation type;
+
+  public boolean replace;
+
+  public se.mickelus.tetra.module.Priority renderLayer;
+
+  public se.mickelus.tetra.module.Priority namePriority;
+
+  public se.mickelus.tetra.module.Priority prefixPriority;
+
+  public net.minecraft.resources.ResourceLocation tweakKey;
+
+  public boolean perk;
+
+  public net.minecraft.resources.ResourceLocation[] improvements;
+
+  public se.mickelus.tetra.module.data.VariantData[] variants;
+
+  public se.mickelus.tetra.module.data.ModuleData();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: anewarray     #7                  // class java/lang/String
+       9: putfield      #9                  // Field slots:[Ljava/lang/String;
+      12: aload_0
+      13: iconst_0
+      14: anewarray     #7                  // class java/lang/String
+      17: putfield      #15                 // Field slotSuffixes:[Ljava/lang/String;
+      20: aload_0
+      21: iconst_0
+      22: putfield      #18                 // Field replace:Z
+      25: aload_0
+      26: getstatic     #22                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      29: putfield      #28                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+      32: aload_0
+      33: getstatic     #22                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      36: putfield      #31                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+      39: aload_0
+      40: getstatic     #22                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      43: putfield      #34                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+      46: aload_0
+      47: iconst_0
+      48: putfield      #37                 // Field perk:Z
+      51: aload_0
+      52: iconst_0
+      53: anewarray     #40                 // class net/minecraft/resources/ResourceLocation
+      56: putfield      #42                 // Field improvements:[Lnet/minecraft/resources/ResourceLocation;
+      59: aload_0
+      60: iconst_0
+      61: anewarray     #46                 // class se/mickelus/tetra/module/data/VariantData
+      64: putfield      #48                 // Field variants:[Lse/mickelus/tetra/module/data/VariantData;
+      67: return
+
+  public static void copyFields(se.mickelus.tetra.module.data.ModuleData, se.mickelus.tetra.module.data.ModuleData);
+    Code:
+       0: aload_1
+       1: aload_1
+       2: getfield      #9                  // Field slots:[Ljava/lang/String;
+       5: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: getfield      #9                  // Field slots:[Ljava/lang/String;
+      12: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      15: invokestatic  #58                 // InterfaceMethod java/util/stream/Stream.concat:(Ljava/util/stream/Stream;Ljava/util/stream/Stream;)Ljava/util/stream/Stream;
+      18: invokeinterface #64,  1           // InterfaceMethod java/util/stream/Stream.distinct:()Ljava/util/stream/Stream;
+      23: invokedynamic #68,  0             // InvokeDynamic #0:apply:()Ljava/util/function/IntFunction;
+      28: invokeinterface #72,  2           // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      33: checkcast     #76                 // class "[Ljava/lang/String;"
+      36: putfield      #9                  // Field slots:[Ljava/lang/String;
+      39: aload_1
+      40: aload_1
+      41: getfield      #15                 // Field slotSuffixes:[Ljava/lang/String;
+      44: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      47: aload_0
+      48: getfield      #15                 // Field slotSuffixes:[Ljava/lang/String;
+      51: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      54: invokestatic  #58                 // InterfaceMethod java/util/stream/Stream.concat:(Ljava/util/stream/Stream;Ljava/util/stream/Stream;)Ljava/util/stream/Stream;
+      57: invokeinterface #64,  1           // InterfaceMethod java/util/stream/Stream.distinct:()Ljava/util/stream/Stream;
+      62: invokedynamic #77,  0             // InvokeDynamic #1:apply:()Ljava/util/function/IntFunction;
+      67: invokeinterface #72,  2           // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      72: checkcast     #76                 // class "[Ljava/lang/String;"
+      75: putfield      #15                 // Field slotSuffixes:[Ljava/lang/String;
+      78: aload_0
+      79: getfield      #78                 // Field type:Lnet/minecraft/resources/ResourceLocation;
+      82: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+      85: getfield      #78                 // Field type:Lnet/minecraft/resources/ResourceLocation;
+      88: if_acmpeq     99
+      91: aload_1
+      92: aload_0
+      93: getfield      #78                 // Field type:Lnet/minecraft/resources/ResourceLocation;
+      96: putfield      #78                 // Field type:Lnet/minecraft/resources/ResourceLocation;
+      99: aload_0
+     100: getfield      #86                 // Field tweakKey:Lnet/minecraft/resources/ResourceLocation;
+     103: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+     106: getfield      #86                 // Field tweakKey:Lnet/minecraft/resources/ResourceLocation;
+     109: invokestatic  #89                 // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     112: ifne          123
+     115: aload_1
+     116: aload_0
+     117: getfield      #86                 // Field tweakKey:Lnet/minecraft/resources/ResourceLocation;
+     120: putfield      #86                 // Field tweakKey:Lnet/minecraft/resources/ResourceLocation;
+     123: aload_0
+     124: getfield      #28                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+     127: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+     130: getfield      #28                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+     133: if_acmpeq     144
+     136: aload_1
+     137: aload_0
+     138: getfield      #28                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+     141: putfield      #28                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+     144: aload_0
+     145: getfield      #31                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+     148: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+     151: getfield      #31                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+     154: if_acmpeq     165
+     157: aload_1
+     158: aload_0
+     159: getfield      #31                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+     162: putfield      #31                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+     165: aload_0
+     166: getfield      #34                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+     169: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+     172: getfield      #34                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+     175: if_acmpeq     186
+     178: aload_1
+     179: aload_0
+     180: getfield      #34                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+     183: putfield      #34                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+     186: aload_0
+     187: getfield      #37                 // Field perk:Z
+     190: getstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+     193: getfield      #37                 // Field perk:Z
+     196: if_icmpeq     207
+     199: aload_1
+     200: aload_0
+     201: getfield      #37                 // Field perk:Z
+     204: putfield      #37                 // Field perk:Z
+     207: aload_1
+     208: aload_1
+     209: getfield      #42                 // Field improvements:[Lnet/minecraft/resources/ResourceLocation;
+     212: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+     215: aload_0
+     216: getfield      #42                 // Field improvements:[Lnet/minecraft/resources/ResourceLocation;
+     219: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+     222: invokestatic  #58                 // InterfaceMethod java/util/stream/Stream.concat:(Ljava/util/stream/Stream;Ljava/util/stream/Stream;)Ljava/util/stream/Stream;
+     225: invokeinterface #64,  1           // InterfaceMethod java/util/stream/Stream.distinct:()Ljava/util/stream/Stream;
+     230: invokedynamic #95,  0             // InvokeDynamic #2:apply:()Ljava/util/function/IntFunction;
+     235: invokeinterface #72,  2           // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+     240: checkcast     #96                 // class "[Lnet/minecraft/resources/ResourceLocation;"
+     243: putfield      #42                 // Field improvements:[Lnet/minecraft/resources/ResourceLocation;
+     246: aload_1
+     247: aload_1
+     248: getfield      #48                 // Field variants:[Lse/mickelus/tetra/module/data/VariantData;
+     251: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+     254: aload_0
+     255: getfield      #48                 // Field variants:[Lse/mickelus/tetra/module/data/VariantData;
+     258: invokestatic  #52                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+     261: invokestatic  #58                 // InterfaceMethod java/util/stream/Stream.concat:(Ljava/util/stream/Stream;Ljava/util/stream/Stream;)Ljava/util/stream/Stream;
+     264: invokedynamic #97,  0             // InvokeDynamic #3:apply:()Ljava/util/function/IntFunction;
+     269: invokeinterface #72,  2           // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+     274: checkcast     #98                 // class "[Lse/mickelus/tetra/module/data/VariantData;"
+     277: putfield      #48                 // Field variants:[Lse/mickelus/tetra/module/data/VariantData;
+     280: return
+
+  public se.mickelus.tetra.module.data.ModuleData shallowCopy();
+    Code:
+       0: new           #10                 // class se/mickelus/tetra/module/data/ModuleData
+       3: dup
+       4: invokespecial #99                 // Method "<init>":()V
+       7: astore_1
+       8: aload_0
+       9: aload_1
+      10: invokestatic  #100                // Method copyFields:(Lse/mickelus/tetra/module/data/ModuleData;Lse/mickelus/tetra/module/data/ModuleData;)V
+      13: aload_1
+      14: areturn
+
+  private static se.mickelus.tetra.module.data.VariantData[] lambda$copyFields$3(int);
+    Code:
+       0: iload_0
+       1: anewarray     #46                 // class se/mickelus/tetra/module/data/VariantData
+       4: areturn
+
+  private static net.minecraft.resources.ResourceLocation[] lambda$copyFields$2(int);
+    Code:
+       0: iload_0
+       1: anewarray     #40                 // class net/minecraft/resources/ResourceLocation
+       4: areturn
+
+  private static java.lang.String[] lambda$copyFields$1(int);
+    Code:
+       0: iload_0
+       1: anewarray     #7                  // class java/lang/String
+       4: areturn
+
+  private static java.lang.String[] lambda$copyFields$0(int);
+    Code:
+       0: iload_0
+       1: anewarray     #7                  // class java/lang/String
+       4: areturn
+
+  static {};
+    Code:
+       0: new           #10                 // class se/mickelus/tetra/module/data/ModuleData
+       3: dup
+       4: invokespecial #99                 // Method "<init>":()V
+       7: putstatic     #82                 // Field defaultValues:Lse/mickelus/tetra/module/data/ModuleData;
+      10: return
+}

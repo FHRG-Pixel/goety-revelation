@@ -1,0 +1,35 @@
+{
+  "name": "破碎之环",
+  "icon": "goety_revelation:broken_halo",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "下界使徒崩毁之际，总会弥散出一股诡谲的能量波动，这让身为黑魔法使的你经常感到好奇，你时常在想能不能捕获那个奇怪的波动。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也曾开展诸多尝试，像是仿造那些黑暗使者的服饰，然而你深知，这不过是虚妄之力衍生出的伪物罢了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "直至重建死灵的终极艺术之后，你才洞悉那波动的本质，并且意外发觉了一条被隐匿的升格秘径，那是源自下界的登神之艺——拥抱毁灭，从而攫取狱界的伟力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "为了引起神明的注视，你必须得到来自它的些许造物，而使徒败退时，那光环通常会被神明收回。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "但经过反复试验，你最终寻觅到一种捕获神性的手段，尽管这方法并不尽善尽美。那些神性会因使徒的毁灭而消散，但仅仅这些，于你而言，已足以达成心中所愿。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:broken_halo"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:broken_halo": 1
+  }
+}

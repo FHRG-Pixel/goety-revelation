@@ -1,0 +1,39 @@
+{
+  "parent": "goety_revelation:find_the_frostyard",
+  "display": {
+    "icon": {
+      "id": "goety_revelation:ice_heart"
+    },
+    "title": {
+      "translate": "advancements.goety_revelation.kill_ice_hermit.title"
+    },
+    "description": {
+      "translate": "advancements.goety_revelation.kill_ice_hermit.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "kill_ice_hermit": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "goety_revelation:ice_hermit"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kill_ice_hermit"
+    ]
+  ]
+}

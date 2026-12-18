@@ -1,0 +1,19 @@
+{
+  "name": "赎罪券",
+  "icon": "goety_revelation:atonement_voucher",
+  "category": "goety:revelation/crafts",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "若你诚心悔过...天启的阴影将不再会笼罩于你。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:atonement_voucher"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:atonement_voucher": 1
+  }
+}

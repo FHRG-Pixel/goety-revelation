@@ -1,0 +1,9 @@
+/effect give @s minecraft:slow_falling 120 0
+/effect give @s minecraft:instant_health 1 15
+/item replace entity @s armor.head with minecraft:air
+/item replace entity @s armor.chest with minecraft:air
+/item replace entity @s armor.legs with minecraft:air
+/item replace entity @s armor.feet with minecraft:air
+/data get entity @s Health
+/damage @s 1000 minecraft:mob_attack
+/data get entity @s Health

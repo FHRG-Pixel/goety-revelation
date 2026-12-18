@@ -1,0 +1,3 @@
+/data merge entity @e[tag=t1,limit=1] {Health:1000f}
+/data merge entity @e[tag=t2,limit=1] {Health:1000f}
+/data merge entity @e[tag=t3,limit=1] {Health:1000f}

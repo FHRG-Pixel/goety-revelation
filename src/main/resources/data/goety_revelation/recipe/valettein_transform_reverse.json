@@ -1,0 +1,9 @@
+{
+  "type": "goety_revelation:equipment_appearance",
+  "id": "goety_revelation:valettein_transform_reverse",
+  "ingredient": {
+    "item": "goety_revelation:valettein"
+  },
+  "transformed": false,
+  "cookingTime": 60
+}

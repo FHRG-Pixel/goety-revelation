@@ -1,0 +1,3 @@
+/data get entity @s SelectedItem
+/execute if block 10 203 5 minecraft:oak_log run say P203_LOG
+/execute if block 10 202 5 minecraft:oak_log run say P202_LOG

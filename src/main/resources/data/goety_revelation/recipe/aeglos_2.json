@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tetra"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enigmaticlegacyplus"
+    }
+  ],
+  "pattern": [
+    "RRR",
+    "RXR",
+    "RBR"
+  ],
+  "key": {
+    "X": {
+      "item": "goety_revelation:the_tip_of_the_longinus"
+    },
+    "B": {
+      "item": "enigmaticlegacyplus:cosmic_heart"
+    },
+    "R": {
+      "item": "enigmaticlegacyplus:astral_dust"
+    }
+  },
+  "result": {
+    "id": "goety_revelation:the_tip_of_the_aeglos"
+  }
+}

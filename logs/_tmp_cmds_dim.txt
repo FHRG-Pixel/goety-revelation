@@ -1,0 +1,2 @@
+/execute in minecraft:the_nether run tp @s 0 100 0
+/execute in minecraft:overworld run tp @s 50 -59 50 0 0

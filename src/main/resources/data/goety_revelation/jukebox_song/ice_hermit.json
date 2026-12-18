@@ -1,0 +1,8 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.goety_revelation.ice_hermit"
+  },
+  "length_in_seconds": 100.0,
+  "sound_event": "goety_revelation:ice_hermit_theme"
+}

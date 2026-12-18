@@ -1,0 +1,5 @@
+/gamemode creative
+/item replace entity @s armor.head with goety_revelation:apocalyptium_helmet
+/item replace entity @s armor.chest with goety_revelation:apocalyptium_chestplate
+/item replace entity @s armor.legs with goety_revelation:apocalyptium_leggings
+/item replace entity @s armor.feet with goety_revelation:apocalyptium_boots

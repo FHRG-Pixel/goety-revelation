@@ -1,0 +1,47 @@
+{
+  "name": "蜘蛛套装",
+  "icon": "goety_revelation:spider_helmet",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/craft_black_iron_armor",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蜘蛛是一些很可怕的东西，但是我们可以从蜘蛛身上学到很多东西因此你专门制作了一套护甲，这可以让你变得更像是...蜘蛛？!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜘蛛靴子拥有防摔伤能力，而头盔可以让你在黑夜中也可以看清万物。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "当你凑齐了蜘蛛套装之后，你就可以攀爬墙壁，并且还会用蜘蛛网困住胆敢近身伤害你的生物，甚至于你可以在你伤害其他生物的时候治疗自己..."
+    },
+	{
+      "type": "patchouli:text",
+      "text": "它和蜘蛛鞭也有着很强的协同作用......"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:spider_helmet": 2,
+    "goety_revelation:spider_chestplate": 3,
+    "goety_revelation:spider_leggings": 4,
+    "goety_revelation:spider_boots": 5
+  }
+}

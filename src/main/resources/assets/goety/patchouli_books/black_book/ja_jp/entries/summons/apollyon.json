@@ -1,0 +1,58 @@
+{
+  "name": "The Lord of Apocalypse.",
+  "icon": "goety_revelation:ascension_halo",
+  "category": "goety:revelation/summons",
+  "advancement": "goety_revelation:broken",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "禁書を解読する過程で、かつて下界の冥界宗派が、野心的な野望を抱いて、その世界の全力を尽くして昇天の試みを実行したことが分かりました。その規模は壮大で、誇張しすぎたと言えるほどでした。しかし、結果は明らかに失敗でした。今ではその場所は破滅の空気に満ちた不毛の地と化して久しく、足を踏み入れる者はほとんどいません。しかし、禁書のページを開く勇気のあるあなたのような魔術師は、この破壊的な力を必ず欲しがるでしょう。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "壊れた光輪を手に入れた後、あなたは冥界宗の長、底なし沼の王アバドンを訪ね、彼にあなたの意志を認めさせて第13使徒になるために彼に挑戦する自信があります。しかし、この試練の道は決して平坦ではなく、非常にまれで激しい戦いになるでしょう。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety_revelation:textures/ui/overworld_apollyon.png"],
+      "border": true,
+      "text": "An archival picture regarding Apollyon."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "次元の壁によって制限された彼の神の力は、ほんの少しだけ浸透してメインワールドの使徒に降り立ち、彼の意志を表す化身となり、あなたのために選ばれし者のための試練を開始します。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "この戦いは、通常の使徒の戦いと類似点があるが、冥界主教の力がほんの少しでも浸透すれば、戦いは非凡なものとなるだろう。その純粋な破壊の力は、使徒を恐ろしいレベルまで強化するだろう。したがって、十分な準備ができていないのであれば、軽率にこの試練を始めてはならない。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_revelation:ascension_halo",
+      "text": "この試練で彼の化身を倒すことができれば、真の昇格の力を得て、真の使徒に昇格することができます。"
+    },
+ 	{
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_apollyon2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_apollyon"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "選ばれし者のために冥界でこの試練を行ってはなりません。なぜなら、地上の次元障壁の保護がなければ、真の悪意を経験することになるからです。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety_revelation:textures/ui/nether_apollyon.png"],
+      "border": true,
+      "text": "A sighting report submitted by XinHai307."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_revelation:revelation",
+      "text": "しかし、この痛みと苦しみに耐えることができれば、思いがけない報酬が得られるでしょう..."
+    }
+  ]
+}

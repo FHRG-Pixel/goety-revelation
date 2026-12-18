@@ -1,0 +1,19 @@
+{
+  "name": "召唤尸鬼",
+  "icon": "goety:shadow_essence",
+  "category": "goety:revelation/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你早该明白，那些神出鬼没的黑色亡灵从来不会在你握紧刀锋时现身。等待它们，就像在暴风雪中守候一朵不会绽放的花，作为一名黑魔法使，你的时间不该被如此虚掷。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "既然高悬的月亮寻不到它们的踪迹，那就转向更古老的坟墓。墓穴的石砖浸透了同源的死寂，只需一个恰当的仪式，你便能从沉眠之地唤出初生的尸鬼，它们不仅孱弱至极，还为你省去了无尽的等待。当你能从土壤中复现亡魂，又何必执著于追逐那些善变的影子？"
+    },
+ 	{
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_wight"
+    }
+  ]
+}

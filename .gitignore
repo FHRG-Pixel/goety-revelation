@@ -1,0 +1,51 @@
+# 本仓库 = 模组源码工程（src / gradle 构建配置 / 资源） + 工作记录与测试数据（docs / compare / screenshots / logs）。
+# 下列规则为“未提交内容”的书面说明与兜底排除；路径以原项目根目录
+# C:\Users\1\Documents\Goety-Revelation\ 为基准。
+
+# ---- 构建产物与缓存 ----
+/build/
+/out/
+/.gradle/
+/.idea/
+/.vscode/
+/run/
+/run2/
+
+# ---- 二进制依赖（含 gradle wrapper 的 gradle-wrapper.jar，按约定不提交） ----
+*.jar
+*.class
+*.zip
+*.rar
+*.7z
+/libs/
+/jars/
+/tools/
+/_tools/
+
+# ---- 反编译 / 解包 / 临时取证目录（仅存在于本地原项目树） ----
+/_decompiled/
+/_orig_extract/
+/_jarverify/
+/_modelaudit/
+/_tmp_*/
+/_probe_scroll/
+/.screenshots/
+
+# ---- 原项目根目录下的世界存档（仓库内保留截图与日志，不保留存档） ----
+/*.mca
+/*.dat
+/*.nbt
+/*.bak
+
+# ---- 单文件 > 50 MB 的显式排除项（本地留存，体积见 README 第五节） ----
+_compare/archive_20261114_batch2.zip
+_compare/archive_20261114_batch2_v1.zip
+_compare/archive_20261114_survival_batch1.zip
+_compare/goety-2.5.61.0.jar
+_compare/instance_mods_backup_20261130/goety-3.2.1-1.21.1.jar
+_tools/openjdk21.zip
+_tools/jdk21/jdk-21.0.2/lib/modules
+tools/jdk-21.0.13+9/lib/modules
+tools/jdk-21.0.13+9/lib/src.zip
+tools/jdk-25.0.4.1+1/lib/modules
+tools/jdk-25.0.4.1+1/lib/src.zip

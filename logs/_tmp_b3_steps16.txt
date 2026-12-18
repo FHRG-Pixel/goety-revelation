@@ -1,0 +1,1 @@
+cmd:/gamemode survival|cmd:/tp @s ~ ~ ~ 0 -90|cmd:/attribute @s minecraft:generic.max_health get|cmd:/item replace entity @s weapon.mainhand with goety_revelation:the_needle[minecraft:custom_data={isRealNeedle:true}]|cmd:/data get entity @s SelectedItem|shot:v1_item.png

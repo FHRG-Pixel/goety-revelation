@@ -1,0 +1,7 @@
+{
+  "name": "Summons",
+  "description": "神に会うための道...",
+  "icon": "goety:unholy_blood",
+  "parent": "goety:revelation",
+  "sortnum": 3
+}

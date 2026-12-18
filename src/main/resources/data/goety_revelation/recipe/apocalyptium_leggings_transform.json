@@ -1,0 +1,9 @@
+{
+  "type": "goety_revelation:equipment_appearance",
+  "id": "goety_revelation:apocalyptium_leggings_transform",
+  "ingredient": {
+    "item": "goety_revelation:apocalyptium_leggings"
+  },
+  "transformed": true,
+  "cookingTime": 60
+}

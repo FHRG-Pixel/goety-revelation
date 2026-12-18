@@ -1,0 +1,41 @@
+{
+  "key": "socket_gr_void_shard",
+  "hidden": false,
+  "category": "socket",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": -20.0,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 40,
+  "toolLevel": 0,
+  "toolEfficiency": 7.0,
+  "effects": {
+    "unbreaking": -1,
+    "goety_revelation.void_echo": [1, 30.0]
+  },
+  "attributes": {
+    "goety_revelation:void_power": 1,
+    "*generic.attack_damage": 0.05
+  },
+  "tints": {
+    "glyph": "8823b0",
+    "texture": "541680"
+  },
+  "textures": [
+    "perk_glow_0"
+  ],
+  "experienceCost": 10,
+  "material": {
+    "items": [
+      "goety:void_shard"
+    ]
+  },
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goetyrevelation"
+    }
+  ]
+}

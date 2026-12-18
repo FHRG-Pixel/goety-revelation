@@ -1,0 +1,19 @@
+{
+    "type":  "goety:brazier",
+    "soulCost":  13500,
+    "ingredients":  [
+                        {
+                            "item":  "goety:night_beacon"
+                        },
+                        {
+                            "item":  "minecraft:sculk_catalyst"
+                        },
+                        {
+                            "item":  "goety:cursed_metal_block"
+                        }
+                    ],
+    "result":  {
+                   "count":  3,
+                   "id":  "goety:dark_metal_block"
+               }
+}

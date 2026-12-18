@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "goety_revelation:item/ascension_hard_candy"
+                 },
+    "parent":  "minecraft:item/generated"
+}

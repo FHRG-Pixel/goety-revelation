@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "goety_revelation:apocalyptium_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "goety:fell_blade"
+  },
+  "addition": {
+    "item": "goety_revelation:apocalyptium_ingot"
+  },
+  "result": {
+    "id": "goety_revelation:valettein",
+    "count": 1
+  }
+}

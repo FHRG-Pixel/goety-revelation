@@ -1,0 +1,1 @@
+cmd:/gamemode creative|cmd:/give Dev goety_revelation:gold_feather|cmd:/attribute Dev minecraft:generic.movement_speed get|shot:gf_base.png|key:45|sleep:800|shot:gf_inv.png

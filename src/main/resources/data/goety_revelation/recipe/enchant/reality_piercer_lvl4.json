@@ -1,0 +1,45 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:enchant",
+  "activation_item": {
+    "type": "neoforge:components",
+    "items": [
+      "minecraft:enchanted_book"
+    ],
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "goety_revelation:reality_piercer": 3
+        }
+      }
+    }
+  },
+  "craftType": "magic",
+  "soulCost": 150,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:refuse_bottle"
+    },
+    {
+      "item": "goety:shadow_essence"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "goety:forbidden_piece"
+    },
+    {
+      "item": "minecraft:feather"
+    }
+  ],
+  "enchantment": "goety_revelation:reality_piercer",
+  "xpLevelCost": 10,
+  "result": {
+    "id": "minecraft:enchanted_book"
+  }
+}

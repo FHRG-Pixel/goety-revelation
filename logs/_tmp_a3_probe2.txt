@@ -1,0 +1,5 @@
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety:grave_soil
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety:skull_pile
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety:dark_metal_block
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety_revelation:runestone_engraved_table
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety:shade_stone

@@ -1,0 +1,30 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety_revelation:spectre_helmet"
+  },
+  "craftType":  "master_forge",
+  "soulCost": 25,
+  "duration": 30,
+  "ingredients": [
+    { "item": "minecraft:sculk_shrieker" },
+    { "item": "goety:hunger_core" },
+    { "item": "goety:spirit_fabric" },
+    { "item": "goety:spirit_fabric" },
+    { "item": "goety:dark_ingot" },
+    { "item": "goety:dark_ingot" }
+  ],
+  "result": {
+    "id": "goety_revelation:spectre_darkmage_helmet"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "irons_spellbooks"
+      }
+    }
+  ]
+}

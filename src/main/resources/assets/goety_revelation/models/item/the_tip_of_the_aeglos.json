@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "goety_revelation:item/the_tip_of_the_aeglos"
+                 },
+    "parent":  "minecraft:item/generated"
+}

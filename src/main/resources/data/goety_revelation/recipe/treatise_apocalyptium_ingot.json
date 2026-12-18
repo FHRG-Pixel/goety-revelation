@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tetra"
+    }
+  ],
+  "ingredients": [
+    {
+      "type": "tetra:scroll",
+      "key": "metal_expertise",
+      "schematics": [
+        ""
+      ],
+      "intricate": false,
+      "material": 0,
+      "ribbon": "ffffff"
+    },
+    {
+      "item": "goety_revelation:apocalyptium_ingot"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:legacy_tag": {
+        "BlockEntityTag": {
+          "data": [
+            {
+              "key": "apocalyptium_ingot_expertise",
+              "effects": [
+                "tetra:apocalyptium_ingot_expertise"
+              ],
+              "intricate": false,
+              "material": 0,
+              "ribbon": "ffffff",
+              "glyphs": [
+                4,
+                6,
+                6,
+                5
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

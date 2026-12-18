@@ -1,0 +1,1 @@
+cmd:/attribute @s goety_revelation:armor_penetration modifier value get goety_revelation:needle_armor_penetration|shot:m1.png|cmd:/attribute @s goety_revelation:armor_penetration modifier remove goety_revelation:needle_armor_penetration|shot:m2.png|cmd:/attribute @s goety_revelation:armor_penetration get|shot:m3.png

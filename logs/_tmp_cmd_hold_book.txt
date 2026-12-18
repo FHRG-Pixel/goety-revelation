@@ -1,0 +1,1 @@
+/item replace entity @s hotbar.0 with patchouli:guide_book[patchouli:book="goety:black_book"]

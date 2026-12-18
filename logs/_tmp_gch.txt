@@ -1,0 +1,730 @@
+﻿Compiled from "GenerationChunkHolder.java"
+public abstract class net.minecraft.server.level.GenerationChunkHolder {
+  private static final java.util.List<net.minecraft.world.level.chunk.status.ChunkStatus> CHUNK_STATUSES;
+
+  private static final net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess> NOT_DONE_YET;
+
+  public static final net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess> UNLOADED_CHUNK;
+
+  public static final java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>> UNLOADED_CHUNK_FUTURE;
+
+  protected final net.minecraft.world.level.ChunkPos pos;
+
+  private volatile net.minecraft.world.level.chunk.status.ChunkStatus highestAllowedStatus;
+
+  private final java.util.concurrent.atomic.AtomicReference<net.minecraft.world.level.chunk.status.ChunkStatus> startedWork;
+
+  private final java.util.concurrent.atomic.AtomicReferenceArray<java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>>> futures;
+
+  private final java.util.concurrent.atomic.AtomicReference<net.minecraft.server.level.ChunkGenerationTask> task;
+
+  private final java.util.concurrent.atomic.AtomicInteger generationRefCount;
+
+  public net.minecraft.world.level.chunk.LevelChunk currentlyLoading;
+
+  public net.minecraft.server.level.GenerationChunkHolder(net.minecraft.world.level.ChunkPos);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #7                  // class java/util/concurrent/atomic/AtomicReference
+       8: dup
+       9: invokespecial #9                  // Method java/util/concurrent/atomic/AtomicReference."<init>":()V
+      12: putfield      #10                 // Field startedWork:Ljava/util/concurrent/atomic/AtomicReference;
+      15: aload_0
+      16: new           #16                 // class java/util/concurrent/atomic/AtomicReferenceArray
+      19: dup
+      20: getstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+      23: invokeinterface #22,  1           // InterfaceMethod java/util/List.size:()I
+      28: invokespecial #28                 // Method java/util/concurrent/atomic/AtomicReferenceArray."<init>":(I)V
+      31: putfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      34: aload_0
+      35: new           #7                  // class java/util/concurrent/atomic/AtomicReference
+      38: dup
+      39: invokespecial #9                  // Method java/util/concurrent/atomic/AtomicReference."<init>":()V
+      42: putfield      #35                 // Field task:Ljava/util/concurrent/atomic/AtomicReference;
+      45: aload_0
+      46: new           #38                 // class java/util/concurrent/atomic/AtomicInteger
+      49: dup
+      50: invokespecial #40                 // Method java/util/concurrent/atomic/AtomicInteger."<init>":()V
+      53: putfield      #41                 // Field generationRefCount:Ljava/util/concurrent/atomic/AtomicInteger;
+      56: aload_0
+      57: aload_1
+      58: putfield      #45                 // Field pos:Lnet/minecraft/world/level/ChunkPos;
+      61: return
+
+  public java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>> scheduleChunkGenerationTask(net.minecraft.world.level.chunk.status.ChunkStatus, net.minecraft.server.level.ChunkMap);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #49                 // Method isStatusDisallowed:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+       5: ifeq          12
+       8: getstatic     #53                 // Field UNLOADED_CHUNK_FUTURE:Ljava/util/concurrent/CompletableFuture;
+      11: areturn
+      12: aload_0
+      13: aload_1
+      14: invokevirtual #57                 // Method getOrCreateFuture:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Ljava/util/concurrent/CompletableFuture;
+      17: astore_3
+      18: aload_3
+      19: invokevirtual #61                 // Method java/util/concurrent/CompletableFuture.isDone:()Z
+      22: ifeq          27
+      25: aload_3
+      26: areturn
+      27: aload_0
+      28: getfield      #35                 // Field task:Ljava/util/concurrent/atomic/AtomicReference;
+      31: invokevirtual #67                 // Method java/util/concurrent/atomic/AtomicReference.get:()Ljava/lang/Object;
+      34: checkcast     #71                 // class net/minecraft/server/level/ChunkGenerationTask
+      37: astore        4
+      39: aload         4
+      41: ifnull        56
+      44: aload_1
+      45: aload         4
+      47: getfield      #73                 // Field net/minecraft/server/level/ChunkGenerationTask.targetStatus:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      50: invokevirtual #77                 // Method net/minecraft/world/level/chunk/status/ChunkStatus.isAfter:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      53: ifeq          62
+      56: aload_0
+      57: aload_2
+      58: aload_1
+      59: invokevirtual #82                 // Method rescheduleChunkTask:(Lnet/minecraft/server/level/ChunkMap;Lnet/minecraft/world/level/chunk/status/ChunkStatus;)V
+      62: aload_3
+      63: areturn
+
+  java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>> applyStep(net.minecraft.world.level.chunk.status.ChunkStep, net.minecraft.server.level.GeneratingChunkMap, net.minecraft.util.StaticCache2D<net.minecraft.server.level.GenerationChunkHolder>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #86                 // Method net/minecraft/world/level/chunk/status/ChunkStep.targetStatus:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+       5: invokevirtual #49                 // Method isStatusDisallowed:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+       8: ifeq          15
+      11: getstatic     #53                 // Field UNLOADED_CHUNK_FUTURE:Ljava/util/concurrent/CompletableFuture;
+      14: areturn
+      15: aload_0
+      16: aload_1
+      17: invokevirtual #86                 // Method net/minecraft/world/level/chunk/status/ChunkStep.targetStatus:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      20: invokevirtual #91                 // Method acquireStatusBump:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      23: ifeq          48
+      26: aload_2
+      27: aload_0
+      28: aload_1
+      29: aload_3
+      30: invokeinterface #94,  4           // InterfaceMethod net/minecraft/server/level/GeneratingChunkMap.applyStep:(Lnet/minecraft/server/level/GenerationChunkHolder;Lnet/minecraft/world/level/chunk/status/ChunkStep;Lnet/minecraft/util/StaticCache2D;)Ljava/util/concurrent/CompletableFuture;
+      35: aload_0
+      36: aload_1
+      37: invokedynamic #100,  0            // InvokeDynamic #0:apply:(Lnet/minecraft/server/level/GenerationChunkHolder;Lnet/minecraft/world/level/chunk/status/ChunkStep;)Ljava/util/function/BiFunction;
+      42: invokevirtual #104                // Method java/util/concurrent/CompletableFuture.handle:(Ljava/util/function/BiFunction;)Ljava/util/concurrent/CompletableFuture;
+      45: goto          56
+      48: aload_0
+      49: aload_1
+      50: invokevirtual #86                 // Method net/minecraft/world/level/chunk/status/ChunkStep.targetStatus:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      53: invokevirtual #57                 // Method getOrCreateFuture:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Ljava/util/concurrent/CompletableFuture;
+      56: areturn
+
+  protected void updateHighestAllowedStatus(net.minecraft.server.level.ChunkMap);
+    Code:
+       0: aload_0
+       1: getfield      #108                // Field highestAllowedStatus:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+       4: astore_2
+       5: aload_0
+       6: invokevirtual #111                // Method getTicketLevel:()I
+       9: invokestatic  #114                // Method net/minecraft/server/level/ChunkLevel.generationStatus:(I)Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      12: astore_3
+      13: aload_0
+      14: aload_3
+      15: putfield      #108                // Field highestAllowedStatus:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      18: aload_2
+      19: ifnull        38
+      22: aload_3
+      23: ifnull        34
+      26: aload_3
+      27: aload_2
+      28: invokevirtual #120                // Method net/minecraft/world/level/chunk/status/ChunkStatus.isBefore:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      31: ifeq          38
+      34: iconst_1
+      35: goto          39
+      38: iconst_0
+      39: istore        4
+      41: iload         4
+      43: ifeq          72
+      46: aload_0
+      47: aload_3
+      48: aload_2
+      49: invokevirtual #123                // Method failAndClearPendingFuturesBetween:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;Lnet/minecraft/world/level/chunk/status/ChunkStatus;)V
+      52: aload_0
+      53: getfield      #35                 // Field task:Ljava/util/concurrent/atomic/AtomicReference;
+      56: invokevirtual #67                 // Method java/util/concurrent/atomic/AtomicReference.get:()Ljava/lang/Object;
+      59: ifnull        72
+      62: aload_0
+      63: aload_1
+      64: aload_0
+      65: aload_3
+      66: invokevirtual #127                // Method findHighestStatusWithPendingFuture:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      69: invokevirtual #82                 // Method rescheduleChunkTask:(Lnet/minecraft/server/level/ChunkMap;Lnet/minecraft/world/level/chunk/status/ChunkStatus;)V
+      72: return
+
+  public void replaceProtoChunk(net.minecraft.world.level.chunk.ImposterProtoChunk);
+    Code:
+       0: aload_1
+       1: invokestatic  #131                // InterfaceMethod net/minecraft/server/level/ChunkResult.of:(Ljava/lang/Object;)Lnet/minecraft/server/level/ChunkResult;
+       4: invokestatic  #137                // Method java/util/concurrent/CompletableFuture.completedFuture:(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+       7: astore_2
+       8: iconst_0
+       9: istore_3
+      10: iload_3
+      11: aload_0
+      12: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      15: invokevirtual #141                // Method java/util/concurrent/atomic/AtomicReferenceArray.length:()I
+      18: iconst_1
+      19: isub
+      20: if_icmpge     120
+      23: aload_0
+      24: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      27: iload_3
+      28: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      31: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      34: astore        4
+      36: aload         4
+      38: invokestatic  #147                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      41: pop
+      42: aload         4
+      44: getstatic     #153                // Field NOT_DONE_YET:Lnet/minecraft/server/level/ChunkResult;
+      47: invokevirtual #157                // Method java/util/concurrent/CompletableFuture.getNow:(Ljava/lang/Object;)Ljava/lang/Object;
+      50: checkcast     #132                // class net/minecraft/server/level/ChunkResult
+      53: aconst_null
+      54: invokeinterface #160,  2          // InterfaceMethod net/minecraft/server/level/ChunkResult.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      59: checkcast     #163                // class net/minecraft/world/level/chunk/ChunkAccess
+      62: astore        5
+      64: aload         5
+      66: instanceof    #165                // class net/minecraft/world/level/chunk/ProtoChunk
+      69: ifne          90
+      72: new           #167                // class java/lang/IllegalStateException
+      75: dup
+      76: aload         5
+      78: invokestatic  #169                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      81: invokedynamic #175,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      86: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      89: athrow
+      90: aload_0
+      91: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      94: iload_3
+      95: aload         4
+      97: aload_2
+      98: invokevirtual #182                // Method java/util/concurrent/atomic/AtomicReferenceArray.compareAndSet:(ILjava/lang/Object;Ljava/lang/Object;)Z
+     101: ifne          114
+     104: new           #167                // class java/lang/IllegalStateException
+     107: dup
+     108: ldc           #186                // String Future changed by other thread while trying to replace it
+     110: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     113: athrow
+     114: iinc          3, 1
+     117: goto          10
+     120: return
+
+  void removeTask(net.minecraft.server.level.ChunkGenerationTask);
+    Code:
+       0: aload_0
+       1: getfield      #35                 // Field task:Ljava/util/concurrent/atomic/AtomicReference;
+       4: aload_1
+       5: aconst_null
+       6: invokevirtual #188                // Method java/util/concurrent/atomic/AtomicReference.compareAndSet:(Ljava/lang/Object;Ljava/lang/Object;)Z
+       9: pop
+      10: return
+
+  private void rescheduleChunkTask(net.minecraft.server.level.ChunkMap, net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_2
+       1: ifnull        17
+       4: aload_1
+       5: aload_2
+       6: aload_0
+       7: invokevirtual #191                // Method getPos:()Lnet/minecraft/world/level/ChunkPos;
+      10: invokevirtual #195                // Method net/minecraft/server/level/ChunkMap.scheduleGenerationTask:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;Lnet/minecraft/world/level/ChunkPos;)Lnet/minecraft/server/level/ChunkGenerationTask;
+      13: astore_3
+      14: goto          19
+      17: aconst_null
+      18: astore_3
+      19: aload_0
+      20: getfield      #35                 // Field task:Ljava/util/concurrent/atomic/AtomicReference;
+      23: aload_3
+      24: invokevirtual #201                // Method java/util/concurrent/atomic/AtomicReference.getAndSet:(Ljava/lang/Object;)Ljava/lang/Object;
+      27: checkcast     #71                 // class net/minecraft/server/level/ChunkGenerationTask
+      30: astore        4
+      32: aload         4
+      34: ifnull        42
+      37: aload         4
+      39: invokevirtual #204                // Method net/minecraft/server/level/ChunkGenerationTask.markForCancellation:()V
+      42: return
+
+  private java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>> getOrCreateFuture(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #49                 // Method isStatusDisallowed:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+       5: ifeq          12
+       8: getstatic     #53                 // Field UNLOADED_CHUNK_FUTURE:Ljava/util/concurrent/CompletableFuture;
+      11: areturn
+      12: aload_1
+      13: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+      16: istore_2
+      17: aload_0
+      18: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      21: iload_2
+      22: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      25: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      28: astore_3
+      29: aload_3
+      30: ifnonnull     86
+      33: new           #62                 // class java/util/concurrent/CompletableFuture
+      36: dup
+      37: invokespecial #210                // Method java/util/concurrent/CompletableFuture."<init>":()V
+      40: astore        4
+      42: aload_0
+      43: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      46: iload_2
+      47: aconst_null
+      48: aload         4
+      50: invokevirtual #211                // Method java/util/concurrent/atomic/AtomicReferenceArray.compareAndExchange:(ILjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      53: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      56: astore_3
+      57: aload_3
+      58: ifnonnull     83
+      61: aload_0
+      62: aload_1
+      63: invokevirtual #49                 // Method isStatusDisallowed:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      66: ifeq          80
+      69: aload_0
+      70: iload_2
+      71: aload         4
+      73: invokevirtual #215                // Method failAndClearPendingFuture:(ILjava/util/concurrent/CompletableFuture;)V
+      76: getstatic     #53                 // Field UNLOADED_CHUNK_FUTURE:Ljava/util/concurrent/CompletableFuture;
+      79: areturn
+      80: aload         4
+      82: areturn
+      83: goto          29
+      86: aload_3
+      87: areturn
+
+  private void failAndClearPendingFuturesBetween(net.minecraft.world.level.chunk.status.ChunkStatus, net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_1
+       1: ifnonnull     8
+       4: iconst_0
+       5: goto          14
+       8: aload_1
+       9: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+      12: iconst_1
+      13: iadd
+      14: istore_3
+      15: aload_2
+      16: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+      19: istore        4
+      21: iload_3
+      22: istore        5
+      24: iload         5
+      26: iload         4
+      28: if_icmpgt     64
+      31: aload_0
+      32: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      35: iload         5
+      37: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      40: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      43: astore        6
+      45: aload         6
+      47: ifnull        58
+      50: aload_0
+      51: iload         5
+      53: aload         6
+      55: invokevirtual #215                // Method failAndClearPendingFuture:(ILjava/util/concurrent/CompletableFuture;)V
+      58: iinc          5, 1
+      61: goto          24
+      64: return
+
+  private void failAndClearPendingFuture(int, java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>>);
+    Code:
+       0: aload_2
+       1: getstatic     #219                // Field UNLOADED_CHUNK:Lnet/minecraft/server/level/ChunkResult;
+       4: invokevirtual #222                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+       7: ifeq          33
+      10: aload_0
+      11: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      14: iload_1
+      15: aload_2
+      16: aconst_null
+      17: invokevirtual #182                // Method java/util/concurrent/atomic/AtomicReferenceArray.compareAndSet:(ILjava/lang/Object;Ljava/lang/Object;)Z
+      20: ifne          33
+      23: new           #167                // class java/lang/IllegalStateException
+      26: dup
+      27: ldc           #226                // String Nothing else should replace the future here
+      29: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      32: athrow
+      33: return
+
+  private void completeFuture(net.minecraft.world.level.chunk.status.ChunkStatus, net.minecraft.world.level.chunk.ChunkAccess);
+    Code:
+       0: aload_2
+       1: invokestatic  #131                // InterfaceMethod net/minecraft/server/level/ChunkResult.of:(Ljava/lang/Object;)Lnet/minecraft/server/level/ChunkResult;
+       4: astore_3
+       5: aload_1
+       6: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+       9: istore        4
+      11: aload_0
+      12: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      15: iload         4
+      17: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      20: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      23: astore        5
+      25: aload         5
+      27: ifnonnull     48
+      30: aload_0
+      31: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      34: iload         4
+      36: aconst_null
+      37: aload_3
+      38: invokestatic  #137                // Method java/util/concurrent/CompletableFuture.completedFuture:(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+      41: invokevirtual #182                // Method java/util/concurrent/atomic/AtomicReferenceArray.compareAndSet:(ILjava/lang/Object;Ljava/lang/Object;)Z
+      44: ifeq          90
+      47: return
+      48: aload         5
+      50: aload_3
+      51: invokevirtual #222                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+      54: ifeq          58
+      57: return
+      58: aload         5
+      60: getstatic     #153                // Field NOT_DONE_YET:Lnet/minecraft/server/level/ChunkResult;
+      63: invokevirtual #157                // Method java/util/concurrent/CompletableFuture.getNow:(Ljava/lang/Object;)Ljava/lang/Object;
+      66: checkcast     #132                // class net/minecraft/server/level/ChunkResult
+      69: invokeinterface #228,  1          // InterfaceMethod net/minecraft/server/level/ChunkResult.isSuccess:()Z
+      74: ifeq          87
+      77: new           #167                // class java/lang/IllegalStateException
+      80: dup
+      81: ldc           #231                // String Trying to complete a future but found it to be completed successfully already
+      83: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      86: athrow
+      87: invokestatic  #233                // Method java/lang/Thread.yield:()V
+      90: goto          11
+
+  private net.minecraft.world.level.chunk.status.ChunkStatus findHighestStatusWithPendingFuture(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_1
+       1: ifnonnull     6
+       4: aconst_null
+       5: areturn
+       6: aload_1
+       7: astore_2
+       8: aload_0
+       9: getfield      #10                 // Field startedWork:Ljava/util/concurrent/atomic/AtomicReference;
+      12: invokevirtual #67                 // Method java/util/concurrent/atomic/AtomicReference.get:()Ljava/lang/Object;
+      15: checkcast     #78                 // class net/minecraft/world/level/chunk/status/ChunkStatus
+      18: astore_3
+      19: aload_3
+      20: ifnull        31
+      23: aload_2
+      24: aload_3
+      25: invokevirtual #77                 // Method net/minecraft/world/level/chunk/status/ChunkStatus.isAfter:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      28: ifeq          65
+      31: aload_0
+      32: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      35: aload_2
+      36: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+      39: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      42: ifnull        47
+      45: aload_2
+      46: areturn
+      47: aload_2
+      48: getstatic     #238                // Field net/minecraft/world/level/chunk/status/ChunkStatus.EMPTY:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      51: if_acmpne     57
+      54: goto          65
+      57: aload_2
+      58: invokevirtual #241                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getParent:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      61: astore_2
+      62: goto          19
+      65: aconst_null
+      66: areturn
+
+  private boolean acquireStatusBump(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_1
+       1: getstatic     #238                // Field net/minecraft/world/level/chunk/status/ChunkStatus.EMPTY:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+       4: if_acmpne     11
+       7: aconst_null
+       8: goto          15
+      11: aload_1
+      12: invokevirtual #241                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getParent:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      15: astore_2
+      16: aload_0
+      17: getfield      #10                 // Field startedWork:Ljava/util/concurrent/atomic/AtomicReference;
+      20: aload_2
+      21: aload_1
+      22: invokevirtual #244                // Method java/util/concurrent/atomic/AtomicReference.compareAndExchange:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      25: checkcast     #78                 // class net/minecraft/world/level/chunk/status/ChunkStatus
+      28: astore_3
+      29: aload_3
+      30: aload_2
+      31: if_acmpne     36
+      34: iconst_1
+      35: ireturn
+      36: aload_3
+      37: ifnull        50
+      40: aload_1
+      41: aload_3
+      42: invokevirtual #77                 // Method net/minecraft/world/level/chunk/status/ChunkStatus.isAfter:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      45: ifne          50
+      48: iconst_0
+      49: ireturn
+      50: new           #167                // class java/lang/IllegalStateException
+      53: dup
+      54: aload_3
+      55: invokestatic  #169                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      58: aload_1
+      59: invokestatic  #169                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      62: invokedynamic #247,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      67: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      70: athrow
+
+  private boolean isStatusDisallowed(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_0
+       1: getfield      #108                // Field highestAllowedStatus:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+       4: astore_2
+       5: aload_2
+       6: ifnull        17
+       9: aload_1
+      10: aload_2
+      11: invokevirtual #77                 // Method net/minecraft/world/level/chunk/status/ChunkStatus.isAfter:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+      14: ifeq          21
+      17: iconst_1
+      18: goto          22
+      21: iconst_0
+      22: ireturn
+
+  public void increaseGenerationRefCount();
+    Code:
+       0: aload_0
+       1: getfield      #41                 // Field generationRefCount:Ljava/util/concurrent/atomic/AtomicInteger;
+       4: invokevirtual #250                // Method java/util/concurrent/atomic/AtomicInteger.incrementAndGet:()I
+       7: pop
+       8: return
+
+  public void decreaseGenerationRefCount();
+    Code:
+       0: aload_0
+       1: getfield      #41                 // Field generationRefCount:Ljava/util/concurrent/atomic/AtomicInteger;
+       4: invokevirtual #253                // Method java/util/concurrent/atomic/AtomicInteger.decrementAndGet:()I
+       7: istore_1
+       8: iload_1
+       9: ifge          26
+      12: new           #167                // class java/lang/IllegalStateException
+      15: dup
+      16: iload_1
+      17: invokedynamic #256,  0            // InvokeDynamic #3:makeConcatWithConstants:(I)Ljava/lang/String;
+      22: invokespecial #179                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      25: athrow
+      26: return
+
+  public int getGenerationRefCount();
+    Code:
+       0: aload_0
+       1: getfield      #41                 // Field generationRefCount:Ljava/util/concurrent/atomic/AtomicInteger;
+       4: invokevirtual #259                // Method java/util/concurrent/atomic/AtomicInteger.get:()I
+       7: ireturn
+
+  public net.minecraft.world.level.chunk.ChunkAccess getChunkIfPresentUnchecked(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_0
+       1: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+       4: aload_1
+       5: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+       8: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      11: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      14: astore_2
+      15: aload_2
+      16: ifnonnull     23
+      19: aconst_null
+      20: goto          42
+      23: aload_2
+      24: getstatic     #153                // Field NOT_DONE_YET:Lnet/minecraft/server/level/ChunkResult;
+      27: invokevirtual #157                // Method java/util/concurrent/CompletableFuture.getNow:(Ljava/lang/Object;)Ljava/lang/Object;
+      30: checkcast     #132                // class net/minecraft/server/level/ChunkResult
+      33: aconst_null
+      34: invokeinterface #160,  2          // InterfaceMethod net/minecraft/server/level/ChunkResult.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      39: checkcast     #163                // class net/minecraft/world/level/chunk/ChunkAccess
+      42: areturn
+
+  public net.minecraft.world.level.chunk.ChunkAccess getChunkIfPresent(net.minecraft.world.level.chunk.status.ChunkStatus);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #49                 // Method isStatusDisallowed:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Z
+       5: ifeq          12
+       8: aconst_null
+       9: goto          17
+      12: aload_0
+      13: aload_1
+      14: invokevirtual #261                // Method getChunkIfPresentUnchecked:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Lnet/minecraft/world/level/chunk/ChunkAccess;
+      17: areturn
+
+  public net.minecraft.world.level.chunk.ChunkAccess getLatestChunk();
+    Code:
+       0: aload_0
+       1: getfield      #10                 // Field startedWork:Ljava/util/concurrent/atomic/AtomicReference;
+       4: invokevirtual #67                 // Method java/util/concurrent/atomic/AtomicReference.get:()Ljava/lang/Object;
+       7: checkcast     #78                 // class net/minecraft/world/level/chunk/status/ChunkStatus
+      10: astore_1
+      11: aload_1
+      12: ifnonnull     17
+      15: aconst_null
+      16: areturn
+      17: aload_0
+      18: aload_1
+      19: invokevirtual #261                // Method getChunkIfPresentUnchecked:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Lnet/minecraft/world/level/chunk/ChunkAccess;
+      22: astore_2
+      23: aload_2
+      24: ifnull        31
+      27: aload_2
+      28: goto          39
+      31: aload_0
+      32: aload_1
+      33: invokevirtual #241                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getParent:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      36: invokevirtual #261                // Method getChunkIfPresentUnchecked:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Lnet/minecraft/world/level/chunk/ChunkAccess;
+      39: areturn
+
+  public net.minecraft.world.level.chunk.status.ChunkStatus getPersistedStatus();
+    Code:
+       0: aload_0
+       1: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+       4: getstatic     #238                // Field net/minecraft/world/level/chunk/status/ChunkStatus.EMPTY:Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+       7: invokevirtual #207                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getIndex:()I
+      10: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      13: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      16: astore_1
+      17: aload_1
+      18: ifnonnull     25
+      21: aconst_null
+      22: goto          44
+      25: aload_1
+      26: getstatic     #153                // Field NOT_DONE_YET:Lnet/minecraft/server/level/ChunkResult;
+      29: invokevirtual #157                // Method java/util/concurrent/CompletableFuture.getNow:(Ljava/lang/Object;)Ljava/lang/Object;
+      32: checkcast     #132                // class net/minecraft/server/level/ChunkResult
+      35: aconst_null
+      36: invokeinterface #160,  2          // InterfaceMethod net/minecraft/server/level/ChunkResult.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      41: checkcast     #163                // class net/minecraft/world/level/chunk/ChunkAccess
+      44: astore_2
+      45: aload_2
+      46: ifnonnull     53
+      49: aconst_null
+      50: goto          57
+      53: aload_2
+      54: invokevirtual #265                // Method net/minecraft/world/level/chunk/ChunkAccess.getPersistedStatus:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      57: areturn
+
+  public net.minecraft.world.level.ChunkPos getPos();
+    Code:
+       0: aload_0
+       1: getfield      #45                 // Field pos:Lnet/minecraft/world/level/ChunkPos;
+       4: areturn
+
+  public net.minecraft.server.level.FullChunkStatus getFullStatus();
+    Code:
+       0: aload_0
+       1: invokevirtual #111                // Method getTicketLevel:()I
+       4: invokestatic  #268                // Method net/minecraft/server/level/ChunkLevel.fullStatus:(I)Lnet/minecraft/server/level/FullChunkStatus;
+       7: areturn
+
+  public abstract int getTicketLevel();
+
+  public abstract int getQueueLevel();
+
+  public java.util.List<com.mojang.datafixers.util.Pair<net.minecraft.world.level.chunk.status.ChunkStatus, java.util.concurrent.CompletableFuture<net.minecraft.server.level.ChunkResult<net.minecraft.world.level.chunk.ChunkAccess>>>> getAllFutures();
+    Code:
+       0: new           #272                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #274                // Method java/util/ArrayList."<init>":()V
+       7: astore_1
+       8: iconst_0
+       9: istore_2
+      10: iload_2
+      11: getstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+      14: invokeinterface #22,  1           // InterfaceMethod java/util/List.size:()I
+      19: if_icmpge     61
+      22: aload_1
+      23: getstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+      26: iload_2
+      27: invokeinterface #275,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      32: checkcast     #78                 // class net/minecraft/world/level/chunk/status/ChunkStatus
+      35: aload_0
+      36: getfield      #31                 // Field futures:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+      39: iload_2
+      40: invokevirtual #144                // Method java/util/concurrent/atomic/AtomicReferenceArray.get:(I)Ljava/lang/Object;
+      43: checkcast     #62                 // class java/util/concurrent/CompletableFuture
+      46: invokestatic  #276                // Method com/mojang/datafixers/util/Pair.of:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/mojang/datafixers/util/Pair;
+      49: invokeinterface #281,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      54: pop
+      55: iinc          2, 1
+      58: goto          10
+      61: aload_1
+      62: areturn
+
+  public net.minecraft.world.level.chunk.status.ChunkStatus getLatestStatus();
+    Code:
+       0: getstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+       3: invokeinterface #22,  1           // InterfaceMethod java/util/List.size:()I
+       8: iconst_1
+       9: isub
+      10: istore_1
+      11: iload_1
+      12: iflt          46
+      15: getstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+      18: iload_1
+      19: invokeinterface #275,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      24: checkcast     #78                 // class net/minecraft/world/level/chunk/status/ChunkStatus
+      27: astore_2
+      28: aload_0
+      29: aload_2
+      30: invokevirtual #261                // Method getChunkIfPresentUnchecked:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;)Lnet/minecraft/world/level/chunk/ChunkAccess;
+      33: astore_3
+      34: aload_3
+      35: ifnull        40
+      38: aload_2
+      39: areturn
+      40: iinc          1, -1
+      43: goto          11
+      46: aconst_null
+      47: areturn
+
+  private net.minecraft.server.level.ChunkResult lambda$applyStep$0(net.minecraft.world.level.chunk.status.ChunkStep, net.minecraft.world.level.chunk.ChunkAccess, java.lang.Throwable);
+    Code:
+       0: aload_3
+       1: ifnull        28
+       4: aload_3
+       5: ldc_w         #284                // String Exception chunk generation/loading
+       8: invokestatic  #286                // Method net/minecraft/CrashReport.forThrowable:(Ljava/lang/Throwable;Ljava/lang/String;)Lnet/minecraft/CrashReport;
+      11: astore        4
+      13: new           #292                // class net/minecraft/ReportedException
+      16: dup
+      17: aload         4
+      19: invokespecial #294                // Method net/minecraft/ReportedException."<init>":(Lnet/minecraft/CrashReport;)V
+      22: invokestatic  #297                // Method net/minecraft/server/MinecraftServer.setFatalException:(Ljava/lang/RuntimeException;)V
+      25: goto          37
+      28: aload_0
+      29: aload_1
+      30: invokevirtual #86                 // Method net/minecraft/world/level/chunk/status/ChunkStep.targetStatus:()Lnet/minecraft/world/level/chunk/status/ChunkStatus;
+      33: aload_2
+      34: invokevirtual #303                // Method completeFuture:(Lnet/minecraft/world/level/chunk/status/ChunkStatus;Lnet/minecraft/world/level/chunk/ChunkAccess;)V
+      37: aload_2
+      38: invokestatic  #131                // InterfaceMethod net/minecraft/server/level/ChunkResult.of:(Ljava/lang/Object;)Lnet/minecraft/server/level/ChunkResult;
+      41: areturn
+
+  static {};
+    Code:
+       0: invokestatic  #307                // Method net/minecraft/world/level/chunk/status/ChunkStatus.getStatusList:()Ljava/util/List;
+       3: putstatic     #18                 // Field CHUNK_STATUSES:Ljava/util/List;
+       6: ldc_w         #311                // String Not done yet
+       9: invokestatic  #313                // InterfaceMethod net/minecraft/server/level/ChunkResult.error:(Ljava/lang/String;)Lnet/minecraft/server/level/ChunkResult;
+      12: putstatic     #153                // Field NOT_DONE_YET:Lnet/minecraft/server/level/ChunkResult;
+      15: ldc_w         #317                // String Unloaded chunk
+      18: invokestatic  #313                // InterfaceMethod net/minecraft/server/level/ChunkResult.error:(Ljava/lang/String;)Lnet/minecraft/server/level/ChunkResult;
+      21: putstatic     #219                // Field UNLOADED_CHUNK:Lnet/minecraft/server/level/ChunkResult;
+      24: getstatic     #219                // Field UNLOADED_CHUNK:Lnet/minecraft/server/level/ChunkResult;
+      27: invokestatic  #137                // Method java/util/concurrent/CompletableFuture.completedFuture:(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;
+      30: putstatic     #53                 // Field UNLOADED_CHUNK_FUTURE:Ljava/util/concurrent/CompletableFuture;
+      33: return
+}

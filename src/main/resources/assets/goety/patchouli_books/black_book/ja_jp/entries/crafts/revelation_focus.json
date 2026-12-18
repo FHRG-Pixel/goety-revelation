@@ -1,0 +1,19 @@
+{
+  "name": "死ノ啓示のフォーカス",
+  "icon": "goety_revelation:revelation_focus",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:revelation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "封印の力を刺激し…そして近づく下等生物を全て焼き尽くす…！"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:revelation_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:revelation_focus": 1
+  }
+}

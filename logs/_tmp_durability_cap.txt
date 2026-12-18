@@ -1,0 +1,11 @@
+/summon minecraft:husk ~ ~ ~ {NoAI:1b,Silent:1b,PersistenceRequired:1b,Tags:["cap"],Attributes:[{id:"minecraft:max_health",base:100000}],Health:100000f}
+/item replace entity @e[tag=cap,limit=1] armor.head with goety_revelation:apocalyptium_helmet
+/item replace entity @e[tag=cap,limit=1] armor.chest with goety_revelation:apocalyptium_chestplate
+/item replace entity @e[tag=cap,limit=1] armor.legs with goety_revelation:apocalyptium_leggings
+/item replace entity @e[tag=cap,limit=1] armor.feet with goety_revelation:apocalyptium_boots
+/data get entity @e[tag=cap,limit=1] ArmorItems[2].components
+/damage @e[tag=cap,limit=1] 1000 minecraft:generic
+/data get entity @e[tag=cap,limit=1] ArmorItems[0].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[1].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[2].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[3].components

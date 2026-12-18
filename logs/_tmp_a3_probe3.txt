@@ -1,0 +1,5 @@
+/execute if entity @e[type=item,distance=..40] run say ITEM_ENTITIES_NEAR
+/execute if entity @e[type=!player,type=!item,distance=..40] run say OTHER_ENTITIES_NEAR
+/execute if block 40 -60 60 minecraft:air run say AIR_Y60_40_60
+/execute if block 40 -59 60 minecraft:air run say AIR_Y59_40_60
+/execute if block 40 -61 60 minecraft:grass_block run say GRASS_Y61_40_60

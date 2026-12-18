@@ -1,0 +1,7 @@
+/data get entity @s SelectedItem
+/execute if block 5 201 5 minecraft:air run say CHAIN_201_AIR
+/execute unless block 5 201 5 minecraft:air run say CHAIN_201_SOLID
+/execute if block 5 208 5 minecraft:air run say CHAIN_208_AIR
+/execute unless block 5 208 5 minecraft:air run say CHAIN_208_SOLID
+/execute if block 4 205 4 minecraft:air run say CHAIN_BRANCH_AIR
+/execute unless block 4 205 4 minecraft:air run say CHAIN_BRANCH_SOLID

@@ -1,0 +1,2 @@
+/fill 50 -60 51 50 -48 51 minecraft:stone
+/tp @s 50 -60 50 0 0

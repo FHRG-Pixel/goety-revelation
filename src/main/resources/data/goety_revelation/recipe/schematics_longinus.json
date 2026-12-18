@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tetra"
+    }
+  ],
+  "pattern": [
+    "BBB",
+    "BAB",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "item": "goety_revelation:the_tip_of_the_longinus"
+    },
+    "B": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:legacy_tag": {
+        "BlockEntityTag": {
+          "data": [
+            {
+              "details": "sword/longinus",
+              "key": "sword/longinus",
+              "schematics": [
+                "tetra:sword/longinus"
+              ],
+              "intricate": false,
+              "material": 0,
+              "ribbon": "ff0000",
+              "glyphs": [
+                1,
+                1,
+                0,
+                9
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

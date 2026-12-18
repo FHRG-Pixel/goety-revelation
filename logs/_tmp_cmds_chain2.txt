@@ -1,0 +1,4 @@
+/tp @s 5.5 201 8.5 180 0
+/gamemode survival
+/item replace entity @s hotbar.0 with goety_revelation:eerie_axe
+/data merge entity @s {SelectedItemSlot:0}

@@ -1,0 +1,20 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "goety_revelation:item/valettein_normal"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "goety_revelation:item/valettein_gui"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "goety_revelation:transformed": 1
+      },
+      "model": "goety_revelation:item/transform/valettein"
+    }
+  ]
+}

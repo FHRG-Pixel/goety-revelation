@@ -1,0 +1,2 @@
+/execute if data entity @s NeoForgeData{SpiderClimbingEnabled:0b} run say STATE_OFF
+/execute unless data entity @s NeoForgeData{SpiderClimbingEnabled:0b} run say STATE_ON_OR_UNSET

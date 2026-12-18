@@ -1,0 +1,7 @@
+{
+  "name": "探索",
+  "description": "更危险的世界...",
+  "icon": "minecraft:compass",
+  "parent": "goety:revelation",
+  "sortnum": 7
+}

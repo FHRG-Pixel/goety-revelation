@@ -1,0 +1,3 @@
+/data get entity @s playerGameType
+/attribute @s minecraft:generic.max_health get
+/data get entity @s Inventory[{Slot:102b}]

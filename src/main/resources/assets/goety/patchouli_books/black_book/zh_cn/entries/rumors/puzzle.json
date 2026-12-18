@@ -1,0 +1,35 @@
+{
+  "name": "混沌提取",
+  "icon": "minecraft:paper",
+  "category": "goety:revelation/rumors",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "世界上的很多物品都处于混乱和奇特之中，但是像我们这样的魔法使总会有办法去抓住那随机的可能性..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle1"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle3"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "将谜底放在魔法仪式之中，再用空法术聚晶就可以得到我们心中所想...没有人知道我们会得到什么，可能是足矣操纵世界的权柄，也可能只是一捧泥土。手捧着它，你能感觉到阵阵时间的涟漪。倘若你担心谜底的正确与否，将它放在祭坛上，再用空聚晶催动仪式，你将会得到自己的答案...."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在四个谜底全部揭晓后，将时间的碎片皆置于祭坛，再用空聚晶催动仪式，那被选中的物品将会显现。"
+    }
+  ]
+}

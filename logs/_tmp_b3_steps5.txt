@@ -1,0 +1,1 @@
+cmd:/attribute @s goety_revelation:armor_penetration get|cmd:/attribute @s goety_revelation:enchantment_piercing get|sleep:1500|shot:b3_12_pen_now.png

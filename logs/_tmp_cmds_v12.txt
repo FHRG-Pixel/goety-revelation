@@ -1,0 +1,2 @@
+/xp query @s points
+/summon minecraft:experience_orb 18.5 202 18 {Value:10}

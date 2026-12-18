@@ -1,0 +1,5 @@
+/damage @e[tag=cap,limit=1] 1000 minecraft:generic
+/data get entity @e[tag=cap,limit=1] ArmorItems[0].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[1].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[2].components
+/data get entity @e[tag=cap,limit=1] ArmorItems[3].components

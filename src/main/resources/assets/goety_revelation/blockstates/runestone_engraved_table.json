@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "core=0,facing=east": {
+      "model": "goety_revelation:block/runestone_engraved_table",
+      "y": 270
+    },
+    "core=0,facing=north": {
+      "model": "goety_revelation:block/runestone_engraved_table",
+      "y": 180
+    },
+    "core=0,facing=south": {
+      "model": "goety_revelation:block/runestone_engraved_table"
+    },
+    "core=0,facing=west": {
+      "model": "goety_revelation:block/runestone_engraved_table",
+      "y": 90
+    },
+    "core=1,facing=east": {
+      "model": "goety_revelation:block/runestone_engraved_table_animation_core",
+      "y": 270
+    },
+    "core=1,facing=north": {
+      "model": "goety_revelation:block/runestone_engraved_table_animation_core",
+      "y": 180
+    },
+    "core=1,facing=south": {
+      "model": "goety_revelation:block/runestone_engraved_table_animation_core"
+    },
+    "core=1,facing=west": {
+      "model": "goety_revelation:block/runestone_engraved_table_animation_core",
+      "y": 90
+    },
+    "core=2,facing=east": {
+      "model": "goety_revelation:block/runestone_engraved_table_hunger_core",
+      "y": 270
+    },
+    "core=2,facing=north": {
+      "model": "goety_revelation:block/runestone_engraved_table_hunger_core",
+      "y": 180
+    },
+    "core=2,facing=south": {
+      "model": "goety_revelation:block/runestone_engraved_table_hunger_core"
+    },
+    "core=2,facing=west": {
+      "model": "goety_revelation:block/runestone_engraved_table_hunger_core",
+      "y": 90
+    },
+    "core=3,facing=east": {
+      "model": "goety_revelation:block/runestone_engraved_table_mystic_core",
+      "y": 270
+    },
+    "core=3,facing=north": {
+      "model": "goety_revelation:block/runestone_engraved_table_mystic_core",
+      "y": 180
+    },
+    "core=3,facing=south": {
+      "model": "goety_revelation:block/runestone_engraved_table_mystic_core"
+    },
+    "core=3,facing=west": {
+      "model": "goety_revelation:block/runestone_engraved_table_mystic_core",
+      "y": 90
+    },
+    "core=4,facing=east": {
+      "model": "goety_revelation:block/runestone_engraved_table_wind_core",
+      "y": 270
+    },
+    "core=4,facing=north": {
+      "model": "goety_revelation:block/runestone_engraved_table_wind_core",
+      "y": 180
+    },
+    "core=4,facing=south": {
+      "model": "goety_revelation:block/runestone_engraved_table_wind_core"
+    },
+    "core=4,facing=west": {
+      "model": "goety_revelation:block/runestone_engraved_table_wind_core",
+      "y": 90
+    }
+  }
+}

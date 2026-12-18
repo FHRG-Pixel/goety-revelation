@@ -1,0 +1,1 @@
+cmd:/setblock ~ ~2 ~1 minecraft:repeating_command_block|cmd:/data merge block ~ ~2 ~1 {Command:"attribute @a minecraft:generic.movement_speed get",auto:1b}|sleep:600|rdown|sleep:1200|shot:k3_using_spam.png|rup|sleep:800|shot:k4_idle_spam.png|cmd:/setblock ~ ~2 ~1 minecraft:air

@@ -1,0 +1,41 @@
+{
+  "parent": "goety:goety/root",
+  "display": {
+    "icon": {
+      "id": "goety:freezing_lamp"
+    },
+    "title": {
+      "translate": "advancements.goety_revelation.find_the_frostyard.title"
+    },
+    "description": {
+      "translate": "advancements.goety_revelation.find_the_frostyard.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "structure": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "goety_revelation:frostyard"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "requirements": [
+    [
+      "structure"
+    ]
+  ]
+}

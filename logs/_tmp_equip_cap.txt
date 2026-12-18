@@ -1,0 +1,5 @@
+/item replace entity @e[tag=cap,limit=1] armor.head with goety_revelation:apocalyptium_helmet
+/item replace entity @e[tag=cap,limit=1] armor.chest with goety_revelation:apocalyptium_chestplate
+/item replace entity @e[tag=cap,limit=1] armor.legs with goety_revelation:apocalyptium_leggings
+/item replace entity @e[tag=cap,limit=1] armor.feet with goety_revelation:apocalyptium_boots
+/data get entity @e[tag=cap,limit=1] ArmorItems[2].components

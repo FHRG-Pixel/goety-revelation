@@ -1,0 +1,7 @@
+{
+  "name": "Crafts",
+  "description": "奥深くに秘められた力…",
+  "icon": "goety_revelation:doom_medal",
+  "parent": "goety:revelation",
+  "sortnum": 1
+}

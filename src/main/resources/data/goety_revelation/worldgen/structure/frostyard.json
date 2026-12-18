@@ -1,0 +1,7 @@
+{
+  "type": "goety_revelation:frostyard",
+  "biomes": "#goety_revelation:has_structure/frostyard",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

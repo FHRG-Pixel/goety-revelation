@@ -1,0 +1,35 @@
+{
+  "name": "Broken Halo",
+  "icon": "goety_revelation:broken_halo",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "使徒たちが倒れるとき、いつも奇妙なエネルギーの揺らぎが広がっています。黒魔術師であるあなたは、このことがよく気になります。その奇妙な揺らぎを捉えることができるかどうか、よく考えます。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "あなたも、あの闇の使者の服装を真似するなど、さまざまな試みをしてきました。しかし、それは偽りの力から生まれた偽物に過ぎないことは、あなたもよく知っています。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "究極の降霊術が再構築されて初めて、あなたはその変動の本質を理解し、予期せずして隠された昇天の秘密の道を発見しました。それは下界から神へと昇る術であり、破壊を受け入れて地獄界の強大な力を掌握する術です。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "神々の注意を引くには、彼らの創造物のいくつかを手に入れなければなりません。そして使徒が倒されると、光輪は通常、神々によって取り戻されます。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "しかし、何度も実験を重ねた結果、あなたはついに神性を捕らえる方法を見つけました。この方法は完璧ではありませんが。使徒の滅亡により神性は消滅しますが、これだけでもあなたが心から望むものを達成するには十分です。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:broken_halo"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:broken_halo": 1
+  }
+}

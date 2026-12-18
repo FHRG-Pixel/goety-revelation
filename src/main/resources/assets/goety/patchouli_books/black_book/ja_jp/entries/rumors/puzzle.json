@@ -1,0 +1,31 @@
+{
+  "name": "Chaos Extraction",
+  "icon": "minecraft:paper",
+  "category": "goety:revelation/rumors",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "世の中には混沌と奇妙なものがたくさんありますが、私たちのような魔術師は、その偶然の可能性をつかむ方法を必ず見つけ出します..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle1"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle3"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:puzzle4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "答えを魔法の儀式に込め、それから空の焦点を使えば、私たちは心の中で望むものを手に入れることができます...私たちが何を手に入れるかは誰にもわかりません。それは世界を操る力かもしれないし、ただの土かもしれない。"
+    }
+  ]
+}

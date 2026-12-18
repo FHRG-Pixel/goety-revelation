@@ -1,0 +1,516 @@
+﻿Compiled from "LootTable.java"
+public class net.minecraft.world.level.storage.loot.LootTable {
+  static final org.slf4j.Logger f_79107_;
+
+  public static final net.minecraft.world.level.storage.loot.LootTable f_79105_;
+
+  public static final net.minecraft.world.level.storage.loot.parameters.LootContextParamSet f_79106_;
+
+  final net.minecraft.world.level.storage.loot.parameters.LootContextParamSet f_79108_;
+
+  final net.minecraft.resources.ResourceLocation f_286958_;
+
+  final net.minecraft.world.level.storage.loot.LootPool[] f_79109_;
+
+  final net.minecraft.world.level.storage.loot.functions.LootItemFunction[] f_79110_;
+
+  private final java.util.function.BiFunction<net.minecraft.world.item.ItemStack, net.minecraft.world.level.storage.loot.LootContext, net.minecraft.world.item.ItemStack> f_79111_;
+
+  net.minecraft.world.level.storage.loot.LootTable(net.minecraft.world.level.storage.loot.parameters.LootContextParamSet, net.minecraft.resources.ResourceLocation, net.minecraft.world.level.storage.loot.LootPool[], net.minecraft.world.level.storage.loot.functions.LootItemFunction[]);
+    Code:
+       0: aload_0
+       1: invokespecial #42                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #409                // Field f_79108_:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;
+       9: aload_0
+      10: aload_2
+      11: putfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      14: aload_0
+      15: aload_3
+      16: putfield      #413                // Field f_79109_:[Lnet/minecraft/world/level/storage/loot/LootPool;
+      19: aload_0
+      20: aload         4
+      22: putfield      #415                // Field f_79110_:[Lnet/minecraft/world/level/storage/loot/functions/LootItemFunction;
+      25: aload_0
+      26: aload         4
+      28: invokestatic  #420                // Method net/minecraft/world/level/storage/loot/functions/LootItemFunctions.m_80770_:([Ljava/util/function/BiFunction;)Ljava/util/function/BiFunction;
+      31: putfield      #422                // Field f_79111_:Ljava/util/function/BiFunction;
+      34: return
+
+  public static java.util.function.Consumer<net.minecraft.world.item.ItemStack> m_246283_(net.minecraft.server.level.ServerLevel, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #438,  0            // InvokeDynamic #4:accept:(Lnet/minecraft/server/level/ServerLevel;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+       7: areturn
+
+  public void m_287190_(net.minecraft.world.level.storage.loot.LootParams, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: new           #385                // class net/minecraft/world/level/storage/loot/LootContext$Builder
+       4: dup
+       5: aload_1
+       6: invokespecial #448                // Method net/minecraft/world/level/storage/loot/LootContext$Builder."<init>":(Lnet/minecraft/world/level/storage/loot/LootParams;)V
+       9: aload_0
+      10: getfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      13: invokevirtual #452                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_287259_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootContext;
+      16: aload_2
+      17: invokevirtual #456                // Method m_79131_:(Lnet/minecraft/world/level/storage/loot/LootContext;Ljava/util/function/Consumer;)V
+      20: return
+
+  public void m_79131_(net.minecraft.world.level.storage.loot.LootContext, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: invokestatic  #464                // Method net/minecraft/world/level/storage/loot/LootContext.m_278811_:(Lnet/minecraft/world/level/storage/loot/LootTable;)Lnet/minecraft/world/level/storage/loot/LootContext$VisitedEntry;
+       4: astore_3
+       5: aload_1
+       6: aload_3
+       7: invokevirtual #468                // Method net/minecraft/world/level/storage/loot/LootContext.m_278759_:(Lnet/minecraft/world/level/storage/loot/LootContext$VisitedEntry;)Z
+      10: ifeq          74
+      13: aload_0
+      14: getfield      #422                // Field f_79111_:Ljava/util/function/BiFunction;
+      17: aload_2
+      18: aload_1
+      19: invokestatic  #474                // InterfaceMethod net/minecraft/world/level/storage/loot/functions/LootItemFunction.m_80724_:(Ljava/util/function/BiFunction;Ljava/util/function/Consumer;Lnet/minecraft/world/level/storage/loot/LootContext;)Ljava/util/function/Consumer;
+      22: astore        4
+      24: aload_0
+      25: getfield      #413                // Field f_79109_:[Lnet/minecraft/world/level/storage/loot/LootPool;
+      28: astore        5
+      30: aload         5
+      32: arraylength
+      33: istore        6
+      35: iconst_0
+      36: istore        7
+      38: iload         7
+      40: iload         6
+      42: if_icmpge     66
+      45: aload         5
+      47: iload         7
+      49: aaload
+      50: astore        8
+      52: aload         8
+      54: aload         4
+      56: aload_1
+      57: invokevirtual #481                // Method net/minecraft/world/level/storage/loot/LootPool.m_79053_:(Ljava/util/function/Consumer;Lnet/minecraft/world/level/storage/loot/LootContext;)V
+      60: iinc          7, 1
+      63: goto          38
+      66: aload_1
+      67: aload_3
+      68: invokevirtual #485                // Method net/minecraft/world/level/storage/loot/LootContext.m_278639_:(Lnet/minecraft/world/level/storage/loot/LootContext$VisitedEntry;)V
+      71: goto          84
+      74: getstatic     #487                // Field f_79107_:Lorg/slf4j/Logger;
+      77: ldc           #124                // String Detected infinite loop in loot tables
+      79: invokeinterface #130,  2          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;)V
+      84: return
+
+  public void m_287276_(net.minecraft.world.level.storage.loot.LootParams, long, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: new           #385                // class net/minecraft/world/level/storage/loot/LootContext$Builder
+       4: dup
+       5: aload_1
+       6: invokespecial #448                // Method net/minecraft/world/level/storage/loot/LootContext$Builder."<init>":(Lnet/minecraft/world/level/storage/loot/LootParams;)V
+       9: lload_2
+      10: invokevirtual #500                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_78965_:(J)Lnet/minecraft/world/level/storage/loot/LootContext$Builder;
+      13: aload_0
+      14: getfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      17: invokevirtual #452                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_287259_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootContext;
+      20: aload_1
+      21: invokevirtual #506                // Method net/minecraft/world/level/storage/loot/LootParams.m_287182_:()Lnet/minecraft/server/level/ServerLevel;
+      24: aload         4
+      26: invokestatic  #508                // Method m_246283_:(Lnet/minecraft/server/level/ServerLevel;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+      29: invokevirtual #456                // Method m_79131_:(Lnet/minecraft/world/level/storage/loot/LootContext;Ljava/util/function/Consumer;)V
+      32: return
+
+  public void m_287228_(net.minecraft.world.level.storage.loot.LootParams, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_1
+       3: invokevirtual #506                // Method net/minecraft/world/level/storage/loot/LootParams.m_287182_:()Lnet/minecraft/server/level/ServerLevel;
+       6: aload_2
+       7: invokestatic  #508                // Method m_246283_:(Lnet/minecraft/server/level/ServerLevel;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+      10: invokevirtual #514                // Method m_287190_:(Lnet/minecraft/world/level/storage/loot/LootParams;Ljava/util/function/Consumer;)V
+      13: return
+
+  public void m_79148_(net.minecraft.world.level.storage.loot.LootContext, java.util.function.Consumer<net.minecraft.world.item.ItemStack>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_1
+       3: invokevirtual #520                // Method net/minecraft/world/level/storage/loot/LootContext.m_78952_:()Lnet/minecraft/server/level/ServerLevel;
+       6: aload_2
+       7: invokestatic  #508                // Method m_246283_:(Lnet/minecraft/server/level/ServerLevel;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
+      10: invokevirtual #456                // Method m_79131_:(Lnet/minecraft/world/level/storage/loot/LootContext;Ljava/util/function/Consumer;)V
+      13: return
+
+  public it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack> m_287214_(net.minecraft.world.level.storage.loot.LootParams, long);
+    Code:
+       0: aload_0
+       1: new           #385                // class net/minecraft/world/level/storage/loot/LootContext$Builder
+       4: dup
+       5: aload_1
+       6: invokespecial #448                // Method net/minecraft/world/level/storage/loot/LootContext$Builder."<init>":(Lnet/minecraft/world/level/storage/loot/LootParams;)V
+       9: lload_2
+      10: invokevirtual #500                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_78965_:(J)Lnet/minecraft/world/level/storage/loot/LootContext$Builder;
+      13: aload_0
+      14: getfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      17: invokevirtual #452                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_287259_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootContext;
+      20: invokevirtual #529                // Method m_230922_:(Lnet/minecraft/world/level/storage/loot/LootContext;)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+      23: areturn
+
+  public it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack> m_287195_(net.minecraft.world.level.storage.loot.LootParams);
+    Code:
+       0: aload_0
+       1: new           #385                // class net/minecraft/world/level/storage/loot/LootContext$Builder
+       4: dup
+       5: aload_1
+       6: invokespecial #448                // Method net/minecraft/world/level/storage/loot/LootContext$Builder."<init>":(Lnet/minecraft/world/level/storage/loot/LootParams;)V
+       9: aload_0
+      10: getfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      13: invokevirtual #452                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_287259_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootContext;
+      16: invokevirtual #529                // Method m_230922_:(Lnet/minecraft/world/level/storage/loot/LootContext;)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+      19: areturn
+
+  private it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack> m_230922_(net.minecraft.world.level.storage.loot.LootContext);
+    Code:
+       0: new           #162                // class it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #163                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_2
+       8: aload_0
+       9: aload_1
+      10: aload_2
+      11: dup
+      12: invokestatic  #169                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      15: pop
+      16: invokedynamic #537,  0            // InvokeDynamic #5:accept:(Lit/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/util/function/Consumer;
+      21: invokevirtual #539                // Method m_79148_:(Lnet/minecraft/world/level/storage/loot/LootContext;Ljava/util/function/Consumer;)V
+      24: aload_2
+      25: areturn
+
+  public net.minecraft.world.level.storage.loot.parameters.LootContextParamSet m_79122_();
+    Code:
+       0: aload_0
+       1: getfield      #409                // Field f_79108_:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;
+       4: areturn
+
+  public void m_79136_(net.minecraft.world.level.storage.loot.ValidationContext);
+    Code:
+       0: iconst_0
+       1: istore_2
+       2: iload_2
+       3: aload_0
+       4: getfield      #413                // Field f_79109_:[Lnet/minecraft/world/level/storage/loot/LootPool;
+       7: arraylength
+       8: if_icmpge     36
+      11: aload_0
+      12: getfield      #413                // Field f_79109_:[Lnet/minecraft/world/level/storage/loot/LootPool;
+      15: iload_2
+      16: aaload
+      17: aload_1
+      18: iload_2
+      19: invokedynamic #195,  0            // InvokeDynamic #2:makeConcatWithConstants:(I)Ljava/lang/String;
+      24: invokevirtual #551                // Method net/minecraft/world/level/storage/loot/ValidationContext.m_79365_:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/loot/ValidationContext;
+      27: invokevirtual #554                // Method net/minecraft/world/level/storage/loot/LootPool.m_79051_:(Lnet/minecraft/world/level/storage/loot/ValidationContext;)V
+      30: iinc          2, 1
+      33: goto          2
+      36: iconst_0
+      37: istore_2
+      38: iload_2
+      39: aload_0
+      40: getfield      #415                // Field f_79110_:[Lnet/minecraft/world/level/storage/loot/functions/LootItemFunction;
+      43: arraylength
+      44: if_icmpge     74
+      47: aload_0
+      48: getfield      #415                // Field f_79110_:[Lnet/minecraft/world/level/storage/loot/functions/LootItemFunction;
+      51: iload_2
+      52: aaload
+      53: aload_1
+      54: iload_2
+      55: invokedynamic #205,  0            // InvokeDynamic #3:makeConcatWithConstants:(I)Ljava/lang/String;
+      60: invokevirtual #551                // Method net/minecraft/world/level/storage/loot/ValidationContext.m_79365_:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/loot/ValidationContext;
+      63: invokeinterface #557,  2          // InterfaceMethod net/minecraft/world/level/storage/loot/functions/LootItemFunction.m_6169_:(Lnet/minecraft/world/level/storage/loot/ValidationContext;)V
+      68: iinc          2, 1
+      71: goto          38
+      74: return
+
+  public void m_287188_(net.minecraft.world.Container, net.minecraft.world.level.storage.loot.LootParams, long);
+    Code:
+       0: new           #385                // class net/minecraft/world/level/storage/loot/LootContext$Builder
+       3: dup
+       4: aload_2
+       5: invokespecial #448                // Method net/minecraft/world/level/storage/loot/LootContext$Builder."<init>":(Lnet/minecraft/world/level/storage/loot/LootParams;)V
+       8: lload_3
+       9: invokevirtual #500                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_78965_:(J)Lnet/minecraft/world/level/storage/loot/LootContext$Builder;
+      12: aload_0
+      13: getfield      #411                // Field f_286958_:Lnet/minecraft/resources/ResourceLocation;
+      16: invokevirtual #452                // Method net/minecraft/world/level/storage/loot/LootContext$Builder.m_287259_:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/world/level/storage/loot/LootContext;
+      19: astore        5
+      21: aload_0
+      22: aload         5
+      24: invokevirtual #529                // Method m_230922_:(Lnet/minecraft/world/level/storage/loot/LootContext;)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;
+      27: astore        6
+      29: aload         5
+      31: invokevirtual #565                // Method net/minecraft/world/level/storage/loot/LootContext.m_230907_:()Lnet/minecraft/util/RandomSource;
+      34: astore        7
+      36: aload_0
+      37: aload_1
+      38: aload         7
+      40: invokevirtual #569                // Method m_230919_:(Lnet/minecraft/world/Container;Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+      43: astore        8
+      45: aload_0
+      46: aload         6
+      48: aload         8
+      50: invokeinterface #221,  1          // InterfaceMethod java/util/List.size:()I
+      55: aload         7
+      57: invokevirtual #573                // Method m_230924_:(Lit/unimi/dsi/fastutil/objects/ObjectArrayList;ILnet/minecraft/util/RandomSource;)V
+      60: aload         6
+      62: invokevirtual #228                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.iterator:()Lit/unimi/dsi/fastutil/objects/ObjectListIterator;
+      65: astore        9
+      67: aload         9
+      69: invokeinterface #238,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      74: ifeq          185
+      77: aload         9
+      79: invokeinterface #242,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      84: checkcast     #577                // class net/minecraft/world/item/ItemStack
+      87: astore        10
+      89: aload         8
+      91: invokeinterface #247,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      96: ifeq          110
+      99: getstatic     #487                // Field f_79107_:Lorg/slf4j/Logger;
+     102: ldc           #249                // String Tried to over-fill a container
+     104: invokeinterface #130,  2          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;)V
+     109: return
+     110: aload         10
+     112: invokevirtual #580                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+     115: ifeq          152
+     118: aload_1
+     119: aload         8
+     121: aload         8
+     123: invokeinterface #221,  1          // InterfaceMethod java/util/List.size:()I
+     128: iconst_1
+     129: isub
+     130: invokeinterface #255,  2          // InterfaceMethod java/util/List.remove:(I)Ljava/lang/Object;
+     135: checkcast     #257                // class java/lang/Integer
+     138: invokevirtual #260                // Method java/lang/Integer.intValue:()I
+     141: getstatic     #584                // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     144: invokeinterface #588,  3          // InterfaceMethod net/minecraft/world/Container.m_6836_:(ILnet/minecraft/world/item/ItemStack;)V
+     149: goto          182
+     152: aload_1
+     153: aload         8
+     155: aload         8
+     157: invokeinterface #221,  1          // InterfaceMethod java/util/List.size:()I
+     162: iconst_1
+     163: isub
+     164: invokeinterface #255,  2          // InterfaceMethod java/util/List.remove:(I)Ljava/lang/Object;
+     169: checkcast     #257                // class java/lang/Integer
+     172: invokevirtual #260                // Method java/lang/Integer.intValue:()I
+     175: aload         10
+     177: invokeinterface #588,  3          // InterfaceMethod net/minecraft/world/Container.m_6836_:(ILnet/minecraft/world/item/ItemStack;)V
+     182: goto          67
+     185: return
+
+  private void m_230924_(it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack>, int, net.minecraft.util.RandomSource);
+    Code:
+       0: invokestatic  #280                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+       3: astore        4
+       5: aload_1
+       6: invokevirtual #228                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.iterator:()Lit/unimi/dsi/fastutil/objects/ObjectListIterator;
+       9: astore        5
+      11: aload         5
+      13: invokeinterface #238,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      18: ifeq          80
+      21: aload         5
+      23: invokeinterface #242,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      28: checkcast     #577                // class net/minecraft/world/item/ItemStack
+      31: astore        6
+      33: aload         6
+      35: invokevirtual #580                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+      38: ifeq          51
+      41: aload         5
+      43: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.remove:()V
+      48: goto          77
+      51: aload         6
+      53: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+      56: iconst_1
+      57: if_icmple     77
+      60: aload         4
+      62: aload         6
+      64: invokeinterface #290,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      69: pop
+      70: aload         5
+      72: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.remove:()V
+      77: goto          11
+      80: iload_2
+      81: aload_1
+      82: invokevirtual #291                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      85: isub
+      86: aload         4
+      88: invokeinterface #221,  1          // InterfaceMethod java/util/List.size:()I
+      93: isub
+      94: ifle          235
+      97: aload         4
+      99: invokeinterface #247,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     104: ifne          235
+     107: aload         4
+     109: aload_3
+     110: iconst_0
+     111: aload         4
+     113: invokeinterface #221,  1          // InterfaceMethod java/util/List.size:()I
+     118: iconst_1
+     119: isub
+     120: invokestatic  #605                // Method net/minecraft/util/Mth.m_216271_:(Lnet/minecraft/util/RandomSource;II)I
+     123: invokeinterface #255,  2          // InterfaceMethod java/util/List.remove:(I)Ljava/lang/Object;
+     128: checkcast     #577                // class net/minecraft/world/item/ItemStack
+     131: astore        5
+     133: aload_3
+     134: iconst_1
+     135: aload         5
+     137: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+     140: iconst_2
+     141: idiv
+     142: invokestatic  #605                // Method net/minecraft/util/Mth.m_216271_:(Lnet/minecraft/util/RandomSource;II)I
+     145: istore        6
+     147: aload         5
+     149: iload         6
+     151: invokevirtual #609                // Method net/minecraft/world/item/ItemStack.m_41620_:(I)Lnet/minecraft/world/item/ItemStack;
+     154: astore        7
+     156: aload         5
+     158: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+     161: iconst_1
+     162: if_icmple     187
+     165: aload_3
+     166: invokeinterface #612,  1          // InterfaceMethod net/minecraft/util/RandomSource.m_188499_:()Z
+     171: ifeq          187
+     174: aload         4
+     176: aload         5
+     178: invokeinterface #290,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     183: pop
+     184: goto          194
+     187: aload_1
+     188: aload         5
+     190: invokevirtual #173                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     193: pop
+     194: aload         7
+     196: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+     199: iconst_1
+     200: if_icmple     225
+     203: aload_3
+     204: invokeinterface #612,  1          // InterfaceMethod net/minecraft/util/RandomSource.m_188499_:()Z
+     209: ifeq          225
+     212: aload         4
+     214: aload         7
+     216: invokeinterface #290,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     221: pop
+     222: goto          232
+     225: aload_1
+     226: aload         7
+     228: invokevirtual #173                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     231: pop
+     232: goto          80
+     235: aload_1
+     236: aload         4
+     238: invokevirtual #305                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.addAll:(Ljava/util/Collection;)Z
+     241: pop
+     242: aload_1
+     243: aload_3
+     244: invokestatic  #618                // Method net/minecraft/Util.m_214673_:(Lit/unimi/dsi/fastutil/objects/ObjectArrayList;Lnet/minecraft/util/RandomSource;)V
+     247: return
+
+  private java.util.List<java.lang.Integer> m_230919_(net.minecraft.world.Container, net.minecraft.util.RandomSource);
+    Code:
+       0: new           #162                // class it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #163                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_3
+       8: iconst_0
+       9: istore        4
+      11: iload         4
+      13: aload_1
+      14: invokeinterface #627,  1          // InterfaceMethod net/minecraft/world/Container.m_6643_:()I
+      19: if_icmpge     52
+      22: aload_1
+      23: iload         4
+      25: invokeinterface #630,  2          // InterfaceMethod net/minecraft/world/Container.m_8020_:(I)Lnet/minecraft/world/item/ItemStack;
+      30: invokevirtual #580                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+      33: ifeq          46
+      36: aload_3
+      37: iload         4
+      39: invokestatic  #322                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      42: invokevirtual #173                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      45: pop
+      46: iinc          4, 1
+      49: goto          11
+      52: aload_3
+      53: aload_2
+      54: invokestatic  #618                // Method net/minecraft/Util.m_214673_:(Lit/unimi/dsi/fastutil/objects/ObjectArrayList;Lnet/minecraft/util/RandomSource;)V
+      57: aload_3
+      58: areturn
+
+  public static net.minecraft.world.level.storage.loot.LootTable$Builder m_79147_();
+    Code:
+       0: new           #383                // class net/minecraft/world/level/storage/loot/LootTable$Builder
+       3: dup
+       4: invokespecial #635                // Method net/minecraft/world/level/storage/loot/LootTable$Builder."<init>":()V
+       7: areturn
+
+  private static void m_287134_(net.minecraft.server.level.ServerLevel, java.util.function.Consumer, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: invokevirtual #641                // Method net/minecraft/server/level/ServerLevel.m_246046_:()Lnet/minecraft/world/flag/FeatureFlagSet;
+       5: invokevirtual #645                // Method net/minecraft/world/item/ItemStack.m_246617_:(Lnet/minecraft/world/flag/FeatureFlagSet;)Z
+       8: ifne          12
+      11: return
+      12: aload_2
+      13: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+      16: aload_2
+      17: invokevirtual #648                // Method net/minecraft/world/item/ItemStack.m_41741_:()I
+      20: if_icmpge     33
+      23: aload_1
+      24: aload_2
+      25: invokeinterface #338,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      30: goto          75
+      33: aload_2
+      34: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+      37: istore_3
+      38: iload_3
+      39: ifle          75
+      42: aload_2
+      43: aload_2
+      44: invokevirtual #648                // Method net/minecraft/world/item/ItemStack.m_41741_:()I
+      47: iload_3
+      48: invokestatic  #344                // Method java/lang/Math.min:(II)I
+      51: invokevirtual #651                // Method net/minecraft/world/item/ItemStack.m_255036_:(I)Lnet/minecraft/world/item/ItemStack;
+      54: astore        4
+      56: iload_3
+      57: aload         4
+      59: invokevirtual #599                // Method net/minecraft/world/item/ItemStack.m_41613_:()I
+      62: isub
+      63: istore_3
+      64: aload_1
+      65: aload         4
+      67: invokeinterface #338,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      72: goto          38
+      75: return
+
+  static {};
+    Code:
+       0: invokestatic  #353                // Method com/mojang/logging/LogUtils.getLogger:()Lorg/slf4j/Logger;
+       3: putstatic     #487                // Field f_79107_:Lorg/slf4j/Logger;
+       6: new           #379                // class net/minecraft/world/level/storage/loot/LootTable
+       9: dup
+      10: getstatic     #659                // Field net/minecraft/world/level/storage/loot/parameters/LootContextParamSets.f_81410_:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;
+      13: aconst_null
+      14: iconst_0
+      15: anewarray     #477                // class net/minecraft/world/level/storage/loot/LootPool
+      18: iconst_0
+      19: anewarray     #470                // class net/minecraft/world/level/storage/loot/functions/LootItemFunction
+      22: invokespecial #661                // Method "<init>":(Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;Lnet/minecraft/resources/ResourceLocation;[Lnet/minecraft/world/level/storage/loot/LootPool;[Lnet/minecraft/world/level/storage/loot/functions/LootItemFunction;)V
+      25: putstatic     #663                // Field f_79105_:Lnet/minecraft/world/level/storage/loot/LootTable;
+      28: getstatic     #666                // Field net/minecraft/world/level/storage/loot/parameters/LootContextParamSets.f_81420_:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;
+      31: putstatic     #668                // Field f_79106_:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParamSet;
+      34: return
+}

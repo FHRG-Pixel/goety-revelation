@@ -1,0 +1,7 @@
+FG_MATCH=True PTS=3 PATH=600:349>613:123>649:123
+PM_DOWN=True
+PM_MOVE=613,123
+PM_MOVE=649,123
+PM_UP=True
+SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\verify_20261113\e2e_survival\587_drag3_after.png
+RESULT=PASS

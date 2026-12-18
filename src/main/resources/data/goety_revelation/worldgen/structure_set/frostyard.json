@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "goety_revelation:frostyard",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 96,
+    "separation": 48,
+    "salt": 194092703,
+    "spread_type": "linear"
+  }
+}

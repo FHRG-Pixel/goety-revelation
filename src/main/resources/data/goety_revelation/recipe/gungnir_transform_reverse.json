@@ -1,0 +1,9 @@
+{
+  "type": "goety_revelation:equipment_appearance",
+  "id": "goety_revelation:gungnir_transform_reverse",
+  "ingredient": {
+    "item": "goety_revelation:gungnir"
+  },
+  "transformed": false,
+  "cookingTime": 60
+}

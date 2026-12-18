@@ -1,0 +1,1 @@
+cmd:/data get entity @e[tag=t1,limit=1] Health|sleep:1600|shot:b3_04_t1_health.png|cmd:/data get entity @e[tag=t2,limit=1] Health|sleep:1600|shot:b3_05_t2_health.png|cmd:/data get entity @s attributes|sleep:1600|shot:b3_06_attrs.png

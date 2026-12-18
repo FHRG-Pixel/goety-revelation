@@ -1,0 +1,16 @@
+{
+  "name": "绯红教堂",
+  "icon": "minecraft:crimson_fungus",
+  "category": "goety:revelation/world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "据说这里是异教徒们和他们的高等头目见面的地方...传说这里藏匿着很多秘辛，静待某个亵渎者的出现。$(br)有些冒险家说，这个教堂矗立于世界之外，只会在那恶魔的方位显现。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety_revelation:textures/ui/entries/church.png"],
+      "border": true
+    }
+  ]
+}

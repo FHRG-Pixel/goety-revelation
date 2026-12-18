@@ -1,0 +1,5 @@
+/tp @s 40.5 -60 60.5 0 30
+/setblock 40 -59 60 minecraft:air
+/execute if blocks 37 -60 57 43 -60 63 37 80 57 all run say CLEAN_RITUAL_AIR_FINAL_OK
+/execute unless blocks 37 -60 57 43 -60 63 37 80 57 all run say LEFTOVER_RITUAL_FINAL
+/execute if block 40 -61 60 minecraft:grass_block if block 40 -59 60 minecraft:air run say CLEAN_RITUAL_GROUND_FINAL_OK

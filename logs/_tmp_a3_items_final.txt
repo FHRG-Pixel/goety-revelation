@@ -1,0 +1,3 @@
+/clear @s goety:void_staff
+/clear @s goety:tunnel_focus
+/clear @s goety:animation_core

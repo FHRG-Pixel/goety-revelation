@@ -1,0 +1,28 @@
+{
+  "name": "使徒们的协助",
+  "icon": "goety:shadow_essence",
+  "category": "goety:revelation/summons",
+  "advancement": "goety_revelation:kill_apollyon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "经过那场恶战，你终于赢得了破碎下界之主的认可，连祂座下十二使徒亦为你的力量所折服。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "尽管他们早已将全部的忠诚奉献于下界之神，但作为受神明眷顾之人，他们仍将应召而至，以你从下界之主手中取得的那缕神性为契，助你前行。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "他们将遵从你的一切意志，哪怕你令他们引弓向同伴，甚至直面那自天启投下的试炼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "倘若你的同事受伤了，或者到处丢流星扰民，你可以喂给他一瓶不洁之血来让他回归到初始的状态。"
+    },
+ 	{
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:summon_apostle_servant"
+    }
+  ]
+}

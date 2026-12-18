@@ -1,0 +1,6 @@
+/damage @s 1000 minecraft:generic
+/data get entity @s Health
+/data get entity @s Inventory[{Slot:100b}]
+/data get entity @s Inventory[{Slot:101b}]
+/data get entity @s Inventory[{Slot:102b}]
+/data get entity @s Inventory[{Slot:103b}]

@@ -1,0 +1,5 @@
+/fill 30 -64 40 70 -55 80 minecraft:air replace goety:dark_dirt
+/fill 30 -64 40 70 -55 80 minecraft:air replace minecraft:sand
+/fill 30 -64 40 70 -55 80 minecraft:air replace minecraft:stone_bricks
+/fill 30 -64 40 70 -55 80 minecraft:air replace minecraft:bone_block
+/fill 30 -64 40 70 -55 80 minecraft:air replace minecraft:soul_sand

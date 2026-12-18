@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "goety_revelation:eternal_waystone"
+    },
+    {
+      "item": "goety:waystone"
+    }
+  ],
+  "result": {
+    "id": "goety_revelation:eternal_waystone",
+    "count": 2
+  }
+}

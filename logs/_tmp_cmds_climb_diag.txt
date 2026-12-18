@@ -1,0 +1,6 @@
+/data get entity @s Pos
+/data get entity @s Inventory[{Slot:103b}].id
+/data get entity @s Inventory[{Slot:102b}].id
+/data get entity @s Inventory[{Slot:101b}].id
+/data get entity @s Inventory[{Slot:100b}].id
+/data get entity @s active_effects

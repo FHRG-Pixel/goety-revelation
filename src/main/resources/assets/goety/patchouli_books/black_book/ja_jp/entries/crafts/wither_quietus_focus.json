@@ -1,0 +1,19 @@
+{
+  "name": "凋灵寂灭聚晶",
+  "icon": "goety_revelation:wither_quietus_focus",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:quietus_star",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ウィザーの最も深い悪意を解き放ち、指し示す命を一掃します。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:wither_quietus_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:wither_quietus_focus": 1
+  }
+}

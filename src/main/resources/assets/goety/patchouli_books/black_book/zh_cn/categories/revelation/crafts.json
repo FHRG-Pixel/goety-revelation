@@ -1,0 +1,7 @@
+{
+  "name": "合成",
+  "description": "被隐匿的升格之路...",
+  "icon": "goety_revelation:doom_medal",
+  "parent": "goety:revelation",
+  "sortnum": 1
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Spectre Set",
+  "icon": "goety_revelation:spectre_helmet",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/craft_black_iron_armor",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "時々、あの青い亡霊たちは一体どうやって姿を現すのかと疑問に思うことがある。数え切れないほどの実験を経て、あなたはエクトプラズムと呪われた者の残響を融合させ、霊的な防具を鍛え上げた。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "霊的なマスクは盲目状態による影響を受けませんが、靴は動きを完全に静かにします。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "霊的な防具をフル装備すると、攻撃により敵は魂を凍らせるほどの凍りつき、追加のダメージを受けます。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "When you holding the Specter Whip.Your attacks crack the air with sonic booms...."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:spectre_helmet": 2,
+    "goety_revelation:spectre_chestplate": 3,
+    "goety_revelation:spectre_leggings": 4,
+    "goety_revelation:spectre_boots": 5
+  }
+}

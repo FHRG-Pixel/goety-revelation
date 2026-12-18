@@ -1,0 +1,4 @@
+/data get entity @s SelectedItem
+/data get entity @e[tag=t1,limit=1] Health
+/data get entity @e[tag=t2,limit=1] Health
+/data get entity @e[tag=t3,limit=1] Health

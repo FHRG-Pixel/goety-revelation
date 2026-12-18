@@ -1,0 +1,1 @@
+cmd:/curios clear @s charm|sleep:2500|cmd:/attribute @s goety_revelation:armor_penetration get|cmd:/attribute @s goety_revelation:enchantment_piercing get|shot:ap_after_clear.png

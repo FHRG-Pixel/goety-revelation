@@ -1,0 +1,1 @@
+/summon minecraft:husk ~ ~ ~ {NoAI:1b,Silent:1b,PersistenceRequired:1b,Tags:["cap"],Attributes:[{id:"minecraft:max_health",base:100000}],Health:100000f}

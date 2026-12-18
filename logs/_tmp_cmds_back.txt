@@ -1,0 +1,2 @@
+/execute in minecraft:overworld run tp @s 100 -60 100 0 0
+/item replace entity @s armor.head with goety_revelation:spider_helmet

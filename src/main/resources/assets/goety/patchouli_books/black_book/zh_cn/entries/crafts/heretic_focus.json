@@ -1,0 +1,30 @@
+{
+  "name": "教团聚晶",
+  "icon": "goety_revelation:heretic_focus",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "看来你可怕的名声已经传播到了某一邪教家族或教团中，以至于这其中出现了一些想要回应并屈服你的家伙，你可以当他们是为了某种利益而卖命的雇佣兵，但很遗憾，从回应或被迫屈服于你的召唤开始，他们的命就已经注定沦为你的工具"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:heretic_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该聚晶一次召唤即可生成数名为你而战的异教徒与独行者，独行者负责近战，异教徒负责远程咆哮并召唤炎爆陷阱"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "持有下界魔杖施法时，一次生成异教徒和独行者的数量恒定于最大值，且独行者仆从会获得力量 II与迅捷 II效果"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果同时佩戴晋升之环，独行者持有的两种效果会升至 V 级，且攻击生物给予的负面效果会升至 IV 级，异教徒仆从召唤的炎爆陷阱伤害则会极大幅度提升"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:heretic_focus": 1
+  }
+}

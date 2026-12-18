@@ -1,0 +1,1 @@
+cmd:/execute in minecraft:the_nether run tp @s -80 85 8|sleep:1500|shot:v0_area.png|cmd:/execute in minecraft:the_nether run summon minecraft:pig -80 83 8|cmd:/execute in minecraft:the_nether run data get entity @e[type=minecraft:pig,x=-80.0,y=83.0,z=8.0,distance=..6,limit=1] Health|shot:v1_pig.png

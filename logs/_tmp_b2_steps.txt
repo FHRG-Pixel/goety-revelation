@@ -1,0 +1,1 @@
+﻿cmd:/kill @e[type=zombie]|cmd:/curios replace charm 0 @s with minecraft:air|shot:b2_cleanup2.png

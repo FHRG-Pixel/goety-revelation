@@ -1,0 +1,355 @@
+﻿Compiled from "SpecialLootModifier.java"
+public class auviotre.enigmatic.legacy.contents.loot.modifiers.SpecialLootModifier extends net.neoforged.neoforge.common.loot.LootModifier {
+  public static final java.util.function.Supplier<com.mojang.serialization.MapCodec<auviotre.enigmatic.legacy.contents.loot.modifiers.SpecialLootModifier>> CODEC;
+
+  public static final java.util.List<net.minecraft.resources.ResourceLocation> SUSPICIOUS_TABLES;
+
+  public auviotre.enigmatic.legacy.contents.loot.modifiers.SpecialLootModifier(net.minecraft.world.level.storage.loot.predicates.LootItemCondition[]);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #1                  // Method net/neoforged/neoforge/common/loot/LootModifier."<init>":([Lnet/minecraft/world/level/storage/loot/predicates/LootItemCondition;)V
+       5: return
+
+  protected it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack> doApply(it.unimi.dsi.fastutil.objects.ObjectArrayList<net.minecraft.world.item.ItemStack>, net.minecraft.world.level.storage.loot.LootContext);
+    Code:
+       0: aload_2
+       1: invokevirtual #7                  // Method net/minecraft/world/level/storage/loot/LootContext.getLevel:()Lnet/minecraft/server/level/ServerLevel;
+       4: astore_3
+       5: aload_1
+       6: invokevirtual #13                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.isEmpty:()Z
+       9: ifeq          14
+      12: aload_1
+      13: areturn
+      14: aload_2
+      15: getstatic     #19                 // Field net/minecraft/world/level/storage/loot/parameters/LootContextParams.THIS_ENTITY:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;
+      18: invokevirtual #25                 // Method net/minecraft/world/level/storage/loot/LootContext.getParamOrNull:(Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;)Ljava/lang/Object;
+      21: checkcast     #29                 // class net/minecraft/world/entity/Entity
+      24: astore        4
+      26: aload_2
+      27: getstatic     #31                 // Field net/minecraft/world/level/storage/loot/parameters/LootContextParams.ORIGIN:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;
+      30: invokevirtual #25                 // Method net/minecraft/world/level/storage/loot/LootContext.getParamOrNull:(Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;)Ljava/lang/Object;
+      33: checkcast     #34                 // class net/minecraft/world/phys/Vec3
+      36: astore        5
+      38: aload_2
+      39: getstatic     #36                 // Field net/minecraft/world/level/storage/loot/parameters/LootContextParams.BLOCK_STATE:Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;
+      42: invokevirtual #25                 // Method net/minecraft/world/level/storage/loot/LootContext.getParamOrNull:(Lnet/minecraft/world/level/storage/loot/parameters/LootContextParam;)Ljava/lang/Object;
+      45: checkcast     #39                 // class net/minecraft/world/level/block/state/BlockState
+      48: astore        6
+      50: aload         4
+      52: instanceof    #41                 // class net/minecraft/server/level/ServerPlayer
+      55: ifeq          599
+      58: aload         4
+      60: checkcast     #41                 // class net/minecraft/server/level/ServerPlayer
+      63: astore        7
+      65: aload         7
+      67: invokestatic  #43                 // InterfaceMethod auviotre/enigmatic/legacy/handlers/EnigmaticHandler.getPersistedData:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/nbt/CompoundTag;
+      70: astore        8
+      72: aload         8
+      74: ldc           #49                 // String LootedArchitectEye
+      76: invokevirtual #51                 // Method net/minecraft/nbt/CompoundTag.contains:(Ljava/lang/String;)Z
+      79: ifne          117
+      82: aload_2
+      83: invokevirtual #57                 // Method net/minecraft/world/level/storage/loot/LootContext.getQueriedLootTableId:()Lnet/minecraft/resources/ResourceLocation;
+      86: invokevirtual #61                 // Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;
+      89: ldc           #67                 // String chests/
+      91: invokevirtual #69                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      94: ifeq          117
+      97: aload         8
+      99: ldc           #49                 // String LootedArchitectEye
+     101: iconst_1
+     102: invokevirtual #74                 // Method net/minecraft/nbt/CompoundTag.putBoolean:(Ljava/lang/String;Z)V
+     105: aload_1
+     106: iconst_0
+     107: getstatic     #78                 // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ENIGMATIC_EYE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     110: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     113: invokevirtual #90                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+     116: pop
+     117: aload         8
+     119: ldc           #94                 // String LootedIchorBottle
+     121: invokevirtual #51                 // Method net/minecraft/nbt/CompoundTag.contains:(Ljava/lang/String;)Z
+     124: ifne          174
+     127: aload_1
+     128: invokevirtual #96                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.stream:()Ljava/util/stream/Stream;
+     131: invokedynamic #100,  0            // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+     136: invokeinterface #104,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+     141: ifeq          174
+     144: aload         8
+     146: ldc           #94                 // String LootedIchorBottle
+     148: iconst_1
+     149: invokevirtual #74                 // Method net/minecraft/nbt/CompoundTag.putBoolean:(Ljava/lang/String;Z)V
+     152: aload_1
+     153: invokedynamic #110,  0            // InvokeDynamic #1:test:()Ljava/util/function/Predicate;
+     158: invokevirtual #111                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.removeIf:(Ljava/util/function/Predicate;)Z
+     161: pop
+     162: aload_1
+     163: iconst_0
+     164: getstatic     #114                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ENCHANTED_ICHOR_BOTTLE:Lnet/neoforged/neoforge/registries/DeferredItem;
+     167: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     170: invokevirtual #90                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+     173: pop
+     174: aload_1
+     175: invokevirtual #96                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.stream:()Ljava/util/stream/Stream;
+     178: invokedynamic #117,  0            // InvokeDynamic #2:test:()Ljava/util/function/Predicate;
+     183: invokeinterface #104,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+     188: ifeq          219
+     191: aload         8
+     193: ldc           #118                // String LootedVoidTome
+     195: invokevirtual #51                 // Method net/minecraft/nbt/CompoundTag.contains:(Ljava/lang/String;)Z
+     198: ifeq          211
+     201: aload_1
+     202: invokedynamic #120,  0            // InvokeDynamic #3:test:()Ljava/util/function/Predicate;
+     207: invokevirtual #111                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.removeIf:(Ljava/util/function/Predicate;)Z
+     210: pop
+     211: aload         8
+     213: ldc           #118                // String LootedVoidTome
+     215: iconst_1
+     216: invokevirtual #74                 // Method net/minecraft/nbt/CompoundTag.putBoolean:(Ljava/lang/String;Z)V
+     219: getstatic     #121                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.END_CITY_TREASURE:Lnet/minecraft/resources/ResourceKey;
+     222: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+     225: aload_2
+     226: invokevirtual #57                 // Method net/minecraft/world/level/storage/loot/LootContext.getQueriedLootTableId:()Lnet/minecraft/resources/ResourceLocation;
+     229: invokevirtual #132                // Method net/minecraft/resources/ResourceLocation.equals:(Ljava/lang/Object;)Z
+     232: ifeq          313
+     235: aload         7
+     237: invokestatic  #136                // InterfaceMethod auviotre/enigmatic/legacy/handlers/EnigmaticHandler.isTheCursedOne:(Lnet/minecraft/world/entity/LivingEntity;)Z
+     240: ifeq          313
+     243: aload_3
+     244: invokevirtual #140                // Method net/minecraft/server/level/ServerLevel.dimension:()Lnet/minecraft/resources/ResourceKey;
+     247: getstatic     #146                // Field net/minecraft/world/level/Level.END:Lnet/minecraft/resources/ResourceKey;
+     250: invokevirtual #151                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     253: ifeq          313
+     256: aload         8
+     258: ldc           #154                // String LootedFirstEndCityChest
+     260: invokevirtual #51                 // Method net/minecraft/nbt/CompoundTag.contains:(Ljava/lang/String;)Z
+     263: ifne          313
+     266: aload_1
+     267: invokevirtual #96                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.stream:()Ljava/util/stream/Stream;
+     270: invokedynamic #156,  0            // InvokeDynamic #4:test:()Ljava/util/function/Predicate;
+     275: invokeinterface #104,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+     280: ifeq          313
+     283: aload         8
+     285: ldc           #154                // String LootedFirstEndCityChest
+     287: iconst_1
+     288: invokevirtual #74                 // Method net/minecraft/nbt/CompoundTag.putBoolean:(Ljava/lang/String;Z)V
+     291: aload_1
+     292: invokedynamic #157,  0            // InvokeDynamic #5:test:()Ljava/util/function/Predicate;
+     297: invokevirtual #111                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.removeIf:(Ljava/util/function/Predicate;)Z
+     300: pop
+     301: aload_1
+     302: iconst_0
+     303: getstatic     #158                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ENCHANTED_ASTRAL_FRUIT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     306: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     309: invokevirtual #90                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+     312: pop
+     313: aload         4
+     315: invokevirtual #161                // Method net/minecraft/world/entity/Entity.level:()Lnet/minecraft/world/level/Level;
+     318: invokevirtual #165                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     321: getstatic     #166                // Field net/minecraft/world/level/Level.NETHER:Lnet/minecraft/resources/ResourceKey;
+     324: invokevirtual #151                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     327: ifeq          395
+     330: aload_2
+     331: invokevirtual #57                 // Method net/minecraft/world/level/storage/loot/LootContext.getQueriedLootTableId:()Lnet/minecraft/resources/ResourceLocation;
+     334: invokevirtual #61                 // Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;
+     337: ldc           #67                 // String chests/
+     339: invokevirtual #69                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     342: ifeq          395
+     345: aload         8
+     347: ldc           #169                // String LootedHellBladeCharm
+     349: invokevirtual #171                // Method net/minecraft/nbt/CompoundTag.getBoolean:(Ljava/lang/String;)Z
+     352: ifne          395
+     355: aload         8
+     357: ldc           #174                // String HellPoint
+     359: invokevirtual #176                // Method net/minecraft/nbt/CompoundTag.getFloat:(Ljava/lang/String;)F
+     362: ldc           #180                // float 100.0f
+     364: fcmpl
+     365: ifle          395
+     368: aload_1
+     369: iconst_0
+     370: getstatic     #181                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.HELL_BLADE_CHARM:Lnet/neoforged/neoforge/registries/DeferredItem;
+     373: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     376: invokevirtual #90                 // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+     379: pop
+     380: aload         8
+     382: ldc           #169                // String LootedHellBladeCharm
+     384: iconst_1
+     385: invokevirtual #74                 // Method net/minecraft/nbt/CompoundTag.putBoolean:(Ljava/lang/String;Z)V
+     388: aload         8
+     390: ldc           #174                // String HellPoint
+     392: invokevirtual #184                // Method net/minecraft/nbt/CompoundTag.remove:(Ljava/lang/String;)V
+     395: getstatic     #188                // Field SUSPICIOUS_TABLES:Ljava/util/List;
+     398: invokeinterface #194,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     403: aload_2
+     404: invokedynamic #197,  0            // InvokeDynamic #6:test:(Lnet/minecraft/world/level/storage/loot/LootContext;)Ljava/util/function/Predicate;
+     409: invokeinterface #104,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+     414: ifeq          502
+     417: aload_2
+     418: invokevirtual #200                // Method net/minecraft/world/level/storage/loot/LootContext.getRandom:()Lnet/minecraft/util/RandomSource;
+     421: invokeinterface #204,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     426: ldc           #210                // float 0.08f
+     428: fcmpg
+     429: ifge          502
+     432: aload_1
+     433: invokevirtual #211                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.clear:()V
+     436: aload_2
+     437: invokevirtual #200                // Method net/minecraft/world/level/storage/loot/LootContext.getRandom:()Lnet/minecraft/util/RandomSource;
+     440: invokeinterface #204,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     445: fstore        9
+     447: fload         9
+     449: ldc           #215                // float 0.05f
+     451: fcmpg
+     452: ifge          469
+     455: aload_1
+     456: getstatic     #216                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.SPELLSTONE_DEBRIS:Lnet/neoforged/neoforge/registries/DeferredItem;
+     459: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     462: invokevirtual #219                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     465: pop
+     466: goto          502
+     469: fload         9
+     471: ldc           #222                // float 0.25f
+     473: fcmpg
+     474: ifge          491
+     477: aload_1
+     478: getstatic     #223                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.EARTH_HEART:Lnet/neoforged/neoforge/registries/DeferredItem;
+     481: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     484: invokevirtual #219                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     487: pop
+     488: goto          502
+     491: aload_1
+     492: getstatic     #226                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.EARTH_HEART_FRAGMENT:Lnet/neoforged/neoforge/registries/DeferredItem;
+     495: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     498: invokevirtual #219                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     501: pop
+     502: aload         6
+     504: ifnull        599
+     507: aload         5
+     509: ifnull        599
+     512: aload         4
+     514: invokevirtual #161                // Method net/minecraft/world/entity/Entity.level:()Lnet/minecraft/world/level/Level;
+     517: invokevirtual #165                // Method net/minecraft/world/level/Level.dimension:()Lnet/minecraft/resources/ResourceKey;
+     520: getstatic     #166                // Field net/minecraft/world/level/Level.NETHER:Lnet/minecraft/resources/ResourceKey;
+     523: invokevirtual #151                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     526: ifeq          599
+     529: aload         6
+     531: getstatic     #229                // Field net/minecraft/world/level/block/Blocks.SOUL_SOIL:Lnet/minecraft/world/level/block/Block;
+     534: invokevirtual #235                // Method net/minecraft/world/level/block/state/BlockState.is:(Lnet/minecraft/world/level/block/Block;)Z
+     537: ifeq          599
+     540: aload         4
+     542: invokevirtual #161                // Method net/minecraft/world/entity/Entity.level:()Lnet/minecraft/world/level/Level;
+     545: aload         5
+     547: invokestatic  #239                // Method net/minecraft/core/BlockPos.containing:(Lnet/minecraft/core/Position;)Lnet/minecraft/core/BlockPos;
+     550: invokevirtual #245                // Method net/minecraft/world/level/Level.getBiome:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/Holder;
+     553: getstatic     #249                // Field net/minecraft/world/level/biome/Biomes.SOUL_SAND_VALLEY:Lnet/minecraft/resources/ResourceKey;
+     556: invokeinterface #254,  2          // InterfaceMethod net/minecraft/core/Holder.is:(Lnet/minecraft/resources/ResourceKey;)Z
+     561: istore        9
+     563: iload         9
+     565: ifeq          599
+     568: aload_2
+     569: invokevirtual #200                // Method net/minecraft/world/level/storage/loot/LootContext.getRandom:()Lnet/minecraft/util/RandomSource;
+     572: invokeinterface #204,  1          // InterfaceMethod net/minecraft/util/RandomSource.nextFloat:()F
+     577: ldc_w         #259                // float 0.006f
+     580: fcmpg
+     581: ifge          599
+     584: aload_1
+     585: invokevirtual #211                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.clear:()V
+     588: aload_1
+     589: getstatic     #260                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ILLUSION_LANTERN:Lnet/neoforged/neoforge/registries/DeferredItem;
+     592: invokevirtual #84                 // Method net/neoforged/neoforge/registries/DeferredItem.toStack:()Lnet/minecraft/world/item/ItemStack;
+     595: invokevirtual #219                // Method it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+     598: pop
+     599: aload_1
+     600: areturn
+
+  public com.mojang.serialization.MapCodec<? extends net.neoforged.neoforge.common.loot.IGlobalLootModifier> codec();
+    Code:
+       0: getstatic     #263                // Field CODEC:Ljava/util/function/Supplier;
+       3: invokeinterface #267,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+       8: checkcast     #273                // class com/mojang/serialization/MapCodec
+      11: areturn
+
+  private static boolean lambda$doApply$8(net.minecraft.world.level.storage.loot.LootContext, net.minecraft.resources.ResourceLocation);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #57                 // Method net/minecraft/world/level/storage/loot/LootContext.getQueriedLootTableId:()Lnet/minecraft/resources/ResourceLocation;
+       5: invokevirtual #132                // Method net/minecraft/resources/ResourceLocation.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private static boolean lambda$doApply$7(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #275                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ASTRAL_FRUIT:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static boolean lambda$doApply$6(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #275                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ASTRAL_FRUIT:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static boolean lambda$doApply$5(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #283                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.VOID_TOME:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static boolean lambda$doApply$4(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #283                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.VOID_TOME:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static boolean lambda$doApply$3(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #286                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ICHOR_BOTTLE:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static boolean lambda$doApply$2(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getstatic     #286                // Field auviotre/enigmatic/legacy/registries/EnigmaticItems.ICHOR_BOTTLE:Lnet/neoforged/neoforge/registries/DeferredItem;
+       4: invokevirtual #278                // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/core/Holder;)Z
+       7: ireturn
+
+  private static com.mojang.serialization.MapCodec lambda$static$1();
+    Code:
+       0: invokedynamic #289,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+       5: invokestatic  #293                // Method com/mojang/serialization/codecs/RecordCodecBuilder.mapCodec:(Ljava/util/function/Function;)Lcom/mojang/serialization/MapCodec;
+       8: areturn
+
+  private static com.mojang.datafixers.kinds.App lambda$static$0(com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    Code:
+       0: aload_0
+       1: invokestatic  #299                // Method codecStart:(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/Products$P1;
+       4: aload_0
+       5: invokedynamic #303,  0            // InvokeDynamic #8:apply:()Ljava/util/function/Function;
+      10: invokevirtual #304                // Method com/mojang/datafixers/Products$P1.apply:(Lcom/mojang/datafixers/kinds/Applicative;Ljava/util/function/Function;)Lcom/mojang/datafixers/kinds/App;
+      13: areturn
+
+  static {};
+    Code:
+       0: invokedynamic #309,  0            // InvokeDynamic #9:get:()Lcom/google/common/base/Supplier;
+       5: invokestatic  #312                // Method com/google/common/base/Suppliers.memoize:(Lcom/google/common/base/Supplier;)Lcom/google/common/base/Supplier;
+       8: putstatic     #263                // Field CODEC:Ljava/util/function/Supplier;
+      11: getstatic     #318                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.DESERT_PYRAMID_ARCHAEOLOGY:Lnet/minecraft/resources/ResourceKey;
+      14: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      17: getstatic     #321                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.DESERT_WELL_ARCHAEOLOGY:Lnet/minecraft/resources/ResourceKey;
+      20: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      23: getstatic     #324                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.OCEAN_RUIN_COLD_ARCHAEOLOGY:Lnet/minecraft/resources/ResourceKey;
+      26: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      29: getstatic     #327                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.OCEAN_RUIN_WARM_ARCHAEOLOGY:Lnet/minecraft/resources/ResourceKey;
+      32: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      35: getstatic     #330                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.TRAIL_RUINS_ARCHAEOLOGY_COMMON:Lnet/minecraft/resources/ResourceKey;
+      38: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      41: getstatic     #333                // Field net/minecraft/world/level/storage/loot/BuiltInLootTables.TRAIL_RUINS_ARCHAEOLOGY_RARE:Lnet/minecraft/resources/ResourceKey;
+      44: invokevirtual #127                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+      47: invokestatic  #336                // Method com/google/common/collect/ImmutableList.of:(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
+      50: putstatic     #188                // Field SUSPICIOUS_TABLES:Ljava/util/List;
+      53: return
+}

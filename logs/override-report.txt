@@ -1,0 +1,308 @@
+﻿=== ForgedCrateBlock.java:130
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedCrateBlock.java:140
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, hit);
+    }
+=== ForgedPillarBlock.java:22
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedPlatformBlock.java:26
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedPlatformSlabBlock.java:22
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedVentBlock.java:171
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult rayTrace) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, rayTrace);
+    }
+=== ForgedVentBlock.java:176
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedWallBlock.java:21
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ForgedWorkbenchBlock.java:56
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== ChthonicExtractorBlock.java:119
+    public void appendHoverText(final ItemStack stack, @Nullable final BlockGetter world, final List<Component> tooltip, final TooltipFlag advanced) {
+    tooltip.add(Component.translatable(description).withStyle(ChatFormatting.GRAY));
+    tooltip.add(Component.literal(" "));
+=== ChthonicExtractorBlock.java:191
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, hit);
+    }
+=== ExtractorProjectileEntity.java:93
+    protected void defineSynchedData() {
+    super.defineSynchedData();
+    }
+=== ExtractorProjectileEntity.java:331
+    public Packet<ClientGamePacketListener> getAddEntityPacket() {
+    return NetworkHooks.getEntitySpawningPacket(this);
+    }
+=== ExtractorProjectileEntity.java:352
+    public void writeSpawnData(FriendlyByteBuf buffer) {
+    buffer.writeInt(damage);
+    buffer.writeInt(heat);
+=== ExtractorProjectileEntity.java:358
+    public void readSpawnData(FriendlyByteBuf buffer) {
+    damage = buffer.readInt();
+    heat = buffer.readInt();
+=== FracturedBedrockTile.java:350
+    public void deserializeNBT(CompoundTag nbt) {
+    super.deserializeNBT(nbt);
+    }
+=== ForgedContainerBlock.java:138
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== CoreExtractorBaseBlock.java:66
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    tooltip.add(Component.literal(" "));
+=== CoreExtractorPipeBlock.java:47
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== SeepingBedrockBlock.java:47
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== HammerBaseBlock.java:113
+    public void appendHoverText(final ItemStack stack, @Nullable final BlockGetter world, final List<Component> tooltip, final TooltipFlag advanced) {
+    tooltip.add(locationTooltip);
+    tooltip.add(Component.literal(" "));
+=== HammerBaseBlock.java:184
+    public InteractionResult use(final BlockState blockState, final Level world, final BlockPos pos, final Player player, final InteractionHand hand,
+    final BlockHitResult rayTraceResult) {
+    Direction blockFacing = blockState.getValue(facingProp);
+=== HammerHeadBlock.java:72
+    public void appendHoverText(final ItemStack stack, @Nullable final BlockGetter world, final List<Component> tooltip,
+    final TooltipFlag advanced) {
+    tooltip.add(locationTooltip);
+=== HammerHeadBlock.java:82
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, hit);
+    }
+=== TransferUnitBlock.java:184
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    Direction blockFacing = state.getValue(facingProp);
+    TransferUnitBlockEntity tile = TileEntityOptional.from(world, pos, TransferUnitBlockEntity.class).orElse(null);
+=== TransferUnitBlock.java:294
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(ForgedBlockCommon.locationTooltip);
+    }
+=== GeodeBlock.java:39
+    public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
+    return Blocks.DEEPSLATE.getCloneItemStack(state, target, world, pos, player);
+    }
+=== GeodeItem.java:27
+    public void appendHoverText(ItemStack stack, @Nullable Level worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(Component.translatable("item.tetra.geode.tooltip").withStyle(ChatFormatting.GRAY));
+    }
+=== PristineAmethystItem.java:29
+    public void appendHoverText(ItemStack itemStack, @Nullable Level world, List<Component> tooltip, TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+    tooltip.add(Tooltips.expanded);
+=== PristineDiamondItem.java:29
+    public void appendHoverText(ItemStack itemStack, @Nullable Level world, List<Component> tooltip, TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+    tooltip.add(Tooltips.expanded);
+=== PristineEmeraldItem.java:29
+    public void appendHoverText(ItemStack itemStack, @Nullable Level world, List<Component> tooltip, TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+    tooltip.add(Tooltips.expanded);
+=== PristineLapisItem.java:29
+    public void appendHoverText(ItemStack itemStack, @Nullable Level world, List<Component> tooltip, TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+    tooltip.add(Tooltips.expanded);
+=== PristineQuartzItem.java:29
+    public void appendHoverText(ItemStack itemStack, @Nullable Level world, List<Component> tooltip, TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+    tooltip.add(Tooltips.expanded);
+=== HolosphereBlock.java:111
+    public InteractionResult use(BlockState blockState, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    ItemStack itemStack = player.getItemInHand(hand);
+    if (world.getBlockEntity(pos) instanceof HolosphereBlockEntity entity
+=== HolosphereBlock.java:154
+    public void playerWillDestroy(Level world, BlockPos pos, BlockState state, Player player) {
+    super.playerWillDestroy(world, pos, state, player);
+    
+=== HolosphereBlockEntity.java:57
+    public AABB getRenderBoundingBox() {
+    return Shapes.block().bounds().inflate(1, 0.5, 1).move(worldPosition);
+    }
+=== MultiblockSchematicBlock.java:122
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    if (pryTable != null) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, hit);
+=== RuinedMultiblockSchematicBlock.java:59
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    if (pryTable != null) {
+    return BlockInteraction.attemptInteraction(world, state, pos, player, hand, hit);
+=== MultiblockSchematicGui.java:66
+    public void render(ForgeGui gui, GuiGraphics graphics, float partialTick, int screenWidth, int screenHeight) {
+    this.draw(graphics);
+    }
+=== StackedMultiblockSchematicItem.java:23
+    public void appendHoverText(ItemStack itemStack, @Nullable Level worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.addAll(getTooltip());
+    }
+=== RuinedMultiblockSchematicItem.java:19
+    public void appendHoverText(ItemStack itemStack, @Nullable Level worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    tooltip.add(Component.translatable("block.tetra.multi_schematic.ruined")
+    .withStyle(ChatFormatting.DARK_RED, ChatFormatting.ITALIC));
+=== RackBlock.java:167
+    public void appendHoverText(final ItemStack stack, @Nullable final BlockGetter world, final List<Component> tooltip,
+    final TooltipFlag advanced) {
+    if (Screen.hasShiftDown()) {
+=== RackTile.java:67
+    public AABB getRenderBoundingBox() {
+    return Shapes.block().bounds().move(worldPosition);
+    }
+=== ScrollBlock.java:76
+    public InteractionResult use(BlockState state, Level world, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    if (arrangement == Arrangement.open) {
+    BlockState offsetState = world.getBlockState(pos.below());
+=== ScrollItem.java:176
+    public void appendHoverText(ItemStack itemStack, @Nullable Level worldIn, List<Component> tooltip, TooltipFlag flagIn) {
+    ScrollData data = ScrollData.read(itemStack);
+    StringJoiner attributes = new StringJoiner(" ");
+=== ScrollTile.java:79
+    public AABB getRenderBoundingBox() {
+    return Shapes.block().bounds().move(worldPosition);
+    }
+=== ScrollScreen.java:85
+    public boolean mouseScrolled(double mouseX, double mouseY, double distance) {
+    return gui.onMouseScroll(mouseX, mouseY, distance);
+    }
+=== BasicWorkbenchBlock.java:60
+    public void appendHoverText(ItemStack itemStack, @Nullable BlockGetter world, List<Component> tooltip, TooltipFlag advanced) {
+    tooltip.add(Component.translatable("block.tetra.basic_workbench.description").withStyle(ChatFormatting.GRAY));
+    }
+=== WorkbenchScreen.java:179
+    public boolean mouseScrolled(double mouseX, double mouseY, double distance) {
+    if (defaultGui.onMouseScroll(mouseX, mouseY, distance)) {
+    return true;
+=== UnstablePowerMobEffect.java:50
+    @Override
+    public boolean applyEffectTick(LivingEntity entity, int amplifier) {
+    if (!entity.level().isClientSide()) {
+=== UnstablePowerMobEffect.java:102
+    
+    @Override
+    public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
+=== ModularItem.java:175
+    public void appendHoverText(ItemStack stack, @Nullable Level world, List<Component> tooltip, TooltipFlag flag) {
+    tooltip.addAll(getTooltip(stack, world, flag));
+    }
+=== ModularItem.java:180
+    @NotNull
+    public Rarity getRarity(@NotNull ItemStack itemStack) {
+    return Optional.ofNullable(getPropertiesCached(itemStack)).map(props -> props.rarity).orElse(super.getRarity(itemStack));
+=== ModularItem.java:199
+    public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, T entity, Consumer<T> onBroken) {
+    return damageItemImpl(stack, amount, entity, onBroken);
+    }
+=== ModularItem.java:251
+    public boolean canApplyAtEnchantingTable(ItemStack itemStack, Enchantment enchantment) {
+    return acceptsEnchantment(itemStack, enchantment, true);
+    }
+=== ItemModularHandheld.java:683
+    public int getUseDuration(ItemStack itemStack) {
+    int blockingLevel = getEffectLevel(itemStack, ItemEffect.blocking);
+    if (blockingLevel > 0) {
+=== ItemModularHandheld.java:840
+    public Multimap<Attribute, AttributeModifier> getAttributeModifiers(EquipmentSlot slot, ItemStack itemStack) {
+    if (isBroken(itemStack)) {
+    return AttributeHelper.emptyMap;
+=== ItemModularHandheld.java:915
+    public boolean canPerformAction(ItemStack stack, ToolAction toolAction) {
+    if (getToolActions(stack).contains(toolAction)) {
+    return true;
+=== ModularCrossbowItemImpl.java:136
+    public Multimap<Attribute, AttributeModifier> getAttributeModifiers(EquipmentSlot slot, ItemStack itemStack) {
+    if (isBroken(itemStack)) {
+    return AttributeHelper.emptyMap;
+=== ModularCrossbowItemImpl.java:465
+    public int getUseDuration(ItemStack itemStack) {
+    return 37000;
+    }
+=== ModularCrossbowItemImpl.java:482
+    public boolean canBeDepleted() {
+    return true;
+    }
+=== HoloGui.java:155
+    public boolean mouseScrolled(double mouseX, double mouseY, double distance) {
+    if (currentPage.onMouseScroll(mouseX, mouseY, distance)) {
+    return true;
+=== StunPotionEffect.java:35
+    public boolean applyEffectTick(LivingEntity entity, int amplifier) {
+    if (!entity.getCommandSenderWorld().isClientSide) {
+    Vec3 pos = entity.getEyePosition(0);
+=== StunPotionEffect.java:50
+    
+    @Override
+    public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
+=== HowlingPotionEffect.java:31
+    @Override
+    public boolean applyEffectTick(LivingEntity entity, int amplifier) {
+    if (entity.level().isClientSide) {
+=== HowlingPotionEffect.java:45
+    
+    @Override
+    public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
+=== ThrownModularItemEntity.java:115
+    protected void defineSynchedData() {
+    super.defineSynchedData();
+    entityData.define(LOYALTY_LEVEL, (byte) 0);
+=== ThrownModularItemEntity.java:497
+    public Packet<ClientGamePacketListener> getAddEntityPacket() {
+    return NetworkHooks.getEntitySpawningPacket(this);
+    }
+=== ThrownModularItemEntity.java:502
+    public void writeSpawnData(FriendlyByteBuf buffer) {
+    buffer.writeItem(thrownStack);
+    }
+=== ThrownModularItemEntity.java:507
+    public void readSpawnData(FriendlyByteBuf buffer) {
+    thrownStack = buffer.readItem();
+    }
+=== ModularBowItem.java:146
+    public Multimap<Attribute, AttributeModifier> getAttributeModifiers(EquipmentSlot slot, ItemStack itemStack) {
+    if (isBroken(itemStack)) {
+    return AttributeHelper.emptyMap;
+=== ModularBowItem.java:443
+    public int getUseDuration(ItemStack pStack) {
+    return maxUseDuration;
+    }
+=== ModularBowItem.java:455
+    public boolean canBeDepleted() {
+    return true;
+    }
+=== AbilityOverlays.java:51
+    public void render(ForgeGui gui, GuiGraphics guiGraphics, float partialTick, int screenWidth, int screenHeight) {
+    if (isVisible()) {
+    Window window = mc.getWindow();
+=== HowlingOverlay.java:38
+    public void render(ForgeGui gui, GuiGraphics graphics, float partialTick, int screenWidth, int screenHeight) {
+    this.gui.draw(graphics);
+    }
+=== ModularShieldModel.java:92
+    public void renderToBuffer(PoseStack matrixStack, VertexConsumer vertexBuilder, int light, int overlay, float red, float green, float blue,
+    float alpha) {
+    }
+=== LooseItemPredicate.java:26
+    public boolean matches(ItemStack itemStack) {
+    String target = Optional.of(itemStack.getItem())
+    .map(BuiltInRegistries.ITEM::getKey)

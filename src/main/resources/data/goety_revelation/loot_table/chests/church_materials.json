@@ -1,0 +1,635 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.55
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core",
+          "weight": 189
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/hunger_core",
+          "weight": 189
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/wind_core",
+          "weight": 189
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_wind_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/mystic_core",
+          "weight": 189
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_mystic_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/hunger_core_and_mystic_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_mystic_core",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/wind_core_and_mystic_core",
+          "weight": 36
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_wind_core_and_mystic_core",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/hunger_core_and_wind_core_and_mystic_core",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_materials/cores/animation_core_and_hunger_core_and_wind_core_and_mystic_core",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_fabric",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:magic_fabric",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:spirit_fabric",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:gale_fabric",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:occult_fabric",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:magic_emerald",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:ectoplasm",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.0255
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.255
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "goety_revelation:chests/church_bonus"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:hunters_bow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety_revelation:spectre_whip"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:wicked_boline"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:fanged_dagger"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:great_hammer"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:bonehead_hammer"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_scythe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:fell_blade"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:hungry_dagger"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:frozen_blade"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety_revelation:venomous_spider_whip"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_metal_scythe"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:enchant_with_levels",
+          "levels": 30,
+          "options": "#minecraft:on_random_loot"
+        },
+        {
+          "function": "minecraft:set_damage",
+          "damage": {
+            "type": "minecraft:uniform",
+            "min": 0.15,
+            "max": 0.8
+          },
+          "add": false
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:treasure_pouch",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.15
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:command_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:order_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:telekinesis_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:arrow_rain_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ignite_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:soul_bolt_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:teeth_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:biting_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:fireball_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:fire_blast_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:flame_strike_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ghastly_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:blazing_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:magma_bomb_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:meteor_shower_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:bombardment_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:lavaball_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:iron_hide_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:soul_heal_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:bulwark_focus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:shockwave_focus"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:enchant_with_levels",
+          "levels": 30,
+          "options": "#minecraft:on_random_loot"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.25
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:targeting_monocle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:pendant_of_hunger"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_want"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_thirst"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_wrecking"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_the_forge"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:ring_of_force"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety_revelation:soul_of_obsidian"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:dark_robe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:warlock_robe_dark"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:warlock_sash"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:nether_robe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:wayfarers_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:spiteful_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:feline_amulet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:thrash_glove"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:grave_glove"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:star_amulet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety:soul_healer"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety_revelation:gold_feather"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goety_revelation:amulet_of_slime"
+        }
+      ]
+    }
+  ]
+}

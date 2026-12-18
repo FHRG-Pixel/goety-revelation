@@ -1,0 +1,1 @@
+hold:1400|cmd:/data get entity @s Health|cmd:/data get entity @s SelectedItem.components."minecraft:custom_data"|cmd:/attribute @s minecraft:generic.max_health get|cmd:/attribute @s minecraft:generic.attack_damage get|cmd:/attribute @s minecraft:generic.attack_speed get|cmd:/attribute @s goety_revelation:resistance get|shot:v2_used.png

@@ -1,0 +1,34 @@
+{
+  "name": "巫术引动台",
+  "icon": "goety_revelation:rune_reactor",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "这是一台极其复杂的机器,需要在其底下放置诅咒之笼作为灵魂能量供给,并且需要4个有核心镶嵌的符文镶嵌台作为基底才可使用,巫术反应台的机制非常复杂，它分为两种模式：炮塔模式和领域模式。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_revelation:rune_reactor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_revelation:runestone_engraved_table"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以巫术反应台为中心的矩形的四角放置符文镶嵌台，在符文镶嵌台中放置任意核心（活力/饥饿/神秘/烈风）（核心并不会影响法术效果，仅作为结构成型要素），然后将装配了法术聚晶的法杖放到巫术反应台上，当范围内存在可施法对象时，巫术反应台会自动施法。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，反应台还可放置图腾类道具或连接宝石，此时的反应台则会改为领域模式。该模式下的反应台还可以与其他不超过其有效范围内的符文镶嵌台组成奇异的领域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "领域分为禁魔领域，生长领域，排斥领域，吸引领域，飞升领域，坠落领域，饥饿领域，弦葬领域，弱化领域，移形领域，会根据你放置在镶嵌台上的核心改变。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:ice_focus": 1
+  }
+}

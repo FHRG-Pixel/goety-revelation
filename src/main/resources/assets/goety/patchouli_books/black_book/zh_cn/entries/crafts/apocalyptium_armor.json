@@ -1,0 +1,25 @@
+{
+  "name": "神灵盔甲",
+  "icon": "goety_revelation:apocalyptium_upgrade_smithing_template",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:apocalyptium_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "既然神灵金属锭是黑暗金属锭的终极升级版，因此以它制作出的盔甲将会提供神明一样的伟力，例如头盔可以让你免疫失明黑暗和范围，胸甲会给予你额外的头显效果和免死功能，护腿可以使你免疫缓慢和反射弹射物，靴子则是熔岩行走！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每件盔甲都能减少灵魂能量的使用量，适用场合是释放法术，治疗仆人，以及修复一些物品。很不幸，在合成物品或进行仪式的时候，并不会提供减免。在穿着全套的情况下，它们甚至可以抵抗晋升之环的效果免疫，即使饥饿值耗尽也可以被动地恢复生命，并且完全免疫爆炸魔法和火焰伤害。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "倘若你想制作这神之装甲，你就需要锻造模板...."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:apocalyptium_template"
+    }
+  ]
+}

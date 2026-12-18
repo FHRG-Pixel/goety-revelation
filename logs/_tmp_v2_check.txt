@@ -1,0 +1,3 @@
+/data get entity @s playerGameType
+/damage @s 1000 minecraft:generic
+/data get entity @s Health

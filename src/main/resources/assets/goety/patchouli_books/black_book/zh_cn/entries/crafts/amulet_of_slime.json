@@ -1,0 +1,19 @@
+{
+  "name": "凝胶项链",
+  "icon": "goety_revelation:amulet_of_slime",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "史莱姆是一种极为简单的生物，经常作为见习魔法师的研究材料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_revelation:amulet_of_slime"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对你来说研究这种生物简直是在浪费你的才华，尽管你还是为此创作出了一种能减免摔落伤害的护符。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "终末谣言",
+  "description": "终末的谜题",
+  "icon": "minecraft:globe_banner_pattern",
+  "parent": "goety:revelation",
+  "sortnum": 7
+}

@@ -1,0 +1,13 @@
+/gamemode creative
+/kill @e[type=minecraft:zombie]
+/tp @s 18.5 201 8.5
+/fill ~-8 ~-1 ~-8 ~8 ~-1 ~10 minecraft:stone replace minecraft:air
+/summon minecraft:zombie ^1.81 ^ ^0.85 {Tags:["t1"],NoAI:1b,Silent:1b,PersistenceRequired:1b}
+/summon minecraft:zombie ^0.0 ^ ^2.2 {Tags:["t2"],NoAI:1b,Silent:1b,PersistenceRequired:1b}
+/summon minecraft:zombie ^-1.81 ^ ^0.85 {Tags:["t3"],NoAI:1b,Silent:1b,PersistenceRequired:1b}
+/attribute @e[tag=t1,limit=1] minecraft:generic.max_health base set 1000
+/attribute @e[tag=t2,limit=1] minecraft:generic.max_health base set 1000
+/attribute @e[tag=t3,limit=1] minecraft:generic.max_health base set 1000
+/data get entity @e[tag=t1,limit=1] Health
+/data get entity @e[tag=t2,limit=1] Health
+/data get entity @e[tag=t3,limit=1] Health

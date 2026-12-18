@@ -1,0 +1,3 @@
+/execute if entity @s[x=49,y=-59,z=49,dx=3,dy=4,dz=3] run say CLIMB_UP_OK
+/execute if entity @s[x=49,y=-60.2,z=49,dx=1,dy=0.5,dz=1] run say CLIMB_NO_RISE
+/data get entity @s Pos

@@ -1,0 +1,62 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:enchant",
+  "activation_item": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "type": "neoforge:components",
+      "items": [
+        "minecraft:enchanted_book"
+      ],
+      "components": {
+        "minecraft:stored_enchantments": {
+          "levels": {
+            "goety_revelation:reality_piercer": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "neoforge:components",
+      "items": [
+        "minecraft:enchanted_book"
+      ],
+      "components": {
+        "minecraft:stored_enchantments": {
+          "levels": {
+            "goety_revelation:reality_piercer": 2
+          }
+        }
+      }
+    }
+  ],
+  "craftType": "magic",
+  "soulCost": 100,
+  "duration": 30,
+  "ingredients": [
+    {
+      "item": "goety:occult_fabric"
+    },
+    {
+      "type": "neoforge:components",
+      "items": [
+        "minecraft:potion"
+      ],
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "goety_revelation:strong_counterspell"
+        }
+      }
+    },
+    {
+      "item": "goety:fanged_dagger"
+    }
+  ],
+  "enchantment": "goety_revelation:reality_piercer",
+  "xpLevelCost": 10,
+  "result": {
+    "id": "minecraft:enchanted_book"
+  }
+}

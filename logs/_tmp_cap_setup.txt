@@ -1,0 +1,11 @@
+/kill @e[type=!minecraft:player,distance=..16]
+/gamerule doMobSpawning false
+/effect give @s minecraft:instant_health 1 15
+/item replace entity @s armor.head with goety_revelation:apocalyptium_helmet
+/item replace entity @s armor.chest with goety_revelation:apocalyptium_chestplate
+/item replace entity @s armor.legs with goety_revelation:apocalyptium_leggings
+/item replace entity @s armor.feet with goety_revelation:apocalyptium_boots
+/data get entity @s Inventory[{Slot:100b}]
+/data get entity @s Inventory[{Slot:101b}]
+/data get entity @s Inventory[{Slot:102b}]
+/data get entity @s Inventory[{Slot:103b}]

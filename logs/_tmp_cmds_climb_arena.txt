@@ -1,0 +1,9 @@
+/effect clear @s
+/tp @s 50 -60 50 0 0
+/fill 48 -60 48 52 -55 52 minecraft:air
+/tp @s 50 -60 50 0 0
+/fill 50 -60 51 50 -55 51 minecraft:stone
+/tp @s 50 -60 50 0 0
+/data get block 50 -60 50
+/data get entity @s Pos
+/execute if entity @s[x=49.5,y=-60.2,z=49.5,dx=1,dy=0.6,dz=1] run say BASE_AT_GROUND

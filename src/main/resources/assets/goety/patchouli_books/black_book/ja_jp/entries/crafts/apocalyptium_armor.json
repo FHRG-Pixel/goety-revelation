@@ -1,0 +1,29 @@
+{
+  "name": "Apocalyptium Set",
+  "icon": "goety_revelation:apocalyptium_upgrade_smithing_template",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:apocalyptium_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "黙示録ノ合金はダークメタルインゴットの究極的なアップグレード版であるため、それから作られた鎧は神々のような強大な力を発揮します。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "防具はそれぞれ、消費する魂のエネルギー量を軽減します。呪文の詠唱、サーヴァントの回復、一部のアイテムの修理などに適用できます。ただし、アイテムの合成や儀式を行う際には、軽減効果は得られません。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "フルセットを装備すると、昇天の光輪の効果耐性にも抵抗でき、飢餓値が枯渇しても体力を受動的に回復し、爆発魔法と火炎ダメージに対して完全に耐性を持つようになります。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "この神鎧を作りたいなら、それ相応のテンプレートが必要です……"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:apocalyptium_template"
+    }
+  ]
+}

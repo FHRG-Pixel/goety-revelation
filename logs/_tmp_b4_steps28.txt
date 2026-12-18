@@ -1,0 +1,1 @@
+key:45|sleep:600|lclick:270:377|sleep:400|lclick:270:204|sleep:400|shot:gf_equip_try.png|key:45|sleep:500|cmd:/attribute Dev minecraft:generic.movement_speed get|shot:gf_equipped.png

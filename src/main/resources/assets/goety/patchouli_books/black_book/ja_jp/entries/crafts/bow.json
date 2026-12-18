@@ -1,0 +1,18 @@
+{
+  "name": "黙示録ノ長弓",
+  "icon": "goety_revelation:bow_of_revelation",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "壊れた神性を研究することで、狩人の弓をアップグレードし、神の使者の力を得る方法を見つけました。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:bow_of_revelation"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:bow_of_revelation": 1
+  }
+}

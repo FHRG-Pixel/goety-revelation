@@ -1,0 +1,7 @@
+{
+  "name": "敌人",
+  "description": "这个世界的更古老的恶意开始苏醒了。",
+  "icon": "minecraft:recovery_compass",
+  "parent": "goety:revelation",
+  "sortnum": 1
+}

@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "goety_revelation:spider_darkmage_helmet"
+    },
+    "title": {
+      "translate": "advancement.goety_revelation.darkmage"
+    },
+    "description": {
+      "translate": "advancement.goety_revelation.darkmage.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "spider": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "goety_revelation:spider_darkmage_helmet"
+            ]
+          }
+        ]
+      }
+    },
+    "spectre": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "goety_revelation:spectre_darkmage_helmet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "spider",
+      "spectre"
+    ]
+  ]
+}

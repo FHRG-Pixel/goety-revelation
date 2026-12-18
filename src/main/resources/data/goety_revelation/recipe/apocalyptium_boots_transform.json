@@ -1,0 +1,9 @@
+{
+  "type": "goety_revelation:equipment_appearance",
+  "id": "goety_revelation:apocalyptium_boots_transform",
+  "ingredient": {
+    "item": "goety_revelation:apocalyptium_boots"
+  },
+  "transformed": true,
+  "cookingTime": 60
+}

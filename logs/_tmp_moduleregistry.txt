@@ -1,0 +1,377 @@
+﻿Compiled from "ModuleRegistry.java"
+public class se.mickelus.tetra.module.ModuleRegistry {
+  private static final org.apache.logging.log4j.Logger logger;
+
+  public static se.mickelus.tetra.module.ModuleRegistry instance;
+
+  private final java.util.Map<net.minecraft.resources.ResourceLocation, java.util.function.BiFunction<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData, se.mickelus.tetra.module.ItemModule>> moduleConstructors;
+
+  private java.util.Map<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.ItemModule> moduleMap;
+
+  public se.mickelus.tetra.module.ModuleRegistry();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: putstatic     #7                  // Field instance:Lse/mickelus/tetra/module/ModuleRegistry;
+       8: aload_0
+       9: new           #13                 // class java/util/HashMap
+      12: dup
+      13: invokespecial #15                 // Method java/util/HashMap."<init>":()V
+      16: putfield      #16                 // Field moduleConstructors:Ljava/util/Map;
+      19: aload_0
+      20: invokestatic  #20                 // Method java/util/Collections.emptyMap:()Ljava/util/Map;
+      23: putfield      #26                 // Field moduleMap:Ljava/util/Map;
+      26: getstatic     #29                 // Field se/mickelus/tetra/data/DataManager.instance:Lse/mickelus/tetra/data/DataManager;
+      29: getfield      #34                 // Field se/mickelus/tetra/data/DataManager.moduleData:Lse/mickelus/mutil/data/DataStore;
+      32: aload_0
+      33: invokedynamic #38,  0             // InvokeDynamic #0:run:(Lse/mickelus/tetra/module/ModuleRegistry;)Ljava/lang/Runnable;
+      38: invokevirtual #42                 // Method se/mickelus/mutil/data/DataStore.onReload:(Ljava/lang/Runnable;)V
+      41: return
+
+  private void setupModules(java.util.Map<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #48,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+       7: invokeinterface #54,  1           // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      12: aload_0
+      13: invokedynamic #60,  0             // InvokeDynamic #1:test:(Lse/mickelus/tetra/module/ModuleRegistry;)Ljava/util/function/Predicate;
+      18: invokeinterface #64,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      23: aload_0
+      24: invokedynamic #70,  0             // InvokeDynamic #2:apply:(Lse/mickelus/tetra/module/ModuleRegistry;)Ljava/util/function/Function;
+      29: invokeinterface #74,  2           // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      34: invokedynamic #78,  0             // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      39: aload_0
+      40: invokedynamic #81,  0             // InvokeDynamic #4:apply:(Lse/mickelus/tetra/module/ModuleRegistry;)Ljava/util/function/Function;
+      45: invokestatic  #82                 // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/stream/Collector;
+      48: invokeinterface #88,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      53: checkcast     #49                 // class java/util/Map
+      56: putfield      #26                 // Field moduleMap:Ljava/util/Map;
+      59: return
+
+  private boolean validateModuleData(net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData);
+    Code:
+       0: aload_2
+       1: ifnonnull     17
+       4: getstatic     #92                 // Field logger:Lorg/apache/logging/log4j/Logger;
+       7: ldc           #96                 // String Failed to create module from module data \'{}\': Data is null (probably due to it failing to parse)
+       9: aload_1
+      10: invokeinterface #98,  3           // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+      15: iconst_0
+      16: ireturn
+      17: aload_0
+      18: getfield      #16                 // Field moduleConstructors:Ljava/util/Map;
+      21: aload_2
+      22: getfield      #104                // Field se/mickelus/tetra/module/data/ModuleData.type:Lnet/minecraft/resources/ResourceLocation;
+      25: invokeinterface #110,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      30: ifne          50
+      33: getstatic     #92                 // Field logger:Lorg/apache/logging/log4j/Logger;
+      36: ldc           #114                // String Failed to create module from module data \'{}\': Unknown type \'{}\'
+      38: aload_1
+      39: aload_2
+      40: getfield      #104                // Field se/mickelus/tetra/module/data/ModuleData.type:Lnet/minecraft/resources/ResourceLocation;
+      43: invokeinterface #116,  4          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+      48: iconst_0
+      49: ireturn
+      50: aload_2
+      51: getfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      54: ifnull        66
+      57: aload_2
+      58: getfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      61: arraylength
+      62: iconst_1
+      63: if_icmpge     79
+      66: getstatic     #92                 // Field logger:Lorg/apache/logging/log4j/Logger;
+      69: ldc           #123                // String Failed to create module from module data \'{}\': Slots field is empty
+      71: aload_1
+      72: invokeinterface #98,  3           // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+      77: iconst_0
+      78: ireturn
+      79: iconst_1
+      80: ireturn
+
+  private java.util.Collection<org.apache.commons.lang3.tuple.Pair<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData>> expandEntry(java.util.Map$Entry<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData>);
+    Code:
+       0: aload_1
+       1: invokeinterface #125,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+       6: checkcast     #105                // class se/mickelus/tetra/module/data/ModuleData
+       9: astore_2
+      10: aload_2
+      11: getfield      #131                // Field se/mickelus/tetra/module/data/ModuleData.slotSuffixes:[Ljava/lang/String;
+      14: arraylength
+      15: ifle          153
+      18: new           #134                // class java/util/ArrayList
+      21: dup
+      22: aload_2
+      23: getfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      26: arraylength
+      27: invokespecial #136                // Method java/util/ArrayList."<init>":(I)V
+      30: astore_3
+      31: iconst_0
+      32: istore        4
+      34: iload         4
+      36: aload_2
+      37: getfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      40: arraylength
+      41: if_icmpge     151
+      44: aload_2
+      45: invokevirtual #139                // Method se/mickelus/tetra/module/data/ModuleData.shallowCopy:()Lse/mickelus/tetra/module/data/ModuleData;
+      48: astore        5
+      50: aload         5
+      52: iconst_1
+      53: anewarray     #143                // class java/lang/String
+      56: dup
+      57: iconst_0
+      58: aload_2
+      59: getfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      62: iload         4
+      64: aaload
+      65: aastore
+      66: putfield      #119                // Field se/mickelus/tetra/module/data/ModuleData.slots:[Ljava/lang/String;
+      69: aload         5
+      71: iconst_1
+      72: anewarray     #143                // class java/lang/String
+      75: dup
+      76: iconst_0
+      77: aload_2
+      78: getfield      #131                // Field se/mickelus/tetra/module/data/ModuleData.slotSuffixes:[Ljava/lang/String;
+      81: iload         4
+      83: aaload
+      84: aastore
+      85: putfield      #131                // Field se/mickelus/tetra/module/data/ModuleData.slotSuffixes:[Ljava/lang/String;
+      88: aload_1
+      89: invokeinterface #145,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      94: checkcast     #148                // class net/minecraft/resources/ResourceLocation
+      97: invokevirtual #150                // Method net/minecraft/resources/ResourceLocation.getNamespace:()Ljava/lang/String;
+     100: aload_1
+     101: invokeinterface #145,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     106: checkcast     #148                // class net/minecraft/resources/ResourceLocation
+     109: invokevirtual #154                // Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;
+     112: aload_2
+     113: getfield      #131                // Field se/mickelus/tetra/module/data/ModuleData.slotSuffixes:[Ljava/lang/String;
+     116: iload         4
+     118: aaload
+     119: invokedynamic #157,  0            // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     124: invokestatic  #161                // Method net/minecraft/resources/ResourceLocation.fromNamespaceAndPath:(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     127: astore        6
+     129: aload_3
+     130: new           #165                // class org/apache/commons/lang3/tuple/ImmutablePair
+     133: dup
+     134: aload         6
+     136: aload         5
+     138: invokespecial #167                // Method org/apache/commons/lang3/tuple/ImmutablePair."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     141: invokevirtual #170                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     144: pop
+     145: iinc          4, 1
+     148: goto          34
+     151: aload_3
+     152: areturn
+     153: new           #165                // class org/apache/commons/lang3/tuple/ImmutablePair
+     156: dup
+     157: aload_1
+     158: invokeinterface #145,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     163: checkcast     #148                // class net/minecraft/resources/ResourceLocation
+     166: aload_1
+     167: invokeinterface #125,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     172: checkcast     #105                // class se/mickelus/tetra/module/data/ModuleData
+     175: invokespecial #167                // Method org/apache/commons/lang3/tuple/ImmutablePair."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     178: invokestatic  #173                // Method java/util/Collections.singletonList:(Ljava/lang/Object;)Ljava/util/List;
+     181: areturn
+
+  private void expandMaterialVariants(se.mickelus.tetra.module.data.ModuleData);
+    Code:
+       0: aload_1
+       1: aload_1
+       2: getfield      #177                // Field se/mickelus/tetra/module/data/ModuleData.variants:[Lse/mickelus/tetra/module/data/VariantData;
+       5: invokestatic  #181                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: invokedynamic #186,  0            // InvokeDynamic #6:apply:(Lse/mickelus/tetra/module/ModuleRegistry;)Ljava/util/function/Function;
+      14: invokeinterface #74,  2           // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      19: invokedynamic #187,  0            // InvokeDynamic #7:apply:()Ljava/util/function/IntFunction;
+      24: invokeinterface #190,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      29: checkcast     #194                // class "[Lse/mickelus/tetra/module/data/VariantData;"
+      32: putfield      #177                // Field se/mickelus/tetra/module/data/ModuleData.variants:[Lse/mickelus/tetra/module/data/VariantData;
+      35: return
+
+  private java.util.stream.Stream<se.mickelus.tetra.module.data.VariantData> expandMaterialVariant(se.mickelus.tetra.module.data.MaterialVariantData);
+    Code:
+       0: aload_1
+       1: getfield      #195                // Field se/mickelus/tetra/module/data/MaterialVariantData.materials:[Lnet/minecraft/resources/ResourceLocation;
+       4: invokestatic  #181                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       7: invokedynamic #201,  0            // InvokeDynamic #8:apply:()Ljava/util/function/Function;
+      12: invokeinterface #202,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      17: invokedynamic #205,  0            // InvokeDynamic #9:apply:()Ljava/util/function/Function;
+      22: invokeinterface #74,  2           // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      27: aload_1
+      28: dup
+      29: invokestatic  #206                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      32: pop
+      33: invokedynamic #212,  0            // InvokeDynamic #10:apply:(Lse/mickelus/tetra/module/data/MaterialVariantData;)Ljava/util/function/Function;
+      38: invokeinterface #202,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      43: areturn
+
+  private void handleVariantDuplicates(se.mickelus.tetra.module.data.ModuleData);
+    Code:
+       0: aload_1
+       1: aload_1
+       2: getfield      #177                // Field se/mickelus/tetra/module/data/ModuleData.variants:[Lse/mickelus/tetra/module/data/VariantData;
+       5: invokestatic  #181                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: invokedynamic #215,  0            // InvokeDynamic #11:apply:()Ljava/util/function/Function;
+      13: invokestatic  #216                // InterfaceMethod java/util/function/Function.identity:()Ljava/util/function/Function;
+      16: invokedynamic #221,  0            // InvokeDynamic #12:apply:()Ljava/util/function/BinaryOperator;
+      21: invokestatic  #224                // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;Ljava/util/function/BinaryOperator;)Ljava/util/stream/Collector;
+      24: invokeinterface #88,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      29: checkcast     #49                 // class java/util/Map
+      32: invokeinterface #227,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      37: iconst_0
+      38: anewarray     #231                // class se/mickelus/tetra/module/data/VariantData
+      41: invokeinterface #233,  2          // InterfaceMethod java/util/Collection.toArray:([Ljava/lang/Object;)[Ljava/lang/Object;
+      46: checkcast     #194                // class "[Lse/mickelus/tetra/module/data/VariantData;"
+      49: putfield      #177                // Field se/mickelus/tetra/module/data/ModuleData.variants:[Lse/mickelus/tetra/module/data/VariantData;
+      52: return
+
+  private se.mickelus.tetra.module.ItemModule setupModule(net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: invokevirtual #238                // Method expandMaterialVariants:(Lse/mickelus/tetra/module/data/ModuleData;)V
+       5: aload_0
+       6: aload_2
+       7: invokevirtual #242                // Method handleVariantDuplicates:(Lse/mickelus/tetra/module/data/ModuleData;)V
+      10: aload_0
+      11: getfield      #16                 // Field moduleConstructors:Ljava/util/Map;
+      14: aload_2
+      15: getfield      #104                // Field se/mickelus/tetra/module/data/ModuleData.type:Lnet/minecraft/resources/ResourceLocation;
+      18: invokeinterface #245,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      23: checkcast     #248                // class java/util/function/BiFunction
+      26: aload_1
+      27: aload_2
+      28: invokeinterface #250,  3          // InterfaceMethod java/util/function/BiFunction.apply:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      33: checkcast     #253                // class se/mickelus/tetra/module/ItemModule
+      36: areturn
+
+  public void registerModuleType(net.minecraft.resources.ResourceLocation, java.util.function.BiFunction<net.minecraft.resources.ResourceLocation, se.mickelus.tetra.module.data.ModuleData, se.mickelus.tetra.module.ItemModule>);
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field moduleConstructors:Ljava/util/Map;
+       4: aload_1
+       5: aload_2
+       6: invokeinterface #255,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      11: pop
+      12: return
+
+  public se.mickelus.tetra.module.ItemModule getModule(net.minecraft.resources.ResourceLocation);
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field moduleMap:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #245,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: checkcast     #253                // class se/mickelus/tetra/module/ItemModule
+      13: areturn
+
+  public java.util.Collection<se.mickelus.tetra.module.ItemModule> getAllModules();
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field moduleMap:Ljava/util/Map;
+       4: invokeinterface #227,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: areturn
+
+  private static java.lang.String lambda$handleVariantDuplicates$7(se.mickelus.tetra.module.data.VariantData);
+    Code:
+       0: aload_0
+       1: getfield      #258                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       4: areturn
+
+  private static java.util.Collection lambda$expandMaterialVariant$6(net.minecraft.resources.ResourceLocation);
+    Code:
+       0: aload_0
+       1: invokevirtual #154                // Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;
+       4: ldc_w         #262                // String /
+       7: invokevirtual #264                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      10: ifeq          26
+      13: getstatic     #29                 // Field se/mickelus/tetra/data/DataManager.instance:Lse/mickelus/tetra/data/DataManager;
+      16: getfield      #268                // Field se/mickelus/tetra/data/DataManager.materialData:Lse/mickelus/tetra/data/MaterialStore;
+      19: aload_0
+      20: invokevirtual #272                // Method se/mickelus/tetra/data/MaterialStore.getDataIn:(Lnet/minecraft/resources/ResourceLocation;)Ljava/util/Collection;
+      23: goto          61
+      26: getstatic     #29                 // Field se/mickelus/tetra/data/DataManager.instance:Lse/mickelus/tetra/data/DataManager;
+      29: getfield      #268                // Field se/mickelus/tetra/data/DataManager.materialData:Lse/mickelus/tetra/data/MaterialStore;
+      32: aload_0
+      33: invokevirtual #278                // Method se/mickelus/tetra/data/MaterialStore.getData:(Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/Object;
+      36: checkcast     #282                // class se/mickelus/tetra/module/data/MaterialData
+      39: invokestatic  #284                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+      42: invokedynamic #290,  0            // InvokeDynamic #13:apply:()Ljava/util/function/Function;
+      47: invokevirtual #291                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      50: invokedynamic #294,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+      55: invokevirtual #297                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      58: checkcast     #234                // class java/util/Collection
+      61: areturn
+
+  private static se.mickelus.tetra.module.data.VariantData[] lambda$expandMaterialVariants$5(int);
+    Code:
+       0: iload_0
+       1: anewarray     #231                // class se/mickelus/tetra/module/data/VariantData
+       4: areturn
+
+  private java.util.stream.Stream lambda$expandMaterialVariants$4(se.mickelus.tetra.module.data.VariantData);
+    Code:
+       0: aload_1
+       1: instanceof    #196                // class se/mickelus/tetra/module/data/MaterialVariantData
+       4: ifeq          18
+       7: aload_0
+       8: aload_1
+       9: checkcast     #196                // class se/mickelus/tetra/module/data/MaterialVariantData
+      12: invokevirtual #301                // Method expandMaterialVariant:(Lse/mickelus/tetra/module/data/MaterialVariantData;)Ljava/util/stream/Stream;
+      15: goto          22
+      18: aload_1
+      19: invokestatic  #305                // InterfaceMethod java/util/stream/Stream.of:(Ljava/lang/Object;)Ljava/util/stream/Stream;
+      22: areturn
+
+  private se.mickelus.tetra.module.ItemModule lambda$setupModules$3(org.apache.commons.lang3.tuple.Pair);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #309                // Method org/apache/commons/lang3/tuple/Pair.getKey:()Ljava/lang/Object;
+       5: checkcast     #148                // class net/minecraft/resources/ResourceLocation
+       8: aload_1
+       9: invokevirtual #312                // Method org/apache/commons/lang3/tuple/Pair.getValue:()Ljava/lang/Object;
+      12: checkcast     #105                // class se/mickelus/tetra/module/data/ModuleData
+      15: invokevirtual #313                // Method setupModule:(Lnet/minecraft/resources/ResourceLocation;Lse/mickelus/tetra/module/data/ModuleData;)Lse/mickelus/tetra/module/ItemModule;
+      18: areturn
+
+  private java.util.stream.Stream lambda$setupModules$2(java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #317                // Method expandEntry:(Ljava/util/Map$Entry;)Ljava/util/Collection;
+       5: invokeinterface #321,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      10: areturn
+
+  private boolean lambda$setupModules$1(java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #145,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+       7: checkcast     #148                // class net/minecraft/resources/ResourceLocation
+      10: aload_1
+      11: invokeinterface #125,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      16: checkcast     #105                // class se/mickelus/tetra/module/data/ModuleData
+      19: invokevirtual #322                // Method validateModuleData:(Lnet/minecraft/resources/ResourceLocation;Lse/mickelus/tetra/module/data/ModuleData;)Z
+      22: ireturn
+
+  private void lambda$new$0();
+    Code:
+       0: aload_0
+       1: getstatic     #29                 // Field se/mickelus/tetra/data/DataManager.instance:Lse/mickelus/tetra/data/DataManager;
+       4: getfield      #34                 // Field se/mickelus/tetra/data/DataManager.moduleData:Lse/mickelus/mutil/data/DataStore;
+       7: invokevirtual #326                // Method se/mickelus/mutil/data/DataStore.getData:()Ljava/util/Map;
+      10: invokevirtual #328                // Method setupModules:(Ljava/util/Map;)V
+      13: return
+
+  static {};
+    Code:
+       0: invokestatic  #332                // Method org/apache/logging/log4j/LogManager.getLogger:()Lorg/apache/logging/log4j/Logger;
+       3: putstatic     #92                 // Field logger:Lorg/apache/logging/log4j/Logger;
+       6: return
+}

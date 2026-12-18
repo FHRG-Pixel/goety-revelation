@@ -1,0 +1,2 @@
+/data get entity @e[type=minecraft:husk,limit=1] Tags
+/data get entity @e[type=minecraft:husk,limit=1] Health

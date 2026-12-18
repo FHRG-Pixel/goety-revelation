@@ -1,0 +1,26 @@
+{
+  "name": "绝对零度聚晶",
+  "icon": "goety_revelation:ice_focus",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "多么完美的冰之心。完美至极。几百年的雪境之寒，尽数封存其中。如此绝佳的魔法素材。它让你看见了一种可能，一种再也无需为冰霜魔法而忧惧的可能！若能引动这份力量，极寒的死神都将向你俯首，将它的镰刀挥向一切敢于挡路之物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "将所有寒冷汇聚、融合、淬炼。于是，这份聚晶便成了。如今它不再吝啬地吸收周遭的冷意，它将把封存万古的严寒尽数喷薄，化作一片死域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "雪盖之下，不过再多几具亡魂罢了。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:ice_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:ice_focus": 1
+  }
+}

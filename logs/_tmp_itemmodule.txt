@@ -1,0 +1,1269 @@
+﻿Compiled from "ItemModule.java"
+public abstract class se.mickelus.tetra.module.ItemModule implements se.mickelus.tetra.properties.IToolProvider {
+  public static final float repairLevelFactor;
+
+  protected final java.lang.String slotTagKey;
+
+  protected final java.lang.String moduleKey;
+
+  protected final java.lang.String variantTagKey;
+
+  protected se.mickelus.tetra.module.data.VariantData[] variantData;
+
+  protected se.mickelus.tetra.module.data.TweakData[] tweaks;
+
+  protected se.mickelus.tetra.module.Priority renderLayer;
+
+  protected se.mickelus.tetra.module.Priority namePriority;
+
+  protected se.mickelus.tetra.module.Priority prefixPriority;
+
+  protected boolean perk;
+
+  public se.mickelus.tetra.module.ItemModule(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: anewarray     #7                  // class se/mickelus/tetra/module/data/VariantData
+       9: putfield      #9                  // Field variantData:[Lse/mickelus/tetra/module/data/VariantData;
+      12: aload_0
+      13: iconst_0
+      14: anewarray     #15                 // class se/mickelus/tetra/module/data/TweakData
+      17: putfield      #17                 // Field tweaks:[Lse/mickelus/tetra/module/data/TweakData;
+      20: aload_0
+      21: getstatic     #21                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      24: putfield      #27                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+      27: aload_0
+      28: getstatic     #21                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      31: putfield      #30                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+      34: aload_0
+      35: getstatic     #21                 // Field se/mickelus/tetra/module/Priority.BASE:Lse/mickelus/tetra/module/Priority;
+      38: putfield      #33                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+      41: aload_0
+      42: iconst_0
+      43: putfield      #36                 // Field perk:Z
+      46: aload_0
+      47: aload_1
+      48: putfield      #40                 // Field slotTagKey:Ljava/lang/String;
+      51: aload_0
+      52: aload_2
+      53: putfield      #44                 // Field moduleKey:Ljava/lang/String;
+      56: aload_0
+      57: aload_2
+      58: invokedynamic #47,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      63: putfield      #51                 // Field variantTagKey:Ljava/lang/String;
+      66: return
+
+  public static java.lang.String getName(java.lang.String, java.lang.String);
+    Code:
+       0: aload_1
+       1: invokedynamic #54,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+       9: ifeq          26
+      12: aload_1
+      13: invokedynamic #54,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      18: iconst_0
+      19: anewarray     #2                  // class java/lang/Object
+      22: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      25: areturn
+      26: aload_0
+      27: invokedynamic #65,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      32: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      35: ifeq          99
+      38: aload_1
+      39: aload_1
+      40: bipush        47
+      42: invokevirtual #66                 // Method java/lang/String.lastIndexOf:(I)I
+      45: iconst_1
+      46: iadd
+      47: invokevirtual #72                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      50: astore_2
+      51: aload_2
+      52: invokedynamic #76,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      57: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      60: ifeq          99
+      63: aload_0
+      64: invokedynamic #65,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      69: iconst_1
+      70: anewarray     #2                  // class java/lang/Object
+      73: dup
+      74: iconst_0
+      75: aload_2
+      76: invokedynamic #76,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      81: iconst_0
+      82: anewarray     #2                  // class java/lang/Object
+      85: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      88: aastore
+      89: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      92: invokevirtual #77                 // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+      95: invokestatic  #81                 // Method org/apache/commons/lang3/StringUtils.capitalize:(Ljava/lang/String;)Ljava/lang/String;
+      98: areturn
+      99: aload_1
+     100: invokedynamic #54,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     105: iconst_0
+     106: anewarray     #2                  // class java/lang/Object
+     109: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     112: areturn
+
+  public static java.lang.String getModuleName(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #86,  0             // InvokeDynamic #4:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: iconst_0
+       7: anewarray     #2                  // class java/lang/Object
+      10: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      13: areturn
+
+  public static java.lang.String getVariantName(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #54,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: iconst_0
+       7: anewarray     #2                  // class java/lang/Object
+      10: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      13: areturn
+
+  public java.lang.String getKey();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field moduleKey:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getUnlocalizedName();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field moduleKey:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getSlot();
+    Code:
+       0: aload_0
+       1: getfield      #40                 // Field slotTagKey:Ljava/lang/String;
+       4: areturn
+
+  public void addModule(net.minecraft.world.item.ItemStack, java.lang.String, net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_1
+       1: invokestatic  #87                 // Method se/mickelus/tetra/util/ItemData.getOrCreateTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+       4: astore        4
+       6: aload         4
+       8: aload_0
+       9: getfield      #40                 // Field slotTagKey:Ljava/lang/String;
+      12: aload_0
+      13: getfield      #44                 // Field moduleKey:Ljava/lang/String;
+      16: invokevirtual #93                 // Method net/minecraft/nbt/CompoundTag.putString:(Ljava/lang/String;Ljava/lang/String;)V
+      19: aload         4
+      21: aload_0
+      22: getfield      #51                 // Field variantTagKey:Ljava/lang/String;
+      25: aload_2
+      26: invokevirtual #93                 // Method net/minecraft/nbt/CompoundTag.putString:(Ljava/lang/String;Ljava/lang/String;)V
+      29: return
+
+  public final net.minecraft.world.item.ItemStack[] removeModule(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iconst_0
+       3: invokevirtual #99                 // Method removeModule:(Lnet/minecraft/world/item/ItemStack;Z)[Lnet/minecraft/world/item/ItemStack;
+       6: areturn
+
+  public net.minecraft.world.item.ItemStack[] removeModule(net.minecraft.world.item.ItemStack, boolean);
+    Code:
+       0: aload_1
+       1: invokestatic  #87                 // Method se/mickelus/tetra/util/ItemData.getOrCreateTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+       4: astore_3
+       5: aload_3
+       6: aload_0
+       7: getfield      #40                 // Field slotTagKey:Ljava/lang/String;
+      10: invokevirtual #103                // Method net/minecraft/nbt/CompoundTag.remove:(Ljava/lang/String;)V
+      13: aload_3
+      14: aload_0
+      15: getfield      #51                 // Field variantTagKey:Ljava/lang/String;
+      18: invokevirtual #103                // Method net/minecraft/nbt/CompoundTag.remove:(Ljava/lang/String;)V
+      21: iconst_0
+      22: anewarray     #107                // class net/minecraft/world/item/ItemStack
+      25: areturn
+
+  public void postRemove(net.minecraft.world.item.ItemStack, net.minecraft.world.entity.player.Player);
+    Code:
+       0: return
+
+  public se.mickelus.tetra.module.data.VariantData[] getVariantData();
+    Code:
+       0: aload_0
+       1: getfield      #9                  // Field variantData:[Lse/mickelus/tetra/module/data/VariantData;
+       4: areturn
+
+  public se.mickelus.tetra.module.data.VariantData getVariantData(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokestatic  #109                // Method se/mickelus/tetra/util/ItemData.getTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+       4: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       7: aload_0
+       8: invokedynamic #118,  0            // InvokeDynamic #5:apply:(Lse/mickelus/tetra/module/ItemModule;)Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: aload_0
+      17: invokedynamic #126,  0            // InvokeDynamic #6:apply:(Lse/mickelus/tetra/module/ItemModule;)Ljava/util/function/Function;
+      22: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      25: aload_0
+      26: invokedynamic #127,  0            // InvokeDynamic #7:get:(Lse/mickelus/tetra/module/ItemModule;)Ljava/util/function/Supplier;
+      31: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      34: checkcast     #7                  // class se/mickelus/tetra/module/data/VariantData
+      37: areturn
+
+  public se.mickelus.tetra.module.data.VariantData getVariantData(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #9                  // Field variantData:[Lse/mickelus/tetra/module/data/VariantData;
+       4: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       7: aload_1
+       8: invokedynamic #140,  0            // InvokeDynamic #8:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      13: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      18: invokeinterface #150,  1          // InterfaceMethod java/util/stream/Stream.findAny:()Ljava/util/Optional;
+      23: aload_0
+      24: invokedynamic #127,  0            // InvokeDynamic #7:get:(Lse/mickelus/tetra/module/ItemModule;)Ljava/util/function/Supplier;
+      29: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      32: checkcast     #7                  // class se/mickelus/tetra/module/data/VariantData
+      35: areturn
+
+  public se.mickelus.tetra.module.data.ItemProperties getProperties(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #154                // Method getTweaks:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/TweakData;
+       5: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: aload_1
+      10: invokedynamic #158,  0            // InvokeDynamic #9:apply:(Lse/mickelus/tetra/module/ItemModule;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Function;
+      15: invokeinterface #161,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: new           #164                // class se/mickelus/tetra/module/data/ItemProperties
+      23: dup
+      24: invokespecial #166                // Method se/mickelus/tetra/module/data/ItemProperties."<init>":()V
+      27: aload_0
+      28: aload_1
+      29: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+      32: invokestatic  #171                // Method se/mickelus/tetra/module/data/ItemProperties.merge:(Lse/mickelus/tetra/module/data/ItemProperties;Lse/mickelus/tetra/module/data/ItemProperties;)Lse/mickelus/tetra/module/data/ItemProperties;
+      35: invokedynamic #175,  0            // InvokeDynamic #10:apply:()Ljava/util/function/BinaryOperator;
+      40: invokeinterface #178,  3          // InterfaceMethod java/util/stream/Stream.reduce:(Ljava/lang/Object;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+      45: checkcast     #164                // class se/mickelus/tetra/module/data/ItemProperties
+      48: areturn
+
+  public se.mickelus.tetra.module.data.VariantData getDefaultData();
+    Code:
+       0: aload_0
+       1: getfield      #9                  // Field variantData:[Lse/mickelus/tetra/module/data/VariantData;
+       4: arraylength
+       5: ifle          17
+       8: aload_0
+       9: getfield      #9                  // Field variantData:[Lse/mickelus/tetra/module/data/VariantData;
+      12: iconst_0
+      13: aaload
+      14: goto          24
+      17: new           #7                  // class se/mickelus/tetra/module/data/VariantData
+      20: dup
+      21: invokespecial #182                // Method se/mickelus/tetra/module/data/VariantData."<init>":()V
+      24: areturn
+
+  public java.lang.String getName(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       8: astore_2
+       9: aload_0
+      10: invokevirtual #186                // Method getUnlocalizedName:()Ljava/lang/String;
+      13: aload_2
+      14: invokestatic  #189                // Method getName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      17: areturn
+
+  public java.lang.String getDescription(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       8: invokedynamic #193,  0            // InvokeDynamic #11:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      13: astore_2
+      14: aload_2
+      15: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      18: ifeq          30
+      21: aload_2
+      22: iconst_0
+      23: anewarray     #2                  // class java/lang/Object
+      26: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      29: areturn
+      30: aload_0
+      31: invokevirtual #186                // Method getUnlocalizedName:()Ljava/lang/String;
+      34: invokedynamic #194,  0            // InvokeDynamic #12:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      39: iconst_0
+      40: anewarray     #2                  // class java/lang/Object
+      43: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      46: areturn
+
+  public java.lang.String getItemName(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       8: invokedynamic #195,  0            // InvokeDynamic #13:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      13: astore_2
+      14: aload_2
+      15: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      18: ifeq          30
+      21: aload_2
+      22: iconst_0
+      23: anewarray     #2                  // class java/lang/Object
+      26: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      29: areturn
+      30: aload_0
+      31: invokevirtual #186                // Method getUnlocalizedName:()Ljava/lang/String;
+      34: invokedynamic #196,  0            // InvokeDynamic #14:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      39: astore_3
+      40: aload_3
+      41: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      44: ifeq          56
+      47: aload_3
+      48: iconst_0
+      49: anewarray     #2                  // class java/lang/Object
+      52: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      55: areturn
+      56: aconst_null
+      57: areturn
+
+  public se.mickelus.tetra.module.Priority getItemNamePriority(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field namePriority:Lse/mickelus/tetra/module/Priority;
+       4: areturn
+
+  public java.lang.String getItemPrefix(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       8: astore_2
+       9: aload_2
+      10: invokedynamic #197,  0            // InvokeDynamic #15:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      15: astore_3
+      16: aload_3
+      17: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      20: ifeq          32
+      23: aload_3
+      24: iconst_0
+      25: anewarray     #2                  // class java/lang/Object
+      28: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      31: areturn
+      32: aload_0
+      33: invokevirtual #186                // Method getUnlocalizedName:()Ljava/lang/String;
+      36: invokedynamic #198,  0            // InvokeDynamic #16:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      41: astore        4
+      43: aload         4
+      45: invokestatic  #55                 // Method net/minecraft/client/resources/language/I18n.exists:(Ljava/lang/String;)Z
+      48: ifeq          122
+      51: aload         4
+      53: iconst_0
+      54: anewarray     #2                  // class java/lang/Object
+      57: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      60: astore        5
+      62: aload         5
+      64: ldc           #199                // String Format error:
+      66: invokevirtual #201                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      69: ifeq          119
+      72: aload_2
+      73: aload_2
+      74: bipush        47
+      76: invokevirtual #204                // Method java/lang/String.indexOf:(I)I
+      79: iconst_1
+      80: iadd
+      81: invokevirtual #72                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      84: astore        6
+      86: aload         4
+      88: iconst_1
+      89: anewarray     #2                  // class java/lang/Object
+      92: dup
+      93: iconst_0
+      94: aload         6
+      96: invokedynamic #76,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     101: iconst_0
+     102: anewarray     #2                  // class java/lang/Object
+     105: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     108: invokevirtual #77                 // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     111: aastore
+     112: invokestatic  #61                 // Method net/minecraft/client/resources/language/I18n.get:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     115: invokestatic  #81                 // Method org/apache/commons/lang3/StringUtils.capitalize:(Ljava/lang/String;)Ljava/lang/String;
+     118: areturn
+     119: aload         5
+     121: areturn
+     122: aconst_null
+     123: areturn
+
+  public se.mickelus.tetra.module.Priority getItemPrefixPriority(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: getfield      #33                 // Field prefixPriority:Lse/mickelus/tetra/module/Priority;
+       4: areturn
+
+  public int getIntegrityGain(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #207                // Method getProperties:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ItemProperties;
+       5: getfield      #211                // Field se/mickelus/tetra/module/data/ItemProperties.integrity:I
+       8: iconst_0
+       9: invokestatic  #215                // Method java/lang/Math.max:(II)I
+      12: ireturn
+
+  public int getIntegrityCost(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #207                // Method getProperties:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ItemProperties;
+       5: getfield      #221                // Field se/mickelus/tetra/module/data/ItemProperties.integrityUsage:I
+       8: iconst_0
+       9: invokestatic  #215                // Method java/lang/Math.max:(II)I
+      12: ireturn
+
+  public int getMagicCapacity(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #224                // Method getMagicCapacityGain:(Lnet/minecraft/world/item/ItemStack;)I
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #228                // Method getMagicCapacityCost:(Lnet/minecraft/world/item/ItemStack;)I
+      10: isub
+      11: ireturn
+
+  public int getMagicCapacityGain(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #231                // Field se/mickelus/tetra/module/data/VariantData.magicCapacity:I
+       8: istore_2
+       9: iload_2
+      10: ifle          66
+      13: aload_1
+      14: invokevirtual #234                // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      17: ldc           #238                // class se/mickelus/tetra/items/modular/IModularItem
+      19: invokestatic  #240                // Method se/mickelus/mutil/util/CastOptional.cast:(Ljava/lang/Object;Ljava/lang/Class;)Ljava/util/Optional;
+      22: aload_1
+      23: invokedynamic #246,  0            // InvokeDynamic #17:apply:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Function;
+      28: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      31: fconst_1
+      32: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      35: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      38: checkcast     #250                // class java/lang/Float
+      41: invokevirtual #259                // Method java/lang/Float.floatValue:()F
+      44: fstore_3
+      45: iload_2
+      46: i2f
+      47: getstatic     #263                // Field se/mickelus/tetra/ConfigHandler.magicCapacityMultiplier:Lnet/neoforged/neoforge/common/ModConfigSpec$DoubleValue;
+      50: invokevirtual #269                // Method net/neoforged/neoforge/common/ModConfigSpec$DoubleValue.get:()Ljava/lang/Object;
+      53: checkcast     #274                // class java/lang/Double
+      56: invokevirtual #276                // Method java/lang/Double.floatValue:()F
+      59: fmul
+      60: fload_3
+      61: fmul
+      62: invokestatic  #277                // Method java/lang/Math.round:(F)I
+      65: ireturn
+      66: iconst_0
+      67: ireturn
+
+  public int getMagicCapacityCost(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #231                // Field se/mickelus/tetra/module/data/VariantData.magicCapacity:I
+       8: istore_2
+       9: iload_2
+      10: ifge          16
+      13: iload_2
+      14: ineg
+      15: ireturn
+      16: iconst_0
+      17: ireturn
+
+  public float getDestabilizationChance(net.minecraft.world.item.ItemStack, float);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: aload_1
+       3: invokevirtual #281                // Method getMagicCapacity:(Lnet/minecraft/world/item/ItemStack;)I
+       6: ineg
+       7: aload_0
+       8: aload_1
+       9: invokevirtual #224                // Method getMagicCapacityGain:(Lnet/minecraft/world/item/ItemStack;)I
+      12: fload_2
+      13: invokevirtual #284                // Method getDestabilizationChance:(IIF)F
+      16: freturn
+
+  public float getDestabilizationChance(int, int, float);
+    Code:
+       0: iload_2
+       1: ifle          18
+       4: fload_3
+       5: iload_1
+       6: i2f
+       7: fmul
+       8: iload_2
+       9: i2f
+      10: fdiv
+      11: fconst_0
+      12: invokestatic  #288                // Method java/lang/Math.max:(FF)F
+      15: goto          19
+      18: fconst_0
+      19: freturn
+
+  public int getDurability(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #207                // Method getProperties:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ItemProperties;
+       5: getfield      #291                // Field se/mickelus/tetra/module/data/ItemProperties.durability:I
+       8: ireturn
+
+  public float getDurabilityMultiplier(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #207                // Method getProperties:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ItemProperties;
+       5: getfield      #294                // Field se/mickelus/tetra/module/data/ItemProperties.durabilityMultiplier:F
+       8: freturn
+
+  public java.util.Collection<se.mickelus.tetra.module.schematic.RepairDefinition> getRepairDefinitions(net.minecraft.world.item.ItemStack);
+    Code:
+       0: getstatic     #298                // Field se/mickelus/tetra/module/RepairRegistry.instance:Lse/mickelus/tetra/module/RepairRegistry;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       8: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+      11: invokevirtual #304                // Method se/mickelus/tetra/module/RepairRegistry.getDefinitions:(Ljava/lang/String;)Ljava/util/List;
+      14: areturn
+
+  public se.mickelus.tetra.module.schematic.RepairDefinition getRepairDefinition(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: getstatic     #298                // Field se/mickelus/tetra/module/RepairRegistry.instance:Lse/mickelus/tetra/module/RepairRegistry;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       8: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+      11: invokevirtual #304                // Method se/mickelus/tetra/module/RepairRegistry.getDefinitions:(Ljava/lang/String;)Ljava/util/List;
+      14: invokeinterface #308,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      19: invokedynamic #313,  0            // InvokeDynamic #18:test:()Ljava/util/function/Predicate;
+      24: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      29: aload_2
+      30: invokedynamic #316,  0            // InvokeDynamic #19:test:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Predicate;
+      35: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      40: invokeinterface #319,  1          // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      45: aconst_null
+      46: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      49: checkcast     #322                // class se/mickelus/tetra/module/schematic/RepairDefinition
+      52: areturn
+
+  public java.util.Collection<se.mickelus.tetra.toolaction.ToolAction> getRepairRequiredTools(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #324                // Method getRepairDefinition:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/schematic/RepairDefinition;
+       6: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       9: invokedynamic #328,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: invokedynamic #331,  0            // InvokeDynamic #21:apply:()Ljava/util/function/Function;
+      22: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      25: invokedynamic #332,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+      30: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      33: checkcast     #335                // class java/util/Collection
+      36: areturn
+
+  public java.util.Map<se.mickelus.tetra.toolaction.ToolAction, java.lang.Integer> getRepairRequiredToolLevels(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #324                // Method getRepairDefinition:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/schematic/RepairDefinition;
+       6: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       9: invokedynamic #337,  0            // InvokeDynamic #23:apply:()Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: invokedynamic #338,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+      22: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      25: invokedynamic #339,  0            // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+      30: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      33: checkcast     #340                // class java/util/Map
+      36: areturn
+
+  public int getRepairRequiredToolLevel(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack, se.mickelus.tetra.toolaction.ToolAction);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #324                // Method getRepairDefinition:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/schematic/RepairDefinition;
+       6: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       9: invokedynamic #342,  0            // InvokeDynamic #26:apply:()Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: aload_3
+      18: invokedynamic #343,  0            // InvokeDynamic #27:apply:(Lse/mickelus/tetra/toolaction/ToolAction;)Ljava/util/function/Function;
+      23: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      26: iconst_0
+      27: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      30: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      33: checkcast     #347                // class java/lang/Integer
+      36: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+      39: ireturn
+
+  public int getRepairExperienceCost(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #324                // Method getRepairDefinition:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/schematic/RepairDefinition;
+       6: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       9: invokedynamic #355,  0            // InvokeDynamic #28:apply:()Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: iconst_0
+      18: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      21: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #347                // class java/lang/Integer
+      27: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+      30: i2f
+      31: aload_0
+      32: aload_1
+      33: fconst_1
+      34: invokevirtual #356                // Method getDestabilizationChance:(Lnet/minecraft/world/item/ItemStack;F)F
+      37: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      40: invokestatic  #359                // Method java/util/Optional.of:(Ljava/lang/Object;)Ljava/util/Optional;
+      43: invokedynamic #362,  0            // InvokeDynamic #29:apply:()Ljava/util/function/Function;
+      48: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      51: fconst_0
+      52: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      55: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      58: checkcast     #250                // class java/lang/Float
+      61: invokevirtual #259                // Method java/lang/Float.floatValue:()F
+      64: fadd
+      65: fstore_3
+      66: iconst_0
+      67: fload_3
+      68: invokestatic  #363                // Method net/minecraft/util/Mth.ceil:(F)I
+      71: invokestatic  #215                // Method java/lang/Math.max:(II)I
+      74: ireturn
+
+  public boolean isTweakable(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokestatic  #368                // Method se/mickelus/tetra/util/ItemData.hasTag:(Lnet/minecraft/world/item/ItemStack;)Z
+       4: ifeq          38
+       7: aload_1
+       8: invokestatic  #109                // Method se/mickelus/tetra/util/ItemData.getTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+      11: aload_0
+      12: getfield      #51                 // Field variantTagKey:Ljava/lang/String;
+      15: invokevirtual #372                // Method net/minecraft/nbt/CompoundTag.getString:(Ljava/lang/String;)Ljava/lang/String;
+      18: astore_2
+      19: aload_0
+      20: getfield      #17                 // Field tweaks:[Lse/mickelus/tetra/module/data/TweakData;
+      23: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      26: aload_2
+      27: invokedynamic #375,  0            // InvokeDynamic #30:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      32: invokeinterface #376,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+      37: ireturn
+      38: iconst_0
+      39: ireturn
+
+  public se.mickelus.tetra.module.data.TweakData[] getTweaks(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_1
+       1: invokestatic  #368                // Method se/mickelus/tetra/util/ItemData.hasTag:(Lnet/minecraft/world/item/ItemStack;)Z
+       4: ifeq          51
+       7: aload_1
+       8: invokestatic  #109                // Method se/mickelus/tetra/util/ItemData.getTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+      11: aload_0
+      12: getfield      #51                 // Field variantTagKey:Ljava/lang/String;
+      15: invokevirtual #372                // Method net/minecraft/nbt/CompoundTag.getString:(Ljava/lang/String;)Ljava/lang/String;
+      18: astore_2
+      19: aload_0
+      20: getfield      #17                 // Field tweaks:[Lse/mickelus/tetra/module/data/TweakData;
+      23: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      26: aload_2
+      27: invokedynamic #380,  0            // InvokeDynamic #31:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      32: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      37: invokedynamic #381,  0            // InvokeDynamic #32:apply:()Ljava/util/function/IntFunction;
+      42: invokeinterface #384,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      47: checkcast     #388                // class "[Lse/mickelus/tetra/module/data/TweakData;"
+      50: areturn
+      51: iconst_0
+      52: anewarray     #15                 // class se/mickelus/tetra/module/data/TweakData
+      55: areturn
+
+  public boolean hasTweak(net.minecraft.world.item.ItemStack, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #154                // Method getTweaks:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/TweakData;
+       5: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: invokedynamic #389,  0            // InvokeDynamic #33:apply:()Ljava/util/function/Function;
+      13: invokeinterface #161,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      18: aload_2
+      19: dup
+      20: invokestatic  #390                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      23: pop
+      24: invokedynamic #395,  0            // InvokeDynamic #34:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      29: invokeinterface #376,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+      34: ireturn
+
+  public int getTweakStep(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_1
+       1: invokestatic  #109                // Method se/mickelus/tetra/util/ItemData.getTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+       4: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       7: aload_0
+       8: aload_2
+       9: invokedynamic #396,  0            // InvokeDynamic #35:apply:(Lse/mickelus/tetra/module/ItemModule;Lse/mickelus/tetra/module/data/TweakData;)Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: aload_2
+      18: invokedynamic #399,  0            // InvokeDynamic #36:apply:(Lse/mickelus/tetra/module/data/TweakData;)Ljava/util/function/Function;
+      23: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      26: iconst_0
+      27: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      30: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      33: checkcast     #347                // class java/lang/Integer
+      36: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+      39: ireturn
+
+  public void setTweakStep(net.minecraft.world.item.ItemStack, java.lang.String, int);
+    Code:
+       0: aload_1
+       1: invokestatic  #87                 // Method se/mickelus/tetra/util/ItemData.getOrCreateTag:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/nbt/CompoundTag;
+       4: aload_0
+       5: getfield      #40                 // Field slotTagKey:Ljava/lang/String;
+       8: aload_2
+       9: invokedynamic #402,  0            // InvokeDynamic #37:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      14: iload_3
+      15: invokevirtual #404                // Method net/minecraft/nbt/CompoundTag.putInt:(Ljava/lang/String;I)V
+      18: return
+
+  public com.google.common.collect.Multimap<net.minecraft.world.entity.ai.attributes.Attribute, net.minecraft.world.entity.ai.attributes.AttributeModifier> getAttributeModifiers(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #154                // Method getTweaks:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/TweakData;
+       5: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: aload_1
+      10: invokedynamic #408,  0            // InvokeDynamic #38:apply:(Lse/mickelus/tetra/module/ItemModule;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Function;
+      15: invokeinterface #161,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: invokedynamic #409,  0            // InvokeDynamic #39:test:()Ljava/util/function/Predicate;
+      25: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      30: aload_0
+      31: aload_1
+      32: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+      35: getfield      #410                // Field se/mickelus/tetra/module/data/VariantData.attributes:Lcom/google/common/collect/Multimap;
+      38: invokedynamic #414,  0            // InvokeDynamic #40:apply:()Ljava/util/function/BinaryOperator;
+      43: invokeinterface #178,  3          // InterfaceMethod java/util/stream/Stream.reduce:(Ljava/lang/Object;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+      48: checkcast     #415                // class com/google/common/collect/Multimap
+      51: areturn
+
+  public double getDamageModifier(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #417                // Method getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #421,  0            // InvokeDynamic #41:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #422,  0            // InvokeDynamic #42:apply:()Ljava/util/function/Function;
+      21: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      24: dconst_0
+      25: invokestatic  #423                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      28: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #274                // class java/lang/Double
+      34: invokevirtual #426                // Method java/lang/Double.doubleValue:()D
+      37: dreturn
+
+  public double getDamageMultiplierModifier(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #417                // Method getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #430,  0            // InvokeDynamic #43:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #431,  0            // InvokeDynamic #44:apply:()Ljava/util/function/Function;
+      21: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      24: dconst_1
+      25: invokestatic  #423                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      28: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #274                // class java/lang/Double
+      34: invokevirtual #426                // Method java/lang/Double.doubleValue:()D
+      37: dreturn
+
+  public double getSpeedModifier(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #417                // Method getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #432,  0            // InvokeDynamic #45:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #422,  0            // InvokeDynamic #42:apply:()Ljava/util/function/Function;
+      21: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      24: dconst_0
+      25: invokestatic  #423                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      28: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #274                // class java/lang/Double
+      34: invokevirtual #426                // Method java/lang/Double.doubleValue:()D
+      37: dreturn
+
+  public double getSpeedMultiplierModifier(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #417                // Method getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #433,  0            // InvokeDynamic #46:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #431,  0            // InvokeDynamic #44:apply:()Ljava/util/function/Function;
+      21: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      24: dconst_1
+      25: invokestatic  #423                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      28: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: checkcast     #274                // class java/lang/Double
+      34: invokevirtual #426                // Method java/lang/Double.doubleValue:()D
+      37: dreturn
+
+  public se.mickelus.tetra.module.model.IModuleModel[] getModels(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #434                // Field se/mickelus/tetra/module/data/VariantData.models:[Lse/mickelus/tetra/module/model/IModuleModel;
+       8: areturn
+
+  public se.mickelus.tetra.module.Priority getRenderLayer();
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field renderLayer:Lse/mickelus/tetra/module/Priority;
+       4: areturn
+
+  public int getEffectLevel(net.minecraft.world.item.ItemStack, se.mickelus.tetra.effect.ItemEffect);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #438                // Method getEffectData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/EffectData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: aload_2
+       9: invokedynamic #442,  0            // InvokeDynamic #47:apply:(Lse/mickelus/tetra/effect/ItemEffect;)Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: iconst_0
+      18: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      21: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #347                // class java/lang/Integer
+      27: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+      30: ireturn
+
+  public float getEffectEfficiency(net.minecraft.world.item.ItemStack, se.mickelus.tetra.effect.ItemEffect);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #438                // Method getEffectData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/EffectData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: aload_2
+       9: invokedynamic #445,  0            // InvokeDynamic #48:apply:(Lse/mickelus/tetra/effect/ItemEffect;)Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: fconst_0
+      18: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      21: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #250                // class java/lang/Float
+      27: invokevirtual #259                // Method java/lang/Float.floatValue:()F
+      30: freturn
+
+  public java.util.Collection<se.mickelus.tetra.effect.ItemEffect> getEffects(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #438                // Method getEffectData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/EffectData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #446,  0            // InvokeDynamic #49:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #332,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+      21: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      24: checkcast     #335                // class java/util/Collection
+      27: areturn
+
+  public se.mickelus.tetra.module.data.EffectData getEffectData(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #154                // Method getTweaks:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/TweakData;
+       5: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: aload_1
+      10: invokedynamic #447,  0            // InvokeDynamic #50:apply:(Lse/mickelus/tetra/module/ItemModule;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Function;
+      15: invokeinterface #161,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: invokedynamic #448,  0            // InvokeDynamic #51:test:()Ljava/util/function/Predicate;
+      25: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      30: aload_0
+      31: aload_1
+      32: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+      35: getfield      #449                // Field se/mickelus/tetra/module/data/VariantData.effects:Lse/mickelus/tetra/module/data/EffectData;
+      38: invokedynamic #453,  0            // InvokeDynamic #52:apply:()Ljava/util/function/BinaryOperator;
+      43: invokeinterface #178,  3          // InterfaceMethod java/util/stream/Stream.reduce:(Ljava/lang/Object;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+      48: checkcast     #454                // class se/mickelus/tetra/module/data/EffectData
+      51: areturn
+
+  public boolean canProvideTools(net.minecraft.world.item.ItemStack);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public int getToolLevel(net.minecraft.world.item.ItemStack, se.mickelus.tetra.toolaction.ToolAction);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #456                // Method getToolData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ToolData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: aload_2
+       9: invokedynamic #460,  0            // InvokeDynamic #53:apply:(Lse/mickelus/tetra/toolaction/ToolAction;)Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: iconst_0
+      18: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      21: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #347                // class java/lang/Integer
+      27: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+      30: ireturn
+
+  public float getToolEfficiency(net.minecraft.world.item.ItemStack, se.mickelus.tetra.toolaction.ToolAction);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #456                // Method getToolData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ToolData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: aload_2
+       9: invokedynamic #461,  0            // InvokeDynamic #54:apply:(Lse/mickelus/tetra/toolaction/ToolAction;)Ljava/util/function/Function;
+      14: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      17: fconst_0
+      18: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      21: invokevirtual #255                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #250                // class java/lang/Float
+      27: invokevirtual #259                // Method java/lang/Float.floatValue:()F
+      30: freturn
+
+  public java.util.Set<se.mickelus.tetra.toolaction.ToolAction> getTools(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #456                // Method getToolData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ToolData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #331,  0            // InvokeDynamic #21:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #332,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+      21: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      24: checkcast     #462                // class java/util/Set
+      27: areturn
+
+  public java.util.Map<se.mickelus.tetra.toolaction.ToolAction, java.lang.Integer> getToolLevels(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #456                // Method getToolData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/ToolData;
+       5: invokestatic  #112                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+       8: invokedynamic #338,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+      13: invokevirtual #122                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      16: invokedynamic #339,  0            // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+      21: invokevirtual #130                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      24: checkcast     #340                // class java/util/Map
+      27: areturn
+
+  public se.mickelus.tetra.module.data.ToolData getToolData(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #154                // Method getTweaks:(Lnet/minecraft/world/item/ItemStack;)[Lse/mickelus/tetra/module/data/TweakData;
+       5: invokestatic  #134                // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+       8: aload_0
+       9: aload_1
+      10: invokedynamic #464,  0            // InvokeDynamic #55:apply:(Lse/mickelus/tetra/module/ItemModule;Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/Function;
+      15: invokeinterface #161,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: invokedynamic #465,  0            // InvokeDynamic #56:test:()Ljava/util/function/Predicate;
+      25: invokeinterface #144,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      30: aload_0
+      31: aload_1
+      32: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+      35: getfield      #466                // Field se/mickelus/tetra/module/data/VariantData.tools:Lse/mickelus/tetra/module/data/ToolData;
+      38: invokedynamic #470,  0            // InvokeDynamic #57:apply:()Ljava/util/function/BinaryOperator;
+      43: invokeinterface #178,  3          // InterfaceMethod java/util/stream/Stream.reduce:(Ljava/lang/Object;Ljava/util/function/BinaryOperator;)Ljava/lang/Object;
+      48: checkcast     #471                // class se/mickelus/tetra/module/data/ToolData
+      51: areturn
+
+  public se.mickelus.tetra.module.data.AspectData getAspects(net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #167                // Method getVariantData:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/VariantData;
+       5: getfield      #473                // Field se/mickelus/tetra/module/data/VariantData.aspects:Lse/mickelus/tetra/module/data/AspectData;
+       8: areturn
+
+  public boolean hasAspect(net.minecraft.world.item.ItemStack, se.mickelus.tetra.aspect.ItemAspect);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #477                // Method getAspects:(Lnet/minecraft/world/item/ItemStack;)Lse/mickelus/tetra/module/data/AspectData;
+       5: aload_2
+       6: invokevirtual #481                // Method se/mickelus/tetra/module/data/AspectData.contains:(Ljava/lang/Object;)Z
+       9: ireturn
+
+  private se.mickelus.tetra.module.data.ToolData lambda$getToolData$29(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: aload_1
+       3: aload_2
+       4: invokevirtual #487                // Method getTweakStep:(Lnet/minecraft/world/item/ItemStack;Lse/mickelus/tetra/module/data/TweakData;)I
+       7: invokevirtual #491                // Method se/mickelus/tetra/module/data/TweakData.getToolData:(I)Lse/mickelus/tetra/module/data/ToolData;
+      10: areturn
+
+  private static java.lang.Float lambda$getToolEfficiency$28(se.mickelus.tetra.toolaction.ToolAction, se.mickelus.tetra.module.data.ToolData);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #494                // Method se/mickelus/tetra/module/data/ToolData.getEfficiency:(Ljava/lang/Object;)F
+       5: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+       8: areturn
+
+  private static java.lang.Integer lambda$getToolLevel$27(se.mickelus.tetra.toolaction.ToolAction, se.mickelus.tetra.module.data.ToolData);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #498                // Method se/mickelus/tetra/module/data/ToolData.getLevel:(Ljava/lang/Object;)I
+       5: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: areturn
+
+  private se.mickelus.tetra.module.data.EffectData lambda$getEffectData$26(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: aload_1
+       3: aload_2
+       4: invokevirtual #487                // Method getTweakStep:(Lnet/minecraft/world/item/ItemStack;Lse/mickelus/tetra/module/data/TweakData;)I
+       7: invokevirtual #502                // Method se/mickelus/tetra/module/data/TweakData.getEffectData:(I)Lse/mickelus/tetra/module/data/EffectData;
+      10: areturn
+
+  private static java.lang.Float lambda$getEffectEfficiency$25(se.mickelus.tetra.effect.ItemEffect, se.mickelus.tetra.module.data.EffectData);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #505                // Method se/mickelus/tetra/module/data/EffectData.getEfficiency:(Ljava/lang/Object;)F
+       5: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+       8: areturn
+
+  private static java.lang.Integer lambda$getEffectLevel$24(se.mickelus.tetra.effect.ItemEffect, se.mickelus.tetra.module.data.EffectData);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #506                // Method se/mickelus/tetra/module/data/EffectData.getLevel:(Ljava/lang/Object;)I
+       5: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: areturn
+
+  private static java.util.Collection lambda$getSpeedMultiplierModifier$23(com.google.common.collect.Multimap);
+    Code:
+       0: aload_0
+       1: getstatic     #507                // Field net/minecraft/world/entity/ai/attributes/Attributes.ATTACK_SPEED:Lnet/minecraft/core/Holder;
+       4: invokeinterface #513,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       9: checkcast     #518                // class net/minecraft/world/entity/ai/attributes/Attribute
+      12: invokeinterface #520,  2          // InterfaceMethod com/google/common/collect/Multimap.get:(Ljava/lang/Object;)Ljava/util/Collection;
+      17: areturn
+
+  private static java.util.Collection lambda$getSpeedModifier$22(com.google.common.collect.Multimap);
+    Code:
+       0: aload_0
+       1: getstatic     #507                // Field net/minecraft/world/entity/ai/attributes/Attributes.ATTACK_SPEED:Lnet/minecraft/core/Holder;
+       4: invokeinterface #513,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       9: checkcast     #518                // class net/minecraft/world/entity/ai/attributes/Attribute
+      12: invokeinterface #520,  2          // InterfaceMethod com/google/common/collect/Multimap.get:(Ljava/lang/Object;)Ljava/util/Collection;
+      17: areturn
+
+  private static java.util.Collection lambda$getDamageMultiplierModifier$21(com.google.common.collect.Multimap);
+    Code:
+       0: aload_0
+       1: getstatic     #523                // Field net/minecraft/world/entity/ai/attributes/Attributes.ATTACK_DAMAGE:Lnet/minecraft/core/Holder;
+       4: invokeinterface #513,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       9: checkcast     #518                // class net/minecraft/world/entity/ai/attributes/Attribute
+      12: invokeinterface #520,  2          // InterfaceMethod com/google/common/collect/Multimap.get:(Ljava/lang/Object;)Ljava/util/Collection;
+      17: areturn
+
+  private static java.util.Collection lambda$getDamageModifier$20(com.google.common.collect.Multimap);
+    Code:
+       0: aload_0
+       1: getstatic     #523                // Field net/minecraft/world/entity/ai/attributes/Attributes.ATTACK_DAMAGE:Lnet/minecraft/core/Holder;
+       4: invokeinterface #513,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       9: checkcast     #518                // class net/minecraft/world/entity/ai/attributes/Attribute
+      12: invokeinterface #520,  2          // InterfaceMethod com/google/common/collect/Multimap.get:(Ljava/lang/Object;)Ljava/util/Collection;
+      17: areturn
+
+  private com.google.common.collect.Multimap lambda$getAttributeModifiers$19(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: aload_1
+       3: aload_2
+       4: invokevirtual #487                // Method getTweakStep:(Lnet/minecraft/world/item/ItemStack;Lse/mickelus/tetra/module/data/TweakData;)I
+       7: invokevirtual #526                // Method se/mickelus/tetra/module/data/TweakData.getAttributeModifiers:(I)Lcom/google/common/collect/Multimap;
+      10: areturn
+
+  private static java.lang.Integer lambda$getTweakStep$18(se.mickelus.tetra.module.data.TweakData, java.lang.Integer);
+    Code:
+       0: aload_1
+       1: invokevirtual #351                // Method java/lang/Integer.intValue:()I
+       4: aload_0
+       5: getfield      #529                // Field se/mickelus/tetra/module/data/TweakData.steps:I
+       8: ineg
+       9: aload_0
+      10: getfield      #529                // Field se/mickelus/tetra/module/data/TweakData.steps:I
+      13: invokestatic  #532                // Method net/minecraft/util/Mth.clamp:(III)I
+      16: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      19: areturn
+
+  private java.lang.Integer lambda$getTweakStep$17(se.mickelus.tetra.module.data.TweakData, net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: getfield      #40                 // Field slotTagKey:Ljava/lang/String;
+       5: aload_1
+       6: getfield      #536                // Field se/mickelus/tetra/module/data/TweakData.key:Ljava/lang/String;
+       9: invokedynamic #402,  0            // InvokeDynamic #37:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      14: invokevirtual #537                // Method net/minecraft/nbt/CompoundTag.getInt:(Ljava/lang/String;)I
+      17: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      20: areturn
+
+  private static java.lang.String lambda$hasTweak$16(se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_0
+       1: getfield      #536                // Field se/mickelus/tetra/module/data/TweakData.key:Ljava/lang/String;
+       4: areturn
+
+  private static se.mickelus.tetra.module.data.TweakData[] lambda$getTweaks$15(int);
+    Code:
+       0: iload_0
+       1: anewarray     #15                 // class se/mickelus/tetra/module/data/TweakData
+       4: areturn
+
+  private static boolean lambda$getTweaks$14(java.lang.String, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getfield      #541                // Field se/mickelus/tetra/module/data/TweakData.variant:Ljava/lang/String;
+       5: invokevirtual #544                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private static boolean lambda$isTweakable$13(java.lang.String, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getfield      #541                // Field se/mickelus/tetra/module/data/TweakData.variant:Ljava/lang/String;
+       5: invokevirtual #544                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private static java.lang.Float lambda$getRepairExperienceCost$12(java.lang.Float);
+    Code:
+       0: aload_0
+       1: invokevirtual #259                // Method java/lang/Float.floatValue:()F
+       4: ldc_w         #547                // float 10.0f
+       7: fmul
+       8: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      11: areturn
+
+  private static java.lang.Integer lambda$getRepairExperienceCost$11(se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_0
+       1: getfield      #548                // Field se/mickelus/tetra/module/schematic/RepairDefinition.experienceCost:I
+       4: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       7: areturn
+
+  private static java.lang.Integer lambda$getRepairRequiredToolLevel$10(se.mickelus.tetra.toolaction.ToolAction, se.mickelus.tetra.module.data.ToolData);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #498                // Method se/mickelus/tetra/module/data/ToolData.getLevel:(Ljava/lang/Object;)I
+       5: invokestatic  #346                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: areturn
+
+  private static se.mickelus.tetra.module.data.ToolData lambda$getRepairRequiredToolLevel$9(se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_0
+       1: getfield      #551                // Field se/mickelus/tetra/module/schematic/RepairDefinition.requiredTools:Lse/mickelus/tetra/module/data/ToolData;
+       4: areturn
+
+  private static se.mickelus.tetra.module.data.ToolData lambda$getRepairRequiredToolLevels$8(se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_0
+       1: getfield      #551                // Field se/mickelus/tetra/module/schematic/RepairDefinition.requiredTools:Lse/mickelus/tetra/module/data/ToolData;
+       4: areturn
+
+  private static se.mickelus.tetra.module.data.ToolData lambda$getRepairRequiredTools$7(se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_0
+       1: getfield      #551                // Field se/mickelus/tetra/module/schematic/RepairDefinition.requiredTools:Lse/mickelus/tetra/module/data/ToolData;
+       4: areturn
+
+  private static boolean lambda$getRepairDefinition$6(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_1
+       1: getfield      #554                // Field se/mickelus/tetra/module/schematic/RepairDefinition.material:Lse/mickelus/tetra/module/schematic/OutcomeMaterial;
+       4: invokevirtual #558                // Method se/mickelus/tetra/module/schematic/OutcomeMaterial.getPredicate:()Lnet/minecraft/advancements/critereon/ItemPredicate;
+       7: aload_0
+       8: invokevirtual #564                // Method net/minecraft/advancements/critereon/ItemPredicate.test:(Lnet/minecraft/world/item/ItemStack;)Z
+      11: ireturn
+
+  private static boolean lambda$getRepairDefinition$5(se.mickelus.tetra.module.schematic.RepairDefinition);
+    Code:
+       0: aload_0
+       1: getfield      #554                // Field se/mickelus/tetra/module/schematic/RepairDefinition.material:Lse/mickelus/tetra/module/schematic/OutcomeMaterial;
+       4: invokevirtual #568                // Method se/mickelus/tetra/module/schematic/OutcomeMaterial.isValid:()Z
+       7: ireturn
+
+  private static java.lang.Float lambda$getMagicCapacityGain$4(net.minecraft.world.item.ItemStack, se.mickelus.tetra.items.modular.IModularItem);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokeinterface #572,  2          // InterfaceMethod se/mickelus/tetra/items/modular/IModularItem.getStabilityModifier:(Lnet/minecraft/world/item/ItemStack;)F
+       7: invokestatic  #249                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+      10: areturn
+
+  private se.mickelus.tetra.module.data.ItemProperties lambda$getProperties$3(net.minecraft.world.item.ItemStack, se.mickelus.tetra.module.data.TweakData);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: aload_1
+       3: aload_2
+       4: invokevirtual #487                // Method getTweakStep:(Lnet/minecraft/world/item/ItemStack;Lse/mickelus/tetra/module/data/TweakData;)I
+       7: invokevirtual #576                // Method se/mickelus/tetra/module/data/TweakData.getProperties:(I)Lse/mickelus/tetra/module/data/ItemProperties;
+      10: areturn
+
+  private static boolean lambda$getVariantData$2(java.lang.String, se.mickelus.tetra.module.data.VariantData);
+    Code:
+       0: aload_1
+       1: getfield      #183                // Field se/mickelus/tetra/module/data/VariantData.key:Ljava/lang/String;
+       4: aload_0
+       5: invokevirtual #544                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private se.mickelus.tetra.module.data.VariantData lambda$getVariantData$1(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #579                // Method getVariantData:(Ljava/lang/String;)Lse/mickelus/tetra/module/data/VariantData;
+       5: areturn
+
+  private java.lang.String lambda$getVariantData$0(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #51                 // Field variantTagKey:Ljava/lang/String;
+       5: invokevirtual #372                // Method net/minecraft/nbt/CompoundTag.getString:(Ljava/lang/String;)Ljava/lang/String;
+       8: areturn
+}

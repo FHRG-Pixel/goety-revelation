@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "cookingtime": 600,
+  "experience": 512,
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "goety:ectoplasm"
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+      "item": "goety:unholy_blood"
+    },
+    {
+      "item": "goety_revelation:broken_halo"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "goety_revelation:ascension_hard_candy",
+    "count": 1
+  }
+}

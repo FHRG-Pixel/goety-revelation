@@ -1,0 +1,2 @@
+/setblock 40 -60 62 goety_revelation:runestone_engraved_table
+/tp @s 40.5 -60 65.0 180 7.9

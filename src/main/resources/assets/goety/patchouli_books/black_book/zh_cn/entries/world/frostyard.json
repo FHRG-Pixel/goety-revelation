@@ -1,0 +1,16 @@
+{
+  "name": "霜眠之庭",
+  "icon": "minecraft:blue_ice",
+  "category": "goety:revelation/world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "冰雪之地深处的庭院，一位老者在这里保管着掌控风雪的奥秘，守护着一片祥和，传说在暴风降临之时，整片世界都会被摧毁殆尽，唯独霜眠庭是无寒之地......"
+    },
+    {
+      "type": "patchouli:image",
+      "images": ["goety_revelation:textures/ui/entries/frostyard.png"],
+      "border": true
+    }
+  ]
+}

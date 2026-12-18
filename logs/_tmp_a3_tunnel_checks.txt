@@ -1,0 +1,4 @@
+/execute if block 399 -59 60 goety:hole run say TUNNEL_HOLE_399_OK
+/execute if block 404 -59 60 goety:hole run say TUNNEL_HOLE_404_OK
+/execute if block 405 -59 60 goety_revelation:runestone_engraved_table run say TUNNEL_TABLE_405_KEPT_OK
+/execute if block 406 -59 60 minecraft:stone run say TUNNEL_STONE_406_KEPT_OK

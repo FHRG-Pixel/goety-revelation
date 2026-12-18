@@ -1,0 +1,1 @@
+key:45|sleep:400|cmd:/gamemode survival|sleep:400|key:45|sleep:800|shot:gf_inv2.png

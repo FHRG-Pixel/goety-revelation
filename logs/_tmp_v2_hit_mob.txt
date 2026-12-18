@@ -1,0 +1,7 @@
+/effect give @s minecraft:slow_falling 120 0
+/effect give @s minecraft:instant_health 1 15
+/damage @s 1000 minecraft:mob_attack
+/data get entity @s Inventory[{Slot:100b}]
+/data get entity @s Inventory[{Slot:101b}]
+/data get entity @s Inventory[{Slot:102b}]
+/data get entity @s Inventory[{Slot:103b}]

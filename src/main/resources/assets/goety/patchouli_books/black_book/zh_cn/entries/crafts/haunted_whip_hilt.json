@@ -1,0 +1,35 @@
+{
+  "name": "缠魂手鞭",
+  "icon": "goety_revelation:haunted_whip_hilt",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "可能是你想要满足自己角色扮演隔壁某蓝色职业的想法，你设法研制出了一种新式武器，尽管还待需完善。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:haunted_whip_hilt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对你这般通晓黑魔法的术士而言，编织鞭骨不过弹指之事，唯独选材需浸透深渊的考量，经过一番思考，你最后想到了两种可靠的材料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "其一为深巢蛛母的长牙，制成的鞭子可以很简单的将毒素注入生物体内，其二便为则是摇曳幽灵的灵质，制成的鞭子能很轻松的狩猎像你这样的魔法师，还会让生物被尖啸的力量伤害，造成的痛楚会反哺它的持有者。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "尽管材料不同，但是鞭子拥有着共性，比如在你采掘树叶和植物方块会更为快速，而挖掘其他的方块会疲软不堪，无需魔咒横扫之刃，鞭子的横扫也可以造成全部伤害，但横扫之刃可以扩大武器的横扫范围。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:venomous_spider_whip"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spectre_whip"
+    }
+  ]
+}

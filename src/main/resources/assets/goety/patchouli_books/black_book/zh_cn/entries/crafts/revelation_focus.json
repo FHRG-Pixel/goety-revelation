@@ -1,0 +1,19 @@
+{
+  "name": "炼狱聚晶",
+  "icon": "goety_revelation:revelation_focus",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety_revelation:revelation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "激发天启七印的力量...进而焚烧所有敢于靠近你的所有低等生灵..！"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:revelation_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:revelation_focus": 1
+  }
+}

@@ -1,0 +1,2 @@
+/setblock 40 -59 60 minecraft:redstone_block
+/save-all

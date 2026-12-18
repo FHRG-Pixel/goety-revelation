@@ -1,0 +1,23 @@
+{
+  "name": "永恒指路石",
+  "icon": "goety_revelation:eternal_waystone",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "尽管只是指路石，但是也持有着永恒的名号，可以在简易仪式上无限使用，不再需要重复合成，同时拥有复制的方式，可以给予你的巫师同伴，方便互相串门。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_revelation:eternal_waystone_clone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "永恒指路石可以将仪式范围内的所有生物传送到坐标点，但会保留所有生物校祭坛的相对位置"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:eternal_waystone"
+    }
+  ]
+}

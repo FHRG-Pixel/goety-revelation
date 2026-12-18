@@ -1,0 +1,4 @@
+/fill 5 201 5 5 208 5 minecraft:oak_log
+/fill 4 205 4 6 205 6 minecraft:oak_log
+/tp @s 5.5 201 8.5 180 15
+/item replace entity @s hotbar.0 with goety_revelation:eerie_axe

@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tetra"
+    }
+  ],
+  "display": {
+    "icon": {
+      "id": "tetra:combustion_chamber"
+    },
+    "title": {
+      "translate": "advancements.goety_revelation.hammer.title"
+    },
+    "description": {
+      "translate": "advancements.goety_revelation.hammer.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "parent": "tetra:spelunking/find_cell",
+  "criteria": {
+    "main": {
+      "trigger": "goety_revelation:dark_ingot_hammer_improve"
+    }
+  },
+  "requirements": [
+    [
+      "main"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

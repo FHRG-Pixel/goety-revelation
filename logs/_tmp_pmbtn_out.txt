@@ -1,0 +1,5 @@
+FG_MATCH=True BUTTON=left MS=1300
+PM_DOWN=True
+PM_UP=True
+SHOT=C:\Users\1\Documents\Goety-Revelation\_compare\verify_20261113\e2e_survival\611_dig1_after.png
+RESULT=PASS

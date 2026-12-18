@@ -1,0 +1,12 @@
+/gamemode survival
+/effect clear @s
+/tp @s 8 100 8 0 0
+/fill 5 100 5 11 110 11 minecraft:air
+/fill 5 99 5 11 99 11 minecraft:stone
+/fill 8 100 9 8 104 9 minecraft:stone
+/tp @s 8 100 8 0 0
+/item replace entity @s armor.head with goety_revelation:spider_helmet
+/item replace entity @s armor.chest with goety_revelation:spider_chestplate
+/item replace entity @s armor.legs with goety_revelation:spider_leggings
+/item replace entity @s armor.feet with goety_revelation:spider_boots
+/say SETUP_DONE

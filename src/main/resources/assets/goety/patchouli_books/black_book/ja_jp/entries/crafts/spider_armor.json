@@ -1,0 +1,47 @@
+{
+  "name": "Spider Set",
+  "icon": "goety_revelation:spider_helmet",
+  "category": "goety:revelation/crafts",
+  "advancement": "goety:goety/craft_black_iron_armor",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蜘蛛は恐ろしい生き物ですが、私たちは蜘蛛から多くのことを学ぶことができます。だからこそ、あなたは蜘蛛に近づくための特別な鎧を作ったのですか?!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "クモの靴は落下ダメージからあなたを守り、マスクは夜間視力を与え、完全な暗闇でもすべてを明らかにします。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "クモの防具を完全に着用すると、壁をよじ登ったり、敵が至近距離で攻撃してきたときにクモの巣で絡め取ったりできるようになり、ダメージを与えるたびに自分自身を回復することもできます。"
+    },
+	{
+      "type": "patchouli:text",
+      "text": "スパイダーウィップとの相乗効果も強力です……"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:spider_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_revelation:spider_helmet": 2,
+    "goety_revelation:spider_chestplate": 3,
+    "goety_revelation:spider_leggings": 4,
+    "goety_revelation:spider_boots": 5
+  }
+}

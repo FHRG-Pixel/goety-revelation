@@ -1,0 +1,2 @@
+/execute if blocks 37 -59 57 43 -59 63 37 80 57 all run say CLEAN_RITUAL_Y59_AIR_OK
+/execute if blocks 37 -58 57 43 -58 63 37 80 57 all run say CLEAN_RITUAL_Y58_AIR_OK

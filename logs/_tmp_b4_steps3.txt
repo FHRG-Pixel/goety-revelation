@@ -1,0 +1,1 @@
+cmd:/gamemode creative|cmd:/curios clear @s charm|cmd:/attribute @s minecraft:generic.movement_speed get|cmd:/curios replace charm 0 @s with goety_revelation:gold_feather|sleep:1200|cmd:/attribute @s minecraft:generic.movement_speed get|shot:g1_on.png|cmd:/curios clear @s charm|sleep:1200|cmd:/attribute @s minecraft:generic.movement_speed get|shot:g2_off.png

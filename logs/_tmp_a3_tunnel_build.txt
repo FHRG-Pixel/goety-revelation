@@ -1,0 +1,5 @@
+/gamemode creative @s
+/fill 399 -61 58 412 -57 62 minecraft:stone
+/fill 405 -61 58 405 -57 62 goety_revelation:runestone_engraved_table
+/item replace entity @s weapon.mainhand with goety:void_staff[minecraft:container=[{slot:0,item:{id:"goety:tunnel_focus",count:1}}]] 1
+/tp @s 396.5 -60 60.5 -90 0

@@ -1,0 +1,8 @@
+/item replace entity @s armor.head with goety_revelation:spider_helmet
+/item replace entity @s armor.chest with goety_revelation:spider_chestplate
+/item replace entity @s armor.legs with goety_revelation:spider_leggings
+/item replace entity @s armor.feet with goety_revelation:spider_boots
+/effect clear @s
+/fill 48 -60 48 52 -60 52 minecraft:stone
+/fill 50 -59 51 50 -47 51 minecraft:stone
+/tp @s 50 -59 50 0 0

@@ -1,0 +1,5 @@
+{
+  "order": 210,
+  "icon": "goety_revelation:slot/empty_scroll_slot",
+  "validators": ["curios:tag"]
+}

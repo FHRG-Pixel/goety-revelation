@@ -1,0 +1,19 @@
+{
+  "name": "赤金羽毛",
+  "icon": "goety_revelation:gold_feather",
+  "category": "goety:revelation/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔法师施法的时候总是非常脆弱，因为他们无法自由的移动，除非你有自己的坐骑，不然你就要忍受着读条的时间缓慢的爬行。"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_revelation:gold_feather"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸而你从村民那里打听到了一种方式能够让你在施法的时候也能不那么束手束脚！尽管不如奔跑的速度，但是在多数情况下这已经够用了。"
+    }
+  ]
+}

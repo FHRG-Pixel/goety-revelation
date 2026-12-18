@@ -1,0 +1,49 @@
+# A3 shade_stone: grave golem ritual build (origin skull pile = 40,-60,60)
+/gamemode creative @s
+/goety research add @s all
+/fill 37 -60 57 43 -60 63 minecraft:air
+# --- y=-61 (relative y=-1): grave soil 16 ---
+/fill 39 -61 62 41 -61 62 goety:grave_soil
+/fill 39 -61 58 41 -61 58 goety:grave_soil
+/fill 38 -61 58 38 -61 62 goety:grave_soil
+/fill 42 -61 58 42 -61 62 goety:grave_soil
+# --- soul sand 4 ---
+/setblock 41 -61 61 minecraft:soul_sand
+/setblock 41 -61 59 minecraft:soul_sand
+/setblock 39 -61 61 minecraft:soul_sand
+/setblock 39 -61 59 minecraft:soul_sand
+# --- shade 5 (runestone engraved table) ---
+/setblock 40 -61 60 goety_revelation:runestone_engraved_table
+/setblock 40 -61 61 goety_revelation:runestone_engraved_table
+/setblock 40 -61 59 goety_revelation:runestone_engraved_table
+/setblock 41 -61 60 goety_revelation:runestone_engraved_table
+/setblock 39 -61 60 goety_revelation:runestone_engraved_table
+# --- y=-60 (relative y=0): shade 16 ---
+/fill 39 -60 62 41 -60 62 goety_revelation:runestone_engraved_table
+/fill 38 -60 58 38 -60 62 goety_revelation:runestone_engraved_table
+/fill 42 -60 58 42 -60 62 goety_revelation:runestone_engraved_table
+/fill 39 -60 58 41 -60 58 goety_revelation:runestone_engraved_table
+# --- stone bricks 16 ---
+/fill 39 -60 63 41 -60 63 minecraft:stone_bricks
+/fill 39 -60 57 41 -60 57 minecraft:stone_bricks
+/fill 37 -60 58 37 -60 62 minecraft:stone_bricks
+/fill 43 -60 58 43 -60 62 minecraft:stone_bricks
+# --- skull piles 5 ---
+/fill 39 -60 60 41 -60 60 goety:skull_pile
+/setblock 40 -60 59 goety:skull_pile
+/setblock 40 -60 61 goety:skull_pile
+# --- bones 4 ---
+/setblock 39 -60 61 minecraft:bone_block
+/setblock 39 -60 59 minecraft:bone_block
+/setblock 41 -60 61 minecraft:bone_block
+/setblock 41 -60 59 minecraft:bone_block
+# --- dark alloy 4 ---
+/setblock 37 -60 63 goety:dark_metal_block
+/setblock 43 -60 63 goety:dark_metal_block
+/setblock 43 -60 57 goety:dark_metal_block
+/setblock 37 -60 57 goety:dark_metal_block
+# --- negative control: one shade spot replaced by dirt ---
+/setblock 40 -60 62 minecraft:dirt
+# --- give animation core + aim ---
+/item replace entity @s weapon.mainhand with goety:animation_core 2
+/tp @s 40.5 -60 65.0 180 7.9

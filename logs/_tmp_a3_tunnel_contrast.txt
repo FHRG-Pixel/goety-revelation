@@ -1,0 +1,1 @@
+/execute if block 399 -59 60 goety:hole if block 405 -59 60 goety_revelation:runestone_engraved_table if block 406 -59 60 minecraft:stone run say TUNNEL_CONTRAST_OK

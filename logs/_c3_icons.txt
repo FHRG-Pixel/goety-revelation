@@ -1,0 +1,40 @@
+﻿ENTRY_COUNT=32 CATEGORY_COUNT=6
+OK   bestiary/ice_hermit.json icon=goety_revelation:ice_heart tex=goety_revelation:item/ice_heart;vanilla
+OK   crafts/amulet_of_slime.json icon=goety_revelation:amulet_of_slime tex=goety_revelation:item/curio/amulet_of_slime;vanilla
+OK   crafts/apocalyptium_armor.json icon=goety_revelation:apocalyptium_upgrade_smithing_template tex=goety_revelation:item/apocalyptium_upgrade_smithing_template;vanilla
+OK   crafts/apocalyptium_ingot.json icon=goety_revelation:apocalyptium_ingot tex=vanilla
+OK   crafts/atonement_voucher.json icon=goety_revelation:atonement_voucher tex=goety_revelation:item/atonement_voucher;vanilla
+OK   crafts/bow_of_revelation.json icon=goety_revelation:bow_of_revelation tex=goety_revelation:item/combat/bow_of_revelation_icon
+OK   crafts/broken_halo.json icon=goety_revelation:broken_halo tex=goety_revelation:item/curio/broken_halo;vanilla
+OK   crafts/ender_keeper.json icon=goety_revelation:ender_keeper_sword tex=
+OK   crafts/eternal_watch.json icon=goety_revelation:eternal_watch tex=goety_revelation:item/eternal_watch;vanilla
+OK   crafts/eternal_waystone.json icon=goety_revelation:eternal_waystone tex=goety_revelation:item/eternal_waystone;vanilla
+OK   crafts/gold_feather.json icon=goety_revelation:gold_feather tex=goety_revelation:item/curio/gold_feather;vanilla
+OK   crafts/gungnir.json icon=goety_revelation:gungnir tex=
+OK   crafts/haunted_whip_hilt.json icon=goety_revelation:haunted_whip_hilt tex=goety_revelation:item/haunted_whip_hilt;vanilla
+OK   crafts/heretic_focus.json icon=goety_revelation:heretic_focus tex=goety_revelation:item/focus/heretic_focus;vanilla
+OK   crafts/ice_charm.json icon=goety_revelation:ice_charm tex=goety_revelation:item/curio/ice_charm;vanilla
+OK   crafts/ice_flower.json icon=goety_revelation:frostbloom_staff tex=goety_revelation:item/staff/frostbloom
+OK   crafts/ice_focus.json icon=goety_revelation:ice_focus tex=goety_revelation:item/focus/ice_focus;vanilla
+OK   crafts/revelation_focus.json icon=goety_revelation:revelation_focus tex=goety_revelation:item/focus/revelation_focus;vanilla
+OK   crafts/rune_reactor.json icon=goety_revelation:rune_reactor tex=goety_revelation:block/rune_reactor/rune_reactor_bottom;goety_revelation:block/rune_reactor/rune_reactor_top;goety_revelation:block/rune_reactor/rune_reactor_side;vanilla
+OK   crafts/spectre_armor.json icon=goety_revelation:spectre_helmet tex=goety_revelation:item/armor/spectre_helmet;vanilla
+OK   crafts/spider_armor.json icon=goety_revelation:spider_helmet tex=goety_revelation:item/armor/spider_helmet;vanilla
+OK   crafts/the_needle.json icon=goety_revelation:the_needle tex=goety_revelation:item/the_needle;vanilla
+OK   crafts/wither_quietus_focus.json icon=goety_revelation:wither_quietus_focus tex=goety_revelation:item/focus/wither_quietus_focus;vanilla
+OK   rituals/master_forge_ritual.json icon=minecraft:smithing_table tex=vanilla
+OK   rituals/simple_ritual.json icon=goety:empty_focus tex=goety
+OK   rumors/puzzle.json icon=minecraft:paper tex=vanilla
+OK   rumors/roe.json icon=goety_revelation:puzzle_item tex=goety_revelation:item/puzzle_item;vanilla
+OK   summons/apollyon.json icon=goety_revelation:ascension_halo tex=goety_revelation:item/curio/halo;vanilla
+OK   summons/apostle_servant.json icon=goety:shadow_essence tex=goety
+OK   summons/wight.json icon=goety:shadow_essence tex=goety
+OK   world/crimson_church.json icon=minecraft:crimson_fungus tex=vanilla
+OK   world/frostyard.json icon=minecraft:blue_ice tex=vanilla
+CAT_OK revelation.json icon=goety_revelation:ascension_halo
+CAT_OK revelation/bestiary.json icon=minecraft:recovery_compass
+CAT_OK revelation/crafts.json icon=goety_revelation:doom_medal
+CAT_OK revelation/rumors.json icon=minecraft:globe_banner_pattern
+CAT_OK revelation/summons.json icon=goety:unholy_blood
+CAT_OK revelation/world.json icon=minecraft:compass
+FAIL_COUNT=0 NO_ICON_COUNT=0

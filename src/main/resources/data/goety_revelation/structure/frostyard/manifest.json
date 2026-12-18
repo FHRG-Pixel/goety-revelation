@@ -1,0 +1,681 @@
+{
+  "source_sha256": "dfd9c7952b838e595e1fae0b478da0e19cd55af6495af2c88d4639301c8215f8",
+  "source_bytes": 179706,
+  "source_name": "雪饼2.bp",
+  "data_version": 3465,
+  "minimum": [
+    -94,
+    -51,
+    -95
+  ],
+  "size": [
+    189,
+    102,
+    190
+  ],
+  "source_blocks": 627356,
+  "block_entities": 971,
+  "boss_bp": [
+    0,
+    -27,
+    0
+  ],
+  "boss_template": [
+    94,
+    24,
+    95
+  ],
+  "core_bp": [
+    [
+      -20,
+      -27,
+      -20
+    ],
+    [
+      20,
+      -27,
+      -20
+    ],
+    [
+      20,
+      -27,
+      20
+    ],
+    [
+      -20,
+      -27,
+      20
+    ]
+  ],
+  "slice_width": 32,
+  "windswept_chest_loot_table": "goety_revelation:chests/frostyard",
+  "clearance": {
+    "court_radius": 70,
+    "court_y": [
+      -27,
+      50
+    ],
+    "entrance_half_width": 7,
+    "entrance_reach": 94,
+    "entrance_y": [
+      -27,
+      13
+    ],
+    "preserves_source_blocks": true
+  },
+  "templates": [
+    {
+      "file": "slice_0_0.nbt",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 384,
+      "clearance_blocks": 0,
+      "block_entities": 0,
+      "sha256": "d93c255544a40f17d7ad600fcf5fb9519f461f61162155406289ccbd0f779553"
+    },
+    {
+      "file": "slice_0_1.nbt",
+      "offset": [
+        0,
+        0,
+        32
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 9175,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "cfdb718710f0b08c16e115f5cf1a959e33e89dce1681cd6f278ebfa17698d848"
+    },
+    {
+      "file": "slice_0_2.nbt",
+      "offset": [
+        0,
+        0,
+        64
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 18444,
+      "clearance_blocks": 19606,
+      "block_entities": 27,
+      "sha256": "9889b93f60294e10de7efb20dc40f437b0a6cd68167f52ea1713752ac59965f1"
+    },
+    {
+      "file": "slice_0_3.nbt",
+      "offset": [
+        0,
+        0,
+        96
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 19893,
+      "clearance_blocks": 17881,
+      "block_entities": 27,
+      "sha256": "484cddc41b2102ef5b85b434fdab8e2b183cd90a369c26dd60f7eb8b218dc957"
+    },
+    {
+      "file": "slice_0_4.nbt",
+      "offset": [
+        0,
+        0,
+        128
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 9425,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "a5395aaa992cb3c7efc2c85a4d37dbdaf69c42f8f5d5ba0d4852cf307ddca0c8"
+    },
+    {
+      "file": "slice_0_5.nbt",
+      "offset": [
+        0,
+        0,
+        160
+      ],
+      "size": [
+        32,
+        102,
+        30
+      ],
+      "source_blocks": 115,
+      "clearance_blocks": 0,
+      "block_entities": 0,
+      "sha256": "4acef8bff7343faebceea0697b934ccbe5e813a418805dfb2b9e838270a40645"
+    },
+    {
+      "file": "slice_1_0.nbt",
+      "offset": [
+        32,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 9285,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "9d193025adfc4fb44ec17147edaa2e4100309e39255ef58d0ecdb386b7c7c729"
+    },
+    {
+      "file": "slice_1_1.nbt",
+      "offset": [
+        32,
+        0,
+        32
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 26725,
+      "clearance_blocks": 44028,
+      "block_entities": 79,
+      "sha256": "2302a311420a86c2e617b6e32d7f792cf603c9f300c0036005063839b26eb275"
+    },
+    {
+      "file": "slice_1_2.nbt",
+      "offset": [
+        32,
+        0,
+        64
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27239,
+      "clearance_blocks": 76489,
+      "block_entities": 52,
+      "sha256": "f0aa580ed0506ef7fb74d7c2aae7a8660695662d5facb01baaf6ccae58b0769c"
+    },
+    {
+      "file": "slice_1_3.nbt",
+      "offset": [
+        32,
+        0,
+        96
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27416,
+      "clearance_blocks": 76433,
+      "block_entities": 52,
+      "sha256": "634980e331eb31743fe2f289abd49289be3c6d7281a21e3c167e0846d6894d01"
+    },
+    {
+      "file": "slice_1_4.nbt",
+      "offset": [
+        32,
+        0,
+        128
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 26456,
+      "clearance_blocks": 41608,
+      "block_entities": 79,
+      "sha256": "faccbb62e136a96f8ed026fd0ac6e222574214376d8d8d56448afe496be76f56"
+    },
+    {
+      "file": "slice_1_5.nbt",
+      "offset": [
+        32,
+        0,
+        160
+      ],
+      "size": [
+        32,
+        102,
+        30
+      ],
+      "source_blocks": 7875,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "0f02e22646b276d9709effd84fbd0557a98f62431e3ab7260148c792ee795db9"
+    },
+    {
+      "file": "slice_2_0.nbt",
+      "offset": [
+        64,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 17525,
+      "clearance_blocks": 19026,
+      "block_entities": 21,
+      "sha256": "7437cb2e52101c1c4c3e9eafa6593a3f9845c59ea0b620583c67ab436dc31490"
+    },
+    {
+      "file": "slice_2_1.nbt",
+      "offset": [
+        64,
+        0,
+        32
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27774,
+      "clearance_blocks": 76147,
+      "block_entities": 59,
+      "sha256": "509ec950854664cb1000da4bae1ff4eda5fd1a407a9dd8a49ca4ec1328ae1ade"
+    },
+    {
+      "file": "slice_2_2.nbt",
+      "offset": [
+        64,
+        0,
+        64
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 24818,
+      "clearance_blocks": 79047,
+      "block_entities": 1,
+      "sha256": "5bd41a7b7bc52d63f7bb3d605d6c10fbf6f6e0ce20b001226ee7652bdc70a420"
+    },
+    {
+      "file": "slice_2_3.nbt",
+      "offset": [
+        64,
+        0,
+        96
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 23866,
+      "clearance_blocks": 79092,
+      "block_entities": 0,
+      "sha256": "774dce59ed6632ff4cf0eda5a816de1af3eaa710f3b2a8ebc02a19501e225404"
+    },
+    {
+      "file": "slice_2_4.nbt",
+      "offset": [
+        64,
+        0,
+        128
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27298,
+      "clearance_blocks": 75794,
+      "block_entities": 69,
+      "sha256": "3890aef810a0a4e1caf23db5ab4a13f6fdf2030d34f9a432261b1ac4a725d6ba"
+    },
+    {
+      "file": "slice_2_5.nbt",
+      "offset": [
+        64,
+        0,
+        160
+      ],
+      "size": [
+        32,
+        102,
+        30
+      ],
+      "source_blocks": 16737,
+      "clearance_blocks": 16899,
+      "block_entities": 12,
+      "sha256": "36f65000853e115ecc49aa40186cedbf70dbe4ded5ba9b232c1917587b1b0f45"
+    },
+    {
+      "file": "slice_3_0.nbt",
+      "offset": [
+        96,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 17753,
+      "clearance_blocks": 14576,
+      "block_entities": 21,
+      "sha256": "ac818943aa584d348e6ad4e6b3dd6b86bb0159c8c9f64138204cf5e48edb95be"
+    },
+    {
+      "file": "slice_3_1.nbt",
+      "offset": [
+        96,
+        0,
+        32
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 28185,
+      "clearance_blocks": 75675,
+      "block_entities": 61,
+      "sha256": "5de09ea1d83a18a05e248b8cd0ad3b811ea459b38a70a33d099fa394c858fc92"
+    },
+    {
+      "file": "slice_3_2.nbt",
+      "offset": [
+        96,
+        0,
+        64
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 24852,
+      "clearance_blocks": 79009,
+      "block_entities": 0,
+      "sha256": "a992531d347c9733a2ce6635d5096306aabd0b462925285db514a49bf587d47c"
+    },
+    {
+      "file": "slice_3_3.nbt",
+      "offset": [
+        96,
+        0,
+        96
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 24435,
+      "clearance_blocks": 79041,
+      "block_entities": 0,
+      "sha256": "14ca7944e2a212095f1cf84f139b574b41af071569ed851011c54b411b3e73eb"
+    },
+    {
+      "file": "slice_3_4.nbt",
+      "offset": [
+        96,
+        0,
+        128
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27678,
+      "clearance_blocks": 75132,
+      "block_entities": 71,
+      "sha256": "9624c781d608cfad4cb02edd4ad17868e70315109ce11991200d64771604fbdf"
+    },
+    {
+      "file": "slice_3_5.nbt",
+      "offset": [
+        96,
+        0,
+        160
+      ],
+      "size": [
+        32,
+        102,
+        30
+      ],
+      "source_blocks": 16108,
+      "clearance_blocks": 12696,
+      "block_entities": 12,
+      "sha256": "5725b060d52de6584f7cfd0b923cb9c49b0401e105d8680e8c571f37d324af2b"
+    },
+    {
+      "file": "slice_4_0.nbt",
+      "offset": [
+        128,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 7355,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "5dcfa45ca501fd7facdde62050eb5c08514dfa9aa0a8baa72e854ba9351c78a4"
+    },
+    {
+      "file": "slice_4_1.nbt",
+      "offset": [
+        128,
+        0,
+        32
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 25865,
+      "clearance_blocks": 37309,
+      "block_entities": 78,
+      "sha256": "f1c8bb715c875346d4e6508d928092b5e9ed55d39e120485112f1a1ca307fc85"
+    },
+    {
+      "file": "slice_4_2.nbt",
+      "offset": [
+        128,
+        0,
+        64
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 28110,
+      "clearance_blocks": 75130,
+      "block_entities": 71,
+      "sha256": "16b3b388cf8b4dfe52faed56757db8c9ab38b239f96390ad931153fdc20be3b0"
+    },
+    {
+      "file": "slice_4_3.nbt",
+      "offset": [
+        128,
+        0,
+        96
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 27863,
+      "clearance_blocks": 74853,
+      "block_entities": 71,
+      "sha256": "566ef0cb6ed954f5e52c9253b5626328a5b0ac33386dcc40a1b38eadd6e2c306"
+    },
+    {
+      "file": "slice_4_4.nbt",
+      "offset": [
+        128,
+        0,
+        128
+      ],
+      "size": [
+        32,
+        102,
+        32
+      ],
+      "source_blocks": 26273,
+      "clearance_blocks": 35042,
+      "block_entities": 78,
+      "sha256": "8e8147dcc57e8de8c9c43dae6ed5e6de6cc8ae91ed07762f80c854f6a98736d4"
+    },
+    {
+      "file": "slice_4_5.nbt",
+      "offset": [
+        128,
+        0,
+        160
+      ],
+      "size": [
+        32,
+        102,
+        30
+      ],
+      "source_blocks": 8007,
+      "clearance_blocks": 0,
+      "block_entities": 2,
+      "sha256": "cb82473ae20e80a0ec820efe0c906cae88a980523f6e32bcdeeecbac79ada485"
+    },
+    {
+      "file": "slice_5_0.nbt",
+      "offset": [
+        160,
+        0,
+        0
+      ],
+      "size": [
+        29,
+        102,
+        32
+      ],
+      "source_blocks": 48,
+      "clearance_blocks": 0,
+      "block_entities": 0,
+      "sha256": "99cd533b47e30d5477784e5caf08195eafeefce76cc0769cb2f3a1e6a07f2c94"
+    },
+    {
+      "file": "slice_5_1.nbt",
+      "offset": [
+        160,
+        0,
+        32
+      ],
+      "size": [
+        29,
+        102,
+        32
+      ],
+      "source_blocks": 6573,
+      "clearance_blocks": 0,
+      "block_entities": 1,
+      "sha256": "e12e59951363cd757004f2563cd6ee6cfc181b91658b25997e5670db596a41e4"
+    },
+    {
+      "file": "slice_5_2.nbt",
+      "offset": [
+        160,
+        0,
+        64
+      ],
+      "size": [
+        29,
+        102,
+        32
+      ],
+      "source_blocks": 14794,
+      "clearance_blocks": 13588,
+      "block_entities": 8,
+      "sha256": "bce80accf7ae8e14c3c418df37f315ad380637e60e9fa45bf454110352c115da"
+    },
+    {
+      "file": "slice_5_3.nbt",
+      "offset": [
+        160,
+        0,
+        96
+      ],
+      "size": [
+        29,
+        102,
+        32
+      ],
+      "source_blocks": 16080,
+      "clearance_blocks": 12241,
+      "block_entities": 8,
+      "sha256": "2435760dd25bfeb2c7f3a312d03951c03402af0a1d23b571baff53461c9b0a9e"
+    },
+    {
+      "file": "slice_5_4.nbt",
+      "offset": [
+        160,
+        0,
+        128
+      ],
+      "size": [
+        29,
+        102,
+        32
+      ],
+      "source_blocks": 6860,
+      "clearance_blocks": 0,
+      "block_entities": 1,
+      "sha256": "468df203351fb5a279cb8489e52fd649e234e5deb5a9a0146ae15cffce4f2a78"
+    },
+    {
+      "file": "slice_5_5.nbt",
+      "offset": [
+        160,
+        0,
+        160
+      ],
+      "size": [
+        29,
+        102,
+        30
+      ],
+      "source_blocks": 67,
+      "clearance_blocks": 0,
+      "block_entities": 0,
+      "sha256": "af45b83ff29f700079843192caad065eb342d38e2e07fd819057e1773c312eeb"
+    }
+  ],
+  "clearance_blocks": 1206342
+}

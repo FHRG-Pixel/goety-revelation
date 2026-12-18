@@ -1,0 +1,5 @@
+/tp @s ~ ~ ~
+/fill 399 -61 58 412 -57 62 minecraft:stone
+/fill 405 -61 58 405 -57 62 goety_revelation:runestone_engraved_table
+/execute if block 399 -59 60 minecraft:stone run say WALL_FRONT_OK
+/execute if block 405 -59 60 goety_revelation:runestone_engraved_table run say WALL_TABLE_SLICE_OK

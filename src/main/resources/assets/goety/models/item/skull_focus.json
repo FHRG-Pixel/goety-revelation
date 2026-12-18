@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "goety:item/focus/soulskull_spell"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "owner_halo_state": 1
+            },
+            "model": "goety:item/skull_focus_1"
+        }
+    ]
+}

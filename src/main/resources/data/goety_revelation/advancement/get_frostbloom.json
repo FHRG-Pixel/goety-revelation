@@ -1,0 +1,37 @@
+{
+    "parent":  "goety_revelation:kill_ice_hermit",
+    "criteria":  {
+                     "main":  {
+                                  "conditions":  {
+                                                     "items":  [
+                                                                   {
+                                                                       "items":  [
+                                                                                     "goety_revelation:frostbloom_staff"
+                                                                                 ]
+                                                                   }
+                                                               ]
+                                                 },
+                                  "trigger":  "minecraft:inventory_changed"
+                              }
+                 },
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.goety_revelation.get_frostbloom.description"
+                                    },
+                    "frame":  "challenge",
+                    "hidden":  true,
+                    "icon":  {
+                                 "id":  "goety_revelation:frostbloom_staff"
+                             },
+                    "show_toast":  true,
+                    "title":  {
+                                  "translate":  "advancements.goety_revelation.get_frostbloom.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "main"
+                         ]
+                     ]
+}

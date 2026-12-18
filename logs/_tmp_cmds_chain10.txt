@@ -1,0 +1,5 @@
+/fill 5 201 5 5 208 5 minecraft:oak_log
+/fill 4 205 4 6 205 6 minecraft:oak_log
+/setblock 5 201 8 minecraft:stone_brick_slab
+/item replace entity @s hotbar.0 with goety_revelation:eerie_axe
+/data merge entity @s {SelectedItemSlot:0}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "smc:creative_halo", "required": false },
+    { "id": "eternal_love_mod:eternal_love", "required": false },
+    { "id": "eternal_love_mod:love_ring", "required": false },
+    { "id": "enigmaticlegacyplus:enigmatic_item", "required": false },
+    { "id": "fantasy_ending:the_domain_of_fade", "required": false },
+    { "id": "fantasy_ending:ultimate_magic_spell_book", "required": false },
+    { "id": "l2hostility:abrahadabra", "required": false },
+    { "id": "moonstoneoutstandingsins:ouroboros_supreme_bangle", "required": false }
+  ]
+}

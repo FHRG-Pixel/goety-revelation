@@ -1,0 +1,34 @@
+{
+    "key": "gr_pale_steel_ingot",
+    "category": "metal",
+    "primary": 5.5,
+    "secondary": 3.5,
+    "tertiary": 3.6,
+    "durability": 350,
+    "integrityCost": 2,
+    "integrityGain": 5,
+    "magicCapacity": 150,
+    "toolLevel": "minecraft:iron",
+    "toolEfficiency": 6,
+    "effects": {
+        "goety_revelation.soul_repair": 1,
+        "workable": 1
+    },
+    "attributes": {
+        "goety_revelation:ill_power": 0.3
+    },
+    "tints": {
+        "glyph": "e4e7e7",
+        "texture": "c5d9d9"
+    },
+    "textures": [
+        "metal",
+        "default"
+    ],
+    "material": {
+        "items": [ "goety:pale_steel_ingot" ]
+    },
+    "requiredTools": {
+        "hammer_dig": "minecraft:gold"
+    }
+}

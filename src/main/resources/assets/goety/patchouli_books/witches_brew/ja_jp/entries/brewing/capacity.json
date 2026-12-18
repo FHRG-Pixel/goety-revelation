@@ -1,0 +1,20 @@
+{
+  "name": "Capacity",
+  "icon": "minecraft:crimson_fungus",
+  "category": "goety:brewing",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "醸造ポーションは通常のポーションよりも多くの効果と強化効果を持つことができますが、それを保持するには十分な容量が必要です！醸造ポーションの容量を超える材料を入れると、大変なことになります！通常、シンプルな醸造ポーションには4つの材料しか入れられません！しかし、醸造ポーションの容量を増やす方法があります！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "はっきりさせておきましょう！醸造量を増やすには、これらの材料を順番に入れる必要があります。最後の材料だけ入れるという手抜きは禁物です！それから、醸造を始めるには、まず大釜に$(item)ネザーウォート$()を入れる必要があることをお忘れなく！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Capacity Order$()$(br)$(li)$(item)Crimson Fungus$() - +2 $(li)$(item)Snap Warts$() - +2 $(li)$(item)Awakened Emerald$() - +2 $(li)$(item)Concentrated Emerald$() - +2 $(li)$(item)Ruby of Souls$() - +4 $(li)$(item)Unholy Blood$() - +8"
+    }
+  ]
+}

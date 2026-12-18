@@ -1,0 +1,446 @@
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:12: error: cannot find symbol
+import net.neoforged.fml.DistExecutor;
+                        ^
+  symbol:   class DistExecutor
+  location: package net.neoforged.fml
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:15: error: cannot find symbol
+import net.neoforged.fml.javafmlmod.FMLJavaModLoadingContext;
+                                   ^
+  symbol:   class FMLJavaModLoadingContext
+  location: package net.neoforged.fml.javafmlmod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:71: error: cannot find symbol
+@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+ ^
+  symbol: class EventBusSubscriber
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\holo\ModularHolosphereItem.java:117: error: package Item does not exist
+    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag flagIn) {
+                                                     ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ConfigHandler.java:22: error: cannot find symbol
+@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+ ^
+  symbol: class EventBusSubscriber
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\ToolActionHelper.java:16: error: cannot find symbol
+import net.neoforged.neoforge.event.ForgeEventFactory;
+                                   ^
+  symbol:   class ForgeEventFactory
+  location: package net.neoforged.neoforge.event
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:71: error: package EventBusSubscriber does not exist
+@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+                                            ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ConfigHandler.java:22: error: package EventBusSubscriber does not exist
+@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+                                            ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:83: error: cannot find symbol
+        TetraRegistries.init(FMLJavaModLoadingContext.get().getModEventBus());
+                             ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:8: error: package net.neoforged.neoforge.client.gui.overlay does not exist
+import net.neoforged.neoforge.client.gui.overlay.IGuiOverlay;
+                                                ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:12: error: cannot find symbol
+import net.neoforged.fml.javafmlmod.FMLJavaModLoadingContext;
+                                   ^
+  symbol:   class FMLJavaModLoadingContext
+  location: package net.neoforged.fml.javafmlmod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:136: error: cannot find symbol
+    public static void registerGuiOverlays(RegisterGuiOverlaysEvent event) {
+                                           ^
+  symbol:   class RegisterGuiOverlaysEvent
+  location: class ClientSetup
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:150: error: cannot find symbol
+    private static void registerOverlay(RegisterGuiOverlaysEvent event, String id, IGuiOverlay overlay) {
+                                        ^
+  symbol:   class RegisterGuiOverlaysEvent
+  location: class ClientSetup
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:150: error: cannot find symbol
+    private static void registerOverlay(RegisterGuiOverlaysEvent event, String id, IGuiOverlay overlay) {
+                                                                                   ^
+  symbol:   class IGuiOverlay
+  location: class ClientSetup
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:85: error: cannot find symbol
+        DistExecutor.safeRunWhenOn(Dist.CLIENT, () -> ClientSetup::init);
+        ^
+  symbol:   variable DistExecutor
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:87: error: cannot find symbol
+        FMLJavaModLoadingContext.get().getModEventBus().addListener(this::setup);
+        ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:88: error: cannot find symbol
+        FMLJavaModLoadingContext.get().getModEventBus().addListener(CuriosCompat::enqueueIMC);
+        ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:90: error: cannot find symbol
+        TetraAttributes.registry.register(FMLJavaModLoadingContext.get().getModEventBus());
+                                          ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraMod.java:91: error: cannot find symbol
+        FMLJavaModLoadingContext.get().getModEventBus().addListener(TetraAttributes::onEntityAttributeModification);
+        ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class TetraMod
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\TetraRegistry.java:21: error: incompatible types: no instance(s) of type variable(s) T,I exist so that RegistryObject<I> conforms to DeferredHolder<?,?>
+        return new RegistryObject<>(TetraRegistry.register(registry, name, supplier));
+               ^
+  where T,I are type-variables:
+    T extends Object declared in method <T,I>register(DeferredRegister<T>,String,Supplier<? extends I>)
+    I extends T declared in method <T,I>register(DeferredRegister<T>,String,Supplier<? extends I>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\TetraRegistry.java:26: error: incompatible types: no instance(s) of type variable(s) T,I exist so that RegistryObject<I> conforms to DeferredHolder<?,?>
+        return new RegistryObject<>(TetraRegistry.register(registry, name, factory));
+               ^
+  where T,I are type-variables:
+    T extends Object declared in method <T,I>register(DeferredRegister<T>,String,Function<ResourceLocation,? extends I>)
+    I extends T declared in method <T,I>register(DeferredRegister<T>,String,Function<ResourceLocation,? extends I>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:345: error: cannot find symbol
+                        .setCustomClientFactory(ThrownModularItemEntity::new)
+                        ^
+  symbol:   method setCustomClientFactory(ThrownModu[...]::new)
+  location: class Builder<ThrownModularItemEntity>
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:352: error: cannot find symbol
+                        .setCustomClientFactory(ExtractorProjectileEntity::new)
+                        ^
+  symbol:   method setCustomClientFactory(ExtractorP[...]::new)
+  location: class Builder<ExtractorProjectileEntity>
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:435: error: method registerStructureProcessor in class TetraRegistries cannot be applied to given types;
+        ForgedHammerProcessor.type = registerStructureProcessor("hammer", () -> ForgedHammerProcessor.codec);
+                                     ^
+  required: String,StructureProcessorType<P>
+  found:    String,()->Forged[...]codec
+  reason: cannot infer type-variable(s) P
+    (argument mismatch; bad return type in lambda expression
+      Codec<ForgedHammerProcessor> cannot be converted to MapCodec<P>)
+  where P is a type-variable:
+    P extends StructureProcessor declared in method <P>registerStructureProcessor(String,StructureProcessorType<P>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:436: error: method registerStructureProcessor in class TetraRegistries cannot be applied to given types;
+        ForgedCrateProcessor.type = registerStructureProcessor("crate", () -> ForgedCrateProcessor.codec);
+                                    ^
+  required: String,StructureProcessorType<P>
+  found:    String,()->Forged[...]codec
+  reason: cannot infer type-variable(s) P
+    (argument mismatch; bad return type in lambda expression
+      Codec<ForgedCrateProcessor> cannot be converted to MapCodec<P>)
+  where P is a type-variable:
+    P extends StructureProcessor declared in method <P>registerStructureProcessor(String,StructureProcessorType<P>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:437: error: method registerStructureProcessor in class TetraRegistries cannot be applied to given types;
+        ForgedContainerProcessor.type = registerStructureProcessor("container", () -> ForgedContainerProcessor.codec);
+                                        ^
+  required: String,StructureProcessorType<P>
+  found:    String,()->Forged[...]codec
+  reason: cannot infer type-variable(s) P
+    (argument mismatch; bad return type in lambda expression
+      Codec<ForgedContainerProcessor> cannot be converted to MapCodec<P>)
+  where P is a type-variable:
+    P extends StructureProcessor declared in method <P>registerStructureProcessor(String,StructureProcessorType<P>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:438: error: method registerStructureProcessor in class TetraRegistries cannot be applied to given types;
+        TransferUnitProcessor.type = registerStructureProcessor("transfer_unit", () -> TransferUnitProcessor.codec);
+                                     ^
+  required: String,StructureProcessorType<P>
+  found:    String,()->Transf[...]codec
+  reason: cannot infer type-variable(s) P
+    (argument mismatch; bad return type in lambda expression
+      Codec<TransferUnitProcessor> cannot be converted to MapCodec<P>)
+  where P is a type-variable:
+    P extends StructureProcessor declared in method <P>registerStructureProcessor(String,StructureProcessorType<P>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:439: error: method registerStructureProcessor in class TetraRegistries cannot be applied to given types;
+        MultiblockSchematicProcessor.type = registerStructureProcessor("multiblock_schematic", () -> MultiblockSchematicProcessor.codec);
+                                            ^
+  required: String,StructureProcessorType<P>
+  found:    String,()->Multib[...]codec
+  reason: cannot infer type-variable(s) P
+    (argument mismatch; bad return type in lambda expression
+      Codec<MultiblockSchematicProcessor> cannot be converted to MapCodec<P>)
+  where P is a type-variable:
+    P extends StructureProcessor declared in method <P>registerStructureProcessor(String,StructureProcessorType<P>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:444: error: cannot find symbol
+        CraftingHelper.register(ResourceLocation.fromNamespaceAndPath(TetraMod.MOD_ID, "scroll"), ScrollIngredient.Serializer.instance);
+                                                                                                                  ^
+  symbol:   variable Serializer
+  location: class ScrollIngredient
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:445: error: cannot find symbol
+        CraftingHelper.register(ResourceLocation.fromNamespaceAndPath(TetraMod.MOD_ID, "tool_action"), ToolActionIngredient.Serializer.instance);
+                                                                                                                           ^
+  symbol:   variable Serializer
+  location: class ToolActionIngredient
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\LooseItemPredicate.java:15: error: cannot inherit from final ItemPredicate
+public class LooseItemPredicate extends ItemPredicate {
+                                        ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:466: error: method register in class CriteriaTriggers cannot be applied to given types;
+                CriteriaTriggers.register(BlockUseCriterion.trigger);
+                                ^
+  required: String,T
+  found:    GenericTrigger<BlockUseCriterion>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends CriterionTrigger<?> declared in method <T>register(String,T)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:467: error: method register in class CriteriaTriggers cannot be applied to given types;
+                CriteriaTriggers.register(BlockInteractionCriterion.trigger);
+                                ^
+  required: String,T
+  found:    GenericTrigger<BlockInteractionCriterion>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends CriterionTrigger<?> declared in method <T>register(String,T)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:468: error: method register in class CriteriaTriggers cannot be applied to given types;
+                CriteriaTriggers.register(ModuleCraftCriterion.trigger);
+                                ^
+  required: String,T
+  found:    GenericTrigger<ModuleCraftCriterion>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends CriterionTrigger<?> declared in method <T>register(String,T)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:469: error: method register in class CriteriaTriggers cannot be applied to given types;
+                CriteriaTriggers.register(ImprovementCraftCriterion.trigger);
+                                ^
+  required: String,T
+  found:    GenericTrigger<ImprovementCraftCriterion>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends CriterionTrigger<?> declared in method <T>register(String,T)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:470: error: method register in class CriteriaTriggers cannot be applied to given types;
+                CriteriaTriggers.register(DestabilizeCriterion.trigger);
+                                ^
+  required: String,T
+  found:    GenericTrigger<DestabilizeCriterion>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends CriterionTrigger<?> declared in method <T>register(String,T)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:475: error: cannot find symbol
+                ItemPredicate.register(ResourceLocation.parse("tetra:modular_item"), ItemPredicateModular::new);
+                             ^
+  symbol:   method register(ResourceLocation,ItemPredic[...]::new)
+  location: class ItemPredicate
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:476: error: cannot find symbol
+                ItemPredicate.register(ResourceLocation.parse("tetra:item_effect"), EffectItemPredicate::new);
+                             ^
+  symbol:   method register(ResourceLocation,EffectItem[...]::new)
+  location: class ItemPredicate
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:477: error: cannot find symbol
+                ItemPredicate.register(ResourceLocation.parse("tetra:material"), MaterialItemPredicate::new);
+                             ^
+  symbol:   method register(ResourceLocation,MaterialIt[...]::new)
+  location: class ItemPredicate
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\TetraRegistries.java:478: error: cannot find symbol
+                ItemPredicate.register(ResourceLocation.parse("tetra:loose"), LooseItemPredicate::new);
+                             ^
+  symbol:   method register(ResourceLocation,LooseItemP[...]::new)
+  location: class ItemPredicate
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:116: error: incompatible types: Level cannot be converted to TooltipContext
+                Items.FIREWORK_ROCKET.appendHoverText(itemstack, worldIn, list1, flagIn);
+                                                                 ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:127: error: incompatible types: Level cannot be converted to TooltipContext
+        super.appendHoverText(stack, worldIn, tooltip, flagIn);
+                                     ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:136: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:235: error: incompatible types: ResourceKey<Enchantment> cannot be converted to Holder<Enchantment>
+                int multishotEnchantLevel = EnchantmentHelper.getItemEnchantmentLevel(Enchantments.MULTISHOT, itemStack) * 3;
+                                                                                                  ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:275: error: incompatible types: EquipmentSlot is not a functional interface
+                itemStack.hurtAndBreak(1, player, p -> p.broadcastBreakEvent(p.getUsedItemHand()));
+                         ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:310: error: method createArrow in class ArrowItem cannot be applied to given types;
+            AbstractArrow projectile = ammoItem.createArrow(world, ammoStack, player);
+                                               ^
+  required: Level,ItemStack,LivingEntity,ItemStack
+  found:    Level,ItemStack,Player
+  reason: actual and formal argument lists differ in length
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:312: error: cannot find symbol
+            projectile.setShotFromCrossbow(true);
+                      ^
+  symbol:   method setShotFromCrossbow(boolean)
+  location: variable projectile of type AbstractArrow
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:324: error: incompatible types: ResourceKey<Enchantment> cannot be converted to Holder<Enchantment>
+                    getEffectLevel(crossbowStack, ItemEffect.piercing) + EnchantmentHelper.getItemEnchantmentLevel(Enchantments.PIERCING,
+                                                                                                                               ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:327: error: setPierceLevel(byte) has private access in AbstractArrow
+                projectile.setPierceLevel((byte) piercingLevel);
+                          ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:349: error: incompatible types: BlockPos cannot be converted to ServerLevel
+            TetraMod.packetHandler.sendToAllPlayersNear(new ProjectileMotionPacket(projectile), projectile.blockPosition(), 512, world.dimension());
+                                                                                                                        ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:355: error: incompatible types: ResourceKey<Enchantment> cannot be converted to Holder<Enchantment>
+                - EnchantmentHelper.getItemEnchantmentLevel(Enchantments.QUICK_CHARGE, itemStack) * 0.2)), 1);
+                                                                        ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:407: error: incompatible types: CompoundTag cannot be converted to Provider
+        projectileStack.save(projectileTag);
+                             ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:417: error: cannot find symbol
+            return ItemStack.of(projectiles.getCompound(0));
+                            ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:429: error: cannot find symbol
+            result.add(ItemStack.of(stackNbt));
+                                ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:443: error: cannot find symbol
+            result.add(ItemStack.of(stackNbt));
+                                ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:455: error: incompatible types: Holder<SoundEvent> cannot be converted to SoundEvent
+            return SoundEvents.CROSSBOW_QUICK_CHARGE_3;
+                              ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:457: error: incompatible types: Holder<SoundEvent> cannot be converted to SoundEvent
+            return SoundEvents.CROSSBOW_QUICK_CHARGE_2;
+                              ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:459: error: incompatible types: Holder<SoundEvent> cannot be converted to SoundEvent
+            return SoundEvents.CROSSBOW_QUICK_CHARGE_1;
+                              ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:462: error: incompatible types: Holder<SoundEvent> cannot be converted to SoundEvent
+        return SoundEvents.CROSSBOW_LOADING_START;
+                          ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:465: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ModularCrossbowItemImpl.java:482: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ConfigHandler.java:223: error: cannot find symbol
+        spec.setConfig(configData);
+            ^
+  symbol:   method setConfig(CommentedFileConfig)
+  location: variable spec of type ModConfigSpec
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\ToolActionHelper.java:55: error: incompatible types: invalid method reference
+        return getActionsFor(state).anyMatch(stack::canPerformAction);
+                                             ^
+    incompatible types: ToolAction cannot be converted to ItemAbility
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\ToolActionHelper.java:97: error: cannot find symbol
+        return ForgeEventFactory.doPlayerHarvestCheck(player, state, true);
+               ^
+  symbol:   variable ForgeEventFactory
+  location: class ToolActionHelper
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\util\ObjectHolderInjector.java:101: error: logger has private access in TetraMod
+            TetraMod.logger.warn("Unable to scan classes for object holders", e);
+                    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\crafting\ToolActionIngredient.java:74: error: incompatible types: ToolAction cannot be converted to ItemAbility
+            return item.canPerformAction(stack, toolAction);
+                                                ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:146: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:205: error: cannot find symbol
+            drawProgress = net.neoforged.neoforge.event.ForgeEventFactory.onArrowLoose(itemStack, world, player, drawProgress,
+                                                       ^
+  symbol:   class ForgeEventFactory
+  location: package net.neoforged.neoforge.event
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:250: error: cannot find symbol
+                        int powerLevel = EnchantmentHelper.getTagEnchantmentLevel(Enchantments.POWER_ARROWS, itemStack);
+                                                                                              ^
+  symbol:   variable POWER_ARROWS
+  location: class Enchantments
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:251: error: cannot find symbol
+                        int punchLevel = EnchantmentHelper.getTagEnchantmentLevel(Enchantments.PUNCH_ARROWS, itemStack);
+                                                                                              ^
+  symbol:   variable PUNCH_ARROWS
+  location: class Enchantments
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:252: error: cannot find symbol
+                        int flameLevel = EnchantmentHelper.getTagEnchantmentLevel(Enchantments.FLAMING_ARROWS, itemStack);
+                                                                                              ^
+  symbol:   variable FLAMING_ARROWS
+  location: class Enchantments
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:254: error: incompatible types: ResourceKey<Enchantment> cannot be converted to Holder<Enchantment>
+                                + EnchantmentHelper.getTagEnchantmentLevel(Enchantments.PIERCING, itemStack);
+                                                                                       ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:300: error: incompatible types: Attribute cannot be converted to Holder<Attribute>
+        AttributeInstance instance = entity.getAttribute(TetraAttributes.drawStrength.get());
+                                                                                         ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:310: error: incompatible types: Attribute cannot be converted to Holder<Attribute>
+        AttributeInstance instance = entity.getAttribute(TetraAttributes.drawSpeed.get());
+                                                                                      ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:323: error: method createArrow in class ArrowItem cannot be applied to given types;
+        AbstractArrow projectile = ammoItem.createArrow(world, ammoStack, player);
+                                           ^
+  required: Level,ItemStack,LivingEntity,ItemStack
+  found:    Level,ItemStack,Player
+  reason: actual and formal argument lists differ in length
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:346: error: cannot find symbol
+            projectile.setKnockback(punchLevel);
+                      ^
+  symbol:   method setKnockback(int)
+  location: variable projectile of type AbstractArrow
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:350: error: cannot find symbol
+            projectile.setSecondsOnFire(100);
+                      ^
+  symbol:   method setSecondsOnFire(int)
+  location: variable projectile of type AbstractArrow
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:354: error: setPierceLevel(byte) has private access in AbstractArrow
+            projectile.setPierceLevel((byte) piercingLevel);
+                      ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:383: error: incompatible types: BlockPos cannot be converted to ServerLevel
+            TetraMod.packetHandler.sendToAllPlayersNear(new ProjectileMotionPacket(projectile), projectile.blockPosition(), 512, world.dimension());
+                                                                                                                        ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:389: error: cannot find symbol
+                || (ammoStack.isEmpty() && EnchantmentHelper.getItemEnchantmentLevel(Enchantments.INFINITY_ARROWS, bowStack) > 0)
+                                                                                                 ^
+  symbol:   variable INFINITY_ARROWS
+  location: class Enchantments
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:397: error: incompatible types: ResourceKey<Enchantment> cannot be converted to Holder<Enchantment>
+                - EnchantmentHelper.getItemEnchantmentLevel(Enchantments.QUICK_CHARGE, itemStack) * 0.2)), 1);
+                                                                        ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:443: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:455: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:468: error: cannot find symbol
+        InteractionResultHolder<ItemStack> ret = net.neoforged.neoforge.event.ForgeEventFactory.onArrowNock(bowStack, world, player, hand, hasAmmo);
+                                                                             ^
+  symbol:   class ForgeEventFactory
+  location: package net.neoforged.neoforge.event
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\bow\ModularBowItem.java:471: error: cannot find symbol
+        if (!hasAmmo && !player.getAbilities().instabuild && EnchantmentHelper.getItemEnchantmentLevel(Enchantments.INFINITY_ARROWS, bowStack) <= 0) {
+                                                                                                                   ^
+  symbol:   variable INFINITY_ARROWS
+  location: class Enchantments
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\crossbow\ShootableDummyItem.java:11: error: ShootableDummyItem is not abstract and does not override abstract method shootProjectile(LivingEntity,Projectile,int,float,float,float,LivingEntity) in ProjectileWeaponItem
+public class ShootableDummyItem extends ProjectileWeaponItem {
+       ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:58: error: cannot find symbol
+        FMLJavaModLoadingContext.get().getModEventBus().register(ClientSetup.class);
+        ^
+  symbol:   variable FMLJavaModLoadingContext
+  location: class ClientSetup
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:75: error: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+                MenuScreens.register(WorkbenchContainer.containerType.get(), WorkbenchScreen::new);
+                           ^
+  where M,U are type-variables:
+    M extends AbstractContainerMenu declared in method <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>)
+    U extends Screen,MenuAccess<M> declared in method <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>)
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\ClientSetup.java:108: error: incompatible types: String cannot be converted to ResourceLocation
+        event.register("modular_loader", new ModularModelLoader());
+                       ^
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\items\modular\impl\shield\ModularShieldRenderer.java:123: error: cannot find symbol
+        float[] tint = color.getTextureDiffuseColors();
+                            ^
+  symbol:   method getTextureDiffuseColors()
+  location: variable color of type DyeColor
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\LooseItemPredicate.java:19: error: constructor ItemPredicate in record ItemPredicate cannot be applied to given types;
+    public LooseItemPredicate(JsonObject jsonObject) {
+                                                     ^
+  required: Optional<HolderSet<Item>>,Ints,DataComponentPredicate,Map<Type<?>,ItemSubPredicate>
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+d:\新建文件夹\tetra-port\tetra\src\main\java\se\mickelus\tetra\LooseItemPredicate.java:26: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API that is marked for removal.
+Note: Recompile with -Xlint:removal for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+92 errors
