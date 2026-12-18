@@ -1,0 +1,10 @@
+>[01:26:31] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 560.0f
+>[01:26:33] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 1000.0 damage to Apollyon the Apocalypse
+>[01:26:35] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 3.0f
+deathPerformance
+>[01:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 499
+>[01:26:37] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 0b
+>[01:26:47] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 0 [w6_items]
+>[01:26:48] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 9.0f
+deathPerformance
+>[01:26:49] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 229

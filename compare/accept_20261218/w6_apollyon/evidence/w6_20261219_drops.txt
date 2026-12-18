@@ -1,0 +1,12 @@
+W6-A 结束掉落：9 个 item entity / 9 个 item stack 类别
+[01:23:57] goety:night_beacon
+[01:23:57] goety_revelation:the_needle
+[01:23:57] minecraft:netherite_ingot
+[01:23:57] minecraft:ancient_debris (count 5)
+[01:23:57] goety:unholy_blood (Pure:1b)
+[01:23:57] goety_revelation:revelation
+[01:23:57] goety_revelation:doom_medal
+[01:23:57] goety_revelation:ascension_halo
+[01:23:57] goety_revelation:disc_arch_illager_remix
+
+说明：共 9 个 item entity；其中 ancient_debris 为 1 个 count=5 的堆叠。演出期间同一范围 item 计数为 0。

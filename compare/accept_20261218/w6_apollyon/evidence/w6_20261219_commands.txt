@@ -1,0 +1,84 @@
+# W6 命令记录
+
+## 启动（W6-A）
+
+```bash
+cd /home/trae/reprotest/run_w6
+mapfile -t ARGS < /tmp/grw6_args.txt
+"${ARGS[@]}" 2>&1 | tee /tmp/grw6_console.log
+```
+
+- 独立世界，种子 `20261218`，`difficulty=normal`。
+- classpath 首位为最新 jar；不含 `build/classes` / `build/resources` / `-Dfml.modFolders`。
+
+## 召唤与击杀探针（控制台，无玩家）
+
+```mcfunction
+execute in minecraft:the_nether run forceload add 0 0
+execute in minecraft:the_nether run summon goety:apostle 0 100 0 {isApollyon:1b,Health:560.0f,PersistenceRequired:1b,NoGravity:1b,NoAI:1b}
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] isApollyon
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] Health
+
+# 压低血量，避免 560 点全打；伤害上限会分两次结算
+execute in minecraft:the_nether run data merge entity @e[type=goety:apostle,limit=1] {Health:20.0f}
+execute in minecraft:the_nether run damage @e[type=goety:apostle,limit=1] 1000 minecraft:generic
+```
+
+- 没有用 `/kill` 杀 Boss。
+- 没有用 `player_attack`/`by @p` 伪造玩家归属；因此 `kill_apollyon` 未验证。
+
+## 计数与快照
+
+```mcfunction
+scoreboard objectives add w6_items dummy
+execute in minecraft:the_nether store result score #items w6_items if entity @e[type=minecraft:item]
+scoreboard players get #items w6_items
+
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] Health
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] ApollyonDeathFlags
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] deathPerformance
+```
+
+`deathPerformance` 仅作辅助定位；通过/失败只看 Health、item 计数、掉落 ID、首杀标记。
+
+## 读档保持（W6-B）
+
+```mcfunction
+# 演出进行到 deathPerformance≈229 时
+stop
+# 重启同一世界后
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] Health
+execute in minecraft:the_nether run data get entity @e[type=goety:apostle,limit=1] deathPerformance
+# deathPerformance 从 229 继续到 7，随后 Boss 死亡并掉 9 件
+```
+
+## 掉落 ID 回读
+
+```mcfunction
+execute in minecraft:the_nether positioned 0 100 0 as @e[type=minecraft:item,distance=..16] run data get entity @s Item.id
+```
+
+## 首杀标记
+
+停服后读取：
+
+```text
+world/DIM-1/data/killed_apollyon_in_nether.dat
+{data: {BannedCurios: [], ApollyonIsDropped: 1}, DataVersion: 3955}
+```
+
+## 停止
+
+```bash
+tmux send-keys -t grw6 'stop' Enter
+tmux send-keys -t grw6b 'stop' Enter
+```
+
+两个世界均保存后弃档；无残留进程。
+
+## 约束
+
+- 未使用 `/give`、`/setblock`。
+- 未用 `/kill` 触发或收尾 Boss；Boss 只通过 `/damage` 死亡。
+- 未用 `player_attack`/`by @p` 伪造玩家；`kill_apollyon` 留客户端。
+- 每条用例独立世界，同存档只有 1 只 Boss。

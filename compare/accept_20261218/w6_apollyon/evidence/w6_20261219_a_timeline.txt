@@ -1,0 +1,35 @@
+>[01:22:20] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 1b
+>[01:22:21] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 560.0f
+>[01:22:31] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: [0.5d, 100.0d, 0.5d]
+>[01:22:37] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 1b
+>[01:22:38] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 560.0f
+>[01:22:39] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Profane has the following entity data: 0b
+>[01:22:51] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 0 [w6_items]
+>[01:22:53] [Server thread/INFO] [minecraft/MinecraftServer]: Applied 1000.0 damage to Apollyon the Apocalypse
+>[01:22:55] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 2.0f
+>[01:22:56] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 0b
+>[01:22:58] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 0 [w6_items]
+>[01:23:08] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 9.0f
+>[01:23:09] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 0b
+>[01:23:10] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 221
+>[01:23:20] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 0 [w6_items]
+=> [01:23:21] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Apostle['Apollyon the Apocalypse'/28, l='ServerLevel[world]', x=0.50, y=100.00, z=0.50] died: Apollyon the Apocalypse died
+>[01:23:35] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 9
+>[01:23:36] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 9 [w6_items]
+>[01:23:45] [Server thread/INFO] [minecraft/MinecraftServer]: Netherite Ingot has the following entity data: {count: 1, id: "minecraft:netherite_ingot"}
+[01:23:45] [Server thread/INFO] [minecraft/MinecraftServer]: Ancient Debris has the following entity data: {count: 5, id: "minecraft:ancient_debris"}
+[01:23:45] [Server thread/INFO] [minecraft/MinecraftServer]: Pure Unholy Blood has the following entity data: {components: {"minecraft:custom_data": {Pure: 1b}}, count: 1, id: "goety:unholy_blood"}
+[01:23:45] [Server thread/INFO] [minecraft/MinecraftServer]: Music Disc has the following entity data: {count: 1, id: "goety_revelation:disc_arch_illager_remix"}
+>[01:23:52] [Server thread/INFO] [minecraft/MinecraftServer]: Netherite Ingot has the following entity data: "minecraft:netherite_ingot"
+[01:23:52] [Server thread/INFO] [minecraft/MinecraftServer]: Ancient Debris has the following entity data: "minecraft:ancient_debris"
+[01:23:52] [Server thread/INFO] [minecraft/MinecraftServer]: Pure Unholy Blood has the following entity data: "goety:unholy_blood"
+[01:23:52] [Server thread/INFO] [minecraft/MinecraftServer]: Music Disc has the following entity data: "goety_revelation:disc_arch_illager_remix"
+>[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Night Beacon has the following entity data: "goety:night_beacon"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: The Needle has the following entity data: "goety_revelation:the_needle"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Netherite Ingot has the following entity data: "minecraft:netherite_ingot"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Ancient Debris has the following entity data: "minecraft:ancient_debris"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Pure Unholy Blood has the following entity data: "goety:unholy_blood"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Seven Seals has the following entity data: "goety_revelation:revelation"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Medal of Doom has the following entity data: "goety_revelation:doom_medal"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Halo of Ascension has the following entity data: "goety_revelation:ascension_halo"
+[01:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: Music Disc has the following entity data: "goety_revelation:disc_arch_illager_remix"

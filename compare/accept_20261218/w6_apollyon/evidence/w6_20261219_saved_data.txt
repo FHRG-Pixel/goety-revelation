@@ -1,0 +1,9 @@
+A 存档（run_w6）:
+  DIM-1/data/killed_apollyon_in_nether.dat
+  {data: {BannedCurios: [], ApollyonIsDropped: 1}, DataVersion: 3955}
+
+B 存档（run_w6b）:
+  DIM-1/data/killed_apollyon_in_nether.dat
+  {data: {BannedCurios: [], ApollyonIsDropped: 1}, DataVersion: 3955}
+
+结论：首杀/已掉落标记在停服后持久化为 1；重进不会重新把 REVELATION 视为“未掉落”。

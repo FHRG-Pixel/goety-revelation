@@ -1,0 +1,7 @@
+>[01:27:33] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 14.0f
+>[01:27:34] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 0b
+deathPerformance
+>[01:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: Apollyon the Apocalypse has the following entity data: 7
+=> [01:27:36] [Server thread/INFO] [minecraft/LivingEntity]: Named entity Apostle['Apollyon the Apocalypse'/18, l='ServerLevel[world]', x=0.50, y=100.00, z=0.50] died: Apollyon the Apocalypse died
+>[01:27:37] [Server thread/INFO] [minecraft/MinecraftServer]: Test passed, count: 9
+>[01:27:38] [Server thread/INFO] [minecraft/MinecraftServer]: #items has 9 [w6_items]
