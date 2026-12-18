@@ -1,0 +1,45 @@
+# W1 执行命令记录（2026-12-18 23:06–23:13 Asia/Shanghai）
+
+## 环境
+
+```bash
+/home/trae/tools/jdk-21.0.13.1+2/bin/java -version
+sha256sum /home/trae/reprotest/build/libs/goety-revelation-0.1.0.jar
+unzip -l /home/trae/reprotest/build/libs/goety-revelation-0.1.0.jar | tail -1
+```
+
+## 服务端启动
+
+```bash
+cd /home/trae/reprotest
+export JAVA_HOME=/home/trae/tools/jdk-21.0.13.1+2
+export PATH="$JAVA_HOME/bin:/home/trae/tools/gradle-9.3.1/bin:$PATH"
+export JAVA_TOOL_OPTIONS='-Dmixin.debug.export=true -Dmixin.debug.verbose=true'
+/home/trae/tools/gradle-9.3.1/bin/gradle --no-daemon runServer -x downloadAssets \
+  -PtetraJarPath=/home/trae/deps/tetra-1.21.1-6.13.0-port.1.jar \
+  -PmutilJarPath=/home/trae/deps/mutil-1.21.1-7.0.0-pre.0.jar \
+  -PepicFightJarPath=/home/trae/deps/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar \
+  -PpatchouliJarPath=/home/trae/deps/Patchouli-1.21.1-93-NEOFORGE.jar \
+  -PjeiJarPath=/home/trae/deps/jei-1.21.1-neoforge-19.70.0.464.jar \
+  -PjadeJarPath=/home/trae/deps/Jade-1.21.1-NeoForge-15.10.6.jar
+```
+
+说明：
+
+- `-x downloadAssets` 用于跳过客户端资源下载；`prepareServerRun` 仍要求 `build/moddev/minecraft_assets.properties`，本次手工写入 `assets_root=/home/trae/.gradle/caches/neoformruntime/assets`、`asset_index=17` 仅用于启动，不进入模组产物。
+- 服务端在 `pre-load` 阶段因枚举扩展命名错误退出，未进入世界。
+
+## 日志提取
+
+```bash
+grep -n "Preparing goetyrevelation.mixins.json" logs/latest.log
+grep -c "Mixing .* from goetyrevelation.mixins.json" logs/latest.log
+grep "Mixing .* from goetyrevelation.mixins.json" logs/latest.log
+grep -nE "Mixin apply failed|InvalidInjection|MixinApplyError|MixinTransformerError|NoSuchMethodError|ClassNotFoundException|InjectionError|target method" logs/latest.log
+grep -nE "FATAL|ERROR" logs/latest.log
+find .mixin.out -type f | sort
+```
+
+## 游戏内命令
+
+本次未执行任何游戏内命令（`/give`、`/setblock`、`/summon`、`/damage` 等均未下发）；服务器未进入世界。

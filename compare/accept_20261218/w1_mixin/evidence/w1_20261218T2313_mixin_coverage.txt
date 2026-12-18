@@ -1,0 +1,84 @@
+goetyrevelation.mixins.json 配置统计
+common=59 client=17 total=76
+
+启动日志中已应用的 common Mixin（13）：
+  EntityHaloMixin -> net.minecraft.world.entity.Entity
+  PlayerApollyonMixin -> net.minecraft.world.entity.player.Player
+  LivingEntityApollyonMixin -> net.minecraft.world.entity.LivingEntity
+  ItemEntityHaloMixin -> net.minecraft.world.entity.item.ItemEntity
+  ItemEntityInvulnerableMixin -> net.minecraft.world.entity.item.ItemEntity
+  WebBlockMixin -> net.minecraft.world.level.block.WebBlock
+  ItemStackHurtMixin -> net.minecraft.world.item.ItemStack
+  DecoratedPotBlockEntityAccessor -> net.minecraft.world.level.block.entity.DecoratedPotBlockEntity
+  ChunkWriteProtectionMixin -> net.minecraft.world.level.chunk.LevelChunk
+  TargetGoalMixin -> net.minecraft.world.entity.ai.goal.target.TargetGoal
+  TargetGoalAccessor -> net.minecraft.world.entity.ai.goal.target.TargetGoal
+  ChunkGeneratorProtectionMixin -> net.minecraft.world.level.chunk.ChunkGenerator
+  InventoryChangeTriggerMixin -> net.minecraft.advancements.critereon.InventoryChangeTrigger
+
+未在本次启动日志中出现的 common Mixin（46，因服务器在 pre-load 阶段崩溃，目标类尚未加载）：
+  WorldGenRegionProtectionMixin
+  StructureManagerAccessor
+  StructureTemplatePalettesAccessor
+  SculkSensorVibrationUserMixin
+  CalibratedSculkSensorVibrationUserMixin
+  SculkShriekerVibrationUserMixin
+  ApostleApollyonMixin
+  SummonApostleMixin
+  SummonRitualMixin
+  SpellCastingCultistAccessor
+  SpellCastingCultistInvoker
+  ZPiglinServantMixin
+  AbstractBeamMixin
+  FireBlastTrapMixin
+  HellfireMixin
+  HellBlastMixin
+  HellBoltMixin
+  HellCloudMixin
+  BarricadeSpellMixin
+  BlazeSpellMixin
+  CycloneSpellMixin
+  FireballSpellMixin
+  GhastSpellMixin
+  HailSpellMixin
+  HauntedSkullSpellMixin
+  LavaballSpellMixin
+  UpdraftSpellMixin
+  WitherSkullSpellMixin
+  ZombieSpellMixin
+  DeathArrowMixin
+  DarkWandMixin
+  AbstractSpellCloudMixin
+  UseSpellGoalMixin
+  TeleportRitualMixin
+  ISpellOdamaneMixin
+  GoetyModAttributesMixin
+  SEHelperMixin
+  BrewEffectsMixin
+  BrewCauldronBlockEntityMixin
+  CraftItemRitualMixin
+  RitualKeepPuzzleIngredientMixin
+  DarkAltarBlockEntityMixin
+  tetra.TetraHammerBaseBlockMixin
+  tetra.TetraHammerBaseBlockEntityMixin
+  tetra.TetraModularItemMixin
+  tetra.TetraItemStackMixin
+
+client Mixin（17，专用服务器不加载，需客户端实机）：
+  BossBarApollyonMixin
+  ApostleRendererMixin
+  HuskServantRendererMixin
+  InfernoRendererMixin
+  MalghastRendererMixin
+  EntityRenderDispatcherMixin
+  ApostleModelMixin
+  ApostleGlowLayerMixin
+  ClientEventsApollyonMixin
+  ApollyonNameFontMixin
+  DisplayItemRendererMixin
+  CompositeRenderTypeStateAccessor
+  CompositeStateTextureAccessor
+  EmptyTextureStateAccessor
+  PostChainAccessor
+  epicfight.WearableItemLayerMixin
+  patchouli.BookContentResourceListenerLoaderMixin

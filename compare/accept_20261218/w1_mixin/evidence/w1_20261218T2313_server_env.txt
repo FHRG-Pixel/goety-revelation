@@ -1,0 +1,33 @@
+java:
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+
+uname:
+Linux team-10-xqp2s 6.18.5 #1 SMP Wed Jan 28 20:01:07 UTC 2026 x86_64 GNU/Linux
+
+jar:
+16341842 /home/trae/reprotest/build/libs/goety-revelation-0.1.0.jar
+8b70610c8028020fb1977a2b6b6a450015e892dab4ea3c39454c7d91b6e5e664  /home/trae/reprotest/build/libs/goety-revelation-0.1.0.jar
+
+runServer mod list:
+     Mod List:
+		Name Version (Mod Id)
+
+		Curios API 9.5.1+1.21.1 (curios)
+		Goety 3.2.3 (goety)
+		Goety Revelation 0.1.0 (goetyrevelation)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.265 (neoforge)
+[1812月2026 23:13:04.437] [main/WARN] [mixin/]: Compatibility level JAVA_21 specified by curios.neoforge.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:13:04.438] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[1812月2026 23:13:04.450] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by goety.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:13:04.455] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:13:04.465] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by vivideru.compat.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[1812月2026 23:13:04.481] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
+[1812月2026 23:13:04.528] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
+[1812月2026 23:13:04.533] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[1812月2026 23:13:04.539] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[1812月2026 23:13:04.540] [main/INFO] [mixin/]: Selecting config curios.neoforge.mixins.json
+[1812月2026 23:13:04.548] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[1812月2026 23:13:04.549] [main/INFO] [mixin/]: Selecting config curios.mixins.json

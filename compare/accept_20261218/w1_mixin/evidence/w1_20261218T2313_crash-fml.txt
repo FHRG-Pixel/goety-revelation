@@ -1,0 +1,80 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-12-18 23:13:12
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: goetyrevelation --
+Details:
+	Mod file: /home/trae/reprotest/build/classes/java/main/
+	Failure message: Enum constant name goety_revelation_gr_spectre for enum net/minecraft/world/item/Rarity, specified by mod goetyrevelation,must be prefixed with the mod ID
+	Mod version: 0.1.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- Mod loading issue for: goetyrevelation --
+Details:
+	Mod file: /home/trae/reprotest/build/classes/java/main/
+	Failure message: Enum constant name goety_revelation_gr_spider for enum net/minecraft/world/item/Rarity, specified by mod goetyrevelation,must be prefixed with the mod ID
+	Mod version: 0.1.0
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Linux (amd64) version 6.18.5
+	Java Version: 21.0.13.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 154682320 bytes (147 MiB) / 373293056 bytes (356 MiB) up to 2147483648 bytes (2048 MiB)
+	CPUs: 4
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Xeon(R) Platinum 8457C
+	Identifier: Intel64 Family 6 Model 143 Stepping 8
+	Microarchitecture: Sapphire Rapids
+	Frequency (GHz): -0.00
+	Number of physical packages: 5
+	Number of physical CPUs: 5
+	Number of logical CPUs: 5
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 5041.38
+	Virtual memory used (MiB): 2115.62
+	Swap memory total (MiB): 0.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 1402989.25, total: 1510792.25
+	Space in storage for workdir (MiB): available: 10734633984.00, total: 10737418240.00
+	JVM Flags: 0 total; 
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeserverdev
+	ModLauncher services: 
+		sponge-mixin-0.16.4+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.45.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.45.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.45.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		curios-9.5.1+1.21.1.jar                           |Curios API                    |curios                        |9.5.1+1.21.1        |Manifest: NOSIGNATURE
+		goety-586095-9668015.jar                          |Goety                         |goety                         |3.2.3               |Manifest: NOSIGNATURE
+		main                                              |Goety Revelation              |goetyrevelation               |0.1.0               |Manifest: NOSIGNATURE
+		neoforge-21.1.265.jar                             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.265.jar                             |NeoForge                      |neoforge                      |21.1.265            |Manifest: NOSIGNATURE
