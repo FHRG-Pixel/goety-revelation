@@ -1,0 +1,32 @@
+2026-12-19 客户端死亡动画修复 —— 最终补丁与文件校验记录
+=========================================================
+
+结论：本补丁含【亚玻伦演出锁血修复】+【客户端死亡动画修复】两部分。
+基准为锁血修复之前的 DeathPerformance.java（见 DeathPerformance.java.pre），
+应用后与当前工作区文件逐字节一致（c641ac4f…），即同时保留两处修复，未回退锁血。
+
+文件                                          字节数    SHA-256
+--------------------------------------------- --------- -----------------------------------------------------------------
+DeathPerformance.java（当前工作区，应用后）      18121     c641ac4fd9d8609ee00a3c9d02e0bab0b125900844d238be7eb4a8e8a51d0745
+DeathPerformance.java.pre（本目录，改前备份）   17529     695e07098b22c170af2ffeed05d4b8bcc537579a837840bdb5776fd9ef5d08f1
+client-death-anim-fix-final.patch（合并补丁）      2240     a748880fcad709168b335f0b5d40100a60645f1de0a245efc07e51a6f6ea7075
+goety-revelation-0.1.0.jar（本轮产物）         16347987   11ab9cc27232b44665f94b1a1fc10edf3272ecdb999c4f244afe3ef051f7764e
+
+补丁信息
+--------
+路径（本地）：/workspace/client-death-anim-fix-final.patch
+路径（共享）：/trae/shared/agv2_821346b5e68387c00ebbb0b587a62f312c980fbd/client-death-anim-fix/client-death-anim-fix-final.patch
+行数：43 行；内容范围：单文件 src/main/java/com/goetyrevelation/death/DeathPerformance.java
+diff 头：index e9e8a19..9bb6a66（e9e8a19 = 锁血修复前的文件 blob）
+校验：在 DeathPerformance.java.pre 副本上 git apply --check 通过，应用结果为 c641ac4f…，与工作区 cmp 一致。
+
+与上游补丁的关系
+----------------
+上游 client-death-anim-fix.patch（1277 B / 809da5c4…9c5c）的基准同样是 e9e8a19（锁血修复前），
+应用后得到 818bfa61…7823393，该结果不含锁血修复。本轮按“不回退既有修复”处理：
+在含锁血的 448115f 之上应用上游补丁，得到 c641ac4f…（= 818bfa61 内容 + setRegen(false) + 每 tick 钳 1.0）。
+本文件即上述合并结果的干净 diff，供后续直接复现当前工作区状态。
+
+说明
+----
+本轮仅生成补丁与校验记录，未重新构建；jar 保持 11ab9cc2…7764e。
