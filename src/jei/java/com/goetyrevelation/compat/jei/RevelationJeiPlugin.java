@@ -160,12 +160,18 @@ public class RevelationJeiPlugin implements IModPlugin {
         }
         // 原作：佩戴终末之环时不再隐藏，方便玩家查看终末仪式
         boolean shouldHide = !ATAHelper.hasOdamane(Minecraft.getInstance().player);
-        if (shouldHide && !itemsHidden) {
-            runtime.getIngredientManager().removeIngredientsAtRuntime(VanillaTypes.ITEM_STACK, hiddenItems);
-            itemsHidden = true;
-        } else if (!shouldHide && itemsHidden) {
-            runtime.getIngredientManager().addIngredientsAtRuntime(VanillaTypes.ITEM_STACK, hiddenItems);
-            itemsHidden = false;
+        // hiddenItems 只是 onRuntimeAvailable 时刻从 JEI 物品表里筛出的快照；目标物品若不在任何
+        // 创造页（showHiddenIngredients 默认关闭），快照就是空表。JEI 的增删接口
+        // （ErrorUtil.checkNotEmpty）不接受空集合，空表调用会直接把客户端 tick 抛崩，
+        // 因此空表时既不删也不加。非空时靠 itemsHidden 标记保证每次状态翻转只调用一次。
+        if (!hiddenItems.isEmpty()) {
+            if (shouldHide && !itemsHidden) {
+                runtime.getIngredientManager().removeIngredientsAtRuntime(VanillaTypes.ITEM_STACK, hiddenItems);
+                itemsHidden = true;
+            } else if (!shouldHide && itemsHidden) {
+                runtime.getIngredientManager().addIngredientsAtRuntime(VanillaTypes.ITEM_STACK, hiddenItems);
+                itemsHidden = false;
+            }
         }
         if (shouldHide == recipesHidden) {
             return;
