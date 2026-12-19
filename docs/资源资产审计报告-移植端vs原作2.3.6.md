@@ -63,7 +63,7 @@
 
 | 相对路径 | 原作 SHA-256(16) / 字节 / 尺寸 | 移植端 SHA-256(16) / 字节 / 尺寸 | 像素差异 | 判定 |
 |---|---|---|---|---|
-| `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` | `47f22fe7f6954047` / 6835 / 256×256 | `7aba6e2360a818ba` / 2176 / **210×96** | 重叠区 43.2% | **不同（尺寸都变了）** |
+| `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` | `47f22fe7f6954047` / 6835 / 256×256 | `47f22fe7f6954047` / 6835 / 256×256 | 0% | **相同（已替换为原作，`IceHermitHud` UV 同步，见 6.0）** |
 | `textures/entity/apollyon/apollyon_nether.png` | Fix `apollyon.png`：`c786c732c2b4738a` / 4056 / 64×128 | `c786c732c2b4738a` / 4056 / 64×128 | 0% | **相同（仅改名；原作一阶段下界即 Fix `apollyon.png`）** |
 | `textures/entity/apollyon/apollyon_nether_second.png` | Fix `apollyon2.png`：`ab7a293ae62af1e1` / 4673 / 64×128 | `ab7a293ae62af1e1` / 4673 / 64×128 | 0% | **相同（仅改名；原作二阶段下界）** |
 | `textures/entity/apollyon/apollyon_nether_glow.png` | Fix `apollyon_glow.png`：`e3ea49832beada04` / 642 | `e3ea49832beada04` / 642 | 0% | 相同（仅改名） |
@@ -247,9 +247,9 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
 按影响面排序：
 
-1. `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — **原作 256×256，移植端 210×96**，尺寸不同意味着 `IceHermitHud` 的 UV 计算与原作不同，替换后需同步改 UV 常量
+1. ~~`textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — 原作 256×256，移植端 210×96~~ → **已替换为原作并同步 `IceHermitHud` UV，实机通过（见 6.0）**
 2. `textures/models/armor/apocalyptium_armor_layer_1/2.png` — **64×64 → 64×32** 且有 41%/14% 像素差，直接影响天启护甲穿戴外观
-3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差（及 `spider_darkmage_armor_layer_1` 的 35.6% 差）→ **幽魂暗法师两张已替换为原作并通过实机验收，见 6.1**
+3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差 → **两张已替换为原作并通过实机验收（见 6.1）**；原记录中的 `spider_darkmage_armor_layer_1` 35.6% 差落在**无代码引用的死文件**上（`SPIDER_DARKMAGE` 走 128×128 单张 `spider_darkmage_armor_layer.png`），不计入剩余差异（见 7.1 注）
 4. 6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）
 5. ~~`textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）~~ → **非差异：原记录对照对象错位。一阶段对应 Fix `apollyon.png`、二阶段对应 Fix `apollyon2.png`，两张均逐字节一致（见 6.3）**
 6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
@@ -384,9 +384,69 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
 ---
 
-### 附：本次审计未覆盖的内容
+## 7. 剩余项与未验项
 
-- 未做运行时验证（未启动游戏、未构建），所有"视觉差异"结论来自像素比对，不等同于实机观感。
+> 截至 2026-12-20。已完成项见第 6 节，本节只列**尚未关闭**的条目。
+
+### 7.1 剩余差异：1 项等价替代 + 2 项缺失
+
+| 类型 | 条目 | 原作对应 | 判定依据 | 影响范围 | 影响验收? |
+|---|---|---|---|---|---|
+| 等价替代 | `textures/entity/apollyon/apostle_aura.png`（移植端无此文件） | 主线 `goety_revelation:…/apostle_aura.png`，`060118a2096d215b` / 2110 B / 64×64 | 原作 Fix 类常量本身就指向 `goety:textures/entity/cultist/apostle_aura.png`，主线内同名文件是**未被引用的副本**；移植端直接复用 Goety 原件，取图路径与原作一致 | 使徒灵光 / 玩家无敌光环共 2 处观感 | 否 |
+| 缺失 | `textures/ui/boss_bar/apollyon/old/boss_bar.png` | 主线 `e423c7fd47482b55` / 1409 B / 256×256 | 仅"旧版主世界亚波伦血条"使用，受 Fix 配置 `useOldApollyonBossbar` 控制，**默认 `false`**（`<clinit>` 中 `iconst_0`）；移植端 `BossBarApollyonMixin` 只实现 `boss_bar`、`boss_bar_simple`、`old/boss_bar_nether`，无旧样式分支 | 画面：旧样式血条皮肤；玩法 / 音效无影响 | 否（默认关闭，且该样式未实现） |
+| 缺失 | `nameless_one/*`（整目录） | Fix jar 内目录 | 原作主线与 Fix 的全部 class 常量池均无引用，属原作死资源 | 无 | 否 |
+
+- **等价替代的可见风险**：灵光贴图跟随 Goety 版本走。若 Goety 升级改了 `apostle_aura.png`，本模组观感会随之变化；要从主线 jar 取副本锁定外观也可，但会与"原作指向 Goety"的取图逻辑分叉。
+- **注（死文件，不计入剩余差异）**：`textures/models/armor/spider_darkmage_armor_layer_1/2.png` 在移植端存在但**无任何代码/模型引用**（`SPIDER_DARKMAGE` 四槽统一返回 128×128 的 `spider_darkmage_armor_layer.png`），原审计记的 35.6% 差异落在这两个死文件上；`spider_armor_layer_1/2.png` 为逐像素一致的改名副本，可保留。
+
+### 7.2 未验项汇总
+
+| # | 条目 | 需实机 | 需 1.20.1 对照 | 需要用户做什么 | 验收方式 |
+|---|---|---|---|---|---|
+| 1 | 幼年实体戴帽（帽子模型缺 `HumanoidModel` 的 0.5 缩放） | 是 | 建议 | 给幼年僵尸/幼年村民戴头盔，第三人称拍 1 张 | 与 1.20.1 同场景并排截图 |
+| 2 | 村民 `LAYER_VILLAGER` 路径 | 是 | 是 | 若引擎内有村民护甲路径，给村民戴头盔拍 1 张；若无使用方，回复"无路径"即可 | 截图，或确认"无使用方"后关闭 |
+| 3 | `getArmorTexture` 返回 `null` 的回退路径 | 否（构建即可） | 否 | 授权把非 HEAD 改为显式 `layer.getTexture(innerModel)` | 构建后胸/腿/靴截图与当前一致 |
+| 4 | 下界亚波伦实机并排 | 是 | 是 | 下界召唤亚波伦：一阶段正面、二阶段正面，两个版本各 2 张（共 4 张） | 并排截图看配色与发光层 |
+| 5 | `isInNether()` 两版判定是否等价 | 否 | 否 | 提供 Goety 3.2.3 jar（或允许按 class 常量池比对） | 静态比对，输出"等价/差异点" |
+| 6 | 帽子 `prepare` offset 绝对值（僵尸 `head` cube 宽 8 还是 10） | 可选 | 否 | 允许临时加一行调试日志，或按现有画面直接判定 | 日志读数 / 已通过画面即关闭 |
+| 7 | F5 首帧"巨帽内壁"是否复现 | 是 | 否 | 复现时拍首帧或录 3 秒 | 视频/截图；不复现即关闭 |
+| 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
+| 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
+| 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
+| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 装齐 4 个模组启动，各打开一次对应 UI | 4 张面板截图 + 启动日志无 mixin 异常 |
+| 12 | 32 个 ogg 的来源与听感 | 是 | 是 | 触发对应音效并对比听感 | 听感记录（无法用截图替代） |
+| 13 | Fix 的 post/program 后期链能否在 1.21.1 编译运行 | 是（需构建） | 否 | 构建 + 触发一次后期 | 启动日志 + 画面截图 |
+| 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
+| 15 | HUD 用 `fill` 而非原作 `bow_barrage` / `bow_cooldown` 贴图 | 否 | 是 | 决定是否对齐原作 HUD 外观 | 决策 + 截图 |
+| 16 | 末影守卫剑自建渲染器、龙光近似实现、自定义稀有度未迁移（物品名颜色） | 是 | 是 | 各拍 1 张对照 | 并排截图 |
+
+**本轮已静态关闭**：原作 `enableNewNetherApollyonTexture` 默认值 = **`true`**（`ClientConfig.<clinit>` 为 `ldc "enableNewNetherApollyonTexture"` + `iconst_1` + `define(String,Z)`），与移植端默认值一致；同处读到 `useOldApollyonBossbar` 默认 `false`。
+
+### 7.3 建议顺序
+
+**第一档：影响验收（先决策 / 先跑通）**
+
+1. **[串行·前置]** 天启护甲层 A / B / C 决策 → 若选 B 或 C 我再出补丁。验收：`git apply --check` + 构建后护甲截图。
+2. **[可并行]** 6 张物品图标替换（零代码）。验收：文件哈希 + 背包截图。
+3. **[可并行]** JEI / Jade / EpicFight / Patchouli 加载验证。验收：4 张面板截图 + 日志无异常。
+4. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
+
+**第二档：影响观感**
+
+5. **[串行，同一次启动拍完]** 幼年实体戴帽 + 村民路径（7.2#1、#2）。验收：截图对照。
+6. **[串行，需切维度]** 下界亚波伦并排（7.2#4）。验收：4 张并排。
+7. **[可按序]** `quietus_star` 帧、HUD 贴图决策、末影守卫剑/龙光/稀有度（7.2#10、#15、#16）。验收：截图 + 决策记录。
+8. **[可与 7 并行]** 音效听感（7.2#12）。验收：听感记录。
+
+**第三档：纯核实（不改变画面）**
+
+9. `isInNether()` 等价性（需 Goety jar）、`getArmorTexture` 回退硬化、`spider_darkmage_armor_layer_1/2` 死文件清理决策、僵尸 offset 读数、F5 首帧复现（7.2#5、#3、7.1 注、#6、#7）。验收：静态结论 / 构建后截图不变 / 决策记录。
+
+**串行约束说明**：天启决策是唯一硬前置（会改代码与资源）；UI 三图与 `cosmic` 必须同一轮（都改后期观感，分开验无法归因）；下界亚波伦必须独占一轮（要切维度）。其余均可并行。
+
+### 7.4 本次审计未覆盖的范围
+
+- 除第 6 节已完成的实机项外，其余"视觉差异"结论来自像素/哈希比对，不等同于实机观感；第 7.2 节列出了仍未做运行时验证的条目。
 - `assets/goety` 帕秋莉手册的 `icon`/`item` 物品 id 是否全部注册（属数据侧审计，建议单独一轮）。
 - 音效文件的听感差异（32 个 ogg 仅比对存在性，未比对来源）。
 - 实体几何模型（`client/model/*` Java 类）与原作的逐骨骼对比，不在本次 assets 范围内。
