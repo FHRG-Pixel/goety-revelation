@@ -1,0 +1,294 @@
+# 资源资产审计报告：移植端 vs 原作 2.3.6
+
+- 审计日期：2026-12-19
+- 审计方式：**只读**。仅解包 jar 到 `/tmp/audit` 做哈希/像素/字符串比对，未修改任何工程文件、未构建、未启动游戏；本文件是唯一新增内容。
+- 比对对象
+  - 原作主线：`GoetyRevelation-2.3.6.jar`（18,713,888 B，SHA-256 `d7e53575…bad606`，审计时重新校验，与任务给定值一致）
+  - 原作内嵌：`META-INF/jarjar/[Forge]RevelationFix-1.20.1-4.9.jar`（命名空间 `revelationfix`，142 个 assets 文件）
+  - 移植端：`src/main/resources/assets/goety_revelation`（475 个文件），以及 `assets/goety`、`assets/jei`、`assets/tetra`
+- 方法
+  1. 全量 SHA-256 + 字节数比对（同名同路径）
+  2. PNG 尺寸从 IHDR 读取；对哈希不同的 PNG 做解码后逐像素比对（阈值 >8/通道 视为可见差异）
+  3. 从原作 1017 个 `.class` 的常量池提取 `textures/…`、`shaders/…` 字面量，反查原作真正引用的资源
+  4. 扫描移植端 blockstates / models / particles / Java 字面量 / 物品注册，校验引用闭合
+
+> 结论先行：**方块与 blockstate 完全一致；BOSS 本体贴图（apollyon / husk / inferno / malghast / ice_hermit）逐字节相同；但冰霜隐士血条图、天启护甲穿戴层、6 张物品图标存在可见像素差异，UI 三张后期遮罩被降采样，另有旧版亚波伦血条、创造标签图标、Fix 的后期着色器与 2 个音效未迁移。**
+
+---
+
+## 1. 总览
+
+### 1.1 逐文件比对（命名空间 `goety_revelation`）
+
+原作侧取"主线 jar + Fix 内嵌 jar 的 `goety_revelation` 命名空间"（2 个文件）合并后共 **353** 个；移植端 **475** 个。
+
+| 分类 | 原作 | 移植端 | 同名同哈希 | 同名不同哈希 | 仅原作有 | 仅移植端有 |
+|---|---:|---:|---:|---:|---:|---:|
+| models | 118 | 116 | 59 | 51 | 8 | 6 |
+| textures | 215 | 277 | 178 | 12 | 25 | 87 |
+| blockstates | 2 | 2 | 2 | 0 | 0 | 0 |
+| particles | 4 | 6 | 3 | 1 | 0 | 2 |
+| shaders | 7 | 35 | 0 | 3 | 4 | 32 |
+| sounds(ogg) | 3 | 35 | 3 | 0 | 0 | 32 |
+| lang | 3 | 3 | 0 | 3 | 0 | 0 |
+| 其他（sounds.json） | 1 | 1 | 0 | 1 | 0 | 0 |
+| **合计** | **353** | **475** | **245** | **71** | **37** | **159** |
+
+补充计数：`models` 细分为 block 9 / item 98 / item/transform 9（移植端）对应原作 block 9 / item 98 / transform 10；`textures` 原作 214 + Fix 1 = 215，移植端 277。
+
+### 1.2 其他命名空间
+
+| 命名空间 | 原作 | 移植端 | 结果 |
+|---|---:|---:|---|
+| `goety`（帕秋莉手册） | 117 | 117 | 路径完全一致；16 个条目内容有改写（物品 id / 图标调整，全部为 `patchouli_books/` 下 json），无缺失文件 |
+| `jei` | 1 | 1 | 哈希相同 |
+| `tetra` | 13 | 13 | 全部哈希相同 |
+| `revelationfix` | 142 | 0 | 移植端整体并入 `goety_revelation`：同路径覆盖 90 个 + 1 个等价改名（`player/odamane_halo.png` → `item/odamane_halo.png`，哈希相同），**51 个未迁移**（见 4.4） |
+| `obscure_tooltips` | 3 | 0 | 原作仅 3 个 tooltip 样式文件，移植端未迁移（可选联动） |
+
+### 1.3 移植端"仅移植端有"的 159 个文件构成
+
+- 32 个 `sounds/*.ogg` + `sounds.json`：原作主线只有 3 个 BOSS 主题曲；其余 32 个中 6 个来自 Fix 同名文件（`apollyon_new_nether_theme`、`ice_hermit_beam/post/theme`、`star_arrow_cast/explode`），另 26 个在两个原作 jar 中都找不到同路径 ogg，来源待确认
+- 32 个 `shaders/*`：Fix 的 `shaders/core` 着色器被合并进来，另有移植端自建的 post/program 链
+- 87 个贴图：其中 **49 个与 Fix 同路径合并**（hellfire 32 张、ice_hermit 4 张、rune 系列之外的 Fix UI 图标、halo_the_end、environment/rain 等），**38 个无原作对应**
+- 38 个"无原作对应"贴图中：**13 个**是 1.21.1 适配产物（6 个 `*_armor_layer_1/2` 穿戴层拆分 + 7 个粒子贴图），**4 个**是下界亚波伦自绘（`apollyon_nether*.png`），**1 个**是投掷枪贴图（`item/gungnir.png`，被 `GungnirSpearRenderer` 使用），**20 个**是物品/UI 新图（含 1 个 mcmeta），其中 **9 个文件未被任何模型或代码引用**（清单见 5.D）。
+
+---
+
+## 2. 差异表（哈希不同 / 缺失 / 新增）
+
+像素差异列说明：`差异>8` 指任一通道差值 >8 的像素占比（近似"肉眼可见差异"）；`平均差` 为 0–255 标度的全通道平均绝对差。
+
+### 2.1 BOSS 贴图（详见第 3 节）
+
+| 相对路径 | 原作 SHA-256(16) / 字节 / 尺寸 | 移植端 SHA-256(16) / 字节 / 尺寸 | 像素差异 | 判定 |
+|---|---|---|---|---|
+| `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` | `47f22fe7f6954047` / 6835 / 256×256 | `7aba6e2360a818ba` / 2176 / **210×96** | 重叠区 43.2% | **不同（尺寸都变了）** |
+| `textures/entity/apollyon/apollyon_nether.png` | 无同名文件（Fix 的 `apollyon2.png`：`ab7a293ae62af1e1` / 4673 / 64×128） | `c786c732c2b4738a` / 64×128 | 对 Fix apollyon2：27.4% | **移植端自绘，与原作不同** |
+| `textures/entity/apollyon/apollyon_nether_glow.png` | Fix `apollyon2_glow.png`：`e3ea49832beada04` | `e3ea49832beada04` | 0% | 相同（仅改名） |
+| `textures/ui/boss_bar/apollyon/old/boss_bar.png` | `e423c7fd47482b55` / 1409 / 256×256 | 缺失 | — | **缺失**（原作 Fix 类有引用） |
+
+### 2.2 普通实体 / 穿戴层
+
+| 相对路径 | 原作 / 移植端（SHA-256 前 16 位、字节、尺寸） | 像素差异 | 判定 |
+|---|---|---|---|
+| `textures/models/armor/apocalyptium_armor_layer_1.png` | 原作名 `new_apocalyptium_armor_layer_1.png`：`cbc12dd9e56f3b4d` / **64×64** → 移植端 `d2cf9f5e0ad85a7c` / **64×32** | 40.9% | **不同（尺寸也变了）** |
+| `textures/models/armor/apocalyptium_armor_layer_2.png` | `c74c5483096773e4` / **64×64** → `d027fe8f444edd3c` / **64×32** | 13.7% | **不同** |
+| `textures/models/armor/spectre_darkmage_armor_layer_1.png` | `85952565b72fc132` / 704 / 64×32 → `c1fe6b4d6a85519d` / 499 / 64×32 | 17.2% | **不同** |
+| `textures/models/armor/spectre_darkmage_armor_layer_2.png` | `4b993bce51418d39` / 488 → `70346ab590f7ff52` / 302 | 9.0% | **不同** |
+| `textures/models/armor/spider_armor_layer_1/2.png` | 新增；与原作 `spider_armor_layer.png` 逐像素一致 | 0% | 等价（1.21.1 分层适配） |
+| `textures/models/armor/spider_darkmage_armor_layer_1/2.png` | 新增；`_1` 与原件 35.6% 差异 | 35.6% / — | 需确认 |
+| `textures/item/armor/spectre_darkmage_helmet.png` | 原作 `spectre_darkmage_hat.png`：`843a0b0f9d98e6a3` → 同名哈希相同 | 0% | 等价（改名） |
+| `textures/models/armor/spectre_darkmage_hat.png` | `8595…` 无对应（原名 64×64 穿戴层） | — | 缺失（见 3 说明） |
+| `textures/entity/nameless_one/*.png` | 2 个文件仅原作有 | — | 缺失；**原作 1017 个 class 中未发现引用该路径**，判定死资源 |
+
+### 2.3 物品
+
+| 相对路径 | 原作 / 移植端 | 像素差异 | 判定 |
+|---|---|---|---|
+| `textures/item/apocalyptium_ingot.png` | 16×128 → 16×96（mcmeta `frames` 相同） | 重叠区 0% | **视觉等价**（裁掉了从未使用的第 6/7 帧） |
+| `textures/item/combat/gungir_gui.png` | 393 B → 302 B，均 16×16 | 平均差 0.5，>8 的像素 **0%** | 视觉等价（重新编码） |
+| `textures/item/combat/transform/gungir_gui.png` | 293 B → 285 B | 同上 | 视觉等价 |
+| `textures/item/research/eden_scroll.png` | `5016a323018f09e2` → `a2e82457f572daa9` | 43.8% | **重绘** |
+| `textures/item/eternal_watch.png`（原作 `curio/eternal_watch.png`） | 16×16 → 16×16 | 65.2% | **重绘**（原作为棕金怀表状，移植端为金色圆环+蓝面） |
+| `textures/item/broken_ender_keeper.png`（原作 `combat/`） | 16×16 | 54.3% | **重绘**（原作剑周围有紫色/青色碎光，移植端为纯黑剑） |
+| `textures/item/eerie_axe.png`（原作 `tool/`） | 16×16 | 44.1% | **重绘** |
+| `textures/item/research/god_forging_scroll.png`（原作 `curio/`） | 16×16 | 57.4% | **重绘** |
+| `textures/item/the_needle.png`（原作 `curio/needle.png`） | 16×16 | 44.1% | **重绘** |
+| `textures/item/curio/ice_charm.png`（原作 `item/ice_charm.png`） | 16×16 | 0% | 等价（改名） |
+| `textures/item/curio/apollyon_robe.png` | 16×16 | 0% | 等价（原作另有一份重复的 `item/apollyon_robe.png`） |
+| 新增 `textures/item/bow_of_revelation.png` + `pulling_0/1/2`（16×16） | 原作对应美术为 `combat/` 下 24×24 | — | **未被任何模型/代码引用（死资源）**；弓的 GUI 实际用 `combat/bow_of_revelation_icon.png`（与作同图） |
+| 新增 `textures/item/gungnir.png`（16×16） | 原作投掷枪实体用 `combat/gungir.png`（64×64） | 尺寸不同 | **不同**：`GungnirSpearRenderer` 投掷物改用此图 |
+| 新增 `textures/item/{valettein,ender_keeper_sword,dimensional_will,mystery_fragment}.png`、`textures/slot/empty_scroll_slot.png` | 原作对应美术为 64×64 / 128×128 / 32×32 / 16×16 的模型贴图 | — | **未被引用（死资源）**：模型/渲染器仍走 `combat/`、`item/3d/`、`mystery_fragment_1` 等原路径 |
+| `textures/item/quietus_star.png.mcmeta` | `frames: [0,1,2,3,4,5]` → `frames: [0]` | 元数据 | **动画被关掉**（png 均为 16×16 单帧，原作写法本身越界） |
+| `textures/item/curios_storage_crystal.png.mcmeta` | 仅文件末尾换行差异 | — | 无语义差异 |
+
+### 2.4 方块
+
+**零差异**：2 个 blockstate 文件哈希相同；9 个 `models/block` 模型相同；13 张方块贴图（rune_reactor 6 张、runestone_engraved_table 7 张）逐字节相同。
+
+### 2.5 GUI / 粒子 / 其他
+
+| 相对路径 | 原作 / 移植端 | 判定 |
+|---|---|---|
+| `textures/ui/noise.png` | 640×640 / 102324 B → 256×256 / 43197 B | **不同**（重采样，后期噪点粒度变化） |
+| `textures/ui/fade.png` | 877×523 / 528547 B → 256×256 / 45630 B | **不同** |
+| `textures/ui/lichen.png` | 1024×576 / 1039918 B → 256×256 / 220256 B | **不同** |
+| `textures/ui/icons.png`、`textures/ui/tab_items.png` | 仅原作有 | **缺失**（原作创造模式标签图标；移植端标签未用图） |
+| Fix `textures/gui/bow_barrage.png`、`bow_cooldown.png` | 仅原作有 | **缺失**（HUD 改用 `GuiGraphics.fill` 绘制，属已知有意差异） |
+| `particles/wind_gather.json` | 原作 `"textures": []` → 移植端 `["goety_revelation:gathering_trail"]` | **不同**：原作该粒子实际无贴图（原作缺陷），移植端补上了 |
+| `sounds.json` | 3 个事件 / 495 B → 35 个事件 / 6819 B | 移植端扩充；32 个 ogg 无法在原作两个 jar 中追溯到同路径文件 |
+| Fix `sounds/quietus_beam.ogg` + 事件 `quietus_beam` | 仅 Fix 有 | **未迁移**（移植端另有 `wither_quietus_beam` 事件） |
+| Fix `sounds/ender_keeper/back.ogg` + 事件 `ender_keeper.back` | 仅 Fix 有 | **未迁移**（移植端只有 `broken_ender_keeper_swing`） |
+| `shaders/core/cosmic.fsh|vsh|json` | 7810 B → 4385 B 等 | **不同实现**（需实机看星空/终末效果） |
+| Fix `shaders/post/{hologram,odamane,te_color_convolve,the_end}.json`、`program/{aberration_distortion,hologram,odamane,rewind,te_color_convolve}.*`、`core/dissolve_2d_position_tex_color.*`、`core/rendertype_hologram.json` | 仅 Fix 有 | **未迁移**；移植端代码未引用这些名字 |
+| 原作主线 `shaders/post/frozen.json`、`program/frozen.*` | 仅原作有 | **未迁移**；移植端无 `frozen` 后期引用 |
+
+### 2.6 模型 / blockstate
+
+- blockstates：2/2 相同。
+- models：51 个哈希不同，按成因归类：
+  1. **纯格式**（键序、`parent: item/generated` → `minecraft:item/generated`）：约 30 个，无语义变化。
+  2. **加载器改名**（必须）：`models/item/valettein.json`、`models/item/transform/valettein.json` 的 `forge:separate_transforms` → `neoforge:separate_transforms`。
+  3. **谓词命名空间**：4 件天启护甲 + valettein 的 `revelationfix:transformed` → `goety_revelation:transformed`（配套 `ClientSetup` 注册）。
+  4. **纹理随改名**：`eerie_axe`、`eternal_watch`、`ice_charm`、`the_needle`、`spectre_darkmage_helmet`、`mystery_fragment_2/3`、`the_tip_of_the_aeglos`、`the_tip_of_the_longinus`。
+  5. **改为自建渲染器**：`bow_of_revelation.json`（`parent` → `builtin/entity`）、`gungnir.json`、`ender_keeper_sword.json`（后者原作即 `forge:separate_transforms`）。其中弓的 GUI 观感变化：原作 generated 图标使用 24×24 的 `combat/bow_of_revelation`，移植端用 16×16 的 `combat/bow_of_revelation_icon`（`BowOfRevelationItemRenderer.ICON_MODEL`）。
+  6. **变体谓词换机制**：`mystery_fragment.json` 的 `predicate.fragment` → `predicate.custom_model_data`（1.21.1 无 Forge item property）。原作的错位映射（变体 2 用 `_3` 贴图、变体 3 用 `_4`）在移植端通过"重命名模型文件"还原成等价视觉。
+- 原作 8 个仅在原作的模型：`gungir_normal.json`（原作拼写错误的死文件）、`fake_needle.json`、`heretic_servant_spawn_egg.json`、`maverick_servant_spawn_egg.json`、`mystery_fragment_1.json`（移植端用基模型承载变体 0）、`transform/gungnir.json`（改名 `gungnir_transformed.json`）、`bow_of_revelation_pulling_full_icon.json`、`ender_keeper_sword_normal.json`（后两者被自建渲染器取代）。
+
+---
+
+## 3. BOSS 贴图专表
+
+判定基于逐字节哈希；"原作来源"列标出该图实际位于主线 jar 还是 Fix 内嵌 jar。
+
+| BOSS | 贴图相对路径 | 原作来源 | 结论 | 备注 |
+|---|---|---|---|---|
+| 亚波伦（本体 一阶段） | `textures/entity/apollyon/apollyon.png` | 主线 | **相同** `c67607b531459247` 5554 B 64×128 | |
+| 亚波伦（发光层） | `textures/entity/apollyon/apollyon_glow.png` | 主线 | **相同** `757d10e046ba595b` | |
+| 亚波伦（二阶段） | `apollyon_second.png` / `apollyon_second_glow.png` | 主线 | **相同** | |
+| 亚波伦（manba 日） | `manba_apollyon*.png` ×4 | 主线 | **相同** | 8/14–8/24 生效 |
+| 亚波伦（下界版） | `apollyon_nether.png` / `apollyon_nether_second.png` | Fix（`apollyon2.png`） | **不同**（对 Fix 图 27.4% 像素差） | 发光层相同、本体不同 |
+| 使徒灵光 | `textures/entity/apollyon/apostle_aura.png` | 主线 | **缺失（等价替代）** | 移植端改用 `goety:textures/entity/cultist/apostle_aura.png`，与原作类常量一致 |
+| 冰霜隐士（本体） | `textures/entity/ice_hermit/ice_hermit.png` | Fix | **相同** `3f399ee4fbceeac0` 128×128 | |
+| 冰霜隐士（光束） | `ice_hermit/beacon_beam.png` | Fix | **相同** | |
+| 冰霜隐士（冰墙/锁链） | `ice_hermit/glacial_wall/{glacial_wall,chain}.png` | Fix | **相同** | |
+| 冰霜隐士（血条） | `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` | 主线 | **不同** 256×256 → 210×96，重叠区 43.2% | 需同步核对 `IceHermitHud` 的 UV |
+| 玛尔加斯特 | `apollyon/servant/malghast/malghast{,_scream,_shooting}.png` | 主线 | **相同** 3/3 | 64×32 |
+| 炎魔仆从 | `apollyon/servant/inferno/inferno1..7.png` | 主线 | **相同** 7/7 | 64×64 |
+| 腐尸仆从 | `apollyon/servant/husk/husk{2,3,4,}.png` | 主线 | **相同** 4/4 | 64×64 |
+| 亚波伦血条（简易） | `textures/ui/boss_bar/apollyon/boss_bar_simple.png` | 主线 | **相同** | |
+| 亚波伦血条（完整） | `textures/ui/boss_bar/apollyon/boss_bar.png` | 主线 | **相同** | |
+| 亚波伦血条（旧版 下界） | `textures/ui/boss_bar/apollyon/old/boss_bar_nether.png` | 主线 | **相同** | |
+| 亚波伦血条（旧版 主世界） | `textures/ui/boss_bar/apollyon/old/boss_bar.png` | 主线 | **缺失** | Fix 类有引用；移植端 `BossBarApollyonMixin` 未使用 |
+| 怀特/凋灵仆从 | `wither_servant/wither.png`、`wither2.png` | 主线 | **相同** | |
+| 幻影仆从 | `phantom_servant/phantom_servant.png` | 主线 | **相同** | |
+| 无名者 | `nameless_one/*.png` | 主线 | **缺失** | 原作 class 常量池中无引用，判定死资源 |
+| 末影守卫剑（手持） | `textures/item/combat/keeper_sword{,_layer,_gui}.png` | 主线/Fix | **相同** | 自建渲染器 `KeeperSwordItemRenderer` 使用同图 |
+| 末影人传送体 | `entity/teleport_entity/teleport_entity.png` | 主线 | **相同** | |
+
+**小结**：上表 22 个贴图组中，**17 组逐字节相同**、1 组等价替代（`apostle_aura` 改走 `goety` 命名空间）、**2 组不同**（冰霜隐士血条、亚波伦下界本体）、**2 组缺失**（旧版亚波伦血条、`nameless_one`——后者已确认原作无引用）。
+
+---
+
+## 4. 引用完整性
+
+### 4.1 移植端内部（全部闭合）
+
+| 检查项 | 结果 |
+|---|---|
+| blockstates → 模型 | 2/2 存在 |
+| models 的 `parent`（`goety_revelation:` 前缀） | 0 处悬空 |
+| models 的 `textures.*` → `textures/**.png` | 0 处悬空 |
+| models 的 `overrides[].model` | 0 处悬空 |
+| `elements` 里的 `#变量` | 全部在 `textures` 中定义 |
+| particles 的 `textures[]` → 图集 sprite | 6 个定义全部可解析（`snow_0..3`、`halo_end_spark_0..2`、`valettein_glow_0..2`、`gathering_trail` 均存在） |
+| Java 中 `"…textures/…"` 字面量 | 58 处全部可解析 |
+| Java 中 `"goety_revelation:…"` 字面量 | 9 处，均为 rarity id / mob_effect id / data component key / 配方 type，不是资源路径 |
+| 物品注册（`ITEMS.register*`）→ `models/item/<id>.json` | 58 个直注册物品 0 缺失；`models/item` 共 98 个文件，其余为护甲子模型、弓/枪变体、`transform/` 变体 |
+| lang 重复键 | en_us / zh_cn / ja_jp 均 0 重复 |
+
+### 4.2 原作 class 常量池引用 vs 移植端
+
+从原作 1017 个 class 中提取到 85 条含 `textures/` 的字符串与 33 条含 `shaders/` 的字符串（其中含少量第三方/签名串，已剔除），逐条对照：
+
+| 原作引用 | 移植端状态 |
+|---|---|
+| `textures/ui/icons.png`、`textures/ui/tab_items.png` | 缺失（创造标签图标） |
+| `textures/ui/boss_bar/apollyon/old/boss_bar.png` | 缺失 |
+| `textures/gui/bow_barrage.png`、`textures/gui/bow_cooldown.png` | 缺失（HUD 改 `fill` 绘制，已知有意） |
+| `textures/particle/white.png`、`rune0..10(_layer).png` | 缺失，移植端代码未引用 |
+| `textures/particle/trail.png` | 缺失；移植端改用 `particle/spear_trail.png` |
+| `player_animation/model.animation.json`（Fix） | 缺失（playerAnimator 动画，移植端无对应） |
+| `textures/entity/cultist/apostle_aura.png` | 移植端按原样引用 `goety` 命名空间，闭合 |
+| `textures/ui/boss_bar.png`、`boss_bar2.png`、`ui/nether.png`、`ui/icon.png` | 原作 class 有字符串但资产不存在，属死引用（移植端删除正确） |
+| 其余实体/物品路径 | 全部存在 |
+
+### 4.3 JEI / Jade / EpicFight / Patchouli
+
+| 联动 | 资源使用 | 结果 |
+|---|---|---|
+| JEI | `assets/jei/textures/jei/atlas/gui/icons/dark_ingot_hammer.png`；`TetraDarkIngotHammerRecipeCategory` 用 `goety:textures/gui/jei/down_arrow.png` | 两者均存在（jei 同名哈希相同），闭合 |
+| Jade | `src/jade/java` 3 个 provider：只用 lang 键（`tooltip.goety_revelation.jade.*`）与 data key `goety_revelation:rune_reactor_id`，无贴图引用 | 无资源依赖 |
+| EpicFight | `client/compat/epicfight/*`、`mixin/epicfight/*`、`client/model/armor/*`：无任何 `textures/` 路径字面量，穿戴层复用 `textures/models/armor/{apocalyptium,spectre_darkmage,…}_layer_*.png` | 随 2.2 的护甲层差异一并受影响 |
+| Patchouli | `assets/goety/patchouli_books` 102 个 json，`images` 共 5 类：`textures/ui/entries/{church,frostyard}.png`、`ui/overworld_apollyon.png`、`ui/nether_apollyon.png`、`goety:textures/gui/entries/master_forge_ritual.png` | **全部存在**；`icon`/`item` 引用的是物品 id，需数据侧校验（本次未展开） |
+| 内置资源包 | Fix 的 `gr_art_style_textures.zip`（Goety/灾变/溢出 物品美术）、`gr_old_textures.zip`（旧版 apollyon/光环） | 移植端**无对应机制**，这两个包里的 BOSS/物品旧素材当前不可用 |
+
+### 4.4 RevelationFix 命名空间未迁移清单（51 项）
+
+Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1 个，其余 **51 个**未迁移：
+
+| 类别 | 数量 | 明细 |
+|---|---:|---|
+| 后期着色器 | 18 | `shaders/core/dissolve_2d_position_tex_color.{fsh,json,vsh}`（3）、`shaders/core/rendertype_hologram.json`（1）、`shaders/post/{hologram,odamane,te_color_convolve,the_end}.json`（4）、`shaders/program/{aberration_distortion,hologram,odamane,rewind,te_color_convolve}` 的 `.fsh`+`.json`（10） |
+| 粒子贴图 | 23 | `particle/rune0..rune10.png` + 对应 `_layer.png`（22）、`particle/white.png`（1） |
+| GUI 贴图 | 2 | `textures/gui/bow_barrage.png`、`bow_cooldown.png`（HUD 改 `fill` 绘制） |
+| 实体贴图 | 3 | `textures/entity/apollyon/apollyon2{,_glow}.png`（下界本体，移植端自绘替换）、`textures/entity/player/uom_halo.png` |
+| 音效 | 2 | `sounds/quietus_beam.ogg`、`sounds/ender_keeper/back.ogg`（详见 2.5） |
+| 动画 | 1 | `player_animation/model.animation.json`（playerAnimator 玩家动画） |
+| 内置资源包 | 2 | `gr_art_style_textures.zip`、`gr_old_textures.zip` |
+
+---
+
+## 5. 结论与修复顺序
+
+### A. 必须补（原作有、移植端无，且影响可见表现）
+
+1. `textures/ui/boss_bar/apollyon/old/boss_bar.png`（旧版亚波伦血条；若要支持旧样式）
+2. `textures/particle/white.png`、`textures/particle/rune0..10(_layer).png`（若后续要还原符文粒子）
+3. `textures/gui/bow_barrage.png`、`bow_cooldown.png`（当前 HUD 用 `fill` 绘制，是否补齐取决于是否要对齐原作 HUD 外观）
+4. `textures/ui/icons.png`、`textures/ui/tab_items.png`（创造标签图标，纯观感）
+5. `player_animation/model.animation.json` 对应的玩家动画（如需还原原作光环动作）
+6. Fix 的 2 个音效事件：`quietus_beam`、`ender_keeper.back`（对应 `sounds/quietus_beam.ogg`、`sounds/ender_keeper/back.ogg`）
+
+### B. 必须换（有图但与原作不一致）
+
+按影响面排序：
+
+1. `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — **原作 256×256，移植端 210×96**，尺寸不同意味着 `IceHermitHud` 的 UV 计算与原作不同，替换后需同步改 UV 常量
+2. `textures/models/armor/apocalyptium_armor_layer_1/2.png` — **64×64 → 64×32** 且有 41%/14% 像素差，直接影响天启护甲穿戴外观
+3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差（及 `spider_darkmage_armor_layer_1` 的 35.6% 差）
+4. 6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）
+5. `textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）
+6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
+7. `textures/item/quietus_star.png.mcmeta` — `frames` 从 6 帧被改为 1 帧
+8. `shaders/core/cosmic.*` — 与 Fix/原作的星空调制实现不同（体量 7810 B → 4385 B）
+
+### C. 属于 1.21.1 格式差异，**不能直接照搬**
+
+1. **粒子贴图必须单帧 sprite**：原作的 `textures/particle/snow.png` + `.mcmeta`（4 帧纵向动画）在 1.21.1 需拆成 `snow_0..3`，移植端做法正确。
+2. **穿戴层命名**：1.21.1 的 `ArmorMaterial.Layer(id)` 解析 `textures/models/armor/<id>_layer_1.png` / `_layer_2.png`，因此原作单张 `spider_armor_layer.png` 必须复制成 `_layer_1/_2`；原作 `new_apocalyptium_armor_layer_1/2` 的 64×64 布局也不能直接沿用路径。
+3. **模型加载器命名空间**：`forge:separate_transforms` → `neoforge:separate_transforms`（`valettein` 系列）；`forge:*` 谓词一律不可用。
+4. **物品模型谓词**：1.21.1 已无 Forge `ItemProperties` 生态等价物之外的选择，`fragment` 谓词必须改 `custom_model_data`；`revelationfix:transformed` 必须改本模组命名空间。
+5. **`assets/<ns>/items/` 目录不存在**：物品模型定义（`items/*.json`）是 1.21.2+ 才有，本工程 1.21.1 **不需要**，不要照搬 1.21.4 资料。
+6. **Fix 的 post/program 后期链**：`hologram/odamane/te_color_convolve/the_end/rewind/aberration_distortion` 是 1.20.1 的 PostChain 写法，是否能在 1.21.1 直接编译需运行验证（uniform 命名 `DiffuseSampler` 等在 1.21.2 才变，1.21.1 理论兼容但仍需实测）。
+7. **`obscure_tooltips` 的 3 个文件**属 1.20.1 联动格式，1.21.1 对应版本 API 不同，不能照搬。
+
+### D. 可不处理（等价或死资源）
+
+- 改名且逐像素一致：`ice_charm`、`apollyon_robe`、`spectre_darkmage_hat`→`helmet`、`apollyon_nether_glow`、`spider_armor_layer_1/2`。
+- 重新编码、像素差 <8：`gungir_gui`、`transform/gungir_gui`。
+- 裁掉未使用帧：`apocalyptium_ingot.png`（16×128→16×96，重叠区 0% 差异）。
+- 原作自身就是死资源/死引用：`nameless_one/*`、`gungir_normal.json`、`fake_needle.json`、`heretic_servant_spawn_egg.json`、`maverick_servant_spawn_egg.json`、`ui/boss_bar.png`、`ui/boss_bar2.png`、`ui/nether.png`、`ui/icon.png`、`particle/trail.png`。
+- 原作缺陷被移植端修正：`wind_gather.json`（原作 `textures: []`）。
+- 移植端新增但**完全未被引用**的死资源（建议清理，不影响表现）：`item/bow_of_revelation.png`、`item/bow_of_revelation_pulling_0/1/2.png`、`item/valettein.png`、`item/ender_keeper_sword.png`、`item/dimensional_will.png`、`item/mystery_fragment.png`、`slot/empty_scroll_slot.png`。
+
+### 建议修复顺序
+
+1. **冰霜隐士血条**（唯一"尺寸都不一样"的 BOSS 资源）+ 同步核对 `IceHermitHud` UV → 一次改完，实机看血条比例。
+2. **天启护甲 / 幽魂暗法师护甲穿戴层**（尺寸 64×64→64×32 是结构性差异，需先确认 1.21.1 人体 UV 是否需要重排，再决定"照抄原作"还是"按 1.21.1 重制"）。
+3. **6 张重绘物品图标**（纯贴图替换，零代码风险，收益最直观）。
+4. **亚波伦下界本体**（确认 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 的预期美术：原作 Fix 的 `apollyon2.png` 还是移植端自绘）。
+5. **UI 三图 noise/fade/lichen**（会改变所有后期效果观感，建议放在着色器验证同一轮）。
+6. **mcmeta 与小件**（`quietus_star` 帧、`curios_storage_crystal` 换行）。
+7. **可选补齐**：旧版亚波伦血条、`bow_barrage/bow_cooldown`、rune/white 粒子、创造标签图标；以及评估是否移植 Fix 的两个内置资源包机制。
+8. 每完成一项：替换前后各截一张实机图（背包图标 + 实体/护甲 + HUD），报告中记录"实际观测现象"，再进入下一项。
+
+---
+
+### 附：本次审计未覆盖的内容
+
+- 未做运行时验证（未启动游戏、未构建），所有"视觉差异"结论来自像素比对，不等同于实机观感。
+- `assets/goety` 帕秋莉手册的 `icon`/`item` 物品 id 是否全部注册（属数据侧审计，建议单独一轮）。
+- 音效文件的听感差异（32 个 ogg 仅比对存在性，未比对来源）。
+- 实体几何模型（`client/model/*` Java 类）与原作的逐骨骼对比，不在本次 assets 范围内。
