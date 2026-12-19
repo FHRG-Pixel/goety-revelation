@@ -311,12 +311,16 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 1. **幼年实体缺 0.5 缩放**：`renderToBuffer` 直绘 `hat2`，未走 `HumanoidModel` 的幼年缩放分支。
 2. **村民 `LAYER_VILLAGER` 路径未验**：图层已注册，但引擎内暂无使用方（Goety 村民护甲路径未移植）。
 
-### 6.2 新增待办：腿/靴 64×32 layer 第三人称观感异常（未修）
+### 6.2 腿/靴 64×32 layer 第三人称观感异常（诊断结论：原作行为，无需修改）
 
-- **现象**（第三人称实机，2026-12-20）：`spectre_darkmage_armor_layer_1/2.png` 的腿部与靴子在第三人称下呈**横向条纹的窄柱**，**两条腿轮廓分不开**，与 `spectre_darkmage_leggings` 物品图标不符。
-- **状态**：本轮仅实机观察，**未改代码、未改贴图**。
-- **待判定**：对照 1.20.1 原作并排截图，区分是「贴图本身如此」还是「层 UV / 人体模型 UV 不匹配」；确认后再决定改贴图还是改渲染。
-- **关联**：第 5 节 B.3 的暗法师两张层贴图已按原作替换（见 6.1），本条为新发现的穿戴观感问题，不影响已通过的头盔项。
+- **现象**（第三人称实机，2026-12-20）：全套穿戴时腿部与靴子呈**横向条纹的窄柱**，**两条腿轮廓分不开**，与 `spectre_darkmage_leggings` 物品图标不符。
+- **槽位绑定核对**：材质 `ModArmorMaterials.SPECTRE_DARKMAGE` → `ArmorMaterial.Layer("spectre_darkmage_armor")`；`DarkmageArmorItem#getArmorTexture` 仅 HEAD 返回 `spectre_darkmage_hat.png`，其余返回 null（走默认层）；`ClientSetup` 只给头盔注册扩展。因此胸/靴 = `_layer_1`、腿 = `_layer_2`（leggings 走 `innerModel=true`），与原作一致。
+- **UV 核对**：原版 64×32 人体护甲 UV 中，腿 block 为 `texOffs(0,16)` 的 16×16 区域，左右腿共用同一矩形（左腿 `mirror`）。该矩形内的画稿本身就是**横向绑带**：不透明率 36%（92/256），带子位于 v=20/21/23/25/27/28，v=22/24/26/29–31 为透明；`_layer_1` 的腿 block 同一 UV，画稿集中在下段 v=26–31（靴筒）。条纹与留空**正是贴图内容**，不是采样错位。
+- **原作对照**：原作 `ModArmorMaterials` 的层 id 同为 `goety_revelation:spectre_darkmage_armor`；`SpectreDarkmageArmor$1` 只覆写 `getHumanoidArmorModel`（HEAD → 帽子模型），`SpectreArmor` 未覆写 `getArmorTexture`；jar 内无腿/靴自定义模型（`SpiderArmorModel`/`SpiderDarkmageArmorModel` 仅用于蜘蛛套装）。非 HEAD 走原版分层贴图，与移植端完全一致。
+- **结论**：**原作行为，无需修改**。「窄柱 / 条纹 / 左右腿合并」= 绑带式画稿 + 左右腿共用 UV 镜像；物品图标是独立的 16×16 精灵图，本就不由穿戴层贴图派生。
+- **残留不确定**：`getArmorTexture` 返回 null 时 1.21.1 的回退路径未能静态确认（实机已证明胸/腿/靴能正常取到分层贴图，故不影响结论）；若后续想彻底消除歧义，可把非 HEAD 的返回值由 null 改为显式的 `layer.getTexture(innerModel)`（零视觉风险，未实施）。
+- **若要闭环**：需要原作 1.20.1 实机拍 4 张——① 全套背面静立全身 ② 全套侧面行走 ③ 只穿护腿（背面）④ 只穿靴子（侧面），用于确认条纹行位与透明缝完全一致。
+- **关联**：第 5 节 B.3 的暗法师两张层贴图已按原作替换（见 6.1），本条不影响已通过的头盔项。
 
 ---
 
