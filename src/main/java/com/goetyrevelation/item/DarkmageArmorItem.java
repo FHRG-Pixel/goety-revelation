@@ -44,13 +44,20 @@ public class DarkmageArmorItem extends ArmorItem implements ISoulRepair, ISoulDi
         return soulDiscount;
     }
 
-    /** 蜘蛛暗法师使用原作单张 128×128 贴图；幽魂暗法师仍走原版分层贴图。 */
+    /**
+     * 蜘蛛暗法师使用原作单张 128×128 贴图；幽魂暗法师的头盔使用原作 64×64 帽子贴图
+     * （由 {@code SpectreDarkmageHatModel} 绘制），其余槽位仍走原版分层贴图。
+     */
     @Override
     public @Nullable ResourceLocation getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot,
                                                       ArmorMaterial.Layer layer, boolean innerModel) {
         if (this.material.value() == ModArmorMaterials.SPIDER_DARKMAGE.value()) {
             return ResourceLocation.fromNamespaceAndPath(GoetyRevelation.DATA_NAMESPACE,
                     "textures/models/armor/spider_darkmage_armor_layer.png");
+        }
+        if (this.material.value() == ModArmorMaterials.SPECTRE_DARKMAGE.value() && slot == EquipmentSlot.HEAD) {
+            return ResourceLocation.fromNamespaceAndPath(GoetyRevelation.DATA_NAMESPACE,
+                    "textures/models/armor/spectre_darkmage_hat.png");
         }
         return null;
     }

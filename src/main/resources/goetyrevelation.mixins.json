@@ -77,6 +77,7 @@
     "ClientEventsApollyonMixin",
     "ApollyonNameFontMixin",
     "DisplayItemRendererMixin",
+    "ModelPartAccessor",
     "CompositeRenderTypeStateAccessor",
     "CompositeStateTextureAccessor",
     "EmptyTextureStateAccessor",
