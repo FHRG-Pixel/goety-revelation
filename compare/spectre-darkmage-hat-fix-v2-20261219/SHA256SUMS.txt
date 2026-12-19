@@ -1,0 +1,2 @@
+a20ec4096cae13d5f13fd3ca426b3914b8a0bf7003b7adec0f11185d900f362c  SpectreDarkmageArmorClient.java.v1
+623923099af646a9d79e174bb4443f89062107c93896c41600e0043b25672a37  SpectreDarkmageHatModel.java.v1
