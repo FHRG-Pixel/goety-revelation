@@ -413,7 +413,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
-| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | 6 张截图 + stdout 关键字扫描（见 7.2-A） |
+| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **部分通过**（2026-12-20）：4 模组加载、JEI / Patchouli / EpicFight 功能正常；2 项缺陷见 7.2-A-1、7.2-A-2 |
 | 12 | 32 个 ogg 的来源与听感 | 是 | 是 | 触发对应音效并对比听感 | 听感记录（无法用截图替代） |
 | 13 | Fix 的 post/program 后期链能否在 1.21.1 编译运行 | 是（需构建） | 否 | 构建 + 触发一次后期 | 启动日志 + 画面截图 |
 | 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
@@ -439,7 +439,8 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | JEI | 物品列表搜索 `@goety_revelation` | 出现启示录物品条目，列表非空 |
 | JEI | 搜 `apocalyptium_chestplate`（天启胸甲）→ 看配方 / 用途 | 显示合成配方页；"用途"可反查 |
 | JEI | 搜 `halo_of_the_end`（终末之环） | **未佩戴时应故意不显示**（`IJEIInvisibleRitualResult` 隐藏），佩戴后出现；两种状态都记录 |
-| Jade | 准星对准「符文反应堆」`rune_reactor`、「符文雕刻台`runestone_engraved_table`」 | 显示核心状态行，而非只有方块名 |
+| Jade | 准星对准「符文反应堆」`rune_reactor` | 显示拥有者 / 结构完整度行，而非只有方块名 |
+| Jade | 对准「符文雕刻台」，**先右键装入一个符文核心** | 显示「当前核心: xxx」；空台按移植端设计**不显示**（见 7.2-A-2） |
 | Patchouli | 打开 Goety「黑之书」→ 世界 / 传闻分类 | 出现霜原、绯红教堂等启示录新增条目 |
 | Patchouli | 黑之书 → 女巫酿造 → 催化剂 | 出现「反制法术」页（`BrewPatchouliPages` 注入成功） |
 | EpicFight | 穿全套天启护甲，第三人称走动 / 挥剑 | 披风随骨骼摆动、无僵直，即 `WearableItemLayerMixin` 已生效 |
@@ -456,11 +457,42 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - EpicFight `WearableItemLayer#renderLayer` 签名变动会触发 `@WrapMethod(require = 1)` 显式报错；因此"日志无注入错误"即可认为该 mixin 已 apply。
 - 四模组同开建议 ≥4G 内存；JEI 首次进世界加载较慢，截图前等 5 秒。
 
+#### 7.2-A-1 `halo_of_the_end` 装不进 head 槽 —— **移植漏项（数据）**
+
+- **原作证据**：Fix jar `data/curios/tags/items/head.json` 为
+  `{"replace": false, "values": ["goety_revelation:halo_of_the_end", "goety_revelation:apollyon_hat"]}`；
+  主线 jar 同名文件为 `[ascension_halo, broken_halo, apollyon_hat]`。两者 `replace:false` 合并后共 4 项，**原作确实包含 `halo_of_the_end`**。
+- **移植端现状**：`data/curios/tags/item/head.json` = `[ascension_halo, broken_halo, apollyon_hat]`，缺 `halo_of_the_end`。head 槽校验器是 `curios:tag`，因此该物品入槽被拒。
+- **后果链**：`ATAHelper.hasOdamane()` = `CuriosFinder.hasCurio(entity, stack -> stack.getItem() instanceof OdamaneHaloItem)`，只查**已装备**饰品 → 恒 false → JEI 第二态、"时间停滞"、`OdamaneEvents` 全部能力、`BowOfRevelation`/`DeathPerformance`/`ApollyonEvents` 中的 odamane 分支均不可达。
+- **最小改动（纯数据，0 行代码）**：`src/main/resources/data/curios/tags/item/head.json` 的 `values` 增加 `"goety_revelation:halo_of_the_end"`。
+- **补齐后即可通**：`OdamaneHaloItem implements ICurioItem` 且 `SLOT = "head"`，入槽仅受标签校验；`hasOdamane` 遍历已装备饰品即可命中，无需改代码。
+- **同处一并发现的标签错位**（同为数据，建议同一轮改完）：
+
+| 槽 | 原作（Fix `data/curios/tags/items/*.json`） | 移植端 `data/curios/tags/item/*.json` |
+|---|---|---|
+| head | `halo_of_the_end`, `apollyon_hat`（+ 主线 3 项） | 缺 `halo_of_the_end` |
+| back | `dimensional_will` | **文件不存在** |
+| hands | `the_needle` | **文件不存在** |
+| necklace | `eternal_watch` | **文件不存在** |
+| charm | `gold_feather`, `amulet_of_slime`, `soul_of_obsidian`, `ice_charm` | 上述 4 项 **+ 多出** `dimensional_will`, `eternal_watch`, `the_needle` |
+
+  即 3 件饰品被并入 charm，`back`/`hands`/`necklace` 三槽对启示录饰品不可用。1.21 目录为 `tags/item/`（单数），内容照抄原作的复数目录即可。
+
+#### 7.2-A-2 `runestone_engraved_table` 无 Jade 行 —— **空台属设计内差异，需装入核心复测**
+
+- **归属**：Revelation 方块（`RunestoneEngravedTableBlock`，`CORE` 属性 0–4）。
+- **原作有 provider**：Fix `RunestoneCoreProvider`（UID `goety_revelation:runestone_id`）在 `JadePlugin.registerClient` 注册到 `RunestoneEngravedTableBlock`；`appendTooltip` **无条件**追加 `tooltip.goety_revelation.jade.core`（"当前核心: %s"），空台时物品名会取到 `Air`，即出现一行无意义提示。反应堆另有 `RuneReactorCoreProvider`（拥有者 / 结构完整度）。
+- **移植端注册面相同**：`GoetyRevelationJadePlugin` 把 `RunestoneCoreProvider` 注册到 `RunestoneEngravedTableBlock`，但 `appendTooltip` 在 `core <= 0` 时**主动 return**（源码注释："原作会显示 Air，属无意义提示"）。
+- **判定**：
+  - 若核验时台子是空的 → **不是缺陷**，是移植端有意收敛；清单验收条件写错，已改为"装入核心后"。
+  - 若装入核心后仍无行 → 才是缺陷，根因候选：`CORE` 状态未同步、`table.getCore(core)` 返回空、provider 未被 Jade 加载（但反应堆有行，说明插件整体已加载，可能性最低）。
+- **需补测一次**：`/give` 一个符文核心 → 右键装入 → 准星对准看 tooltip；截图 ④ 相应改为"带核心的雕刻台"。
+
 ### 7.3 建议顺序
 
 **第一档：影响验收（先决策 / 先跑通）**
 
-1. **[第一项]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 一次启动覆盖 4 项未验，是当前唯一影响「功能验收」的条目。验收：4 张面板截图 + 启动日志无 mixin 异常。
+1. **[第一项·已跑，部分通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 已跑（见 7.2-A、7.2-A-1、7.2-A-2）。待关闭：补 curios 标签（`halo_of_the_end` + `back`/`hands`/`necklace` 三个文件）→ 复验 JEI 第二态与时间停滞；雕刻台装入核心后复测 Jade 行。
 2. **[与 1 同轮并行]** 6 张物品图标替换（零代码、纯资源，不阻塞 1）。验收：文件哈希 + 背包截图。
 3. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
 4. ~~天启护甲层 A / B / C 决策~~ → **已决策「A 不动」，不再是前置项**（见 7.5）。
