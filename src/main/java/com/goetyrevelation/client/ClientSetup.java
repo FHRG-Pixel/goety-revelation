@@ -308,12 +308,11 @@ public final class ClientSetup {
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_CHESTPLATE,
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_LEGGINGS,
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_BOOTS);
-        // 幽魂暗法师护甲：仅头盔换成自定义 64×64 帽子模型，其余槽位返回 null 走原版分层贴图
+        // 幽魂暗法师护甲：只给头盔注册扩展（自定义 64×64 帽子模型）。
+        // 胸/腿/靴不注册：它们的 64×32 贴图由 ArmorMaterial.Layer 直接解析，不依赖 extension，
+        // 这样非 HEAD 槽根本不会进入我们的 getHumanoidArmorModel。
         event.registerItem(com.goetyrevelation.client.model.armor.SpectreDarkmageArmorClient.INSTANCE,
-                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_HELMET,
-                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_CHESTPLATE,
-                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_LEGGINGS,
-                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_BOOTS);
+                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_HELMET);
     }
 
     /** 资源重载后丢弃已烘焙的自定义护甲模型。 */
