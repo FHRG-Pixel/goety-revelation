@@ -51,7 +51,7 @@
 - 32 个 `sounds/*.ogg` + `sounds.json`：原作主线只有 3 个 BOSS 主题曲；其余 32 个中 6 个来自 Fix 同名文件（`apollyon_new_nether_theme`、`ice_hermit_beam/post/theme`、`star_arrow_cast/explode`），另 26 个在两个原作 jar 中都找不到同路径 ogg，来源待确认
 - 32 个 `shaders/*`：Fix 的 `shaders/core` 着色器被合并进来，另有移植端自建的 post/program 链
 - 87 个贴图：其中 **49 个与 Fix 同路径合并**（hellfire 32 张、ice_hermit 4 张、rune 系列之外的 Fix UI 图标、halo_the_end、environment/rain 等），**38 个无原作对应**
-- 38 个"无原作对应"贴图中：**13 个**是 1.21.1 适配产物（6 个 `*_armor_layer_1/2` 穿戴层拆分 + 7 个粒子贴图），**4 个**是下界亚波伦自绘（`apollyon_nether*.png`），**1 个**是投掷枪贴图（`item/gungnir.png`，被 `GungnirSpearRenderer` 使用），**20 个**是物品/UI 新图（含 1 个 mcmeta），其中 **9 个文件未被任何模型或代码引用**（清单见 5.D）。
+- 38 个"无原作对应"贴图中：**13 个**是 1.21.1 适配产物（6 个 `*_armor_layer_1/2` 穿戴层拆分 + 7 个粒子贴图），**4 个**是下界亚波伦贴图改名（`apollyon_nether*.png`，与 Fix `apollyon.png`/`apollyon2.png` 及其 `_glow` 逐字节一致），**1 个**是投掷枪贴图（`item/gungnir.png`，被 `GungnirSpearRenderer` 使用），**20 个**是物品/UI 新图（含 1 个 mcmeta），其中 **9 个文件未被任何模型或代码引用**（清单见 5.D）。
 
 ---
 
@@ -64,8 +64,10 @@
 | 相对路径 | 原作 SHA-256(16) / 字节 / 尺寸 | 移植端 SHA-256(16) / 字节 / 尺寸 | 像素差异 | 判定 |
 |---|---|---|---|---|
 | `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` | `47f22fe7f6954047` / 6835 / 256×256 | `7aba6e2360a818ba` / 2176 / **210×96** | 重叠区 43.2% | **不同（尺寸都变了）** |
-| `textures/entity/apollyon/apollyon_nether.png` | 无同名文件（Fix 的 `apollyon2.png`：`ab7a293ae62af1e1` / 4673 / 64×128） | `c786c732c2b4738a` / 64×128 | 对 Fix apollyon2：27.4% | **移植端自绘，与原作不同** |
-| `textures/entity/apollyon/apollyon_nether_glow.png` | Fix `apollyon2_glow.png`：`e3ea49832beada04` | `e3ea49832beada04` | 0% | 相同（仅改名） |
+| `textures/entity/apollyon/apollyon_nether.png` | Fix `apollyon.png`：`c786c732c2b4738a` / 4056 / 64×128 | `c786c732c2b4738a` / 4056 / 64×128 | 0% | **相同（仅改名；原作一阶段下界即 Fix `apollyon.png`）** |
+| `textures/entity/apollyon/apollyon_nether_second.png` | Fix `apollyon2.png`：`ab7a293ae62af1e1` / 4673 / 64×128 | `ab7a293ae62af1e1` / 4673 / 64×128 | 0% | **相同（仅改名；原作二阶段下界）** |
+| `textures/entity/apollyon/apollyon_nether_glow.png` | Fix `apollyon_glow.png`：`e3ea49832beada04` / 642 | `e3ea49832beada04` / 642 | 0% | 相同（仅改名） |
+| `textures/entity/apollyon/apollyon_nether_second_glow.png` | Fix `apollyon2_glow.png`：`e3ea49832beada04` / 642 | `e3ea49832beada04` / 642 | 0% | 相同（Fix 两份 glow 本就同字节） |
 | `textures/ui/boss_bar/apollyon/old/boss_bar.png` | `e423c7fd47482b55` / 1409 / 256×256 | 缺失 | — | **缺失**（原作 Fix 类有引用） |
 
 ### 2.2 普通实体 / 穿戴层
@@ -148,7 +150,7 @@
 | 亚波伦（发光层） | `textures/entity/apollyon/apollyon_glow.png` | 主线 | **相同** `757d10e046ba595b` | |
 | 亚波伦（二阶段） | `apollyon_second.png` / `apollyon_second_glow.png` | 主线 | **相同** | |
 | 亚波伦（manba 日） | `manba_apollyon*.png` ×4 | 主线 | **相同** | 8/14–8/24 生效 |
-| 亚波伦（下界版） | `apollyon_nether.png` / `apollyon_nether_second.png` | Fix（`apollyon2.png`） | **不同**（对 Fix 图 27.4% 像素差） | 发光层相同、本体不同 |
+| 亚波伦（下界版） | `apollyon_nether.png` / `apollyon_nether_second.png` | Fix（`apollyon.png` / `apollyon2.png`） | **相同**（仅改名，0% 差异） | 一阶段 = Fix `apollyon.png`，二阶段 = Fix `apollyon2.png`（见 6.3） |
 | 使徒灵光 | `textures/entity/apollyon/apostle_aura.png` | 主线 | **缺失（等价替代）** | 移植端改用 `goety:textures/entity/cultist/apostle_aura.png`，与原作类常量一致 |
 | 冰霜隐士（本体） | `textures/entity/ice_hermit/ice_hermit.png` | Fix | **相同** `3f399ee4fbceeac0` 128×128 | |
 | 冰霜隐士（光束） | `ice_hermit/beacon_beam.png` | Fix | **相同** | |
@@ -167,7 +169,7 @@
 | 末影守卫剑（手持） | `textures/item/combat/keeper_sword{,_layer,_gui}.png` | 主线/Fix | **相同** | 自建渲染器 `KeeperSwordItemRenderer` 使用同图 |
 | 末影人传送体 | `entity/teleport_entity/teleport_entity.png` | 主线 | **相同** | |
 
-**小结**：上表 22 个贴图组中，**18 组逐字节相同**（含已替换为原作的冰霜隐士血条）、1 组等价替代（`apostle_aura` 改走 `goety` 命名空间）、**1 组不同**（亚波伦下界本体）、**2 组缺失**（旧版亚波伦血条、`nameless_one`——后者已确认原作无引用）。
+**小结**：上表 22 个贴图组中，**19 组逐字节相同**（含已替换为原作的冰霜隐士血条、更正对照对象后的亚波伦下界本体）、1 组等价替代（`apostle_aura` 改走 `goety` 命名空间）、**0 组不同**、**2 组缺失**（旧版亚波伦血条、`nameless_one`——后者已确认原作无引用）。
 
 ---
 
@@ -223,7 +225,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 后期着色器 | 18 | `shaders/core/dissolve_2d_position_tex_color.{fsh,json,vsh}`（3）、`shaders/core/rendertype_hologram.json`（1）、`shaders/post/{hologram,odamane,te_color_convolve,the_end}.json`（4）、`shaders/program/{aberration_distortion,hologram,odamane,rewind,te_color_convolve}` 的 `.fsh`+`.json`（10） |
 | 粒子贴图 | 23 | `particle/rune0..rune10.png` + 对应 `_layer.png`（22）、`particle/white.png`（1） |
 | GUI 贴图 | 2 | `textures/gui/bow_barrage.png`、`bow_cooldown.png`（HUD 改 `fill` 绘制） |
-| 实体贴图 | 3 | `textures/entity/apollyon/apollyon2{,_glow}.png`（下界本体，移植端自绘替换）、`textures/entity/player/uom_halo.png` |
+| 实体贴图 | 3 | `textures/entity/apollyon/apollyon2{,_glow}.png`（下界二阶段；移植端改名为 `apollyon_nether_second{,_glow}.png`，逐字节一致）、`textures/entity/player/uom_halo.png` |
 | 音效 | 2 | `sounds/quietus_beam.ogg`、`sounds/ender_keeper/back.ogg`（详见 2.5） |
 | 动画 | 1 | `player_animation/model.animation.json`（playerAnimator 玩家动画） |
 | 内置资源包 | 2 | `gr_art_style_textures.zip`、`gr_old_textures.zip` |
@@ -249,7 +251,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 2. `textures/models/armor/apocalyptium_armor_layer_1/2.png` — **64×64 → 64×32** 且有 41%/14% 像素差，直接影响天启护甲穿戴外观
 3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差（及 `spider_darkmage_armor_layer_1` 的 35.6% 差）→ **幽魂暗法师两张已替换为原作并通过实机验收，见 6.1**
 4. 6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）
-5. `textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）
+5. ~~`textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）~~ → **非差异：原记录对照对象错位。一阶段对应 Fix `apollyon.png`、二阶段对应 Fix `apollyon2.png`，两张均逐字节一致（见 6.3）**
 6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
 7. `textures/item/quietus_star.png.mcmeta` — `frames` 从 6 帧被改为 1 帧
 8. `shaders/core/cosmic.*` — 与 Fix/原作的星空调制实现不同（体量 7810 B → 4385 B）
@@ -278,7 +280,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 1. ~~**冰霜隐士血条**（唯一"尺寸都不一样"的 BOSS 资源）+ 同步核对 `IceHermitHud` UV~~ → **已完成，实机通过（见 6.0）**。
 2. **天启护甲 / 幽魂暗法师护甲穿戴层**（尺寸 64×64→64×32 是结构性差异，需先确认 1.21.1 人体 UV 是否需要重排，再决定"照抄原作"还是"按 1.21.1 重制"）。幽魂暗法师部分已完成并通过实机验收（见 6.1），天启部分仍未处理。
 3. **6 张重绘物品图标**（纯贴图替换，零代码风险，收益最直观）。
-4. **亚波伦下界本体**（确认 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 的预期美术：原作 Fix 的 `apollyon2.png` 还是移植端自绘）。
+4. ~~**亚波伦下界本体**（确认 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 的预期美术：原作 Fix 的 `apollyon2.png` 还是移植端自绘）~~ → **已核实为无差异（见 6.3），无需改动**。
 5. **UI 三图 noise/fade/lichen**（会改变所有后期效果观感，建议放在着色器验证同一轮）。
 6. **mcmeta 与小件**（`quietus_star` 帧、`curios_storage_crystal` 换行）。
 7. **可选补齐**：旧版亚波伦血条、`bow_barrage/bow_cooldown`、rune/white 粒子、创造标签图标；以及评估是否移植 Fix 的两个内置资源包机制。
@@ -349,6 +351,36 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - **结论**：**原作实机对照一致，无需修改。**「窄柱 / 条纹 / 左右腿合并」= 绑带式画稿 + 左右腿共用 UV 镜像，原作同样如此；物品图标是独立的 16×16 精灵图，本就不由穿戴层贴图派生。
 - **残留不确定**：`getArmorTexture` 返回 null 时 1.21.1 的回退路径未能静态确认（实机已证明胸/腿/靴能正常取到分层贴图，故不影响结论）；若后续想彻底消除歧义，可把非 HEAD 的返回值由 null 改为显式的 `layer.getTexture(innerModel)`（零视觉风险，未实施）。
 - **关联**：第 5 节 B.3 的暗法师两张层贴图已按原作替换（见 6.1），本条不影响已通过的头盔项。
+
+### 6.3 亚波伦下界本体（核实结论：无差异，原审计记录对照对象错位）
+
+- **对象**：Fix 内置的下界形态亚波伦本体贴图（配置 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 开启且实体 `isInNether()` 时生效），一阶段与二阶段各一张，另有对应发光层。
+- **原作映射**（`revelationfix` 4.9 反编译 `ApostleRendererMixin`）：
+
+  `<clinit>` 字段赋值（字节码逐条，非推断）：
+
+  | 字段 | 常量 |
+  |---|---|
+  | `APOLLYON_TEXTURE` | `goety_revelation:textures/entity/apollyon/apollyon.png` |
+  | `APOLLYON_TEXTURE_2` | `goety_revelation:textures/entity/apollyon/apollyon_second.png` |
+  | `APOLLYON_NETHER_TEXTURE` | **`revelationfix:textures/entity/apollyon/apollyon.png`** |
+  | `APOLLYON_NETHER_TEXTURE_2` | **`revelationfix:textures/entity/apollyon/apollyon2.png`** |
+  | `MANBA_TEXTURE` / `_2` | `goety_revelation:.../manba_apollyon{,_second}.png` |
+
+  `getTextureLocation0`（101 字节）分支顺序：manba 日 → `isInNether() && enableNewNetherApollyonTexture` → 否则主世界；每条分支内 `isSecondPhase()` 决定用 `_2` 还是基础版。
+- **文件级比对**（`cmp` + SHA-256，全部逐字节一致）：
+
+  | 移植端 | 原作对应 | 字节 | 结果 |
+  |---|---|---:|---|
+  | `apollyon_nether.png` | Fix `apollyon.png` | 4056 | **完全一致** |
+  | `apollyon_nether_second.png` | Fix `apollyon2.png` | 4673 | **完全一致** |
+  | `apollyon_nether_glow.png` | Fix `apollyon_glow.png` | 642 | 完全一致 |
+  | `apollyon_nether_second_glow.png` | Fix `apollyon2_glow.png` | 642 | 完全一致（Fix 两份 glow 本就同字节） |
+
+- **代码级比对**：移植端 `ApostleTextures.base/glow` 的判定顺序与上式一一对应（manba → 下界且开关开 → 主世界；二阶段取 `_second`），`ApostleRendererMixin` 在 `HEAD` 处把 `getTextureLocation` 结果替换为该值，与 Fix 一致。两侧均无自定义模型/几何，共用 Goety 的 `CultistModel`，render type 未改动。
+- **原记录错因**：初版审计把移植端 `apollyon_nether.png` 直接对到 Fix `apollyon2.png`（二阶段图），漏看 `APOLLYON_NETHER_TEXTURE` 指向 `apollyon.png`，由此得出"移植端自绘、27.4% 差异"。实际上移植端两张都是原样改名，**0% 差异**。
+- **结论**：**资产缺失 / 内容不一致 / 渲染代码差异 三类均不成立，无需改动。** 实机在下界看到的配色、发光层应与原作相同（未做下界实机对照，见下）。
+- **明确未验**：未在 1.20.1 与 1.21.1 实机各拍一张下界亚波伦做并排；配置 `enable_new_nether_apollyon_texture` 移植端默认 `true`（已核），原作侧默认值未核；`isInNether()` 在两个版本的判定实现是否等价未核（若不等价，会表现为"该换图却没换"，与贴图本身无关）。
 
 ---
 
