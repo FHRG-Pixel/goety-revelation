@@ -12,14 +12,14 @@
 | --- | --- |
 | `mc-capture.ps1` | 主脚本：定位游戏窗口、定时截图、哈希去重、收尾复制日志并写 `session.txt` |
 | `run-capture.cmd` | **正常入口**，双击运行；带默认参数调用 ps1，输出全部写进 `run.log`，结束暂停 |
-| `run-capture-2.cmd` | **第二个测试实例入口**（`启动 测试.bat` 启动的那个实例），双击运行；首次使用需先填 2 个占位符，见"用法四" |
+| `run-capture-2.cmd` | **第二个测试实例入口**（`启动 测试.bat` → `C:\Users\1\Desktop\.minecraft\versions\测试`），双击运行；参数已按该 bat 填好，见"用法四" |
 | `diagnose.cmd` | **排错入口**，双击运行；环境与解析检查写入 `diagnose.log`，结束暂停 |
 | `diagnose.ps1` | `diagnose.cmd` 调用的诊断脚本（不单独双击） |
 | `README.md` | 本说明 |
 
 这几个文件放在同一个文件夹里，整个文件夹可以随便挪动（路径含空格、中文、括号都没问题）。`run-capture-2.cmd` 是可选入口，不录第二个实例可以不放。
 
-> 2026-12-19 修订：`run-capture.cmd` 修好了参数转发（此前命令行参数会被静默丢弃，只能用写死的默认值）；新增 `run-capture-2.cmd` 作为第二个测试实例的独立入口。
+> 2026-12-19 修订：`run-capture.cmd` 修好了参数转发（此前命令行参数会被静默丢弃，只能用写死的默认值）；新增 `run-capture-2.cmd` 作为第二个测试实例的独立入口，并已按 `启动 测试.bat` 填好 `GAMEDIR2` / `TITLE2`。
 
 ## 先看这里：窗口一闪就退怎么办
 
@@ -151,37 +151,37 @@ run-capture.cmd -TitleMatch "Revelation"  -DurationMin 15
 
 ### 用法四：第二个测试实例（`run-capture-2.cmd`）
 
-`run-capture-2.cmd` 是给「启动 测试.bat」那个实例准备的独立入口，双击即可，不用每次敲参数。它比 `run-capture.cmd` 多传两个参数：`-GameDir` 指向第二个实例目录、`-TitleMatch` 指向该实例的窗口标题。
+`run-capture-2.cmd` 是「启动 测试.bat」那个实例的独立入口，双击即用，参数已经填好、不需要再改：
 
-**首次使用前必须改文件顶部的两行占位符**（没填时双击会直接报 `NOT configured yet` 并以退出码 5 结束，不会跑到一半才失败）：
+```bat
+set "GAMEDIR2=C:\Users\1\Desktop\.minecraft\versions\测试"
+set "TITLE2=Minecraft"
+```
 
-| 占位符 | 填什么 | 从哪读 |
+**取值依据**（全部来自 `启动 测试.bat`，13,787 字节、PCL2 导出、首行 `chcp 65001`）：
+
+| 值 | 来源 | 原文 |
 | --- | --- | --- |
-| `GAMEDIR2` | 第二个实例目录，形如 `D:\...\1.21.1-NeoForge_21.1.265-x` | 「启动 测试.bat」里 `--gameDir` 后面的路径；同一行 `-Djava.library.path`、`natives` 也指向它，可互相印证 |
-| `TITLE2` | 该实例窗口标题里独有的片段 | 启动后看窗口标题；两个实例标题都是 `Minecraft 1.21.1` 时填 `Minecraft`，并且**不要同时开两个实例**，只能先后各录一次 |
+| `GAMEDIR2` | 第 5 行 `cd /D` 与第 8 行 `--gameDir` **两处完全一致** | `cd /D "C:\Users\1\Desktop\.minecraft\versions\测试\"`；`--gameDir C:\Users\1\Desktop\.minecraft\versions\测试` |
+| 交叉印证 | 第 8 行 4 处 natives 路径指向同一目录 | `-Djava.library.path=…\测试\测试-natives`、`-Djna.tmpdir=…`、`-Dorg.lwjgl.system.SharedLibraryExtractPath=…`、`-Dio.netty.native.workdir=…` |
+| `TITLE2` | 该 bat 没给游戏窗口设标题，只能取 Minecraft 默认 | 见下方"标题不唯一"说明 |
 
-读取 `--gameDir` 不建议手抄，直接过滤那一行：
+**为什么 `TITLE2` 不是唯一片段**：bat 第 3 行 `title 启动 - 测试` 是 **cmd 控制台**的标题，不是 Minecraft 窗口标题；控制台窗口属于 cmd/conhost，拿它当关键字要么匹配不到、要么截到控制台。Minecraft 窗口标题由游戏自己设为 `Minecraft 1.21.1`，与第一个实例一模一样。因此：
 
-```bat
-cd /d "D:\新建文件夹 (2)"
-findstr /i "gameDir" "启动 测试.bat"
-```
+- `TITLE2` 只能填 `Minecraft`；
+- 脚本按「可见且面积最大」挑 java 窗口，而**第一个实例 1280×720、这个测试实例只有 854×480**，两个同时开时会挑到第一个实例；
+- 结论：用本入口录制前，**先把第一个客户端最小化或关掉**。若要真正同时录两个，需要给 `mc-capture.ps1` 增加"按进程命令行里是否含该 gameDir 过滤"的能力，这个改动等你确认后再做。
 
-改完先自检，确认能抓到那个窗口再正式录：
+**本机验收步骤（约 1 分钟）**
 
-```bat
-run-capture-2.cmd -SelfTest
-```
+1. 用 `启动 测试.bat` 启动测试实例，进入存档、摆好画面；
+2. 执行 `run-capture-2.cmd -SelfTest`（双击无参数会直接开始 30 分钟录制，验环境请带参数）；
+3. 自检会打印匹配到的标题/进程/PID，并在 `captures\时间戳\` 留一张 `selftest.png`；到任务管理器核对：该 PID 应是测试实例的 `java.exe`（这个 bat 用的是 `java.exe`，脚本对 java/javaw 都认），`selftest.png` 应是游戏画面而不是控制台或桌面；
+4. 确认无误后直接双击 `run-capture-2.cmd` 正式录。本次日志写 `run-capture-2.log`，与 `run.log` 互不覆盖；收尾会从这个 gameDir 回收 `latest.log` / `debug.log`。
 
-自检会打印匹配到的窗口标题 / 进程 / PID，并在 `captures\时间戳\` 下留一张 `selftest.png`；标题与 PID 要能对应到「启动 测试.bat」起的那个进程，才算录对了"服务2"。本次日志写 `run-capture-2.log`，与 `run-capture.cmd` 的 `run.log` 分开，互不覆盖。
-
-命令行参数同样优先于文件里的默认值，例如临时缩短时长：
-
-```bat
-run-capture-2.cmd -DurationMin 5
-```
-
-> 只有 `GAMEDIR2` / `TITLE2` 需要你填；`INTERVAL2` / `DURATION2` 是这个入口自带的默认间隔与时长（5 秒 / 30 分钟），想固定改也在这里改。
+> 编码：`run-capture-2.cmd` 以 **ANSI/GBK** 保存（gameDir 含中文"测试"），因为 cmd 按系统 ANSI 代码页解析 .bat。若你的 Windows 开了「Beta: UTF-8」选项，需把它另存为 UTF-8；编码不匹配时启动会打印 `[WARN] GAMEDIR2 not found`，截图仍可用，只是不回收日志，可用 `-GameDir "…"` 在命令行兜底。
+>
+> 另两点观察：① 该实例是 **NeoForge 21.1.268**，工程目标/构建是 21.1.265，对比行为时注意版本差；② bat 第 8 行的 `--clientId ${clientid}`、`--xuid ${auth_xuid}` 是 PCL 导出未替换的占位符（原样传给 Java），单人游戏不受影响，联机/正版校验需留意。
 
 ## 参数
 
@@ -261,9 +261,12 @@ run-capture-2.cmd -DurationMin 5
 **图片太多**
 减小 `-DurationMin`，或把 `-IntervalSec` 调大。
 
-**`run-capture-2.cmd` 报 `NOT configured yet`**
-它还没配置好：文件顶部 `set "GAMEDIR2=..."`、`set "TITLE2=..."` 仍是占位符。按"用法四"填好再运行，填完先用 `run-capture-2.cmd -SelfTest` 验证窗口能被找到。
+**`run-capture-2.cmd` 录到的是第一个客户端 / 控制台**
+标题不唯一：两个实例都叫 `Minecraft 1.21.1`，测试实例窗口只有 854×480，脚本按「面积最大的可见 java 窗口」选，会挑到 1280×720 的第一个实例。录之前把第一个客户端最小化或关掉。`title 启动 - 测试` 是控制台标题，不能当 `-TitleMatch` 用。
+
+**`run-capture-2.cmd` 打印 `[WARN] GAMEDIR2 not found`**
+两种可能：实例目录确实不在那个路径（用 `启动 测试.bat` 里的 `--gameDir` 核对），或本文件编码与系统 ANSI 代码页不符（路径里的"测试"显示成乱码）。截图不受影响，只是收尾不回收日志；可临时用 `run-capture-2.cmd -GameDir "…"` 指定。
 
 ---
 
-脚本版本：`mc-capture.ps1` 1.0.1（本次未改动，内嵌 C# 仅使用 C# 5 语法，供 Windows PowerShell 5.1 编译）；`run-capture.cmd` 1.0.2（2026-12-19 修复参数转发）；`run-capture-2.cmd` 1.0.0（2026-12-19 新增，第二个测试实例入口，含 2 个待填占位符）。
+脚本版本：`mc-capture.ps1` 1.0.1（本次未改动，内嵌 C# 仅使用 C# 5 语法，供 Windows PowerShell 5.1 编译）；`run-capture.cmd` 1.0.2（2026-12-19 修复参数转发）；`run-capture-2.cmd` 1.0.1（2026-12-19 新增，已按 `启动 测试.bat` 填好 `GAMEDIR2`/`TITLE2`，GBK 保存）。

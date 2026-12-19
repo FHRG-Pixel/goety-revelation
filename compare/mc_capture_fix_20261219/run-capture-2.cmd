@@ -2,33 +2,35 @@
 setlocal enableextensions
 rem ============================================================
 rem  Goety: Revelation - SECOND test instance capture (double-click)
-rem  The instance is started by the second launcher bat in this
-rem  folder (the Chinese-named one, "start + test"; see README.md
-rem  section "Usage 4"). All output goes to run-capture-2.log.
+rem  Instance is started by "Æô¶¯ ²âÊÔ.bat" (PCL2 export, this folder).
+rem  All output goes to run-capture-2.log.
 rem
-rem  #####  FILL IN THE TWO PLACEHOLDERS BELOW FIRST  #####
+rem  Values below were read from that bat on 2026-12-19:
+rem    line 5   cd /D "C:\Users\1\Desktop\.minecraft\versions\²âÊÔ\"
+rem    line 8   --gameDir C:\Users\1\Desktop\.minecraft\versions\²âÊÔ
+rem             -Djava.library.path=C:\Users\1\Desktop\.minecraft\versions\²âÊÔ\²âÊÔ-natives
+rem             -Djna.tmpdir=  -Dorg.lwjgl.system.SharedLibraryExtractPath=
+rem             -Dio.netty.native.workdir=   (all four point to the same folder)
+rem             --username wrqe  --version ²âÊÔ  --width 854 --height 480
+rem             --fml.neoForgeVersion 21.1.268
 rem
-rem  1) GAMEDIR2 = the path that follows  --gameDir  inside that
-rem     launcher bat. The same folder is used for
-rem     -Djava.library.path / natives, so copy it verbatim.
-rem     How to read it: open the bat with Notepad, or run
-rem         findstr /i "gameDir" *.bat
-rem     and look for the line of the SECOND launcher.
-rem
-rem  2) TITLE2   = a piece of that instance's window title that is
-rem     UNIQUE to it, so the script follows the right client.
-rem     Both NeoForge clients normally show "Minecraft 1.21.1".
-rem     If the two titles are identical, you cannot capture both
-rem     at once - put TITLE2=Minecraft, keep only the test
-rem     instance open, and run this entry point on its own.
-rem
-rem  Nothing else has to be edited. Arguments typed on the command
-rem  line win over the values below, e.g.
-rem      run-capture-2.cmd -SelfTest
-rem      run-capture-2.cmd -GameDir "D:\mc\second" -DurationMin 5
-rem ############################################################
-set "GAMEDIR2=__FILL_ME_GAMEDIR_FROM_SECOND_LAUNCHER_BAT__"
-set "TITLE2=__FILL_ME_TITLE_FROM_SECOND_LAUNCHER_BAT__"
+rem  NOTE 1 - window title: that bat does not set a title for the game
+rem  window; "title Æô¶¯ - ²âÊÔ" (line 3) is only the cmd console title
+rem  and must NOT be used here (the console belongs to cmd/conhost, not
+rem  to the java window that shows the game). Both clients therefore
+rem  show "Minecraft 1.21.1", so TITLE2 stays Minecraft and the script
+rem  follows the LARGEST visible java window: 854x480 here vs 1280x720
+rem  for the first client - minimise or close the other client while
+rem  recording with this entry point.
+rem  NOTE 2 - this instance runs NeoForge 21.1.268, the project target is
+rem  21.1.265; keep that in mind when comparing behaviour.
+rem  NOTE 3 - this file is stored as ANSI/GBK on purpose, because the
+rem  gameDir contains Chinese characters and cmd parses .bat in the
+rem  machine's ANSI code page. Re-save as UTF-8 only if your Windows uses
+rem  the "Beta: UTF-8" option.
+rem ============================================================
+set "GAMEDIR2=C:\Users\1\Desktop\.minecraft\versions\²âÊÔ"
+set "TITLE2=Minecraft"
 rem ---- fixed defaults for this entry point (edit if you like) ----
 set "INTERVAL2=5"
 set "DURATION2=30"
@@ -43,8 +45,15 @@ set "PSEXE=powershell.exe"
 set "ARGS=%*"
 pushd "%~dp0"
 
-if "%GAMEDIR2%"=="__FILL_ME_GAMEDIR_FROM_SECOND_LAUNCHER_BAT__" goto :err_placeholder
-if "%TITLE2%"=="__FILL_ME_TITLE_FROM_SECOND_LAUNCHER_BAT__" goto :err_placeholder
+if exist "%GAMEDIR2%\" goto :gamedir_ok
+echo [WARN] GAMEDIR2 not found: "%GAMEDIR2%"
+echo        - if the path above looks garbled, this file's ANSI encoding does
+echo          not match this machine; re-save it as ANSI, or pass -GameDir
+echo          on the command line instead.
+echo        - capture still works; only the latest.log/debug.log copy at the
+echo          end of the session will be skipped.
+echo.
+:gamedir_ok
 
 call :run_main > "%RUNLOG%" 2>&1
 set "RC=%ERRORLEVEL%"
@@ -95,17 +104,3 @@ echo [ERROR] mc-capture.ps1 not found:
 echo         "%PS1%"
 echo Keep run-capture-2.cmd and mc-capture.ps1 in the same folder.
 exit /b 2
-
-:err_placeholder
-echo.
-echo [ERROR] run-capture-2.cmd is NOT configured yet.
-echo.
-echo Edit this file and fill in the two placeholder lines near the top:
-echo   set "GAMEDIR2=..."   ^<- value after --gameDir in the second launcher bat
-echo   set "TITLE2=..."     ^<- text unique to that instance's window title
-echo.
-echo Run "run-capture-2.cmd -SelfTest" afterwards to verify the window
-echo is found before recording. Details: README.md, "Usage 4".
-echo.
-pause
-exit /b 5
