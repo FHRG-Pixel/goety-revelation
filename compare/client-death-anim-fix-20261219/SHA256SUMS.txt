@@ -1,0 +1,20 @@
+# client-death-anim-fix-20261219
+# 生成时间: 2026-12-19 (Asia/Shanghai)
+# 仓库: /workspace/goety-revelation-ihx4ovpo
+# 分支: trae/agent-05b7b9f340a5910e
+# 基线提交: a8a390dc2aa2209cc3c9a9faedf55b49317e6c50
+# 改动范围: 仅 DeathPerformance.isFinalKill() 及其 javadoc；未改 finish/掉落/复活/血条
+
+备份路径（改动前原始文件）:
+d234db7a94cbba3df69a1080b7ad9840014527fef71edd6d5700ce851c5efc4a  compare/client-death-anim-fix-20261219/DeathPerformance.java.bak
+
+改动后文件:
+818bfa619309a8f475d3aacc44926c3c5e6e2ec5ad87999410550fb177823393  src/main/java/com/goetyrevelation/death/DeathPerformance.java
+
+补丁（三处为同一份内容）:
+809da5c4c779fc262d543bd7a94cf24b36f886c6ae273dc415e9618e525f9c5c  /workspace/client-death-anim-fix.patch
+809da5c4c779fc262d543bd7a94cf24b36f886c6ae273dc415e9618e525f9c5c  compare/client-death-anim-fix-20261219/client-death-anim-fix.patch
+809da5c4c779fc262d543bd7a94cf24b36f886c6ae273dc415e9618e525f9c5c  /trae/shared/agv2_821346b5e68387c00ebbb0b587a62f312c980fbd/client-death-anim-fix/client-death-anim-fix.patch
+
+验证:
+- 在 /tmp/clean-verify-deathanim（git clone 的干净副本）上 `git apply --check` 通过，实际 apply 后文件 SHA-256 与改动后文件一致。
