@@ -413,7 +413,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
-| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 装齐 4 个模组启动，各打开一次对应 UI | 4 张面板截图 + 启动日志无 mixin 异常 |
+| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | 6 张截图 + stdout 关键字扫描（见 7.2-A） |
 | 12 | 32 个 ogg 的来源与听感 | 是 | 是 | 触发对应音效并对比听感 | 听感记录（无法用截图替代） |
 | 13 | Fix 的 post/program 后期链能否在 1.21.1 编译运行 | 是（需构建） | 否 | 构建 + 触发一次后期 | 启动日志 + 画面截图 |
 | 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
@@ -421,6 +421,40 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 16 | 末影守卫剑自建渲染器、龙光近似实现、自定义稀有度未迁移（物品名颜色） | 是 | 是 | 各拍 1 张对照 | 并排截图 |
 
 **本轮已静态关闭**：原作 `enableNewNetherApollyonTexture` 默认值 = **`true`**（`ClientConfig.<clinit>` 为 `ldc "enableNewNetherApollyonTexture"` + `iconst_1` + `define(String,Z)`），与移植端默认值一致；同处读到 `useOldApollyonBossbar` 默认 `false`。
+
+#### 7.2-A 四模组加载核验清单（#11 展开，一次启动跑完）
+
+**0. 环境**：1.21.1 + NeoForge 21.1.265、Goety 3.2.3、Curios、goety_revelation 0.1.0、JEI 19.70.0.464、Jade 15.10.6、Patchouli 1.21.1-93、EpicFight 21.17.3.1（Tetra 非必需）。
+
+**1. 启动与日志**（该实例 `latest.log` 不落盘，改用 stdout 重定向）
+
+- 启动方式：`.\runClient.bat *> run_stdout.txt`（或启动器"导出日志"），全程不要关窗口。
+- 必查关键字（**0 命中为通过**）：`Mixin apply failed`、`MixinApplyError`、`InvalidInjectionException`、`NoClassDefFoundError`、`ClassNotFoundException`、`Missing or unsupported mandatory dependencies`、`goetyrevelation.mixins.json`。
+- 同时确认：日志 Mod List 中出现 4 个模组及版本号；能进入主菜单。
+
+**2. 各模组操作与判据**
+
+| 模组 | 操作 | 通过标准 |
+|---|---|---|
+| JEI | 物品列表搜索 `@goety_revelation` | 出现启示录物品条目，列表非空 |
+| JEI | 搜 `apocalyptium_chestplate`（天启胸甲）→ 看配方 / 用途 | 显示合成配方页；"用途"可反查 |
+| JEI | 搜 `halo_of_the_end`（终末之环） | **未佩戴时应故意不显示**（`IJEIInvisibleRitualResult` 隐藏），佩戴后出现；两种状态都记录 |
+| Jade | 准星对准「符文反应堆」`rune_reactor`、「符文雕刻台`runestone_engraved_table`」 | 显示核心状态行，而非只有方块名 |
+| Patchouli | 打开 Goety「黑之书」→ 世界 / 传闻分类 | 出现霜原、绯红教堂等启示录新增条目 |
+| Patchouli | 黑之书 → 女巫酿造 → 催化剂 | 出现「反制法术」页（`BrewPatchouliPages` 注入成功） |
+| EpicFight | 穿全套天启护甲，第三人称走动 / 挥剑 | 披风随骨骼摆动、无僵直，即 `WearableItemLayerMixin` 已生效 |
+| EpicFight | 手持启示录武器挥砍 | **预期不会被识别为 EpicFight 武器类型**（移植端未注册任何 `WeaponCapability`），动作走默认——**不作为失败判据** |
+
+**3. 截图清单（6 张）**：① Mods 列表含 4 个模组版本号；② JEI `@goety_revelation` 搜索结果；③ JEI 天启胸甲配方页；④ Jade 对准符文反应堆；⑤ Patchouli 黑之书新增条目 + 催化剂页；⑥ EpicFight 天启披风第三人称。
+
+**4. 通过标准**：关键字 0 命中 + 上表 8 项全部符合预期 + 6 张截图齐全。
+
+**5. 已知风险**
+
+- `neoforge.mods.toml` 只声明了 `tetra`、`jei` 两个 optional 依赖，**`patchouli` / `epicfight` 未声明** → 加载顺序不保证；三者 mixin 由 `GoetyRevelationMixinPlugin` 按 modid 运行期门控，未装时整包跳过（属预期，不报错，也不会出现 `Mixin apply failed`）。
+- Patchouli 注入依赖 Goety `goety:witches_brew` 内 `entries/brewing/catalysts.json` 路径；Goety 若改名，注入会**静默跳过**（书页数仍 118），只能以"催化剂页是否出现"判定，不能只看无报错。
+- EpicFight `WearableItemLayer#renderLayer` 签名变动会触发 `@WrapMethod(require = 1)` 显式报错；因此"日志无注入错误"即可认为该 mixin 已 apply。
+- 四模组同开建议 ≥4G 内存；JEI 首次进世界加载较慢，截图前等 5 秒。
 
 ### 7.3 建议顺序
 
