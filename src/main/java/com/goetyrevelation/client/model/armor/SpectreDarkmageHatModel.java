@@ -19,14 +19,18 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 
 /**
- * 幽魂暗法师头盔的自定义模型（64×64 UV）。
+ * 幽魂暗法师头盔的自定义模型。
  * <p>
  * 逐条移植自原作 RevelationFix 的 {@code SpectreDarkmageHatModel}：
  * 原作的 {@code SpectreDarkmageArmor#getArmorTexture} 只在 {@code HEAD} 槽返回
- * {@code textures/models/armor/spectre_darkmage_hat.png}（64×64），
+ * {@code textures/models/armor/spectre_darkmage_hat.png}（文件 64×64），
  * 并通过 {@code IClientItemExtensions#getHumanoidArmorModel} 在头部槽换上本模型；
  * 64×32 的 {@code spectre_darkmage_armor_layer_1/2.png} 头部区域本来就是透明的，
  * 只有躯干/腿/靴由原版分层贴图负责。
+ * <p>
+ * <b>UV 空间是 100×100</b>（原作 {@code LayerDefinition.create(mesh, 100, 100)}，字节码为
+ * {@code bipush 100, bipush 100}），贴图文件只有 64×64，等于按 64% 缩放采样；若误按 64×64
+ * 声明，帽檐 {@code texOffs(0,64)} 的 v 会等于 1.0 落到贴图外而整块透明。
  * <p>
  * 部件层级（与原作一致）：
  * <pre>
@@ -95,7 +99,7 @@ public class SpectreDarkmageHatModel extends HumanoidModel<LivingEntity> {
                         .addBox(-2.4662F, -16.1457F, -4.3375F, 1.0F, 2.0F, 1.0F,
                                 new CubeDeformation(0.25F)),
                 PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -0.2094F, 0.0F, 0.1047F));
-        return LayerDefinition.create(mesh, 64, 64);
+        return LayerDefinition.create(mesh, 100, 100);
     }
 
     /**
