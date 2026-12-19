@@ -79,7 +79,7 @@
 | `textures/models/armor/spider_armor_layer_1/2.png` | 新增；与原作 `spider_armor_layer.png` 逐像素一致 | 0% | 等价（1.21.1 分层适配） |
 | `textures/models/armor/spider_darkmage_armor_layer_1/2.png` | 新增；`_1` 与原件 35.6% 差异 | 35.6% / — | 需确认 |
 | `textures/item/armor/spectre_darkmage_helmet.png` | 原作 `spectre_darkmage_hat.png`：`843a0b0f9d98e6a3` → 同名哈希相同 | 0% | 等价（改名） |
-| `textures/models/armor/spectre_darkmage_hat.png` | `8595…` 无对应（原名 64×64 穿戴层） | — | 缺失（见 3 说明） |
+| `textures/models/armor/spectre_darkmage_hat.png` | 原作 64×64 帽子贴图，审计时缺失 | 已补齐并逐字节一致 | **已通过（见 6.1）** |
 | `textures/entity/nameless_one/*.png` | 2 个文件仅原作有 | — | 缺失；**原作 1017 个 class 中未发现引用该路径**，判定死资源 |
 
 ### 2.3 物品
@@ -247,7 +247,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
 1. `textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — **原作 256×256，移植端 210×96**，尺寸不同意味着 `IceHermitHud` 的 UV 计算与原作不同，替换后需同步改 UV 常量
 2. `textures/models/armor/apocalyptium_armor_layer_1/2.png` — **64×64 → 64×32** 且有 41%/14% 像素差，直接影响天启护甲穿戴外观
-3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差（及 `spider_darkmage_armor_layer_1` 的 35.6% 差）
+3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差（及 `spider_darkmage_armor_layer_1` 的 35.6% 差）→ **幽魂暗法师两张已替换为原作并通过实机验收，见 6.1**
 4. 6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）
 5. `textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）
 6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
@@ -276,13 +276,47 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 ### 建议修复顺序
 
 1. **冰霜隐士血条**（唯一"尺寸都不一样"的 BOSS 资源）+ 同步核对 `IceHermitHud` UV → 一次改完，实机看血条比例。
-2. **天启护甲 / 幽魂暗法师护甲穿戴层**（尺寸 64×64→64×32 是结构性差异，需先确认 1.21.1 人体 UV 是否需要重排，再决定"照抄原作"还是"按 1.21.1 重制"）。
+2. **天启护甲 / 幽魂暗法师护甲穿戴层**（尺寸 64×64→64×32 是结构性差异，需先确认 1.21.1 人体 UV 是否需要重排，再决定"照抄原作"还是"按 1.21.1 重制"）。幽魂暗法师部分已完成并通过实机验收（见 6.1），天启部分仍未处理。
 3. **6 张重绘物品图标**（纯贴图替换，零代码风险，收益最直观）。
 4. **亚波伦下界本体**（确认 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 的预期美术：原作 Fix 的 `apollyon2.png` 还是移植端自绘）。
 5. **UI 三图 noise/fade/lichen**（会改变所有后期效果观感，建议放在着色器验证同一轮）。
 6. **mcmeta 与小件**（`quietus_star` 帧、`curios_storage_crystal` 换行）。
 7. **可选补齐**：旧版亚波伦血条、`bow_barrage/bow_cooldown`、rune/white 粒子、创造标签图标；以及评估是否移植 Fix 的两个内置资源包机制。
 8. 每完成一项：替换前后各截一张实机图（背包图标 + 实体/护甲 + HUD），报告中记录"实际观测现象"，再进入下一项。
+
+---
+
+## 6. 实机验收状态
+
+### 6.1 幽魂暗法师帽子（已通过）
+
+**结论：通过。** 该项从"必须补"移出，转入已验收。
+
+证据：
+
+- 验收构建：v3 产物 **16,358,468 B / SHA-256 `9f479f94…d01923`**。
+- 三张贴图与 1.20.1 原作逐字节一致：
+  - `textures/models/armor/spectre_darkmage_armor_layer_1.png` — `85952565…15EFC9`
+  - `textures/models/armor/spectre_darkmage_armor_layer_2.png` — `4B993BCE…27D1C3`
+  - `textures/models/armor/spectre_darkmage_hat.png` — `7924AC9E…06931839`
+- 与 1.20.1 原作并排对照通过：
+  - **帽形**：宽檐、高帽冠、前倾、冠顶缺角一致；
+  - **颜色**：淡紫 `#C5B1D6`、深紫黑 `#342C44` 属原画的高光/暗部，不是 UV 串色（`top` 六个面的 UV 矩形逐一核对均为不透明原画；该贴图是独立 texture、不进图集，不存在邻居采样）；
+  - **僵尸比例**：檐宽约为头宽 2.2–2.4 倍，一致；
+  - 玩家与僵尸共有的 1 px 左偏为原作 `prepare` 中 `if (entity instanceof Player) offset -= 1` 的行为，非缺陷。
+- 实现要点（v3）：`SpectreDarkmageHatModel`（UV 空间 64×64，5 处 texOffs 按反编译订正）；`DarkmageArmorItem#getArmorTexture` 仅 HEAD 槽返回 hat 贴图；`ClientSetup` 只给头盔注册 `IClientItemExtensions`；`ModelPartAccessor` 等价替代 endinglib 的 `AccessorModelPart`。
+
+遗留（不影响本次通过）：
+
+1. **幼年实体缺 0.5 缩放**：`renderToBuffer` 直绘 `hat2`，未走 `HumanoidModel` 的幼年缩放分支。
+2. **村民 `LAYER_VILLAGER` 路径未验**：图层已注册，但引擎内暂无使用方（Goety 村民护甲路径未移植）。
+
+### 6.2 新增待办：腿/靴 64×32 layer 第三人称观感异常（未修）
+
+- **现象**（第三人称实机，2026-12-20）：`spectre_darkmage_armor_layer_1/2.png` 的腿部与靴子在第三人称下呈**横向条纹的窄柱**，**两条腿轮廓分不开**，与 `spectre_darkmage_leggings` 物品图标不符。
+- **状态**：本轮仅实机观察，**未改代码、未改贴图**。
+- **待判定**：对照 1.20.1 原作并排截图，区分是「贴图本身如此」还是「层 UV / 人体模型 UV 不匹配」；确认后再决定改贴图还是改渲染。
+- **关联**：第 5 节 B.3 的暗法师两张层贴图已按原作替换（见 6.1），本条为新发现的穿戴观感问题，不影响已通过的头盔项。
 
 ---
 
