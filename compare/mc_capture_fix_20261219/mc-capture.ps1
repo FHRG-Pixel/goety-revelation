@@ -4,6 +4,8 @@
     定时截取 Minecraft 客户端窗口画面，并在结束时收集 latest.log / debug.log。
 .DESCRIPTION
     窗口定位：枚举顶层窗口，筛选「进程名 javaw/java」且「标题包含 -TitleMatch」的窗口，不依赖固定 PID。
+    可选 -GameDirMatch：再按 java/javaw 进程命令行里是否含 -GameDir 路径过滤，用于两个实例同时开着时锁定其中一个
+    （需 Get-CimInstance 读取 Win32_Process.CommandLine；不指定该开关时行为与旧版完全一致）。
     截图方式：Win32 GetWindowRect 取窗口矩形，再用 System.Drawing 的 CopyFromScreen 拷贝屏幕区域，
               所以窗口必须可见；最小化或完全被遮挡时取不到游戏画面（会在 session.txt 中标注）。
     去重：对 PNG 字节做 MD5，与上一张完全相同则跳过，不重复落盘。
@@ -22,6 +24,9 @@
     可选。给了就先启动客户端：可直接给完整启动命令行，也可给一个 .txt/.bat 文件路径（文件内容为命令行）。
 .PARAMETER TitleMatch
     窗口标题需要包含的关键字，默认 Minecraft。
+.PARAMETER GameDirMatch
+    开关。指定后只保留「java/javaw 进程命令行里包含 -GameDir 路径」的窗口，
+    用于两个实例标题相同、需要锁定其中一个的场景。默认关闭（保持旧的「可见且面积最大」逻辑）。
 .PARAMETER SelfTest
     只做自检：打印 PowerShell/DPI/窗口枚举结果，截一张 selftest.png 后退出，不进入计时循环。
 .EXAMPLE
@@ -31,7 +36,7 @@
 .EXAMPLE
     powershell -NoProfile -ExecutionPolicy Bypass -File .\mc-capture.ps1 -SelfTest
 .NOTES
-    版本 1.0.1（内嵌 C# 只用 C# 5 语法，供 Windows PowerShell 5.1 的 Add-Type 编译）
+    版本 1.1.0（新增 -GameDirMatch 按进程命令行过滤；内嵌 C# 只用 C# 5 语法，供 Windows PowerShell 5.1 的 Add-Type 编译）
 #>
 [CmdletBinding()]
 param(
@@ -41,10 +46,11 @@ param(
     [double]$DurationMin = 30,
     [string]$LaunchCommand,
     [string]$TitleMatch = 'Minecraft',
+    [switch]$GameDirMatch,
     [switch]$SelfTest
 )
 
-$script:ScriptVersion = '1.0.1'
+$script:ScriptVersion = '1.1.0'
 $ErrorActionPreference = 'Stop'
 
 $script:StartedAt = Get-Date
@@ -54,6 +60,9 @@ $script:LaunchText = ''
 $script:TypesReady = $false
 $script:DrawingReady = $false
 $script:DpiNote = '(未初始化)'
+$script:GameDirKey = ''
+$script:CimError = ''
+$script:CimWarned = $false
 
 # 脚本目录：error.log 一定写在这里，即使输出目录还创建不出来
 $script:ScriptDir = $PSScriptRoot
@@ -387,6 +396,38 @@ function Initialize-Environment {
     $script:DpiNote = [McWin32]::EnableDpiAwareness()
 }
 
+function Normalize-PathKey {
+    param([string]$Path)
+
+    if ([string]::IsNullOrWhiteSpace($Path)) { return '' }
+    $s = $Path.Trim().Trim('"').Replace('/', '\')
+    while ($s.Length -gt 3 -and $s.EndsWith('\')) { $s = $s.Substring(0, $s.Length - 1) }
+    return $s.ToLowerInvariant()
+}
+
+function Test-WindowGameDirMatch {
+    param($Window, [string]$GameDirKey)
+
+    if ([string]::IsNullOrEmpty($GameDirKey)) { return $true }
+    $cmd = ''
+    try {
+        $proc = Get-CimInstance -ClassName Win32_Process -Filter ('ProcessId=' + $Window.ProcessId) -ErrorAction Stop
+        if ($null -ne $proc) { $cmd = [string]$proc.CommandLine }
+    } catch {
+        $script:CimError = $_.Exception.Message
+        return $false
+    }
+    if ([string]::IsNullOrEmpty($cmd)) { return $false }
+
+    # 命令行里的路径后面一定跟 " \"（natives）或空格/引号（--gameDir 参数），
+    # 这样 "…\测试" 不会误匹配 "…\测试2"
+    $norm = $cmd.Replace('/', '\').ToLowerInvariant()
+    foreach ($needle in @(($GameDirKey + '\'), ($GameDirKey + ' '), ($GameDirKey + '"'))) {
+        if ($norm.IndexOf($needle, [System.StringComparison]::Ordinal) -ge 0) { return $true }
+    }
+    return $norm.EndsWith($GameDirKey)
+}
+
 function Find-MinecraftWindow {
     param([string]$Keyword)
 
@@ -401,6 +442,10 @@ function Find-MinecraftWindow {
         if ([string]::IsNullOrEmpty($procName)) { continue }
         $pn = $procName.ToLowerInvariant()
         if ($pn -ne 'javaw' -and $pn -ne 'java') { continue }
+
+        if ($GameDirMatch -and -not [string]::IsNullOrEmpty($script:GameDirKey)) {
+            if (-not (Test-WindowGameDirMatch -Window $w -GameDirKey $script:GameDirKey)) { continue }
+        }
 
         $area = [int]$w.Width * [int]$w.Height
         if ($area -lt 0) { $area = 0 }
@@ -569,6 +614,7 @@ function Complete-Session {
     [void]$lines.Add(('  IntervalSec  = {0}' -f $IntervalSec))
     [void]$lines.Add(('  DurationMin  = {0}（0 = 直到窗口消失）' -f $DurationMin))
     [void]$lines.Add(('  TitleMatch   = {0}' -f $TitleMatch))
+    [void]$lines.Add(('  GameDirMatch = {0}（过滤键：{1}）' -f $GameDirMatch, $script:GameDirKey))
     [void]$lines.Add(('  SelfTest     = {0}' -f $SelfTest))
     [void]$lines.Add(('  LaunchCommand= {0}' -f $launchShown))
     [void]$lines.Add('')
@@ -636,6 +682,11 @@ function Invoke-SelfTest {
     Write-Host ('脚本目录     : {0}' -f $script:ScriptDir)
     Write-Host ('输出目录     : {0}' -f $script:OutDir)
     Write-Host ('DPI          : {0}' -f $script:DpiNote)
+    if ($GameDirMatch) {
+        Write-Host ('窗口过滤     : 开（进程命令行需包含 "{0}"）' -f $GameDir)
+    } else {
+        Write-Host '窗口过滤     : 关（按可见且面积最大选取）'
+    }
     Write-Host ('Win32 类型   : {0}' -f $script:TypesReady)
     Write-Host ('System.Drawing: {0}' -f $script:DrawingReady)
     Add-Progress '自检开始'
@@ -649,13 +700,23 @@ function Invoke-SelfTest {
         $titleHits++
         $procName = ''
         try { $procName = (Get-Process -Id $w.ProcessId -ErrorAction Stop).ProcessName } catch { $procName = '(读取失败)' }
-        Write-Host ('  标题命中   : {0} | 进程 {1} (PID {2}) | ({3},{4}) {5}x{6} | 最小化={7} 可见={8}' -f $t, $procName, $w.ProcessId, $w.Left, $w.Top, $w.Width, $w.Height, $w.IsMinimized, $w.IsVisible)
+        $gdHit = '-'
+        if ($GameDirMatch) {
+            if (Test-WindowGameDirMatch -Window $w -GameDirKey $script:GameDirKey) { $gdHit = '是' } else { $gdHit = '否' }
+        }
+        Write-Host ('  标题命中   : {0} | 进程 {1} (PID {2}) | ({3},{4}) {5}x{6} | 最小化={7} 可见={8} | 命令行匹配={9}' -f $t, $procName, $w.ProcessId, $w.Left, $w.Top, $w.Width, $w.Height, $w.IsMinimized, $w.IsVisible, $gdHit)
     }
     if ($titleHits -eq 0) { Write-Host ('  没有任何窗口标题包含 "{0}"' -f $TitleMatch) }
+    if (-not [string]::IsNullOrEmpty($script:CimError)) {
+        Write-Host ('  CIM 读取失败 : {0}' -f $script:CimError)
+    }
 
     $win = Find-MinecraftWindow -Keyword $TitleMatch
     if ($null -eq $win) {
         Write-Host '结果         : 未找到 javaw/java 的 Minecraft 窗口（自检结束）' -ForegroundColor Yellow
+        if ($GameDirMatch) {
+            Write-Host ('               已按命令行过滤 "{0}"，请确认该实例的 java/javaw 命令行里含此路径' -f $GameDir) -ForegroundColor Yellow
+        }
         $script:Reason = '自检：未找到窗口'
         $script:ExitCode = 3
         return
@@ -682,6 +743,14 @@ function Invoke-SelfTest {
 function Start-CaptureSession {
     if (-not (Test-Path -LiteralPath $GameDir)) {
         Add-Event ('警告：GameDir 不存在（{0}），结束时将没有日志可复制' -f $GameDir)
+    }
+
+    if ($GameDirMatch) {
+        if ([string]::IsNullOrEmpty($script:GameDirKey)) {
+            Add-Event '警告：已指定 -GameDirMatch 但 GameDir 为空，本次不做命令行过滤'
+        } else {
+            Add-Event ('窗口过滤：java/javaw 进程命令行需包含 "{0}"' -f $GameDir)
+        }
     }
 
     if (-not [string]::IsNullOrWhiteSpace($LaunchCommand)) {
@@ -729,6 +798,10 @@ function Start-CaptureSession {
 
         if ($null -eq $win) {
             $State.NotFoundPolls++
+            if (-not $script:CimWarned -and -not [string]::IsNullOrEmpty($script:CimError)) {
+                $script:CimWarned = $true
+                Add-Event ('警告：读取进程命令行失败，-GameDirMatch 无法过滤：' + $script:CimError)
+            }
             if ($lastState -ne 'gone') {
                 if ([string]::IsNullOrEmpty($findError)) {
                     Add-Event '未找到 Minecraft 窗口，继续轮询（窗口可能仍在启动或已关闭）'
@@ -822,6 +895,8 @@ if ($SelfTest) {
 }
 Write-Host ('窗口关键字: 标题包含 "{0}"，进程为 javaw/java' -f $TitleMatch)
 Write-Host '============================================================'
+
+$script:GameDirKey = Normalize-PathKey $GameDir
 
 try {
     Initialize-Environment

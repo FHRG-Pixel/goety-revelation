@@ -18,10 +18,12 @@ rem  NOTE 1 - window title: that bat does not set a title for the game
 rem  window; "title ∆Ù∂Ø - ≤‚ ‘" (line 3) is only the cmd console title
 rem  and must NOT be used here (the console belongs to cmd/conhost, not
 rem  to the java window that shows the game). Both clients therefore
-rem  show "Minecraft 1.21.1", so TITLE2 stays Minecraft and the script
-rem  follows the LARGEST visible java window: 854x480 here vs 1280x720
-rem  for the first client - minimise or close the other client while
-rem  recording with this entry point.
+rem  show "Minecraft 1.21.1", so TITLE2 stays Minecraft; the window is
+rem  now picked by -GameDirMatch (the java command line must contain
+rem  GAMEDIR2), so this entry point and run-capture.cmd can record the
+rem  two clients AT THE SAME TIME without grabbing each other's window.
+rem  Do NOT add -GameDirMatch yourself in the arguments - PowerShell
+rem  rejects a duplicated switch.
 rem  NOTE 2 - this instance runs NeoForge 21.1.268, the project target is
 rem  21.1.265; keep that in mind when comparing behaviour.
 rem  NOTE 3 - this file is stored as ANSI/GBK on purpose, because the
@@ -84,16 +86,16 @@ echo.
 if not exist "%PS1%" goto :err_no_ps1
 if not defined ARGS goto :run_default
 echo Command line arguments found - the built-in defaults are NOT passed.
-echo PowerShell: "%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS%
+echo PowerShell: "%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS% -GameDirMatch
 echo.
-"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS%
+"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS% -GameDirMatch
 set "RCPS=%ERRORLEVEL%"
 echo.
 echo powershell exit code: %RCPS%
 exit /b %RCPS%
 
 :run_default
-"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" -GameDir "%GAMEDIR2%" -TitleMatch "%TITLE2%" -IntervalSec %INTERVAL2% -DurationMin %DURATION2%
+"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" -GameDir "%GAMEDIR2%" -TitleMatch "%TITLE2%" -GameDirMatch -IntervalSec %INTERVAL2% -DurationMin %DURATION2%
 set "RCPS=%ERRORLEVEL%"
 echo.
 echo powershell exit code: %RCPS%

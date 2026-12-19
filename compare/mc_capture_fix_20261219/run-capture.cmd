@@ -13,6 +13,12 @@ rem    Now every argument given on the command line is forwarded to
 rem    mc-capture.ps1 exactly as typed. Quote anything with spaces:
 rem      run-capture.cmd -GameDir "D:\mc\my instance" -DurationMin 5
 rem      run-capture.cmd -SelfTest
+rem  v1.0.3 (2026-12-19)
+rem    Always pass -GameDirMatch, so the script locks onto the client
+rem    whose java/javaw command line contains this GAMEDIR. Two clients
+rem    can then be recorded at the same time without grabbing the
+rem    wrong window. Do NOT add -GameDirMatch yourself in the
+rem    arguments (PowerShell rejects a duplicated switch).
 rem ============================================================
 set "SCRIPT_DIR=%~dp0"
 set "PS1=%SCRIPT_DIR%mc-capture.ps1"
@@ -51,16 +57,16 @@ echo.
 if not exist "%PS1%" goto :err_no_ps1
 if not defined ARGS goto :run_default
 echo Command line arguments found - the built-in defaults are NOT passed.
-echo PowerShell: "%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS%
+echo PowerShell: "%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS% -GameDirMatch
 echo.
-"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS%
+"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" %ARGS% -GameDirMatch
 set "RCPS=%ERRORLEVEL%"
 echo.
 echo powershell exit code: %RCPS%
 exit /b %RCPS%
 
 :run_default
-"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" -GameDir "%GAMEDIR%" -IntervalSec 5 -DurationMin 30
+"%PSEXE%" -NoProfile -ExecutionPolicy Bypass -File "%PS1%" -GameDir "%GAMEDIR%" -GameDirMatch -IntervalSec 5 -DurationMin 30
 set "RCPS=%ERRORLEVEL%"
 echo.
 echo powershell exit code: %RCPS%

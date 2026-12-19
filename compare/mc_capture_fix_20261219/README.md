@@ -19,7 +19,7 @@
 
 这几个文件放在同一个文件夹里，整个文件夹可以随便挪动（路径含空格、中文、括号都没问题）。`run-capture-2.cmd` 是可选入口，不录第二个实例可以不放。
 
-> 2026-12-19 修订：`run-capture.cmd` 修好了参数转发（此前命令行参数会被静默丢弃，只能用写死的默认值）；新增 `run-capture-2.cmd` 作为第二个测试实例的独立入口，并已按 `启动 测试.bat` 填好 `GAMEDIR2` / `TITLE2`。
+> 2026-12-19 修订：`run-capture.cmd` 修好了参数转发（此前命令行参数会被静默丢弃，只能用写死的默认值）；新增 `run-capture-2.cmd` 作为第二个测试实例的独立入口，并已按 `启动 测试.bat` 填好 `GAMEDIR2` / `TITLE2`；`mc-capture.ps1` 升到 1.1.0，新增 `-GameDirMatch`（两个入口自动带上），两个实例可同时录制。
 
 ## 先看这里：窗口一闪就退怎么办
 
@@ -140,14 +140,12 @@ run-capture.cmd -DurationMin 15
 run-capture.cmd -GameDir "D:\mc\versions\1.21.1-NeoForge_21.1.265-b" -DurationMin 15
 ```
 
-**两个实例同时开着时**：脚本按「进程是 javaw/java + 标题包含 `Minecraft`」找窗口，只会跟随**可见且面积最大的那个**窗口，无法同时录两个。如果两个实例标题不同（例如窗口标题里带了不同版本号/自定义标题），可以用 `-TitleMatch` 指定：
+**两个实例同时开着时**：脚本按「进程是 javaw/java + 标题包含 `Minecraft`」找窗口，不带过滤时只会跟随**可见且面积最大的那个**窗口。要同时录两个，用 `-GameDirMatch` 按进程命令行锁定各自的 gameDir，见"用法五"；也可以先用 `-TitleMatch` 区分标题不同的两个实例：
 
 ```bat
 run-capture.cmd -TitleMatch "1.21.1"      -DurationMin 15
 run-capture.cmd -TitleMatch "Revelation"  -DurationMin 15
 ```
-
-标题完全一样时只能用「先后各跑一次」的办法。
 
 ### 用法四：第二个测试实例（`run-capture-2.cmd`）
 
@@ -169,19 +167,40 @@ set "TITLE2=Minecraft"
 **为什么 `TITLE2` 不是唯一片段**：bat 第 3 行 `title 启动 - 测试` 是 **cmd 控制台**的标题，不是 Minecraft 窗口标题；控制台窗口属于 cmd/conhost，拿它当关键字要么匹配不到、要么截到控制台。Minecraft 窗口标题由游戏自己设为 `Minecraft 1.21.1`，与第一个实例一模一样。因此：
 
 - `TITLE2` 只能填 `Minecraft`；
-- 脚本按「可见且面积最大」挑 java 窗口，而**第一个实例 1280×720、这个测试实例只有 854×480**，两个同时开时会挑到第一个实例；
-- 结论：用本入口录制前，**先把第一个客户端最小化或关掉**。若要真正同时录两个，需要给 `mc-capture.ps1` 增加"按进程命令行里是否含该 gameDir 过滤"的能力，这个改动等你确认后再做。
+- 窗口靠 **`-GameDirMatch`** 锁定：脚本读 java/javaw 进程的命令行，只认含 `GAMEDIR2` 的那个窗口，因此两个实例同时开着也不会串窗（本入口已自动带上该开关）；
+- 前提是 gameDir 字符串确实出现在命令行里——该实例由 `启动 测试.bat` 启动，命令行含 `--gameDir …\测试` 与 4 处 `…\测试\测试-natives`，满足条件。
 
 **本机验收步骤（约 1 分钟）**
 
 1. 用 `启动 测试.bat` 启动测试实例，进入存档、摆好画面；
 2. 执行 `run-capture-2.cmd -SelfTest`（双击无参数会直接开始 30 分钟录制，验环境请带参数）；
-3. 自检会打印匹配到的标题/进程/PID，并在 `captures\时间戳\` 留一张 `selftest.png`；到任务管理器核对：该 PID 应是测试实例的 `java.exe`（这个 bat 用的是 `java.exe`，脚本对 java/javaw 都认），`selftest.png` 应是游戏画面而不是控制台或桌面；
+3. 自检会打印匹配到的标题/进程/PID，以及 `命令行匹配=是/否`，并在 `captures\时间戳\` 留一张 `selftest.png`；到任务管理器核对：该 PID 应是测试实例的 `java.exe`（这个 bat 用的是 `java.exe`，脚本对 java/javaw 都认），`selftest.png` 应是游戏画面而不是控制台或桌面；
 4. 确认无误后直接双击 `run-capture-2.cmd` 正式录。本次日志写 `run-capture-2.log`，与 `run.log` 互不覆盖；收尾会从这个 gameDir 回收 `latest.log` / `debug.log`。
 
 > 编码：`run-capture-2.cmd` 以 **ANSI/GBK** 保存（gameDir 含中文"测试"），因为 cmd 按系统 ANSI 代码页解析 .bat。若你的 Windows 开了「Beta: UTF-8」选项，需把它另存为 UTF-8；编码不匹配时启动会打印 `[WARN] GAMEDIR2 not found`，截图仍可用，只是不回收日志，可用 `-GameDir "…"` 在命令行兜底。
 >
 > 另两点观察：① 该实例是 **NeoForge 21.1.268**，工程目标/构建是 21.1.265，对比行为时注意版本差；② bat 第 8 行的 `--clientId ${clientid}`、`--xuid ${auth_xuid}` 是 PCL 导出未替换的占位符（原样传给 Java），单人游戏不受影响，联机/正版校验需留意。
+
+### 用法五：两个实例同时录（`-GameDirMatch`）
+
+`mc-capture.ps1` v1.1.0 起新增 `-GameDirMatch` 开关：开启后，脚本除了要求「进程是 java/javaw + 标题含关键字」，还会读该进程的 `Win32_Process.CommandLine`，**只保留命令行里含 `-GameDir` 指定路径的窗口**。两个入口都已自动带上这个开关，所以：
+
+```bat
+rem 窗口 A：第一个实例（1280x720）
+run-capture.cmd
+
+rem 窗口 B：另一个 cmd 窗口
+run-capture-2.cmd
+```
+
+两条可以**同时跑**，各自跟随自己的实例，图分别落到各自的 `captures\<时间戳>\`，日志分别写 `run.log` / `run-capture-2.log`，收尾各回各的 gameDir 取 `latest.log`。
+
+匹配细节（排错时看这里）：
+
+- 匹配是**不区分大小写**的路径包含，且要求路径后面紧跟 `\`、空格或引号，所以 `…\测试` 不会误匹配 `…\测试2`；结尾多余的 `\` 会被去掉。
+- 命令行里之所以一定有这个路径：PCL2 导出的启动命令同时带 `--gameDir <路径>` 和 `-Djava.library.path=<路径>\<名字>-natives` 等 4 处。
+- 读命令行用 `Get-CimInstance`（Win8+/PS5.1 自带，无需管理员）。若读取失败，脚本**不会**随便挑窗口，而是写一条 `警告：读取进程命令行失败…` 后继续轮询；此时请改用"用法三"的先后录制。
+- 手动传参时**不要**再自己加 `-GameDirMatch`（PowerShell 会报"参数被指定多次"）。想让某个入口临时关掉过滤，可直接调用 ps1：`powershell -NoProfile -ExecutionPolicy Bypass -File .\mc-capture.ps1 -GameDir "…" -SelfTest`（不带该开关即回到旧逻辑）。
 
 ## 参数
 
@@ -193,6 +212,7 @@ set "TITLE2=Minecraft"
 | `-DurationMin` | `30` | 运行时长（分钟），从脚本开始计时（含 `-LaunchCommand` 的启动等待）；`0` = 一直跑到游戏窗口消失 |
 | `-LaunchCommand` | 空 | 完整启动命令行，或一个 `.txt`/`.bat` 文件路径（文件内容为命令行）；给了就先启动客户端 |
 | `-TitleMatch` | `Minecraft` | 窗口标题需要包含的关键字（不区分大小写） |
+| `-GameDirMatch` | 关 | 开关。按 java/javaw 进程命令行里是否含 `-GameDir` 路径过滤窗口；两个实例标题相同时用它锁定目标实例（读 `Win32_Process.CommandLine`，失败会在 `session.txt`/控制台告警） |
 | `-SelfTest` | 关 | 只自检：打印环境与窗口枚举结果，截一张 `selftest.png` 后退出 |
 
 ## 日志文件说明
@@ -262,11 +282,11 @@ set "TITLE2=Minecraft"
 减小 `-DurationMin`，或把 `-IntervalSec` 调大。
 
 **`run-capture-2.cmd` 录到的是第一个客户端 / 控制台**
-标题不唯一：两个实例都叫 `Minecraft 1.21.1`，测试实例窗口只有 854×480，脚本按「面积最大的可见 java 窗口」选，会挑到 1280×720 的第一个实例。录之前把第一个客户端最小化或关掉。`title 启动 - 测试` 是控制台标题，不能当 `-TitleMatch` 用。
+先看 `session.txt` 里的 `GameDirMatch` 行、以及 `run.log` 开头的「窗口过滤：…」事件：两个入口默认都带 `-GameDirMatch`，正常情况下不会串窗。若仍串窗，多半是 gameDir 字符串与该进程命令行不符（例如实例由别的启动器拉起、路径写法不同），用 `run-capture-2.cmd -SelfTest` 看 `命令行匹配=否` 即可确认。`title 启动 - 测试` 是控制台标题，不能当 `-TitleMatch` 用。
 
 **`run-capture-2.cmd` 打印 `[WARN] GAMEDIR2 not found`**
 两种可能：实例目录确实不在那个路径（用 `启动 测试.bat` 里的 `--gameDir` 核对），或本文件编码与系统 ANSI 代码页不符（路径里的"测试"显示成乱码）。截图不受影响，只是收尾不回收日志；可临时用 `run-capture-2.cmd -GameDir "…"` 指定。
 
 ---
 
-脚本版本：`mc-capture.ps1` 1.0.1（本次未改动，内嵌 C# 仅使用 C# 5 语法，供 Windows PowerShell 5.1 编译）；`run-capture.cmd` 1.0.2（2026-12-19 修复参数转发）；`run-capture-2.cmd` 1.0.1（2026-12-19 新增，已按 `启动 测试.bat` 填好 `GAMEDIR2`/`TITLE2`，GBK 保存）。
+脚本版本：`mc-capture.ps1` 1.1.0（2026-12-19 新增 `-GameDirMatch` 按进程命令行过滤窗口；不指定时行为与 1.0.1 完全一致；内嵌 C# 仅使用 C# 5 语法，供 Windows PowerShell 5.1 编译）；`run-capture.cmd` 1.0.3（修复参数转发 + 自动带 `-GameDirMatch`）；`run-capture-2.cmd` 1.0.2（第二个测试实例入口，已按 `启动 测试.bat` 填好 `GAMEDIR2`/`TITLE2`，GBK 保存，自动带 `-GameDirMatch`）。
