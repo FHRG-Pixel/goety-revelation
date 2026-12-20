@@ -413,7 +413,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
-| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **加载通过**（2026-12-20）：4 模组加载、stdout 关键字 0；curios 标签（7.2-A-1）与雕刻台 Jade 行（7.2-A-2）均已修复并实机通过。3 项测试缺口见 7.2-A-4 |
+| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **通过**（2026-12-20）：4 模组加载、stdout 关键字 0；curios 标签与雕刻台 Jade 两处缺陷已修并通过；JEI 分类缺省与 EF 武器归类经核对与原作一致，非缺陷（见 7.2-A-4） |
 | 12 | 32 个 ogg 的来源与听感 | 是 | 是 | 触发对应音效并对比听感 | 听感记录（无法用截图替代） |
 | 13 | Fix 的 post/program 后期链能否在 1.21.1 编译运行 | 是（需构建） | 否 | 构建 + 触发一次后期 | 启动日志 + 画面截图 |
 | 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
@@ -494,45 +494,53 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
 - **归属**：Revelation 方块（`RunestoneEngravedTableBlock`，`CORE` 属性 0–4）。反应堆另有 `RuneReactorCoreProvider`（拥有者 / 结构完整度，走 BlockEntity + server data）。
 
-#### 7.2-A-3 三项剩余测试的最短步骤（鼠标点击注入失效、键盘注入有效）
+#### 7.2-A-3 三项补测结果与原作核对
 
-**① JEI 用途页**
+**① JEI 用途页 —— 已收口（与原作一致，非缺陷）**
 
-- **按键改动**：JEI 默认 `key.jei.showUses` = `U`（GLFW 85）、`key.jei.showRecipe` = `R`（82）；键盘注入有效，**无需改键**。若与其它模组冲突，在 `options.txt` 写 `key_key.jei.showUses:85`（换成 78 = N 亦可）。
-- **操作**：`/give @s goety_revelation:apocalyptium_chestplate` → 打开背包，**只移动光标**悬停到该格（不需要点击）→ 按 `U`。
-- **判据**：右侧出现「用途」面板且至少一条启示录相关条目；退出后按 `R` 出现「配方」面板，二者可互切。截图：悬停 + U 后的用途页、悬停 + R 后的配方页（2 张）。
-- **失败回退**：若光标悬停漂移选错格，先在 JEI 搜索框输入 `apocalyptium_chestplate`（键盘可输入），再悬停搜索结果首项；仍不行则降级为「JEI 物品列表与配方页已通过（见 7.2-A 清单截图 ②③），用途页记为未取到画面」。
+- **实测**：`U`（用途）与 `R`（配方）都能出面板；分类只有 铁砧 / 砂轮 / 锻造台 / 物品标签；「锻造台」页签点不动（注入点击被容器吃掉）。
+- **原作核对**：主 jar 内 **没有任何 JEI 类**；Fix 的 `JeiPlugin`（`@JeiPlugin`，uid `revelationfix:jei_plugin`）经字节码核对只做三件事——注册 **1 个分类** `TetraDarkIngotHammerRecipeCategory`（RecipeType `goety_revelation:dark_ingot_hammer`）、注册 1 个催化剂 `tetra:hammer_base`、按键遍历加 `.guide` 物品信息页。**从未为 `equipment_appearance` 注册分类**。
+- `equipment_appearance` 由 Fix `ModRecipeSerializers` 定义，序列化器不是 `minecraft:smithing_transform`；JEI 的锻造台分类按 RecipeType 绑定，只收原版 smithing_recipe → 天启胸甲升变配方在原作 JEI 里同样不出现在任何页签。
+- **结论**：与原作一致，**不是缺陷**，记为测试缺口并收口。移植端 `RevelationJeiPlugin` 也确认只注册 `TetraDarkIngotHammerRecipeCategory`（且仅在 Tetra 加载时）。
+- **附带静态差异（新发现，未列入本轮修复）**：原作 `registerRecipes` 遍历全部 `ModItems`，给存在 `<descId>.guide` 语言键的物品加 JEI 信息页；移植端只对 Tetra 锤加。是否补齐取决于是否有对应 `.guide` 语言键，属可选优化。
 
-**② Patchouli 催化剂末页**
+**② 末影守卫剑被 EF 识别 —— 原假设错误，非缺陷**
 
-- **按键改动**：Patchouli 注册 `key.patchouli.forward`（默认 →，`options.txt` 中 `key_key.patchouli.forward:262`）与 `key.patchouli.back`（←，263）；若该版本无这两项，书内 `BookScreen` 仍直接响应 ←/→。
-- **操作**：女巫酿造书与黑之书是两本，需从创造物品栏搜「女巫酿造」取得 → 放入主手；因**右键点击注入失效**，把 `key.use` 临时改为键盘键（`options.txt` 写 `key_key.use:-99` → `71` = G）→ 按 G 开书 → 连按 →（可用按键连发）翻到末页。
-- **判据**：全书 **118 页**，末页（第 118 页）为「反制法术」催化剂页（`goety:catalyst`），文案含聚晶/反制内容。截图：末页 1 张。
-- **失败回退**：若注入键进不了书 GUI，改**静态核对**并记降级通过——`assets/goety/patchouli_books/witches_brew/{zh_cn,en_us,ja_jp}/entries/brewing/catalysts.json` 均为 **118 页**，末页 `type=goety:catalyst`、`recipe=effect.goety_revelation.counterspell`；运行期注入按 `(type, recipe)` 去重，不会重复追加。翻页本身记为**测试手段限制，不改数据**。
+- **实测**：tooltip 显示 `One Handed` 与整套 EF 数值，说明 EF 已归类该武器；原地「未被识别为 EpicFight 武器」的判据不成立，已作废。
+- **静态核对**：主 jar、Fix、移植端**三处均无 `WeaponCapability` 注册**（常量池 0 命中）；Fix 的 epicfight 包只有披风相关类（`ApocalyptiumArmorMeshBaker`、`EpicFightCapeCollisionGeometry` 等），不含武器能力。
+- **结论**：归类由 EF 自身按物品类型/属性自动完成，**两边机制一致，不是移植缺陷**。
+- **差异边界**：原作是 1.20.1 时代的 EF（Fix 4.9 依赖），移植端为 21.17.3.1，自动归类的规则与数值可能不同，因此只能确认「均由 EF 自动生成、模组不显式注册」，不能逐项对拍数值。
 
-**③ 武器挥砍**
+**③ Patchouli 催化剂末页 —— 实机通过**
 
-- **按键改动**：`key.attack` 默认左键（`options.txt` `key_key.attack:-100`）→ 改 `70`（F）；需要右键时 `key.use` 同上改 G。
-- **操作**：`/item replace entity @s weapon.mainhand with goety_revelation:ender_keeper_sword`（直接进主手，不依赖数字键与鼠标）→ 按住 F 约 1 秒出一刀（1.21.1 满蓄力约 0.6–1.0 s）。
-- **判据（「未被识别为 EpicFight 武器」）**：① 挥砍为原版手臂/物品摆动，无 EpicFight 武器专属动作；② EpicFight 体力条不消耗；③ 物品提示/EF 属性面板无「武器类型」行。三项均符合即判定「未识别」，与移植现状（未注册 `WeaponCapability`）一致。截图：持械站立、挥砍瞬间、体力条（3 张）。
-- **失败回退**：若动作难以分辨，只截「挥砍瞬间 + 体力条」两张，并在结论中注明"以原版摆动 + 体力不消耗为据，未取到 EF 面板"。
+- 全书 **118 页**，末页为「反制法术」催化剂页；与三份 `catalysts.json`（zh_cn / en_us / ja_jp 均 118 页、末页 `type=goety:catalyst`、`recipe=effect.goety_revelation.counterspell`）静态一致；运行期注入按 `(type, recipe)` 去重，无重复页。
 
 #### 7.2-A-4 四模组核验最终状态
 
 | 层面 | 结论 |
 |---|---|
-| **产品缺陷** | **0 项**。本轮两处均已闭环：curios 标签漏项（7.2-A-1）已修并实机通过；雕刻台 Jade「收敛过头」（7.2-A-2）已修并实机通过 |
+| **产品缺陷** | **0 项**。三处均已闭环：curios 标签漏项（7.2-A-1）已修并通过；雕刻台 Jade「收敛过头」（7.2-A-2）已修并通过；JEI 无启示录分类与 EF 武器归类均为**与原作一致**，非缺陷 |
 | 加载 | 通过：4 模组全部加载，stdout 无 mixin / ClassNotFound / 依赖缺失关键字 |
-| 已实机验证 | JEI 物品列表与配方两态、Jade 反应堆（拥有者/结构完整度）+ 雕刻台（空台「空气」/ 装核心「活力核心」）、Patchouli 黑之书新增条目与催化剂注入、EpicFight 天启披风摆动 |
-| **测试缺口（非缺陷）** | ① JEI「用途页」未取到画面；② Patchouli 催化剂**末页**未翻到（仅静态核对 118 页 / 末页 recipe）；③ 启示录武器挥砍画面未取到（「EF 未识别」本身是设计现状） |
+| 已实机验证 | JEI 物品列表 / 配方 / 用途三态、Jade 反应堆（拥有者 / 结构完整度）+ 雕刻台（空台「空气」/ 装核心「活力核心」）、Patchouli 黑之书新增条目、催化剂 118 页末页、EF 披风摆动与武器归类（tooltip `One Handed`） |
+| **测试缺口** | **0 项**（原 3 项已全部收口；JEI 缺启示录分类属原作行为） |
 | 未验 | `eternal_watch` 的 necklace 槽（7.2-A-1） |
 | 测试过程不确定（不追） | 上一轮 `/setblock …[core=1]` 未显示，实为右键从未触发导致空台；与产品无关 |
+
+**测试环境限制（记录备查，非产品问题）**
+
+| 限制 | 表现 | 应对 |
+|---|---|---|
+| PostMessage 鼠标注入 | 仅在 GUI 内有效，游戏内世界交互收不到 | 世界内交互一律改用键盘键位 |
+| 真实输入需窗口前置 | 窗口失焦时注入按键被吞 | 截图/操作前先点一次窗口置前 |
+| `G` 与 `curios.open` 冲突 | 开书/开饰品栏抢同一键 | 临时改 `key.curios.open` 或改用其它键 |
+| `F` 与 `swapOffhand` 冲突 | 攻击键按 F 会顺带换副手 | 临时改 `key.swapOffhand` |
+| `use` 最终改用 `E` | 右击注入失效后的替代键 | `options.txt` 中 `key_key.use` 改为 E 对应的键码 |
 
 ### 7.3 建议顺序
 
 **第一档：影响验收（先决策 / 先跑通）**
 
-1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过。curios 标签（7.2-A-1）与雕刻台 Jade 行（7.2-A-2）两处产品缺陷均已修复并实机通过；仅剩 3 项**测试覆盖缺口**（JEI 用途页、Patchouli 催化剂末页、武器挥砍画面），补测步骤见 7.2-A-3。
+1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过，测试缺口已清零（结果与两处原作核对见 7.2-A-3、状态汇总见 7.2-A-4）。仅 `eternal_watch` 项链槽未验。
 2. **[与 1 同轮并行]** 6 张物品图标替换（零代码、纯资源，不阻塞 1）。验收：文件哈希 + 背包截图。
 3. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
 4. ~~天启护甲层 A / B / C 决策~~ → **已决策「A 不动」，不再是前置项**（见 7.5）。
