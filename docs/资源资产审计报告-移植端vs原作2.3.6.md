@@ -91,12 +91,12 @@
 | `textures/item/apocalyptium_ingot.png` | 16×128 → 16×96（mcmeta `frames` 相同） | 重叠区 0% | **视觉等价**（裁掉了从未使用的第 6/7 帧） |
 | `textures/item/combat/gungir_gui.png` | 393 B → 302 B，均 16×16 | 平均差 0.5，>8 的像素 **0%** | 视觉等价（重新编码） |
 | `textures/item/combat/transform/gungir_gui.png` | 293 B → 285 B | 同上 | 视觉等价 |
-| `textures/item/research/eden_scroll.png` | `5016a323018f09e2` → `a2e82457f572daa9` | 43.8% | **重绘** |
-| `textures/item/eternal_watch.png`（原作 `curio/eternal_watch.png`） | 16×16 → 16×16 | 65.2% | **重绘**（原作为棕金怀表状，移植端为金色圆环+蓝面） |
-| `textures/item/broken_ender_keeper.png`（原作 `combat/`） | 16×16 | 54.3% | **重绘**（原作剑周围有紫色/青色碎光，移植端为纯黑剑） |
-| `textures/item/eerie_axe.png`（原作 `tool/`） | 16×16 | 44.1% | **重绘** |
-| `textures/item/research/god_forging_scroll.png`（原作 `curio/`） | 16×16 | 57.4% | **重绘** |
-| `textures/item/the_needle.png`（原作 `curio/needle.png`） | 16×16 | 44.1% | **重绘** |
+| `textures/item/research/eden_scroll.png` | `5016a323018f09e2` → `a2e82457f572daa9` | 43.8% | 自绘；**原作有对应图，可直替**（见 7.6） |
+| `textures/item/eternal_watch.png`（原作 `curio/eternal_watch.png`） | 16×16 → 16×16 | 65.2% | 自绘（原作棕金怀表 vs 移植端金色圆环+蓝面）；**可直替**（见 7.6） |
+| `textures/item/broken_ender_keeper.png`（原作 `combat/`） | 16×16 | 56.2% | 自绘（原作剑周有紫/青碎光 vs 纯黑剑）；**可直替**（见 7.6；旧记 54.3% 为坐标抽样误差） |
+| `textures/item/eerie_axe.png`（原作 `tool/`） | 16×16 | 44.1% | 自绘；**可直替**（见 7.6） |
+| `textures/item/research/god_forging_scroll.png` | `ccb3372e482a3034` → 同 | **0%** | **逐字节相同（排除）**；原作另有的 `curio/god_forging_scroll.png`（57.4% 差）是**未被模型引用的死资源**，不应作为对照基准 |
+| `textures/item/the_needle.png`（原作 `curio/needle.png`） | 16×16 | 44.1% | 自绘；**可直替**（见 7.6） |
 | `textures/item/curio/ice_charm.png`（原作 `item/ice_charm.png`） | 16×16 | 0% | 等价（改名） |
 | `textures/item/curio/apollyon_robe.png` | 16×16 | 0% | 等价（原作另有一份重复的 `item/apollyon_robe.png`） |
 | 新增 `textures/item/bow_of_revelation.png` + `pulling_0/1/2`（16×16） | 原作对应美术为 `combat/` 下 24×24 | — | **未被任何模型/代码引用（死资源）**；弓的 GUI 实际用 `combat/bow_of_revelation_icon.png`（与作同图） |
@@ -250,7 +250,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 1. ~~`textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — 原作 256×256，移植端 210×96~~ → **已替换为原作并同步 `IceHermitHud` UV，实机通过（见 6.0）**
 2. ~~`textures/models/armor/apocalyptium_armor_layer_1/2.png` — 64×64 → 64×32 且 41%/14% 像素差~~ → **已决策「A 不动」**：这两张在双方都无人采样，天启实际走自定义模型 + `apocalyptium_custom.png`（双方逐字节相同 `3e8dce8e…`），画面已一致（见 7.5）
 3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差 → **两张已替换为原作并通过实机验收（见 6.1）**；原记录中的 `spider_darkmage_armor_layer_1` 35.6% 差落在**无代码引用的死文件**上（`SPIDER_DARKMAGE` 走 128×128 单张 `spider_darkmage_armor_layer.png`），不计入剩余差异（见 7.1 注）
-4. 6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）
+4. ~~6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）~~ → 复核后：**5 张可直替**（原作均有对应图，无需重绘）、`god_forging_scroll` 与原作逐字节相同**排除**，详见 7.6
 5. ~~`textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）~~ → **非差异：原记录对照对象错位。一阶段对应 Fix `apollyon.png`、二阶段对应 Fix `apollyon2.png`，两张均逐字节一致（见 6.3）**
 6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
 7. `textures/item/quietus_star.png.mcmeta` — `frames` 从 6 帧被改为 1 帧
@@ -279,7 +279,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
 1. ~~**冰霜隐士血条**（唯一"尺寸都不一样"的 BOSS 资源）+ 同步核对 `IceHermitHud` UV~~ → **已完成，实机通过（见 6.0）**。
 2. ~~**天启护甲 / 幽魂暗法师护甲穿戴层**（尺寸 64×64→64×32 是结构性差异）~~ → **两部分均已关闭**：幽魂暗法师已替换并实机通过（见 6.1）；天启已决策「A 不动」，画面本就一致（见 7.5）。
-3. **6 张重绘物品图标**（纯贴图替换，零代码风险，收益最直观）。
+3. **5 张物品图标直替**（纯贴图替换，零代码风险，收益最直观；清单与方案见 7.6）。
 4. ~~**亚波伦下界本体**（确认 `ENABLE_NEW_NETHER_APOLLYON_TEXTURE` 的预期美术：原作 Fix 的 `apollyon2.png` 还是移植端自绘）~~ → **已核实为无差异（见 6.3），无需改动**。
 5. **UI 三图 noise/fade/lichen**（会改变所有后期效果观感，建议放在着色器验证同一轮）。
 6. **mcmeta 与小件**（`quietus_star` 帧、`curios_storage_crystal` 换行）。
@@ -410,7 +410,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 5 | `isInNether()` 两版判定是否等价 | 否 | 否 | 提供 Goety 3.2.3 jar（或允许按 class 常量池比对） | 静态比对，输出"等价/差异点" |
 | 6 | 帽子 `prepare` offset 绝对值（僵尸 `head` cube 宽 8 还是 10） | 可选 | 否 | 允许临时加一行调试日志，或按现有画面直接判定 | 日志读数 / 已通过画面即关闭 |
 | 7 | F5 首帧"巨帽内壁"是否复现 | 是 | 否 | 复现时拍首帧或录 3 秒 | 视频/截图；不复现即关闭 |
-| 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
+| 8 | 6 张物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希；清单见 **7.6**（可直替 5 / 排除 1） |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
 | 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **通过**（2026-12-20）：4 模组加载、stdout 关键字 0；curios 标签与雕刻台 Jade 两处缺陷已修并通过；JEI 分类缺省与 EF 武器归类经核对与原作一致，非缺陷（见 7.2-A-4） |
@@ -580,3 +580,30 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - **三者画面等价的原因**：这两张 layer 在**双方都无人采样**。天启走 `ApocalyptiumArmorModel`（`LayerDefinition.create(mesh, 128, 64)`），`getArmorTexture` 恒返回 `apocalyptium_custom.png`（双方 `3e8dce8e…` 逐字节相同）；EpicFight 披风链只处理 CHEST，`ArmorRenderContext.chestTexture` 最终仍取 custom.png，不读 layer 文件。
 - 因此 A 的判定是「文件不同、表现相同」，归入 **5.D 可不处理**，不是待办项。
 - **决策时间**：2026-12-19（上一轮「按 A 收尾，天启两张不动」）。7.3 曾把它列为「唯一硬前置」，属笔误，本轮已订正为「已决策」，7.3 的第一项改为 JEI / Jade / EpicFight / Patchouli 加载验证。
+
+### 7.6 6 张物品图标：清单与替换方案（待确认，未改文件）
+
+**逐张核对**（移植端路径 → 原作模型实际引用的路径；差值为 16×16 逐像素「任一通道不同」的比例）
+
+| 物品 id | 移植端图标（字节 / SHA-256 前 16） | 原作图标（字节 / SHA-256 前 16） | 像素差 | 判定 |
+|---|---|---|---|---|
+| `goety_revelation:eternal_watch` | `textures/item/eternal_watch.png` 225 B `289c0b73b22f011b` | `textures/item/curio/eternal_watch.png` 526 B `de65e3dd7d977ccf` | **65.2%** | 可直替 |
+| `goety_revelation:broken_ender_keeper` | `textures/item/broken_ender_keeper.png` 300 B `2ca61368cfdc0354` | `textures/item/combat/broken_ender_keeper.png` 477 B `984dd95ec1cbfd82` | **56.2%** | 可直替 |
+| `goety_revelation:eerie_axe` | `textures/item/eerie_axe.png` 291 B `08f59fb8d3b8cef5` | `textures/item/tool/eerie_axe.png` 509 B `ffe5dc20022d5ba7` | **44.1%** | 可直替 |
+| `goety_revelation:the_needle` | `textures/item/the_needle.png` 157 B `e24341ed142af42f` | `textures/item/curio/needle.png` 449 B `1e6ef57703f2ad2b` | **44.1%** | 可直替（原作文件名是 `needle.png`） |
+| `goety_revelation:eden_scroll` | `textures/item/research/eden_scroll.png` 220 B `a2e82457f572daa9` | `textures/item/research/eden_scroll.png` 126 B `5016a323018f09e2` | **43.8%** | 可直替 |
+| `goety_revelation:god_forging_scroll` | `textures/item/research/god_forging_scroll.png` 347 B `ccb3372e482a3034` | 同路径 347 B `ccb3372e482a3034` | **0%** | **逐字节相同，排除** |
+
+- 全部 6 张**原作均有对应图**，因此**不需要重绘**（M = 0）。
+- `god_forging_scroll` 需注意：原作另有一张 `textures/item/curio/god_forging_scroll.png`（453 B），但原作 `models/item/god_forging_scroll.json` 的 `layer0` 指向 `research/`，`curio/` 那张是**死资源**；移植端与 `research/` 版本一致，判定正确，不要误换成 `curio/` 那张。
+- **移植端图标来源**：5 张均为**同母题自绘**——与原作不是同一画稿，且移植端把原作的分类子目录（`curio/` `combat/` `tool/` `research/`）拍平到 `textures/item/` 根下，字节数普遍更小、笔触更简（差值 43.8%–65.2%）。不是占位图，也不是旧版残留。
+
+**汇总：可直替 5 张 / 需重绘 0 张 / 逐字节一致排除 1 张。**
+
+**替换方案（待确认后执行）**
+
+- **方案 A（推荐，零 JSON 改动）**：保持移植端现有路径，只把文件内容替换为原作字节；`models/item/*.json` 的 `layer0` 全部不动。优点：改动面最小、无悬空引用风险。
+- 方案 B（结构对齐）：改成原作目录结构（`curio/` `combat/` `tool/`），同时改 6 个模型 JSON 的 `layer0`。收益仅是目录一致，风险与改动量都更大，不推荐。
+- 备份与补丁：执行时备份到 `compare/item-icons-2026122x/`，记录新旧 SHA-256，出只含这 5 个 PNG 的二进制补丁（与 `armor-layer-fix` 同法），`git apply --check` 通过后交付。
+
+**可见界面**：6 张图标均出现在 **背包/快捷栏格子、JEI 物品列表与配方页、创造模式物品栏（搜索页与标签页）**；`broken_ender_keeper`、`eerie_axe` 为 `item/handheld` 模型，**手持时第一/第三人称**也用这张图；`eternal_watch`（项链槽）与 `the_needle`（手部槽）另在 **Curios 面板格子**与 tooltip 中显示；两张 scroll 另在**研究台/JEI 用途页**中出现。
