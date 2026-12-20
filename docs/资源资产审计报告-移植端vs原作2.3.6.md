@@ -466,8 +466,8 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - **后果链**：`ATAHelper.hasOdamane()` = `CuriosFinder.hasCurio(entity, stack -> stack.getItem() instanceof OdamaneHaloItem)`，只查**已装备**饰品 → 恒 false → JEI 第二态、"时间停滞"、`OdamaneEvents` 全部能力、`BowOfRevelation`/`DeathPerformance`/`ApollyonEvents` 中的 odamane 分支均不可达。
 - **最小改动（纯数据，0 行代码）**：`src/main/resources/data/curios/tags/item/head.json` 的 `values` 增加 `"goety_revelation:halo_of_the_end"`。
 - **补齐后即可通**：`OdamaneHaloItem implements ICurioItem` 且 `SLOT = "head"`，入槽仅受标签校验；`hasOdamane` 遍历已装备饰品即可命中，无需改代码。
-- **实机结果（2026-12-20）：通过**。`halo_of_the_end` 可入 head 槽；`dimensional_will` 进背槽；`the_needle` 进手槽；JEI 两态符合预期（佩戴命中 1 条 / 未佩戴条目减少）。
-- **未验**：`eternal_watch` 的 necklace 槽（用户未截到图），仍是唯一未验证项。
+- **实机结果（2026-12-20）：全部通过**。`halo_of_the_end` 可入 head 槽；`dimensional_will` 进背槽；`the_needle` 进手槽；`eternal_watch` 进项链槽且 tooltip 显示「栏位: 项链」，放入护符槽时**物品跟随光标、槽保持空**（拒收）——与 `necklace.json` 含、`charm.json` 不含完全一致；JEI 两态符合预期（佩戴命中 1 条 / 未佩戴条目减少）。
+- **闭环范围**：curios 四槽（head / back / hands / necklace）全部可放，charm 拒收行为正确。**7.2-A-1 无未验项。**
 - **同处一并发现的标签错位**（同为数据，建议同一轮改完）：
 
 | 槽 | 原作（Fix `data/curios/tags/items/*.json`） | 移植端 `data/curios/tags/item/*.json` |
@@ -523,7 +523,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 加载 | 通过：4 模组全部加载，stdout 无 mixin / ClassNotFound / 依赖缺失关键字 |
 | 已实机验证 | JEI 物品列表 / 配方 / 用途三态、Jade 反应堆（拥有者 / 结构完整度）+ 雕刻台（空台「空气」/ 装核心「活力核心」）、Patchouli 黑之书新增条目、催化剂 118 页末页、EF 披风摆动与武器归类（tooltip `One Handed`） |
 | **测试缺口** | **0 项**（原 3 项已全部收口；JEI 缺启示录分类属原作行为） |
-| 未验 | `eternal_watch` 的 necklace 槽（7.2-A-1） |
+| 未验 | **无**（`eternal_watch` 项链槽已于 2026-12-20 通过，见 7.2-A-1） |
 | 测试过程不确定（不追） | 上一轮 `/setblock …[core=1]` 未显示，实为右键从未触发导致空台；与产品无关 |
 
 **测试环境限制（记录备查，非产品问题）**
@@ -536,11 +536,13 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | `F` 与 `swapOffhand` 冲突 | 攻击键按 F 会顺带换副手 | 临时改 `key.swapOffhand` |
 | `use` 最终改用 `E` | 右击注入失效后的替代键 | `options.txt` 中 `key_key.use` 改为 E 对应的键码 |
 
+**测试世界环境注记**：该测试世界**未开作弊**，`/give` 不可用——物品需从创造模式搜索页取；Curios 面板需在生存式 `InventoryScreen` 中按 `G` 打开（与上表 `G` 冲突项同一按键，操作前先确认 `key.curios.open`）。项链槽验证即在此条件下完成（包 `9ed2dc3f`，测毕配置已还原）。
+
 ### 7.3 建议顺序
 
 **第一档：影响验收（先决策 / 先跑通）**
 
-1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过，测试缺口已清零（结果与两处原作核对见 7.2-A-3、状态汇总见 7.2-A-4）。仅 `eternal_watch` 项链槽未验。
+1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过，产品缺陷 0、测试缺口 0、未验 0（结果与两处原作核对见 7.2-A-3、状态汇总见 7.2-A-4）。
 2. **[与 1 同轮并行]** 6 张物品图标替换（零代码、纯资源，不阻塞 1）。验收：文件哈希 + 背包截图。
 3. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
 4. ~~天启护甲层 A / B / C 决策~~ → **已决策「A 不动」，不再是前置项**（见 7.5）。
