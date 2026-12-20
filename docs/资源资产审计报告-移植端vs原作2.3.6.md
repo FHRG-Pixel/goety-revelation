@@ -91,7 +91,7 @@
 | `textures/item/apocalyptium_ingot.png` | 16×128 → 16×96（mcmeta `frames` 相同） | 重叠区 0% | **视觉等价**（裁掉了从未使用的第 6/7 帧） |
 | `textures/item/combat/gungir_gui.png` | 393 B → 302 B，均 16×16 | 平均差 0.5，>8 的像素 **0%** | 视觉等价（重新编码） |
 | `textures/item/combat/transform/gungir_gui.png` | 293 B → 285 B | 同上 | 视觉等价 |
-| `textures/item/research/eden_scroll.png` | `5016a323018f09e2` → `a2e82457f572daa9` | 43.8% | 自绘；**原作有对应图，可直替**（见 7.6） |
+| `textures/item/research/eden_scroll.png` | 同名 126 B `5016a323018f09e2`（**整张全透明**）→ 220 B `a2e82457f572daa9` | 43.8% | 自绘；原作同名图无画稿，**保留自绘**（见 7.6） |
 | `textures/item/eternal_watch.png`（原作 `curio/eternal_watch.png`） | 16×16 → 16×16 | 65.2% | 自绘（原作棕金怀表 vs 移植端金色圆环+蓝面）；**可直替**（见 7.6） |
 | `textures/item/broken_ender_keeper.png`（原作 `combat/`） | 16×16 | 56.2% | 自绘（原作剑周有紫/青碎光 vs 纯黑剑）；**可直替**（见 7.6；旧记 54.3% 为坐标抽样误差） |
 | `textures/item/eerie_axe.png`（原作 `tool/`） | 16×16 | 44.1% | 自绘；**可直替**（见 7.6） |
@@ -250,7 +250,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 1. ~~`textures/ui/boss_bar/ice_hermit/ice_boss_bar.png` — 原作 256×256，移植端 210×96~~ → **已替换为原作并同步 `IceHermitHud` UV，实机通过（见 6.0）**
 2. ~~`textures/models/armor/apocalyptium_armor_layer_1/2.png` — 64×64 → 64×32 且 41%/14% 像素差~~ → **已决策「A 不动」**：这两张在双方都无人采样，天启实际走自定义模型 + `apocalyptium_custom.png`（双方逐字节相同 `3e8dce8e…`），画面已一致（见 7.5）
 3. `textures/models/armor/spectre_darkmage_armor_layer_1/2.png` — 17%/9% 像素差 → **两张已替换为原作并通过实机验收（见 6.1）**；原记录中的 `spider_darkmage_armor_layer_1` 35.6% 差落在**无代码引用的死文件**上（`SPIDER_DARKMAGE` 走 128×128 单张 `spider_darkmage_armor_layer.png`），不计入剩余差异（见 7.1 注）
-4. ~~6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）~~ → 复核后：**5 张可直替**（原作均有对应图，无需重绘）、`god_forging_scroll` 与原作逐字节相同**排除**，详见 7.6
+4. ~~6 张物品图标：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`god_forging_scroll`、`the_needle`、`research/eden_scroll`（44%–65% 像素差，属重绘）~~ → 执行后：**4 张直替**（`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`the_needle`）、**1 张回滚自绘**（`eden_scroll`，原作同名图整张全透明）、`god_forging_scroll` 与原作逐字节相同**排除**，详见 7.6
 5. ~~`textures/entity/apollyon/apollyon_nether{,_second}.png` — 与原作 Fix 的 `apollyon2.png` 不同（27.4%）~~ → **非差异：原记录对照对象错位。一阶段对应 Fix `apollyon.png`、二阶段对应 Fix `apollyon2.png`，两张均逐字节一致（见 6.3）**
 6. `textures/ui/{noise,fade,lichen}.png` — 原作 640² / 877×523 / 1024×576，移植端统一降到 256×256，后期噪点/遮罩颗粒感不同
 7. `textures/item/quietus_star.png.mcmeta` — `frames` 从 6 帧被改为 1 帧
@@ -410,7 +410,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 5 | `isInNether()` 两版判定是否等价 | 否 | 否 | 提供 Goety 3.2.3 jar（或允许按 class 常量池比对） | 静态比对，输出"等价/差异点" |
 | 6 | 帽子 `prepare` offset 绝对值（僵尸 `head` cube 宽 8 还是 10） | 可选 | 否 | 允许临时加一行调试日志，或按现有画面直接判定 | 日志读数 / 已通过画面即关闭 |
 | 7 | F5 首帧"巨帽内壁"是否复现 | 是 | 否 | 复现时拍首帧或录 3 秒 | 视频/截图；不复现即关闭 |
-| 8 | 6 张物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希；清单见 **7.6**（可直替 5 / 排除 1） |
+| 8 | 6 张物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希；清单见 **7.6**（直替 4 / 回滚自绘 1 / 排除 1） |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
 | 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **通过**（2026-12-20）：4 模组加载、stdout 关键字 0；curios 标签与雕刻台 Jade 两处缺陷已修并通过；JEI 分类缺省与 EF 武器归类经核对与原作一致，非缺陷（见 7.2-A-4） |
@@ -419,6 +419,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
 | 15 | HUD 用 `fill` 而非原作 `bow_barrage` / `bow_cooldown` 贴图 | 否 | 是 | 决定是否对齐原作 HUD 外观 | 决策 + 截图 |
 | 16 | 末影守卫剑自建渲染器、龙光近似实现、自定义稀有度未迁移（物品名颜色） | 是 | 是 | 各拍 1 张对照 | 并排截图 |
+| 17 | `EdenScrollGlowDecorator` 在 GUI 内未见渲染 | 是 | 否 | 背包里看伊甸卷轴格子是否出现洋红脉动光环 | 截图；**实机现象与静态预期矛盾**：`ClientSetup#registerItemDecorations`（第 338 行）已为 `EDEN_SCROLL` 注册该装饰器，理论上 GUI 格子应有光环，实机在空底图状态下报告「图标完全消失」且未见光环。另注：装饰器配色为洋红 `#FF4FD8` 系，原作龙光为灰银 `#907F8492 → #00B6B6B6`。详见 7.6 |
 
 **本轮已静态关闭**：原作 `enableNewNetherApollyonTexture` 默认值 = **`true`**（`ClientConfig.<clinit>` 为 `ldc "enableNewNetherApollyonTexture"` + `iconst_1` + `define(String,Z)`），与移植端默认值一致；同处读到 `useOldApollyonBossbar` 默认 `false`。
 
@@ -543,7 +544,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 **第一档：影响验收（先决策 / 先跑通）**
 
 1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过，产品缺陷 0、测试缺口 0、未验 0（结果与两处原作核对见 7.2-A-3、状态汇总见 7.2-A-4）。
-2. **[与 1 同轮并行]** 6 张物品图标替换（零代码、纯资源，不阻塞 1）。验收：文件哈希 + 背包截图。
+2. **[已执行，待截图]** 6 张物品图标（零代码、纯资源，不阻塞 1）：4 张直替 + `eden_scroll` 回滚自绘 + `god_forging_scroll` 排除，见 7.6。验收：文件哈希（已完成）+ 背包截图（未做）。
 3. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
 4. ~~天启护甲层 A / B / C 决策~~ → **已决策「A 不动」，不再是前置项**（见 7.5）。
 
@@ -581,7 +582,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - 因此 A 的判定是「文件不同、表现相同」，归入 **5.D 可不处理**，不是待办项。
 - **决策时间**：2026-12-19（上一轮「按 A 收尾，天启两张不动」）。7.3 曾把它列为「唯一硬前置」，属笔误，本轮已订正为「已决策」，7.3 的第一项改为 JEI / Jade / EpicFight / Patchouli 加载验证。
 
-### 7.6 6 张物品图标：方案 A 已执行（5 张直替 + 1 张排除）
+### 7.6 6 张物品图标：4 张直替 + 1 张回滚自绘 + 1 张逐字节一致
 
 **逐张核对**（移植端路径 → 原作模型实际引用的路径；差值为 16×16 逐像素「任一通道不同」的比例）
 
@@ -591,28 +592,31 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | `goety_revelation:broken_ender_keeper` | `textures/item/broken_ender_keeper.png` 300 B `2ca61368cfdc0354` | `textures/item/combat/broken_ender_keeper.png` 477 B `984dd95ec1cbfd82` | **56.2%** | 可直替 |
 | `goety_revelation:eerie_axe` | `textures/item/eerie_axe.png` 291 B `08f59fb8d3b8cef5` | `textures/item/tool/eerie_axe.png` 509 B `ffe5dc20022d5ba7` | **44.1%** | 可直替 |
 | `goety_revelation:the_needle` | `textures/item/the_needle.png` 157 B `e24341ed142af42f` | `textures/item/curio/needle.png` 449 B `1e6ef57703f2ad2b` | **44.1%** | 可直替（原作文件名是 `needle.png`） |
-| `goety_revelation:eden_scroll` | `textures/item/research/eden_scroll.png` 220 B `a2e82457f572daa9` | `textures/item/research/eden_scroll.png` 126 B `5016a323018f09e2` | **43.8%** | 可直替 |
+| `goety_revelation:eden_scroll` | `textures/item/research/eden_scroll.png` 220 B `a2e82457f572daa9` | 同路径 126 B `5016a323018f09e2`（**256 px 全透明，最大 alpha 0**） | 43.8% | **回滚自绘**：原作是空底图，直替后图标消失，见下方说明 |
 | `goety_revelation:god_forging_scroll` | `textures/item/research/god_forging_scroll.png` 347 B `ccb3372e482a3034` | 同路径 347 B `ccb3372e482a3034` | **0%** | **逐字节相同，排除** |
 
-- 全部 6 张**原作均有对应图**，因此**不需要重绘**（M = 0）。
+- 原作 6 张均有同名/同路径文件，但 `eden_scroll` 那张是**空图**（见下），因此实际**直替 4 张、回滚自绘 1 张**，没有需要新绘的素材（新绘 M = 0）。
 - `god_forging_scroll` 需注意：原作另有一张 `textures/item/curio/god_forging_scroll.png`（453 B），但原作 `models/item/god_forging_scroll.json` 的 `layer0` 指向 `research/`，`curio/` 那张是**死资源**；移植端与 `research/` 版本一致，判定正确，不要误换成 `curio/` 那张。
-- **移植端图标来源**：5 张均为**同母题自绘**——与原作不是同一画稿，且移植端把原作的分类子目录（`curio/` `combat/` `tool/` `research/`）拍平到 `textures/item/` 根下，字节数普遍更小、笔触更简（差值 43.8%–65.2%）。不是占位图，也不是旧版残留。
+- **移植端图标来源**：`eternal_watch`、`broken_ender_keeper`、`eerie_axe`、`the_needle` 4 张为**同母题自绘**——与原作不是同一画稿，且移植端把原作的分类子目录（`curio/` `combat/` `tool/`）拍平到 `textures/item/` 根下，字节数普遍更小、笔触更简（差值 44.1%–65.2%）。不是占位图，也不是旧版残留。`eden_scroll` 的自绘画稿同样属移植端原创，见执行结果。
 
-**汇总：可直替 5 张 / 需重绘 0 张 / 逐字节一致排除 1 张。**
+**汇总：直替 4 张 / 回滚自绘 1 张 / 逐字节一致排除 1 张。**
 
-**执行结果（2026-12-20，方案 A）**
+**`eden_scroll` 为何不能直替（静态核查结论）**
 
-- 5 张已用原作字节替换，**路径未变、`models/item/*.json` 一个未改**；替换后 SHA-256 与原作对应文件完全一致。
-- 备份：[compare/item-icons-20261220](compare/item-icons-20261220)（5 个 `.orig` + `SHA256SUMS.txt` + `README.txt`）。
-- 补丁：`/trae/shared/agv2_ecdfbb57785c50e5c24b355938a2996901509d84/item-icons-fix/item-icons-fix.patch`，SHA-256 `f9239deb25151609…`，96 行、5 个二进制 PNG，干净 HEAD 树 `git apply --check` 通过，apply 后哈希与本工作区一致。
+- 原作 `textures/item/research/eden_scroll.png`：16×16 / 126 B / `5016a323…80b309`，解码后 256 个像素 **RGBA 全为 0**（非透明像素 0、最大 alpha 0），既不是低 alpha，也不是「有 RGB 但 alpha 被清空」。
+- 原作 `models/item/eden_scroll.json` 只有 `layer0` = `goety_revelation:item/research/eden_scroll`，没有 `layer1`；Fix jar **不覆盖**该模型与贴图；全 jar 搜索 `eden` 再无第二张物品贴图 → **基准没找错**。
+- 原作可见效果来自 EndingLibrary：`EdenResearchScrollItem implements IDragonLightRendererItem`，`enableDragonLightRenderer` 字节码为 `iconst_1; ireturn`（恒 true），起止色 `#907F8492` → `#00B6B6B6`；同类接口也被 `SpiderDarkmageArmor`、`SpectreDarkmageArmor`（贴图可见）实现，说明它是**叠加在画稿上的光晕**，不是贴图来源。对照：`GodForgingResearchScrollItem` 不实现该接口，其贴图 347 B / 138 个不透明像素，可见。
+- 结论：**原作 base 画稿全透明，等于「空底图 + 龙光」**；移植端没有 EndingLibrary，改用自绘卷轴图案作为可见载体，**属有意补绘**，不是移植差错。若照抄空图，背包/JEI/创造栏里该物品将没有任何可辨画稿。
+
+**执行结果（2026-12-20）**
+
+- **4 张直替**：`eternal_watch`（`de65e3dd…`）、`broken_ender_keeper`（`984dd95e…`）、`eerie_axe`（`ffe5dc20…`）、`the_needle`（`1e6ef577…`），均为原作字节，**路径未变、`models/item/*.json` 一个未改**，尺寸 16×16。
+- **1 张回滚**：`eden_scroll.png` 恢复为移植端自绘 220 B `a2e82457f572daa91561a20abddf17dd2f4c042814c2497fc54be4e8723ebd65`。
+- 备份：直替前的 5 张旧图在 `compare/item-icons-20261220`（含 `SHA256SUMS.txt`）；回滚前被临时换上的 126 B 原作空图另存于 `compare/eden-scroll-rollback-20261220/eden_scroll.png.orig-126B`（`5016a323…80b309`），并附 `SHA256SUMS.txt`。
+- 补丁：`/trae/shared/agv2_ecdfbb57785c50e5c24b355938a2996901509d84/item-icons-fix/item-icons-fix.patch`（`f9239deb25151609…`，96 行 / 5 个二进制 PNG）覆盖「4 张直替 + `eden_scroll` 换 126 B 空图」，**其中 `eden_scroll` 部分已被本轮回滚覆盖**，不可再整体套用；回滚补丁见 `…/eden-scroll-rollback/eden-scroll-rollback.patch`（SHA-256 `2af5e04f42b0680f35466e19c3835bcce0720861013962bf4620b81203161668`，12 行 / 1 个二进制 PNG），在含 126 B 空图的树上 `git apply --check` 通过，apply 后回落到 `a2e82457…3ebd65` / 220 B。
 - `god_forging_scroll.png` **未动**（与原作 `research/` 版本逐字节一致 `ccb3372e482a3034…`）。
-- **尺寸确认**：原作这 5 张**全部 16×16**，替换后与移植端原尺寸一致，无尺寸变化；不存在非 16×16 需要单独标注的情况。
-- 未验：未构建、未启动游戏，背包 / JEI / 创造栏 / 手持视图观感待实机截图。
-
-**替换方案（待确认后执行）**
-
-- **方案 A（推荐，零 JSON 改动）**：保持移植端现有路径，只把文件内容替换为原作字节；`models/item/*.json` 的 `layer0` 全部不动。优点：改动面最小、无悬空引用风险。
-- 方案 B（结构对齐）：改成原作目录结构（`curio/` `combat/` `tool/`），同时改 6 个模型 JSON 的 `layer0`。收益仅是目录一致，风险与改动量都更大，不推荐。
-- 备份与补丁：执行时备份到 `compare/item-icons-2026122x/`，记录新旧 SHA-256，出只含这 5 个 PNG 的二进制补丁（与 `armor-layer-fix` 同法），`git apply --check` 通过后交付。
+- **尺寸确认**：直替 4 张与回滚图**均为 16×16**，无尺寸变化；不存在非 16×16 需单独标注的情况。
+- 未验：未构建、未启动游戏；背包 / JEI / 创造栏 / 手持观感待实机截图。
+- **本轮新暴露的独立待办**（不属本项修复范围，已列入 7.2 #17）：`ClientSetup#registerItemDecorations` 已为 `EDEN_SCROLL` 注册 `EdenScrollGlowDecorator`，静态上 GUI 格子应有洋红脉动光环；实机在空底图状态下报告「图标完全消失」且未见光环，**实机现象与静态预期矛盾**，需单独核查装饰器是否生效、以及洋红配色与原作灰银龙光的偏差。
 
 **可见界面**：6 张图标均出现在 **背包/快捷栏格子、JEI 物品列表与配方页、创造模式物品栏（搜索页与标签页）**；`broken_ender_keeper`、`eerie_axe` 为 `item/handheld` 模型，**手持时第一/第三人称**也用这张图；`eternal_watch`（项链槽）与 `the_needle`（手部槽）另在 **Curios 面板格子**与 tooltip 中显示；两张 scroll 另在**研究台/JEI 用途页**中出现。
