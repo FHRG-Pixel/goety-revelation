@@ -1,7 +1,7 @@
 # UI 三图（noise / fade / lichen）与 cosmic 着色器：清单与方案
 
 - 编制日期：2026-12-20
-- 性质：**只读核查**。未修改任何工程文件、未构建、未启动游戏；本文件是唯一新增内容。
+- 性质：清单部分为**只读核查**（未构建、未启动游戏）；2026-12-20 晚按本方案执行了「三图替换」，执行记录见第 7 节。`cosmic` 未动，留待下一轮。
 - 基线：原作 `GoetyRevelation-2.3.6.jar` + 内嵌 `[Forge]RevelationFix-1.20.1-4.9.jar`（下文简称「主 jar」「Fix」）。
 - 对应审计报告条目：7.2 #9（UI 三图 + cosmic 着色器）。
 
@@ -202,8 +202,8 @@ Fix 内 **18 个**文件在移植端完全缺失：
 
 | 项 | 说明 |
 |---|---|
-| `textures/ui/noise.png`（256×256） | `scripts/gen_noise.ps1` 生成 |
-| `textures/ui/fade.png`、`lichen.png`（256×256） | `scripts/gen_movie_textures.ps1` 生成 |
+| `textures/ui/noise.png`（256×256） | 原由 `scripts/gen_noise.ps1` 生成；**2026-12-20 已还原为原作 640×640**（见第 7 节），脚本仅作历史记录 |
+| `textures/ui/fade.png`、`lichen.png`（256×256） | 原由 `scripts/gen_movie_textures.ps1` 生成；**2026-12-20 已还原为原作 877×523 / 1024×576**（见第 7 节） |
 | `shaders/core/cosmic.{fsh,vsh,json}` | 程序化星点近似，丢掉 10 张星辰 sprite 与 UV uniform |
 | `textures/item/stars/cosmic_0…9.png` + `.mcmeta` | 与主 jar **逐字节相同**，但当前无引用（死资源，cosmic 恢复后可复用） |
 | `textures/ui/aeglos.png`、`amida-icon.png`、`arrow.png`、`arrow2.png`、`keter-icon.png`、`notice-icon.png`、`thaumiel-icon.png` | 移植端新增（原作无同名），非本轮范围 |
@@ -214,11 +214,28 @@ Fix 内 **18 个**文件在移植端完全缺失：
 
 ---
 
-## 7. 建议执行方案（待确认，不在本轮改动）
+## 7. 执行状态（2026-12-20）：三图已换，cosmic 留待下一轮
 
-1. **第一档（纯资源，零构建）**：`noise` / `fade` / `lichen` 三张直接换成原作字节（路径不变），备份到 `compare/ui-textures-2026122x/`，出只含 3 个 PNG 的二进制补丁。风险点只有画面颗粒度变化，属预期。
-2. **第二档（需构建，可独立一轮）**：cosmic 恢复原作实现——补 3 个着色器文件 + 新增 `NetherStarTextures` 等价的 sprite 绑定 + 在 `NetherStarBar` 中写 `cosmicuvs0…9`，构建后按第 5 节步骤 1–3 验证。若判定成本高于收益，可保留现状并把它记为「有意近似」（当前即此状态）。
-3. **不建议**把 cosmic 的 3 个文件单独替换后不构建：10 个 sampler 未绑定，画面会从「程序化星点」退化为「纯色/异常」。
+### 7.1 已完成：三图按原作字节替换（纯资源，未构建）
+
+| 图 | 替换前（移植端生成） | 替换后（原作字节） | 尺寸变化 |
+|---|---|---|---|
+| `noise.png` | 256×256 / 43,197 B / `716d0bea…` | 640×640 / 102,324 B / `6f812553b343f536158965db8f747cbf432afb6e0a002098aaa80f2cf4ab6112` | 变大 |
+| `fade.png` | 256×256 / 45,630 B / `cb895f23…` | 877×523 / 528,547 B / `50d33fa28a2bb75a21c9455d1068a9fb1c64956840facd64e6bfb86944d6691d` | 变大 |
+| `lichen.png` | 256×256 / 220,256 B / `71dd58b4…` | 1024×576 / 1,039,918 B / `0fb92aa4e5a162b9edcf083305d96c18059c60043e11971e77a5bff3646f7556` | 变大 |
+
+- 文件名、路径、引用全部未变；三张与原作**逐字节一致**。
+- 备份：`compare/ui-textures-20261220/`（3 个 `.orig` + `SHA256SUMS.txt` + `README.txt`，含回滚命令）。
+- 补丁：`/trae/shared/agv2_ecdfbb57785c50e5c24b355938a2996901509d84/ui-textures-fix/ui-textures-fix.patch`，SHA-256 `98b448324852d6271d09ded92e1eb1a1d2f8c58f43e9b1b06558bffc742a1993`，38,040 行 / 3 个二进制 PNG；`git archive HEAD` 干净树 `git apply --check` 通过，apply 后哈希与本工作区一致。
+- 采样方复核：`dissolve_2d.fsh` 用 `texCoord0` 推导的 `risingUV`、`program/movie.fsh` 用 `vec2 uv = texCoord`，**全部是归一化 UV**；Java 侧无按贴图宽高计算的代码；`noise` 仍由 `DissolveBar`/`DissolveText` 绑定到纹理单元 1。尺寸变化只改变颗粒密度/细节，不会错位。
+- 体积：三图合计 309,083 B → 1,670,789 B，**+1,361,706 B（+1.30 MiB）**；构建后 jar 体积跳变属正常。
+- 原因留档：两份生成脚本注释称「原作没有这三张」，实际主 jar 同路径三张都在 → 属**基准误判**，脚本仅保留作历史记录，不应再运行覆盖。
+
+### 7.2 未做：`cosmic` 留到下一轮
+
+- 本轮**未改动** `shaders/core/cosmic.{fsh,vsh,json}`，也未改 `NetherStarBar`/`NetherStarTextures`。
+- 保持现状（程序化星点近似）不需要构建；若要恢复原作 10 张星辰 sprite，必须同时改 Java 绑定与 `cosmicuvs`，属下一轮的「构建 + 实机」项。
+- 下一轮验证与本轮三图可合并到同一次启动：先拍 cosmic 血条，再打二阶段抓 noise 的 1.2 s 窗口，最后切末地拍 fade/lichen 的冰霜球（步骤见第 5 节）。
 
 ---
 
