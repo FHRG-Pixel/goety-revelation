@@ -1,7 +1,7 @@
 # cosmic 着色器按原作补全：实现方案（未改动任何文件）
 
 - 编制日期：2026-12-20
-- 状态：**方案待确认**。本文件是唯一新增内容；未修改着色器/Java、未构建、未启动游戏。
+- 状态：**方案已确认并执行完毕（2026-12-20）**，执行记录见第 9 节；未构建、未启动游戏。
 - 目标：用仓库内已有但当前未引用的 `textures/item/stars/cosmic_0…9.png`，把 `cosmic` 从「程序化圆点近似」恢复成原作的「11 个 sampler + 10 组 `cosmicuvs`」。`cosmic` 只服务阿波利昂血条填充层。
 - 基线：原作 `GoetyRevelation-2.3.6.jar`（主 jar，`cosmic` 只在主 jar，Fix 无）。
 
@@ -682,3 +682,45 @@ rm src/main/resources/assets/goety_revelation/shaders/core/cosmic_procedural.*
 4. **atlas 依赖**：星辰贴图在方块图集（`item/` 目录默认进 `blocks.json`），资源包若替换图集可能改变 UV；`resolveSprites` 已在每次客户端启动/重载后首次绘制时解析。
 5. **性能**：每帧 10 次 `setSampler` + 10 次 `Uniform.set(float[4])`，仅在阿波利昂血条可见时执行，可忽略。
 6. **原作 `pulse` 变量未使用**（fsh 里 `float pulse = mod(time,400)/400.0;` 声明后未参与计算），逐字节照搬会保留这个死变量；不影响结果。
+
+---
+
+## 9. 执行记录（2026-12-20）
+
+三点决策已确认并落地：11 个 sampler（去 `Sampler2`）、`time` 用毫秒 + `opacity` 10.0、保留程序化兜底。
+
+### 9.1 备份
+
+`compare/cosmic-restore-20261220/`：`cosmic.json.orig`（`c0a8e112…ede739`）、`cosmic.vsh.orig`（`ac09f068…9b5e0d`）、`cosmic.fsh.orig`（`c4400651…7bf7ce`）、`NetherStarShaders.java.orig`（`faa4b7da…ff55655`）、`NetherStarBar.java.orig`（`6533301d…8346e555`）+ `SHA256SUMS.txt` + `README.txt`（含回滚命令、未验项）。
+
+### 9.2 落地结果
+
+| 文件 | 字节 | SHA-256 |
+|---|---:|---|
+| `shaders/core/cosmic.fsh` | 7,810 | `87ba4ce495f63ab798c0a7f57a9241c7154d00460eb053a9266cf8de9ebc6acf`（**原作逐字节**） |
+| `shaders/core/cosmic.vsh` | 760 | `eeb6c2d2b707dbf4848c7b32960eb3a1b2f96fe68dac0f6a581d0a1dbbbaea65` |
+| `shaders/core/cosmic.json` | 2,776 | `feac43155d89c99646f035de588e1289bea2fcb8f705839b4fe7b1dc30a76485` |
+| `shaders/core/cosmic_procedural.fsh` | 4,385 | `c440065161c91a8d946f4c45324f9365707e8dd6f5464cb6ec152ebb7a7bf7ce`（= 原 cosmic.fsh） |
+| `shaders/core/cosmic_procedural.vsh` | 580 | `ac09f0686e4cc61b22823f3f34fa98133715bb58603db60bcd1e80943f9b5e0d`（= 原 cosmic.vsh） |
+| `shaders/core/cosmic_procedural.json` | 1,621 | `98af4861212a1642e47534337d42522251ec5a2a37a591f5db6898e3cd2c654b`（program 名改为 `cosmic_procedural`） |
+| `NetherStarShaders.java` | — | `db9acc6076ed32b21c75ec1bec3813d694562a9a8a002d33beb8f0f64f1242ee` |
+| `NetherStarBar.java` | — | `7343fa1e87138f3e9562e15a52b0069da9d826fc2710989ba786c719c64ddc6d` |
+
+- `cosmic.vsh` 实际内容：`vertexDistance = 0.0`（1.21.1 `fog_distance` 去掉了 mat4 参数；GUI 不参与雾），去掉 `#moj_import <light.glsl>` 与 `Sampler2`，其余与原作一致。
+- `cosmic.json`：原作去掉 `Sampler2` 一行，`ColorModulator` 维持 `vec4`（移植端旧配置误写 `float`，新版已订正）。
+
+### 9.3 自查
+
+| 项 | 结果 |
+|---|---|
+| Java 语法 | 无 JDK，改用 `javalang` 解析两个类：**通过**（无语法错误） |
+| API 签名 | 逐条用字节码核对：`ShaderInstance#setSampler(String,Object)`/`getUniform`/`apply`、`Uniform#set([F)`、`Minecraft#getTextureAtlas`、`InventoryMenu.BLOCK_ATLAS`、`TextureAtlasSprite#getU0/V0/U1/V1/atlasLocation`、`TextureManager#getTexture`、`AbstractTexture#getId`、`RenderType#create`、`ShaderStateShard(Supplier)`、`TextureStateShard(RL,ZZ)`、`Util#getMillis` 全部存在且 public |
+| sampler 对应 | json 11 条 = fsh 声明 11 条（`Sampler0` + `CosmicSampler0…9`）；Java 用 `"CosmicSampler"+i`（i=0…9），`cosmicuvs`/`cosmicuvs1…9` 与 json uniform 10 条一一对应 |
+| 兜底安全性 | `resolveSprites()` 内 null/异常全部收敛为 false + `warnOnce`；`bindCosmicSamplers()` 对贴图为 null 时 `continue`；`drawCosmicBar` 在 shader/uniform/type 任一为 null 时直接 return，无解引用空指针路径 |
+| 引用闭合 | `cosmic_procedural.json` 的 vertex/fragment 都指向 `goety_revelation:cosmic_procedural`，对应 `.vsh`/`.fsh` 存在 |
+| 补丁 | `8096715159e425044556c7a3a358ee963a909f4246f91a289dd37b6477da7d5a`，917 行，8 个文件；`git archive HEAD` 干净树 `git apply --check` 通过，apply 后 8 文件哈希与本工作区一致 |
+
+### 9.4 未验（留待下一轮构建）
+
+构建后需实机确认：血条填充层是否显示手绘星辰；星点流动速度（`time` 由「毫秒/20」改为毫秒，快 20 倍）；`opacity` 6.0→10.0 的亮度变化；`hurt` 灰化是否仍生效；`cosmic`/`cosmic_procedural` 两个着色器有无编译报错；临时改名一张星辰贴图时是否回退程序化星点且只 warn 一次。
+
