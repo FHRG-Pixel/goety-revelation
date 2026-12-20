@@ -30,10 +30,9 @@ public enum RunestoneCoreProvider implements IBlockComponentProvider {
             return;
         }
         int core = state.getValue(RunestoneEngravedTableBlock.CORE);
-        // 未嵌入核心时不显示（原作会显示 "Air"，属于无意义提示）
-        if (core <= 0) {
-            return;
-        }
+        // 与原作一致：只要方块带 CORE 属性就输出一行，空台会显示「当前核心: Air」
+        // （原作 getCore(0) 返回 Items.AIR 的描述名）。曾在此处提前 return，
+        // 导致「非空台也不显示」时无法区分是状态未写回还是 provider 未触发。
         if (accessor.getBlock() instanceof RunestoneEngravedTableBlock table) {
             Item item = table.getCore(core);
             tooltip.add(Component.translatable("tooltip.goety_revelation.jade.core",
