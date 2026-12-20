@@ -413,7 +413,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | 8 | 6 张重绘物品图标（`eternal_watch` 等） | 否 | 是 | 我方可直接替换；用户出背包截图 | 图标截图 + 文件哈希 |
 | 9 | UI 三图 `noise` / `fade` / `lichen` 与 `shaders/core/cosmic.*` | 是 | 是 | 触发对应后期（末日/星空等）各拍 1 张 | 截图对比颗粒感与色调 |
 | 10 | `quietus_star.png.mcmeta` 6 帧→1 帧 | 是 | 是 | 手持观察动画 | 截图/短视频 |
-| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **部分通过**（2026-12-20）：4 模组加载、JEI / Patchouli / EpicFight 功能正常；curios 标签修复已实机通过（7.2-A-1）；雕刻台 Jade 行已出补丁待复测（7.2-A-2） |
+| 11 | JEI / Jade / EpicFight / Patchouli 运行时加载 | 是 | 否 | 按 **7.2-A 清单**一次启动跑完 | **加载通过**（2026-12-20）：4 模组加载、stdout 关键字 0；curios 标签（7.2-A-1）与雕刻台 Jade 行（7.2-A-2）均已修复并实机通过。3 项测试缺口见 7.2-A-4 |
 | 12 | 32 个 ogg 的来源与听感 | 是 | 是 | 触发对应音效并对比听感 | 听感记录（无法用截图替代） |
 | 13 | Fix 的 post/program 后期链能否在 1.21.1 编译运行 | 是（需构建） | 否 | 构建 + 触发一次后期 | 启动日志 + 画面截图 |
 | 14 | 内置资源包 `gr_art_style_textures.zip` / `gr_old_textures.zip` 机制 | 否 | 否 | 决定是否移植 | 决策记录 |
@@ -440,7 +440,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 | JEI | 搜 `apocalyptium_chestplate`（天启胸甲）→ 看配方 / 用途 | 显示合成配方页；"用途"可反查 |
 | JEI | 搜 `halo_of_the_end`（终末之环） | **未佩戴时应故意不显示**（`IJEIInvisibleRitualResult` 隐藏），佩戴后出现；两种状态都记录 |
 | Jade | 准星对准「符文反应堆」`rune_reactor` | 显示拥有者 / 结构完整度行，而非只有方块名 |
-| Jade | 对准「符文雕刻台」，**先右键装入一个符文核心** | 显示「当前核心: 生机核心」；空台显示「当前核心: Air」（原作行为，见 7.2-A-2） |
+| Jade | 对准「符文雕刻台」，**先右键装入一个符文核心** | 显示「当前核心: 活力核心」；空台显示「当前核心: 空气」（原作行为，见 7.2-A-2） |
 | Patchouli | 打开 Goety「黑之书」→ 世界 / 传闻分类 | 出现霜原、绯红教堂等启示录新增条目 |
 | Patchouli | 黑之书 → 女巫酿造 → 催化剂 | 出现「反制法术」页（`BrewPatchouliPages` 注入成功） |
 | EpicFight | 穿全套天启护甲，第三人称走动 / 挥剑 | 披风随骨骼摆动、无僵直，即 `WearableItemLayerMixin` 已生效 |
@@ -480,7 +480,7 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 
   即 3 件饰品被并入 charm，`back`/`hands`/`necklace` 三槽对启示录饰品不可用。1.21 目录为 `tags/item/`（单数），内容照抄原作的复数目录即可。
 
-#### 7.2-A-2 `runestone_engraved_table` 无 Jade 行 —— **非空台确认缺陷（收敛过头），已出补丁待复测**
+#### 7.2-A-2 `runestone_engraved_table` 无 Jade 行 —— **已修复，实机通过**
 
 - **注册面已核，与原作一致**：UID 同为 `goety_revelation:runestone_id`；原作 `JadePlugin.registerClient` 用 `registerBlockComponent(RunestoneCoreProvider, RunestoneEngravedTableBlock.class)`，移植端同一调用、同一类、同一顺序（雕刻台先、反应堆后）。
 - **原作的数据来源（字节码实证）**：`RunestoneCoreProvider` 虽 `implements IServerDataProvider`，但 `JadePlugin.register` **只注册了** `RuneReactorCoreProvider`（对 `RuneReactorBlockEntity`），**从未注册雕刻台的服务端数据**——普通方块没有 BlockEntity，Jade 的 `registerBlockDataProvider` 无法挂。因此原作 `appendTooltip` 的 `getServerData().getString("CoreName")` 分支在实机上永远走不到，**实际生效的就是方块状态分支**：`hasProperty(CORE)` → `getCore(core)` → `Component.translatable(item.getDescriptionId()).getString()`。
@@ -489,15 +489,50 @@ Fix 共 142 个 assets 文件，移植端同路径覆盖 90 个、等价改名 1
 - **最小改动**（1 文件 / −4 +3 行）：`RunestoneCoreProvider#appendTooltip` 删去 `core <= 0` 提前 return，恢复原作「有 CORE 属性即输出一行」的语义（空台显示 Air），保留 `hasProperty` 守卫与取值逻辑不动。
 - **备份**：`compare/jade-runestone-20261220/RunestoneCoreProvider.java.orig`（`7078197fb5518c44`）；改后 `d8de0e556e5a15e2`。
 - **补丁**：`/trae/shared/agv2_ecdfbb57785c50e5c24b355938a2996901509d84/jade-runestone-fix/jade-runestone-fix.patch`，SHA-256 `513887500b66788f…`，18 行，`git apply --check` 通过。
-- **复测判读（三态自证）**：① 显示「当前核心: 生机核心」→ 修复且状态正常；② 显示「当前核心: Air」→ provider 已触发，但**状态未写回**（需查右击装核心是否成功）；③ 仍无行 → provider 未被调用（需查 jade sourceset 是否随构建打包）。同时观察台面模型是否切换为带核心的样式，可交叉验证 state 值。
+- **实机结果（2026-12-20，新包 `9ed2dc3f…` / 16,359,083 B / 1736 条目）：通过**。空台显示「当前核心: 空气」；装入 `goety:animation_core` 后显示「当前核心: 活力核心」；台面模型切到带核心版本；核心消耗 1 个；stdout 关键字全 0 命中。
+- **上一轮 `/setblock …[core=1]` 为何没显示**：用户确认那次**右键从未触发**（输入注入问题），台子始终是空台，被 `core <= 0` 的提前 return 静默吞掉。该条记为**测试过程不确定**，不追。
 
 - **归属**：Revelation 方块（`RunestoneEngravedTableBlock`，`CORE` 属性 0–4）。反应堆另有 `RuneReactorCoreProvider`（拥有者 / 结构完整度，走 BlockEntity + server data）。
+
+#### 7.2-A-3 三项剩余测试的最短步骤（鼠标点击注入失效、键盘注入有效）
+
+**① JEI 用途页**
+
+- **按键改动**：JEI 默认 `key.jei.showUses` = `U`（GLFW 85）、`key.jei.showRecipe` = `R`（82）；键盘注入有效，**无需改键**。若与其它模组冲突，在 `options.txt` 写 `key_key.jei.showUses:85`（换成 78 = N 亦可）。
+- **操作**：`/give @s goety_revelation:apocalyptium_chestplate` → 打开背包，**只移动光标**悬停到该格（不需要点击）→ 按 `U`。
+- **判据**：右侧出现「用途」面板且至少一条启示录相关条目；退出后按 `R` 出现「配方」面板，二者可互切。截图：悬停 + U 后的用途页、悬停 + R 后的配方页（2 张）。
+- **失败回退**：若光标悬停漂移选错格，先在 JEI 搜索框输入 `apocalyptium_chestplate`（键盘可输入），再悬停搜索结果首项；仍不行则降级为「JEI 物品列表与配方页已通过（见 7.2-A 清单截图 ②③），用途页记为未取到画面」。
+
+**② Patchouli 催化剂末页**
+
+- **按键改动**：Patchouli 注册 `key.patchouli.forward`（默认 →，`options.txt` 中 `key_key.patchouli.forward:262`）与 `key.patchouli.back`（←，263）；若该版本无这两项，书内 `BookScreen` 仍直接响应 ←/→。
+- **操作**：女巫酿造书与黑之书是两本，需从创造物品栏搜「女巫酿造」取得 → 放入主手；因**右键点击注入失效**，把 `key.use` 临时改为键盘键（`options.txt` 写 `key_key.use:-99` → `71` = G）→ 按 G 开书 → 连按 →（可用按键连发）翻到末页。
+- **判据**：全书 **118 页**，末页（第 118 页）为「反制法术」催化剂页（`goety:catalyst`），文案含聚晶/反制内容。截图：末页 1 张。
+- **失败回退**：若注入键进不了书 GUI，改**静态核对**并记降级通过——`assets/goety/patchouli_books/witches_brew/{zh_cn,en_us,ja_jp}/entries/brewing/catalysts.json` 均为 **118 页**，末页 `type=goety:catalyst`、`recipe=effect.goety_revelation.counterspell`；运行期注入按 `(type, recipe)` 去重，不会重复追加。翻页本身记为**测试手段限制，不改数据**。
+
+**③ 武器挥砍**
+
+- **按键改动**：`key.attack` 默认左键（`options.txt` `key_key.attack:-100`）→ 改 `70`（F）；需要右键时 `key.use` 同上改 G。
+- **操作**：`/item replace entity @s weapon.mainhand with goety_revelation:ender_keeper_sword`（直接进主手，不依赖数字键与鼠标）→ 按住 F 约 1 秒出一刀（1.21.1 满蓄力约 0.6–1.0 s）。
+- **判据（「未被识别为 EpicFight 武器」）**：① 挥砍为原版手臂/物品摆动，无 EpicFight 武器专属动作；② EpicFight 体力条不消耗；③ 物品提示/EF 属性面板无「武器类型」行。三项均符合即判定「未识别」，与移植现状（未注册 `WeaponCapability`）一致。截图：持械站立、挥砍瞬间、体力条（3 张）。
+- **失败回退**：若动作难以分辨，只截「挥砍瞬间 + 体力条」两张，并在结论中注明"以原版摆动 + 体力不消耗为据，未取到 EF 面板"。
+
+#### 7.2-A-4 四模组核验最终状态
+
+| 层面 | 结论 |
+|---|---|
+| **产品缺陷** | **0 项**。本轮两处均已闭环：curios 标签漏项（7.2-A-1）已修并实机通过；雕刻台 Jade「收敛过头」（7.2-A-2）已修并实机通过 |
+| 加载 | 通过：4 模组全部加载，stdout 无 mixin / ClassNotFound / 依赖缺失关键字 |
+| 已实机验证 | JEI 物品列表与配方两态、Jade 反应堆（拥有者/结构完整度）+ 雕刻台（空台「空气」/ 装核心「活力核心」）、Patchouli 黑之书新增条目与催化剂注入、EpicFight 天启披风摆动 |
+| **测试缺口（非缺陷）** | ① JEI「用途页」未取到画面；② Patchouli 催化剂**末页**未翻到（仅静态核对 118 页 / 末页 recipe）；③ 启示录武器挥砍画面未取到（「EF 未识别」本身是设计现状） |
+| 未验 | `eternal_watch` 的 necklace 槽（7.2-A-1） |
+| 测试过程不确定（不追） | 上一轮 `/setblock …[core=1]` 未显示，实为右键从未触发导致空台；与产品无关 |
 
 ### 7.3 建议顺序
 
 **第一档：影响验收（先决策 / 先跑通）**
 
-1. **[第一项·已跑，部分通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 已跑。curios 标签已修并实机通过（7.2-A-1，仅 `eternal_watch` 项链槽未验）；雕刻台 Jade 行已出补丁待复测（7.2-A-2）。
+1. **[第一项·已通过]** JEI / Jade / EpicFight / Patchouli 加载验证 —— 2026-12-20 通过。curios 标签（7.2-A-1）与雕刻台 Jade 行（7.2-A-2）两处产品缺陷均已修复并实机通过；仅剩 3 项**测试覆盖缺口**（JEI 用途页、Patchouli 催化剂末页、武器挥砍画面），补测步骤见 7.2-A-3。
 2. **[与 1 同轮并行]** 6 张物品图标替换（零代码、纯资源，不阻塞 1）。验收：文件哈希 + 背包截图。
 3. **[串行于 7.2#9]** UI 三图 + `cosmic` 着色器（三者共同决定后期观感，一次改完一次验）。验收：同一场景改前/改后截图。
 4. ~~天启护甲层 A / B / C 决策~~ → **已决策「A 不动」，不再是前置项**（见 7.5）。
