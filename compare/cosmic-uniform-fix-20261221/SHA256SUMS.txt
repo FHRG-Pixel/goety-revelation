@@ -1,0 +1,2 @@
+4ed7dc1d9ea47493c57375ac36c484619431b36670927feb66b5951187a0b3d1  src/main/resources/assets/goety_revelation/shaders/core/cosmic.json
+feac43155d89c99646f035de588e1289bea2fcb8f705839b4fe7b1dc30a76485  compare/cosmic-uniform-fix-20261221/cosmic.json.orig
