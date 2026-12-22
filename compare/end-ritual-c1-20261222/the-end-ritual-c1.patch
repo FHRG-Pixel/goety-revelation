@@ -1,0 +1,43 @@
+diff --git a/src/main/java/com/goetyrevelation/ritual/TheEndRitualType.java b/src/main/java/com/goetyrevelation/ritual/TheEndRitualType.java
+index 06fa96c..bc3a98d 100644
+--- a/src/main/java/com/goetyrevelation/ritual/TheEndRitualType.java
++++ b/src/main/java/com/goetyrevelation/ritual/TheEndRitualType.java
+@@ -14,6 +14,8 @@ import net.minecraft.world.entity.player.Player;
+ import net.minecraft.world.item.Item;
+ import net.minecraft.world.item.ItemStack;
+ import net.minecraft.world.level.Level;
++import net.minecraft.world.level.block.Blocks;
++import net.minecraft.world.level.block.state.BlockState;
+ 
+ /**
+  * 终末仪式类型（原作 revelationfix 的 {@code TheEndRitualType}，craftType 为 {@code the_end}）。
+@@ -46,6 +48,29 @@ public class TheEndRitualType implements IRitualType {
+             }
+             return false;
+         }
++        // 原作 4.9 额外要求祭坛 Y ≤ 10；该条件不满足时原作不发消息
++        if (pos.getY() > 10) {
++            return false;
++        }
++        // 原作 4.9 的方块结构门槛：范围内 end_rod ≥ 4、purpur_block ≥ 8、end_stone_bricks ≥ 16
++        int radius = Ritual.range();
++        int endRods = 0;
++        int purpurBlocks = 0;
++        int endStoneBricks = 0;
++        for (BlockPos cursor : BlockPos.betweenClosed(
++                pos.offset(-radius, -radius, -radius), pos.offset(radius, radius, radius))) {
++            BlockState state = level.getBlockState(cursor);
++            if (state.is(Blocks.END_ROD)) {
++                ++endRods;
++            } else if (state.is(Blocks.PURPUR_BLOCK)) {
++                ++purpurBlocks;
++            } else if (state.is(Blocks.END_STONE_BRICKS)) {
++                ++endStoneBricks;
++            }
++        }
++        if (endRods < 4 || purpurBlocks < 8 || endStoneBricks < 16) {
++            return false;
++        }
+         boolean[] found = new boolean[4];
+         List<ItemFrame> frames = level.getEntitiesOfClass(ItemFrame.class,
+                 net.minecraft.world.phys.AABB.ofSize(
