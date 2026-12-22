@@ -248,6 +248,23 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 
 ## 3. B 段：C-1 临界（末地）
 
+> **Y ≤ 10 是硬前置（2026-12-22 已定决策：保留 Y 守卫、搬祭坛，不改代码）**
+>
+> - `TheEndRitualType.getRequirement` 的 `pos` 指**祭坛方块坐标**：`DarkAltarBlock.useItemOn` → `DarkAltarBlockEntity.activate(level, pos, …)` 直接传入（不是囚笼、不是基座、不是玩家位置）。
+> - 判据是 `pos.getY() > 10 → return false`（RF 4.9 字节码），因此**主岛 y≈60 的祭坛必被静默拒绝**（聊天栏无任何提示）。
+> - 此前「主岛 y≈60 的祭坛也能触发」的假设：**已否定**。
+> - 1.20.1 主岛对照仍未做，属**可选项**，不阻塞本清单。
+
+### B 段前置：搬建检查清单（B0 / B0.1 完成后逐条确认，再右键）
+
+1. 祭坛方块 **Y ≤ 10**（B0 用 `100 10 100`，正好卡在上限）。
+2. `goety:cursed_cage` 在祭坛**正下方** `(X, Y-1, Z)`，且 `Souls ≥ 1000`（B0 给 2000）。
+3. 以祭坛为中心 ±8（17×17×17）内：`minecraft:end_rod ≥ 4`、`minecraft:purpur_block ≥ 8`、`minecraft:end_stone_bricks ≥ 16`。
+4. 4 个物品展示框各放 1 件谜题物品，内容与存档 `goety_revelation_the_end_puzzle.dat` 的 `Puzzle1..Puzzle4` 一致。
+5. 玩家已解锁 `forbidden` 研究（`/goety research add @s forbidden`）。
+6. 主手持有 `goety_revelation:ascension_halo`，7 件材料已放上 7 个基座（B0.1）。
+7. **第一次右键可能只取出祭坛槽残留物**：`useItemOn` 在祭坛槽位非空时会 `removeItem` 并直接返回 SUCCESS（不启动仪式）。若右键后聊天栏无任何仪式反馈，先 `/data get block 100 10 100` 确认槽位已空，再右键一次。
+
 ### B0 搭场（一次性）
 
 ```
