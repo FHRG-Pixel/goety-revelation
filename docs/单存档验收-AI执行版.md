@@ -147,37 +147,90 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 - FAIL：`meanAbsDiff < 0.3` 且 `frac8 == 0` 且 `shift < 0.5` → 记 `COSMIC_STATIC`，仍继续 A7（后续用例不依赖 cosmic）
 - 证据文件：`evidence/A5_cosmic_metrics.txt`（三个数值原文）
 
-### A6 二阶段：血量到 280
+### A6 二阶段：从「低于 50%」到 setup 启动
 
-创造模式空手左键亚波伦 **1 次**（注入方式见 §1.3，最多 2 次）：
+> **旧判据已作废**：原 A6「打到 280 后立即读 `secondPhase = 1b`」**无效**，不要再执行。
+> 原因（Goety 3.2.3 字节码）：`secondPhase` 只在 setup **结束、血量回满**时才置 `1b`；阶段**入口**是 `settingSecondPhase = 1b`。setup 期间实体**免伤**（`Apostle#hurt` 在 `isSettingUpSecond()` 时直接 `return false`），每 5 tick 回 `1/64` 最大血 —— 560 血从 50% 回满约 **8 秒（160 tick）**。因此「280 时读 `secondPhase`」必然读到 `0b`，且此时就去截血条只能拍到星点自流动。
+
+**禁止事项（安全）**：不得用 `/data merge ... {deathPerformance:N}`（N>0）做「挡阶段/暂停演出」实验。主世界 merge 任何 >0 值会在下一 tick 走 `DeathPerformance.tick → finish()` → `setHealth(0)` + `die()`，实体**真死并被移除**（`/data get` 随即变成 `No entity was found`）；只有下界才会进入 560 tick 演出。
+
+**创造模式注记**：创造空手攻击是 `ApollyonEvents` 的特判（直接 `setHealth(max(1, health*0.5))`），且创造玩家是否被 `NearestAttackableTargetGoal` 选中**未核实**。A6/A7 统一使用**生存模式**，不使用创造左键。
+
+#### F0 模式与初始状态
 
 ```
+/gamemode survival
+/data get entity @e[type=goety:apostle,limit=1] Health
+/data get entity @e[type=goety:apostle,limit=1] isApollyon
+```
+
+- 期望回执：模式切换成功；`… 560.0f`；`… 1b`
+- PASS：`Health ∈ [556.0f, 566.0f]` **且** `isApollyon = 1b`
+- FAIL：`isApollyon = 0b` → 执行
+  `/data merge entity @e[type=goety:apostle,limit=1] {isApollyon:true,deathPerformance:-1}`
+  并复核到 `1b`、`Health ∈ [556,566]`；复核仍失败 → 终止 A 段
+
+#### F1 把血打到 200–265（不要贴 280）
+
+```
+/execute store result score <玩家> hp run data get entity @e[type=goety:apostle,limit=1] Health
+/execute if score <玩家> hp matches 266.. run damage @e[type=goety:apostle,limit=1] 20 minecraft:magic by @s
 /data get entity @e[type=goety:apostle,limit=1] Health
 ```
 
-- 期望回执：`… 280.0f`
-- PASS：数值在 `[270.0, 290.0]`
-- FAIL：仍为 `[550, 566]` → 注入无效（`ENV_FAIL`，计入限次）；若数值为 `1.0f` 或已消失 → 记录并终止 A 段
+- 期望回执：最后一轮 `Health` 落在 `200.0f`–`265.0f`
+- PASS：`∈ [200.0f, 265.0f]`（**必须严格 < 280**）
+- FAIL：`> 265` → 再循环一次（每次循环前必须重读 score）；`< 200` → 停止打血，按现值继续 P1；若 `≤ 0` 或实体消失 → 重载存档，A 段重来
 
-**A6.1 阶段字段**
+#### P1 setup 是否启动（1 秒内读）
 
 ```
-/data get entity @e[type=goety:apostle,limit=1] secondPhase
+/data get entity @e[type=goety:apostle,limit=1] settingSecondPhase
 ```
 
 - 期望回执：`has the following entity data: 1b`
-- PASS：`1b`
-- FAIL：`0b` 或 `does not have` → 先等 3 秒重查一次（Goal 需要 `setSettingUpSecond` 过渡）；仍不满足 → `PHASE_FAIL`，继续 A7 但汇总记 FAIL
+- PASS：`1b` → 进入 P2
+- FAIL：`0b` 或 `does not have` → 依次排查并各重试 1 次：
+  1. 是否仍在创造：`/gamemode survival` 后重打；
+  2. 是否用了 `by @s`：必须带，裸 `/damage` 不写「被玩家攻击」，`HurtByTargetGoal` 可能拿不到目标；
+  3. 是否 16 格内且可见：`mustSee = true`，传送到 8 格内并确认无遮挡；
+  4. 血是否真的 < 50%：重读 `Health`。
+  四条仍不满足 → `PHASE_NOT_STARTED`，A 段 FAIL
 
-### A7 溶解（noise）：连拍 4 帧
+#### P2 免疫自证（证明 setup 真的在跑）
 
-- 证据：`evidence/A7_dissolve_0.png`、`_1.png`、`_2.png`、`_3.png`，间隔约 0.2 s；结束后再截 `evidence/A7_phase2.png`
+```
+/damage @e[type=goety:apostle,limit=1] 5 minecraft:magic
+/data get entity @e[type=goety:apostle,limit=1] Health
+```
+
+- 期望回执：Health 与 P1 时**完全相同**
+- PASS：两次差值 `= 0.0`（setup 期间 `hurt` 被拦）
+- FAIL：血量下降 → setup 未生效，回 P1 判 FAIL
+
+#### P3 翻转（每 0.5 s 读一次，最多 15 s）
+
+```
+/data get entity @e[type=goety:apostle,limit=1] secondPhase
+/data get entity @e[type=goety:apostle,limit=1] Health
+/data get entity @e[type=goety:apostle,limit=1] settingSecondPhase
+```
+
+- 期望回执（**同一轮**三条同时满足）：`1b` / `≥ 559.0f` / `0b`
+- PASS：同一轮出现该组合；记录耗时（理论 `(max-hp)/(0.015625*max)*5` tick，560 血从 260 起约 150 tick ≈ 7.5 s）
+- FAIL：15 s 内未出现 → `SETUP_STALLED`，同轮追加 `/attribute @e[...] minecraft:generic.max_health get`，把三项读数与 `max_health` 一起入证；A 段 FAIL
+
+### A7 溶解（noise）：在翻转那一帧起连拍
+
+- **起点**：P3 首次读到 `secondPhase = 1b` 的那一帧（溶解由 `BossBarApollyonMixin` 在该帧置 `dissolveStart`，持续 `REVELATION_DISSOLVE_MS = 1200` ms）
+- **禁止**：在血打到 280 后立刻连拍 —— 那时 setup 刚开始，血条仍是旧行，只能拍到星点自流动（历史复跑 `pairMax = 1.28` 就是这个原因）
+- 证据：`evidence/A7_dissolve_0.png` … `_3.png`（间隔约 0.2 s，覆盖 1.2 s 窗口）+ `evidence/A7_phase2.png`（翻转后 1.3 s 再截）
 - 判定（脚本见 §8.2）：
   - `pairMax`：相邻两帧血条区域 `meanAbsDiff` 的最大值
   - `tailDiff`：最后一帧与 `A7_phase2.png` 的 `meanAbsDiff`
-  - `brightDrop`：`A4` 首帧与 `A7_phase2.png` 的血条区域平均亮度降幅
+  - `brightDrop`：A7 首帧与 `A7_phase2.png` 的血条区域平均亮度降幅
 - PASS：`pairMax ≥ 2.0` **且** `tailDiff ≤ 0.8`
-- FAIL：`pairMax < 1.0` → `NOISE_STATIC`；`tailDiff > 1.5` → `DISSOLVE_NOT_SETTLED`（继续后续步骤，汇总记 FAIL）
+- FAIL：`pairMax < 1.0` → `NOISE_STATIC`（大概率拍在翻转前，检查是否由 P3 触发截图）；`tailDiff > 1.5` → `DISSOLVE_NOT_SETTLED`（继续后续步骤，汇总记 FAIL）
 
 ### A8 清除（必须，做完才能进 B 段）
 
@@ -599,7 +652,8 @@ print("PASS" if (mean>=1.0 or frac8>=0.003 or shift>=1.5) else "FAIL")
 ## 9. 执行顺序与中止点
 
 ```
-S0.1 → S0.2 → S0.3 → A0 → A1 →(0b? A2/A2.1) → A3 → A4 → A5 → A6 → A6.1 → A7 → A8
+S0.1 → S0.2 → S0.3 → A0 → A1 →(0b? A2/A2.1) → A3 → A4 → A5
+     → A6(F0 → F1 → P1 → P2 → P3) → A7 → A8
      → B0 → B0.1 → B0.2 → B1 → B1.3 → B2 → B2.3 → B3 → B4 → B5 → B6 → B7 → B8 → B9 → B10
      → §6 汇总 → §6.3 清理
 ```
