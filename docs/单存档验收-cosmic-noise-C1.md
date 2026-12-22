@@ -1,11 +1,12 @@
 # 单存档验收：cosmic / noise（A 段）+ C-1 临界（B 段）
 
-- 版本：2026-12-22
+- 版本：2026-12-22（B 段预期已按 `9c51ed87` 构建更新）
 - 适用：本机 1.21.1 测试实例，存档 `apollyon_ref`（由 1.20.1 的 `新的世界 (5)` 复制而来）
-- 性质：**只做验收，不改代码**。A 段测 `cosmic`/`noise` 的实机表现；B 段测 C-1（终末仪式 `getRequirement` 的三类方块阈值 / Y 守卫）在**当前移植端**的实际行为，用于留证与后续复测。
+- **目标构建：`9c51ed87…`（17,731,475 B / 1740 条目），不是 `4e75c02a…`**。该构建已实现 C-1（Y≤10 守卫 + `end_rod` ≥4 / `purpur_block` ≥8 / `end_stone_bricks` ≥16 计数），本清单 B 段是它的验收用例。
+- 性质：**只做验收，不改代码**。A 段测 `cosmic`/`noise` 的实机表现；B 段测 C-1 的五条临界限是否按预期拦截。
 - 硬约束：同一存档同一时刻**只允许 1 只 Boss**；亚波伦拍完立即清除，再进末地。
 
-> 判据分「应然」（RF 4.9 字节码语义）与「实然」（移植端当前预期）。B 段除展示框外，**实然预期全部通过**，这正是 C-1 缺口的证据；不要把它当成测试失败。
+> 判据分「应然」（RF 4.9 字节码语义）与「实然」（`9c51ed87` 预期）。两列**应当一致**：基线通过，Y=11 / end_rod 3 / purpur 7 / bricks 15 / 展示框 3 全部**静默失败**。任何一条「该失败却通过」都是 C-1 回归，必须单独记录现象（截图 + `/data get block` 输出 + 当时的方块清单）。
 
 ---
 
@@ -105,7 +106,9 @@
 
 ---
 
-## B 段：C-1 临界（末地）
+## B 段：C-1 临界（末地，目标构建 `9c51ed87`）
+
+> 本节所有「实然」列都以 **`9c51ed87…`（17,731,475 B / 1740 条目）** 为准。若你的实例仍是 `4e75c02a…` 或更早构建，五个失败用例会「全部通过」，那是旧构建的表现，不是回归，不要按本节判负。
 
 ### B.1 场地
 
@@ -240,34 +243,37 @@
 | 底部 action bar 有红/灰字 | `info.goety_revelation.ritual.the_end.dimension` / `.the_end.seals` | 移植端显式拦下（维度/封印） |
 | 有 `lit` 立刻回 false | 复测 `/data get block` | 被中止或条件瞬时满足后失败 |
 
-> 中止三连要在截图后 **2 秒内**做完；仪式完成会真的生成亚波伦，违反「同一存档 1 只 Boss」。
+> 中止三连要在截图后 **2 秒内**做完；**每次成功启动后必须在 2 秒内中止，不得让仪式跑完召出 Boss**（仪式完成会真的召唤亚波伦，违反「同一存档 1 只 Boss」）。
 
 ### B.4 测试矩阵（同一祭坛增删，不重搭）
 
-| # | 用例 | 改动命令（在当前基线上） | 应然（RF 4.9） | 实然（移植端当前） | 截图 |
+| # | 用例 | 改动命令（在当前基线上） | 应然（RF 4.9） | 实然（`9c51ed87`，应与应然一致） | 截图 |
 |---|---|---|---|---|---|
 | B1 | 基线：4/8/16 + 4 框 + Y=10 | 无 | **通过** | **通过** | `B1_c1_baseline_pass.png` |
-| B2 | Y=11 | `/setblock 100 11 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 10 100 goety:cursed_cage`<br>`/setblock 100 9 100 minecraft:end_stone` | **失败**（`getY()>10 → false`） | **通过**（缺口） | `B2_y11_should_fail.png` |
+| B2 | Y=11 | `/setblock 100 11 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 10 100 goety:cursed_cage`<br>`/setblock 100 9 100 minecraft:end_stone` | **静默失败**（`getY()>10 → false`） | **静默失败**；若通过 → **C-1 回归** | `B2_y11_must_fail.png` |
 | B2r | 还原到 Y=10 | `/setblock 100 11 100 minecraft:air`<br>`/setblock 100 10 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 9 100 goety:cursed_cage` | 通过 | 通过 | — |
-| B3 | end_rod 3 | `/setblock 103 10 96 minecraft:air` | **失败** | **通过**（缺口） | `B3_endrod3_should_fail.png` |
+| B3 | end_rod 3 | `/setblock 103 10 96 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B3_endrod3_must_fail.png` |
 | B4 | end_rod 4 | `/setblock 103 10 96 minecraft:end_rod` | 通过 | 通过 | `B4_endrod4_pass.png` |
-| B5 | purpur 7 | `/setblock 94 10 95 minecraft:air` | **失败** | **通过**（缺口） | `B5_purpur7_should_fail.png` |
+| B5 | purpur 7 | `/setblock 94 10 95 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B5_purpur7_must_fail.png` |
 | B6 | purpur 8 | `/setblock 94 10 95 minecraft:purpur_block` | 通过 | 通过 | `B6_purpur8_pass.png` |
-| B7 | bricks 15 | `/setblock 103 10 92 minecraft:air` | **失败** | **通过**（缺口） | `B7_bricks15_should_fail.png` |
+| B7 | bricks 15 | `/setblock 103 10 92 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B7_bricks15_must_fail.png` |
 | B8 | bricks 16 | `/setblock 103 10 92 minecraft:end_stone_bricks` | 通过 | 通过 | `B8_bricks16_pass.png` |
-| B9 | 展示框 3 | `/kill @e[type=minecraft:item_frame,distance=..20]` 后重放 3 个框（或用 `/data merge entity` 清空其中一个的 `Item`） | **失败** | **失败**（已实现） | `B9_frames3_fail_expected.png` |
+| B9 | 展示框 3 | `/kill @e[type=minecraft:item_frame,distance=..20]` 后重放 3 个框（或清空其中一个的 `Item`） | **静默失败** | **静默失败**（应出现 `…the_end.seals` 提示）；若通过 → **C-1 回归** | `B9_frames3_must_fail.png` |
 | B10 | 展示框 4 | 补回第 4 个框 | 通过 | 通过 | `B10_frames4_pass.png` |
 
 - 每次测完都执行 B.3 的中止三连，再改下一个条件。
+- **每次成功启动后必须在 2 秒内中止**（`setblock air` + `kill block_shaking_entity`），不得让仪式跑完召出 Boss。
 - B9 最快做法：`/data merge entity @e[type=minecraft:item_frame,limit=1,sort=nearest] {Item:{id:"minecraft:air",count:0}}`（或直接 `/kill` 最近的一个框），只留 3 个有效封印。
 - **Y 用例的额外注意**：Y=11 时诅咒之笼要在 `100 10 100`（祭坛正下方），原来的 `100 9 100` 换成 `minecraft:end_stone`，否则会变成「囚笼不贴祭坛」的另一种失败，归因不清。
 - 若 B1 就没启动，先排查：`/goety research get @s`、`/data get block 100 9 100`（`Souls`）、7 个基座是否都有物品、4 个框的 id 是否与 `.dat` 一致、是否在末地。**B1 不过时后续全部作废**。
 
-### B.5 预期结论怎么落
+### B.5 预期结论怎么落（`9c51ed87` 构建）
 
-- B2/B3/B5/B7 若「实然=通过」→ 直接证明移植端缺 Y 守卫与三类方块计数（C-1 成立，与静态结论一致）。
-- B9 若「实然=失败」→ 证明展示框判定已对齐。
-- 若 B2 之后你已补代码，这四条应翻转为「失败」；本清单可直接复用为回归用例。
+- B1 通过、B2/B3/B5/B7/B9 全部静默失败 → C-1 验收通过，五条临界限都生效。
+- B2/B3/B5/B7 任一条「通过（启动）」→ **C-1 回归**：说明 Y 守卫或某一类方块计数在该构建没生效。记录：用例号、`/data get block 100 10 100` 的 `lit`、`/execute if entity` 输出、当时三类方块的实际数量（逐一点数）、截图。
+- B9「通过（启动）」→ 展示框判定回归（`4e75c02a…` 及更早构建的展示框拦截是正常的，属本次新构建引入，优先怀疑改动波及封印比对分支）。
+- 失败但 action bar 有 `…the_end.dimension` → 维度判定提前拦下，用例作废（先确认自己确实在末地）。
+- 失败但 action bar 有 `…the_end.seals` → 展示框判定拦下；若此时 B3/B5/B7 也失败，需确认提示是封印而不是方块计数（计数当前无提示，属静默）。
 
 ---
 
@@ -281,11 +287,11 @@
 | `A6_dissolve_1.4s.png` / `A7_phase2_bar.png` | 溶解结束 / 二阶段稳定条 |
 | `B0_setup_overview.png` | 祭坛全景（含三类方块与 4 框） |
 | `B1_c1_baseline_pass.png` | 基线启动（lit / 抖动 / 黑边） |
-| `B2_y11_should_fail.png` | Y=11 |
-| `B3_endrod3_should_fail.png` / `B4_endrod4_pass.png` | end_rod 3 / 4 |
-| `B5_purpur7_should_fail.png` / `B6_purpur8_pass.png` | purpur 7 / 8 |
-| `B7_bricks15_should_fail.png` / `B8_bricks16_pass.png` | bricks 15 / 16 |
-| `B9_frames3_fail_expected.png` / `B10_frames4_pass.png` | 展示框 3 / 4 |
+| `B2_y11_must_fail.png` | Y=11（应静默失败） |
+| `B3_endrod3_must_fail.png` / `B4_endrod4_pass.png` | end_rod 3 / 4 |
+| `B5_purpur7_must_fail.png` / `B6_purpur8_pass.png` | purpur 7 / 8 |
+| `B7_bricks15_must_fail.png` / `B8_bricks16_pass.png` | bricks 15 / 16 |
+| `B9_frames3_must_fail.png` / `B10_frames4_pass.png` | 展示框 3 / 4 |
 | `B_log.txt`（可选） | 每组的 `/data get block` 输出与 action bar 文字 |
 
 ---
@@ -341,5 +347,6 @@
 
 1. `cosmic`/`noise` 只在亚波伦血条出现时才有画面；血条由 `BossBarApollyonMixin` 在 `isApollyon` 为真时接管，无距离判定。
 2. 二阶段触发是「血量 ≤ 50% **且** 玩家是目标」的 Goal 判定，不是纯血量脚本；创造空手左键一次正好到 280。
-3. C-1 的 Y 守卫方向来自 4.9 字节码（`getY() > 10 → false`），与原记录「Y>10 要求」相反，仍待 1.20.1 实机确认；本轮 B2 只记录移植端「不拦」的事实，不据此改代码。
+3. C-1 的 Y 守卫方向来自 4.9 字节码（`getY() > 10 → false`），与旧记录「要求 Y>10」相反；`9c51ed87` 已按字节码实现为 Y≤10。B2 的判据就是**应静默失败；若通过则判回归**，不再作为「现状观察」。
 4. 三类方块阈值只在**祭坛中心 ±RANGEI（8）的立方体**内计数，平台、基座、展示框背板都不计入。
+5. 本清单的 B 段只对 `9c51ed87…`（17,731,475 B / 1740 条目）有效；用 `4e75c02a…` 或更早构建跑，五个失败用例会全部通过，属构建版本不符，不算回归。
