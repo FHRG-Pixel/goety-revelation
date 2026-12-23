@@ -6,7 +6,8 @@
 - 性质：**只做验收，不改代码**。A 段测 `cosmic`/`noise` 的实机表现；B 段测 C-1 的五条临界限是否按预期拦截。
 - 硬约束：同一存档同一时刻**只允许 1 只 Boss**；亚波伦拍完立即清除，再进末地。
 
-> **B 段执行状态（2026-12-24）**：B1 **PASS**（基线启动，槽位有 `ascension_halo`、抖动虚影 + 火焰、`currentTime` 推进到 40）；B1.3 **SAFETY_VIOLATION**（中止耗时超 2 s，且用 `lit` 判中止三次误判 `STILL_LIT`，已安全收场但按规范判违规）；**B2–B10 SKIP**（未执行）。逐条过程与证据见 `docs/单存档验收-运行记录-B段-20261224.md`。
+> **B 段执行状态（2026-12-24 复跑，最终）**：**B1.3 + B2–B10 共 10/10 PASS**——B1.3 用「双右键」中止（两次右键间隔 1281 ms，同 tick 清虚影，随后 `AUTO_ALTAR_REMOVED`，>5 s 无产物）；B2/B3/B5/B7 四个负向门槛（Y=11、端杆 3、紫珀 7、砖 15）全部**静默拒绝**（空槽、无虚影、无产物）；B4/B6/B8/B10 四个恢复对照真实启动并安全中止（双右键间隔 1533 / 1242 / 1320 / 1371 ms）；B9 仅 3 个封印时拒绝并提示「祭坛附近需要陈列四件封印物品。」。**C-1 闸门关闭**。
+> 历史记录保留：上一轮 B1.3 曾判 `SAFETY_VIOLATION`（超 2 s + 以 `lit` 判中止三次误判 `STILL_LIT`，后经 `setblock air`/`fill air` 也被占用祭坛拒绝而阻断），该 FAIL 已由本轮取代，**旧中止判据作废**（见 B.3 与附录 J）。逐条过程见 `docs/单存档验收-运行记录-B段-20261224.md`。
 
 
 > 判据分「应然」（RF 4.9 字节码语义）与「实然」（`9c51ed87` 预期）。两列**应当一致**：基线通过，Y=11 / end_rod 3 / purpur 7 / bricks 15 / 展示框 3 全部**静默失败**。任何一条「该失败却通过」都是 C-1 回归，必须单独记录现象（截图 + `/data get block` 输出 + 当时的方块清单）。
@@ -236,7 +237,7 @@
 
 1. `/give @s goety_revelation:ascension_halo`（只需一次，后续复用）
 2. 手持 `ascension_halo` **右键祭坛**（`100 10 100`）
-3. 2 秒内记录「启动证据」→ **立刻按下面的可靠中止序列收场**。
+3. 2 秒内记录「启动证据」→ **立刻按下面的双右键中止流程收场**。
 
 **启动证据（唯一有效判据）**：
 
@@ -249,32 +250,42 @@
 - `BlockShakingEntity` 出现是旁证：它在 `TheEndRitualType.getRequirement` 里生成（`spawnAt` 有 3×3×3 去重），`activate` 每次右键只走一次，所以「有实体」只代表当次右键通过了门槛。
 - **实体 id 必须是 `goety_revelation:block_shaking_entity`**：Goety 3.2.3 的 jar 里根本没有 `block_shaking_entity`（无类、无资源），写成 `goety:block_shaking_entity` 时这条 `/kill` 匹配不到实体（或直接解析报错），等于空操作（该实体 120 tick 后也会自己 `discard`，所以不影响安全，只影响校验的可信度）。
 
-**可靠中止序列（2026-12-24 起替换旧的「中止三连」）**：
+**正式中止流程：双右键（2026-12-24 实测通过，替换全部旧写法）**
+
+第 1 步 — 再右键祭坛一次取回激活物（`DarkAltarBlock#useItemOn` 见槽 0 非空即 `removeItem` → `clearRitual`，仪式立刻停止；这条路径**不**调 `Ritual.interrupt`，也不会掉落物品）：
+
+```
+/data get block 100 10 100 inventory
+/kill @e[type=goety_revelation:block_shaking_entity]
+```
+
+第 2 步 — 确认槽位已空后移除祭坛（**占用中的祭坛拆不掉**，见下）：
 
 ```
 /setblock 100 10 100 minecraft:air
-/kill @e[type=goety_revelation:block_shaking_entity]
 ```
+
+校验（前三条立即读，第四条等 ≥5 s）：
 
 ```
 /execute if block 100 10 100 minecraft:air run say ABORT_ALTAR_GONE
 /execute if entity @e[type=goety_revelation:block_shaking_entity] run say ABORT_SHAKE_REMAINS
-/execute if entity @e[type=item,nbt={Item:{id:"goety_revelation:ascension_halo"}},distance=..8] run say ABORT_CATALYST_DROPPED
+/execute if entity @e[type=item,nbt={Item:{id:"goety_revelation:ascension_halo"}}] run say NOTE_CATALYST_ON_PLAYER
 /execute if entity @e[type=item,nbt={Item:{id:"goety_revelation:halo_of_the_end"}}] run say ABORT_CRAFTED_BAD
 ```
 
 | 回执 | 含义 |
 |---|---|
-| `ABORT_ALTAR_GONE` | 祭坛已移除；`DarkAltarBlock.onRemove` 必然调 `stopRitual(false)` → `Ritual.interrupt` → `clearRitual` |
+| `inventory` 里 `Items` 不再有 `Items[0]` | 激活物已取回 = 仪式已停（`clearRitual`） |
+| `ABORT_ALTAR_GONE` | 空槽后 `setblock air` 成功；随后 `onRemove` 再补一次 `stopRitual(false)` |
 | 无 `ABORT_SHAKE_REMAINS` | 抖动虚影已清空 |
-| `ABORT_CATALYST_DROPPED` | 祭坛 BE 的 `dropInventoryItems` 跑了 = 被移除的确实是持着仪式的那个 BE |
 | 无 `ABORT_CRAFTED_BAD`（等 ≥5 s 再读一次） | 仪式没有偷偷跑完产出 `halo_of_the_end` |
 
-> **不要把 `lit` 当仪式状态**（2026-12-24 字节码定论）：`DarkAltarBlockEntity.tick()` 末尾每 tick 都执行 `level.setBlock(pos, state.setValue(LIT, checkCage()), 3)`，即 **`lit` = 「祭坛正下方有一个非空且有灵魂的诅咒之笼」**，与仪式在不在跑无关。只要笼子里还插着 `totem_of_souls`，祭坛重新放下后 **≤1 tick** `lit` 就会回到 `true`，用 `/setblock … [lit=false]` 强行压下去必然「按不住」。同理，仪式自然结束后 `lit` 也**不会**回 false。
+> **两条已作废的旧判据（2026-12-24 实测）**
+> 1. **`lit` 不能判仪式状态**：`tick()` 末尾每 tick 都执行 `setValue(LIT, checkCage())`，`lit` = 「祭坛正下方有非空且带灵魂的诅咒之笼」。场上有灵魂图腾时它**恒为 true**，`/setblock …[lit=false]` 压不住（下一 tick 就回 true）。这正是历史 B1.3 三次 `STILL_LIT` 的原因，不是状态未写回。
+> 2. **占用中的祭坛无法用 `setblock air` / `fill air` 移除**：实测回执「无法放置方块」/「没有方块被填充」；第二次右键取回激活物、槽位变空后，同一命令立即可用。因此「先拆方块再清实体」的旧三连在这版构建上不可靠，历史 B1.3 的 `ABORT_ALTAR_NOT_GONE` 属**判据缺陷**，不是 C-1 功能缺陷。该行为单列在附录 J.3 待复核。
 >
-> 读 blockstate 的正确写法是 `/execute if block 100 10 100 goety:dark_altar_end_stone[lit=true]`（`/data get block` 读的是 BE 的 NBT，读不到 blockstate；`if block` 必须写全方块 id，`goety:dark_altar` 与本场的 `dark_altar_end_stone` 不是同一个方块）；`currentTime` 也不在 NBT 里（只在 `writeNetwork`，只有 Jade/客户端能读到），所以命令侧不要指望 `/data get block … currentTime`。
->
-> 每组之间要**重新右键**把 `ascension_halo` 放回去——`setblock air` 会把激活物以物品形式掉在祭坛位置，捡回来即可（或再 `/give` 一个）。
+> 其余同前：`currentTime` 只在 `writeNetwork`（只有 Jade/客户端能读），`/data get block … currentTime` 读不到；读 blockstate 要用 `/execute if block 100 10 100 goety:dark_altar_end_stone[lit=true]`（`if block` 要写全方块 id）。
 
 > 中止要在截图后 **2 秒内**做完。**C-1 这条 `the_end_ritual.json` 是 `goety:craft` 型仪式（产出 `halo_of_the_end`，`duration=100`、`soulCost=1000`），不会召唤亚波伦**；「同一存档只允许 1 只 Boss」的硬约束仍然有效，但它约束的是 A 段/A.5 与召唤类仪式，不是本条。仪式跑完仍会消耗 7 件基座材料 + 5000 灵魂并产出物品，所以本轮仍要求中止。
 
@@ -291,24 +302,25 @@
 
 ### B.4 测试矩阵（同一祭坛增删，不重搭）
 
-| # | 用例 | 改动命令（在当前基线上） | 应然（RF 4.9） | 实然（`9c51ed87`，应与应然一致） | 截图 |
+| # | 用例 | 改动命令（在当前基线上） | 应然（RF 4.9） | 实然（`9c51ed87`，2026-12-24 复跑） | 截图 |
 |---|---|---|---|---|---|
-| B1 | 基线：4/8/16 + 4 框 + Y=10 | 无 | **通过** | **通过** | `B1_c1_baseline_pass.png` |
-| B2 | Y=11 | `/setblock 100 11 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 10 100 goety:cursed_cage`<br>`/setblock 100 9 100 minecraft:end_stone` | **静默失败**（`getY()>10 → false`） | **静默失败**；若通过 → **C-1 回归** | `B2_y11_must_fail.png` |
-| B2r | 还原到 Y=10 | `/setblock 100 11 100 minecraft:air`<br>`/setblock 100 10 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 9 100 goety:cursed_cage` | 通过 | 通过 | — |
-| B3 | end_rod 3 | `/setblock 103 10 96 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B3_endrod3_must_fail.png` |
-| B4 | end_rod 4 | `/setblock 103 10 96 minecraft:end_rod` | 通过 | 通过 | `B4_endrod4_pass.png` |
-| B5 | purpur 7 | `/setblock 94 10 95 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B5_purpur7_must_fail.png` |
-| B6 | purpur 8 | `/setblock 94 10 95 minecraft:purpur_block` | 通过 | 通过 | `B6_purpur8_pass.png` |
-| B7 | bricks 15 | `/setblock 103 10 92 minecraft:air` | **静默失败** | **静默失败**；若通过 → **C-1 回归** | `B7_bricks15_must_fail.png` |
-| B8 | bricks 16 | `/setblock 103 10 92 minecraft:end_stone_bricks` | 通过 | 通过 | `B8_bricks16_pass.png` |
-| B9 | 展示框 3 | `/kill @e[type=minecraft:item_frame,distance=..20]` 后重放 3 个框（或清空其中一个的 `Item`） | **静默失败** | **静默失败**（应出现 `…the_end.seals` 提示）；若通过 → **C-1 回归** | `B9_frames3_must_fail.png` |
-| B10 | 展示框 4 | 补回第 4 个框 | 通过 | 通过 | `B10_frames4_pass.png` |
+| B1 | 基线：4/8/16 + 4 框 + Y=10 | 无 | **通过** | **PASS**：启动，槽 0 有 `ascension_halo`、`currentTime` 到 40 | `B1_c1_baseline_pass.png` |
+| B1.3 | 双右键中止（基线） | 第 1 步再右键取回 + 清虚影；第 2 步 `setblock air` | 中止成功 | **PASS**：两次右键间隔 1281 ms；同 tick `AUTO_DETECT`+kill；随后 `AUTO_ALTAR_REMOVED`；`B13_NO_CRAFTED_5S` | `B1_3_auto_right_validated.png`、`B1_3_no_crafted_5s.png` |
+| B2 | Y=11 | `/setblock 100 11 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 10 100 goety:cursed_cage`<br>`/setblock 100 9 100 minecraft:end_stone` | **静默失败**（`getY()>10 → false`） | **PASS（静默拒绝）**：两次尝试后 `Items: []`、无虚影、无产物、无提示 | `B2_result.png` |
+| B2r | 还原到 Y=10 | `/setblock 100 11 100 minecraft:air`<br>`/setblock 100 10 100 goety:dark_altar_end_stone[lit=false]`<br>`/setblock 100 9 100 goety:cursed_cage` | 通过 | 由 B3 用例顺带完成（B3 前恢复原状） | — |
+| B3 | end_rod 3 | `/setblock 103 10 96 minecraft:air` | **静默失败** | **PASS（静默拒绝）**：空槽、无 `AUTO_DETECT`、无虚影/产物、无提示 | `B3_result.png` |
+| B4 | end_rod 4 | `/setblock 103 10 96 minecraft:end_rod` | 通过 | **PASS**：03:45:31.250 `AUTO_DETECT`+kill → 槽 0 光环 → 间隔 **1533 ms** → `AUTO_ALTAR_REMOVED` | `B4_result.png` |
+| B5 | purpur 7 | `/setblock 94 10 95 minecraft:air` | **静默失败** | **PASS（静默拒绝）**：空槽、无虚影/产物、无提示 | `B5_result.png` |
+| B6 | purpur 8 | `/setblock 94 10 95 minecraft:purpur_block` | 通过 | **PASS**：间隔 **1242 ms**，`AUTO_ALTAR_REMOVED` | `B6_result.png` |
+| B7 | bricks 15 | `/setblock 103 10 92 minecraft:air` | **静默失败** | **PASS（静默拒绝）**：空槽、无虚影/产物、无提示 | `B7_result.png` |
+| B8 | bricks 16 | `/setblock 103 10 92 minecraft:end_stone_bricks` | 通过 | **PASS**：间隔 **1320 ms**，`AUTO_ALTAR_REMOVED` | `B8_result.png` |
+| B9 | 展示框 3 | `/kill @e[type=minecraft:item_frame,distance=..20]` 后重放 3 个框（或清空其中一个的 `Item`） | **静默失败** | **PASS（拒绝 + 提示）**：空槽、无虚影/产物；action bar 显示「祭坛附近需要陈列四件封印物品。」 | `B9_result.png`、`B9_seals_prompt_cua.jpg` |
+| B10 | 展示框 4 | 补回第 4 个框 | 通过 | **PASS**：04:01:01.150 `AUTO_DETECT`+kill → 间隔 **1371 ms** → `AUTO_ALTAR_REMOVED`（04:01:02.551） | `B10_result.png` |
 
-- 每次测完都执行 B.3 的**可靠中止序列**（`setblock air` + `kill block_shaking_entity` + 四条校验），再改下一个条件。
-- 上表「应然」列已由被测 jar 字节码核对（附录 I）：**Y 与三类计数失败都是静默的（没有 action bar、也不会生成抖动虚影）**，只有四封印失败会弹 `…the_end.seals`。
-- **每次成功启动后必须在 2 秒内中止**（`setblock air` + `kill block_shaking_entity`）。
-- **每组开始前必须重新放回 `ascension_halo`**：中止会把激活物掉成物品；`/setblock …[lit=false]` 压不住 `lit`（见 B.3 说明）。
+- 每次测完都执行 B.3 的**双右键中止**（右键取回 → 清虚影 → 空槽后 `setblock air` + 四条校验），再改下一个条件。
+- 上表「应然」列已由被测 jar 字节码核对（附录 I）：**Y 与三类计数失败都是静默的（没有 action bar、也不会生成抖动虚影）**，只有四封印失败会弹 `…the_end.seals`。本轮实跑与之一致。
+- **每次成功启动后必须在 2 秒内中止**；本轮四个正向用例的中止间隔为 1533 / 1242 / 1320 / 1371 ms（B1.3 为 1281 ms），全部 < 2 s。
+- **每组开始前必须重新右键把 `ascension_halo` 放回**：双右键中止会把激活物还给玩家（不掉在地上），不用 `/give`；`/setblock …[lit=false]` 压不住 `lit`（见 B.3）。
 - B9 最快做法：`/data merge entity @e[type=minecraft:item_frame,limit=1,sort=nearest] {Item:{id:"minecraft:air",count:0}}`（或直接 `/kill` 最近的一个框），只留 3 个有效封印。
 - **Y 用例的额外注意**：Y=11 时诅咒之笼要在 `100 10 100`（祭坛正下方），原来的 `100 9 100` 换成 `minecraft:end_stone`，否则会变成「囚笼不贴祭坛」的另一种失败，归因不清。
 - 若 B1 就没启动，先排查：`/goety research get @s`、`/data get block 100 9 100`（读 `item.components."minecraft:custom_data".Souls`，**不是**顶层 `Souls`）、7 个基座是否都有物品（`inventory.Items`）、4 个框的 id 是否与 `.dat` 一致、是否在末地。**B1 不过时后续全部作废**。
@@ -473,5 +485,51 @@ jar 内 `data/goety_revelation/recipe/the_end_ritual.json` 实测字段：
 | `entity_to_sacrifice` | tag `goety_revelation:player` |
 | `ingredients` | 7 项（`dimensional_will` / `the_needle` / `eternal_watch` / `mystery_fragment` ×4 变体） |
 | `result` | **`goety_revelation:halo_of_the_end`**（craft 型，产物品，不召唤 Boss） |
+
+---
+
+## J. B 段复跑结果与中止流程定稿（2026-12-24 03:13–04:10）
+
+### J.1 结果：B1.3 + B2–B10 共 10/10 PASS
+
+| 用例 | 结果 | 关键读数 |
+|---|---|---|
+| B1.3 | **PASS** | 03:37:22.052 `AUTO_DETECT` + 同 tick kill；03:37:23.103 槽 0 = 光环；两次右键间隔 **1281 ms**；03:37:23.449 `AUTO_ALTAR_REMOVED`；`B13_NO_CRAFTED_5S` |
+| B2 | PASS（静默拒绝） | `B2_ALTAR_Y11`、`B2_CAGE_Y10`；两次尝试后 `Items: []`、`B2_NO_SHAKE_OK`、`B2_ALTAR_PRESENT`、`B2_NO_CRAFTED`；无提示 |
+| B3 | PASS（静默拒绝） | `B3_ROD3`；`Items: []`、`NEG_NO_SHAKE_OK`、`NEG_ALTAR_PRESENT`、`NEG_NO_CRAFTED` |
+| B4 | PASS（启动并中止） | 03:45:31.250 → 03:45:32.416 槽 0 光环 → 间隔 **1533 ms** → 03:45:32.650 `AUTO_ALTAR_REMOVED` |
+| B5 | PASS（静默拒绝） | `B5_PURPUR7`；空槽、无 `AUTO_DETECT`、无虚影/产物 |
+| B6 | PASS（启动并中止） | 03:49:05.349 → 03:49:06.402 槽 0 光环 → 间隔 **1242 ms** → 03:49:06.600 `AUTO_ALTAR_REMOVED` |
+| B7 | PASS（静默拒绝） | `B7_BRICKS15`；空槽、无 `AUTO_DETECT`、无虚影/产物 |
+| B8 | PASS（启动并中止） | 03:52:44.200 → 03:52:45.306 槽 0 光环 → 间隔 **1320 ms** → 03:52:45.599 `AUTO_ALTAR_REMOVED` |
+| B9 | PASS（拒绝 + 提示） | `B9_SEALS3`；空槽、无虚影/产物；action bar「祭坛附近需要陈列四件封印物品。」（`B9_seals_prompt_cua.jpg`） |
+| B10 | PASS（启动并中止） | 04:01:01.150 → 04:01:02.265 槽 0 光环 → 间隔 **1371 ms** → 04:01:02.551 `AUTO_ALTAR_REMOVED` |
+
+**C-1 闸门关闭。** 四条负向门槛（Y、端杆、紫珀、砖）均静默拒绝，与附录 I 的字节码一致；四封印缺少时既拒绝又提示；四个恢复对照都真实启动，且第二次右键全部 < 2 s。
+
+### J.2 定稿的正式中止流程（双右键）
+
+1. 首次右键启动 → `/data get block 100 10 100 inventory` 确认槽 0 是 `ascension_halo`；
+2. **第二次右键**取回激活物（`removeItem` → `clearRitual`，仪式即刻停止，激活物回到玩家背包，不掉落）；
+3. `/kill @e[type=goety_revelation:block_shaking_entity]`（检测命令块可在同 tick 自动完成）；
+4. 槽位确认空后 `/setblock 100 10 100 minecraft:air`（自动化回执 `AUTO_ALTAR_REMOVED`）；
+5. 校验 `ABORT_ALTAR_GONE` / 无 `ABORT_SHAKE_REMAINS` / 无 `ABORT_CRAFTED_BAD`（≥5 s 后）。
+
+自动化实现要点：命令块检测 `goety_revelation:block_shaking_entity` 后同 tick `kill` 并置 `#seen=1`，再以「`#seen=1` 且祭坛槽位无 `Items[0]`」为条件执行 `setblock air`——这样**不会在启动前的天然空槽阶段误拆祭坛**。
+
+### J.3 单列：占用中的祭坛无法用 `setblock air` / `fill air` 移除
+
+- **实测回执**：占用时 `/setblock 100 10 100 minecraft:air` → 「无法放置方块」（02:56:10.583）；`/fill 100 10 100 100 10 100 minecraft:air replace` → 「没有方块被填充」（03:03:42.068）。
+- **对照**：第二次右键取回激活物、槽位变空后，同一坐标的 `setblock air` 立即成功（03:37:23.449 `AUTO_ALTAR_REMOVED`；收场 `ALTAR_AIR_NOW`）。
+- **性质**：作为**中止路径约束**记录，**不**归因为 C-1 门槛缺陷；它使历史 B1.3 的 `ABORT_ALTAR_GONE` 判据失效（判据本身依赖「先拆方块」）。
+- **未复核**：本轮没有反编译定位「为什么占用态拒绝替换」；且「没有方块被填充」在 vanilla 语义下等价于「该位置已是空气」，与「祭坛仍在」存在张力。下一轮可用 `/execute if block 100 10 100 goety:dark_altar_end_stone run say HERE` 先确认现场、再单发 `setblock`，并在 1.20.1 侧同法复现，判断是 Goety 行为还是命令/坐标装置问题。
+
+### J.4 遗留
+
+1. **源码与 jar 不同步**：仓库 `TheEndRitualType.java` 缺 Y≤10 与三类计数，被测 jar 里齐全（附录 I）。本轮未改源码、未构建。
+2. **中止流程改动只落在文档**（本文件、`docs/单存档验收-AI执行版.md`、`docs/单存档验收-运行记录-B段-20261224.md`），实现代码与自动化脚本未动。
+3. **J.3 的机制未定位**（见上）。
+4. **A 段未重跑**；B 段场地清理见运行记录。
+
 
 
