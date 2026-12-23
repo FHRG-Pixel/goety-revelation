@@ -74,8 +74,17 @@ public final class DeathPerformance {
         return ((ApollyonAbilityHelper) apostle).revelation$getDeathTimeLeft() > 0;
     }
 
+    /**
+     * 是否为最终死亡。
+     * <p>
+     * {@code NBT_FINAL_KILL} 只存在于服务端存档数据，客户端读不到；{@code DEATH_FLAGS} 是同步数据，
+     * 客户端必须同时认 {@code FLAG_FINAL_KILL} 位，否则 {@code ApostleApollyonMixin#tickDeath}
+     * 会在客户端一直取消 Goety 的死亡动画。服务端两个写入点（{@link #forceFinalKill}、{@link #finish}）
+     * 都会同时置该同步位，因此服务端判定结果不变。
+     */
     public static boolean isFinalKill(Apostle apostle) {
-        return apostle.getPersistentData().getBoolean(NBT_FINAL_KILL);
+        return apostle.getPersistentData().getBoolean(NBT_FINAL_KILL)
+                || ((ApollyonAbilityHelper) apostle).revelation$getDeathFlag(FLAG_FINAL_KILL);
     }
 
     /**
@@ -117,6 +126,7 @@ public final class DeathPerformance {
         apostle.getPersistentData().remove(NBT_FINAL_LOOTED);
         recordSource(apostle, source);
         apostle.setHealth(1.0F);
+        apostle.setRegen(false);
         apostle.deathTime = 0;
         apostle.setInvulnerable(true);
         if (apostle instanceof Mob mob) {
@@ -179,6 +189,11 @@ public final class DeathPerformance {
         apostle.setInvulnerable(true);
         if (apostle instanceof Mob mob) {
             mob.setNoAi(true);
+        }
+        // 演出期间生命必须固定为 1.0：Goety 的下界保底回血会绕过 setRegen，
+        // 这里每 tick 再夹一次，覆盖读档值与其它直接 setHealth 的写入。
+        if (apostle.getHealth() != 1.0F) {
+            apostle.setHealth(1.0F);
         }
         var data = apostle.getPersistentData();
         if (data.contains(NBT_X)) {

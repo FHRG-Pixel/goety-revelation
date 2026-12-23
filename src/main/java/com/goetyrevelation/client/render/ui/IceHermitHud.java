@@ -7,9 +7,7 @@ import com.mojang.blaze3d.shaders.Uniform;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.blaze3d.vertex.VertexFormat;
-import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.RenderStateShard;
 import net.minecraft.client.renderer.RenderType;
@@ -34,12 +32,12 @@ import org.joml.Matrix4f;
  * 并在血量下降的瞬间叠加一层白色闪光。事件被取消后原版血条不再绘制，
  * 通过 {@code setIncrement(52)} 保留与原版一致的纵向堆叠高度，避免多条 BOSS 重叠。
  * <p>
- * 贴图 {@code ice_boss_bar.png} 的布局（210×96）：
+ * 贴图为原作 256×256 的 {@code ice_boss_bar.png}，各区域按贴图实测的不透明像素对齐：
  * <pre>
- *   (0, 0)   210×47  外框、槽体与顶部冰棱装饰
- *   (15, 49) 190×10  血条填充段
+ *   (0, 0)   210×47  外框、槽体与顶部冰棱装饰（标题已烘焙进贴图，代码不再画名字）
+ *   (15, 49) 190×9   血条填充段
  *   (15, 62) 190×9   空槽段
- *   (0, 74)  15×15   左下角冰晶图标
+ *   (15, 74) 15×15   冰晶图标
  * </pre>
  */
 @EventBusSubscriber(modid = GoetyRevelation.MOD_ID, value = Dist.CLIENT)
@@ -51,9 +49,9 @@ public final class IceHermitHud {
 
     /** 满血时填充段在贴图中的横向长度（190 像素）。 */
     private static final int FILL_WIDTH = 190;
-    /** 贴图尺寸（非 256×256，blit 必须显式传入，否则 UV 会按 256 采样而错位）。 */
-    private static final int TEXTURE_WIDTH = 210;
-    private static final int TEXTURE_HEIGHT = 96;
+    /** 原作贴图尺寸 256×256；9 参 blit 显式传入，保证采样区域不随默认 256 假设漂移。 */
+    private static final int TEXTURE_WIDTH = 256;
+    private static final int TEXTURE_HEIGHT = 256;
     /** 受击白光持续时间（毫秒），从检测到血量下降开始计时。 */
     private static final int FLASH_DURATION_MS = 220;
 
@@ -61,7 +59,7 @@ public final class IceHermitHud {
      * 受击闪光着色器材质（工单 C5）。
      * <p>
      * 顶点格式为 Position/UV0，UV0 直接作为血条像素坐标（x ∈ 0..190，y ∈ 0..9）传给
-     * {@code bossbar_hit.fsh}，由着色器按 210×96 的贴图尺寸完成归一化采样。
+     * {@code bossbar_hit.fsh}，由着色器按 256×256 的贴图尺寸完成归一化采样。
      */
     private static final RenderType HIT_SHADER_TYPE = RenderType.create(
             "goety_revelation_bossbar_hit",
@@ -88,11 +86,6 @@ public final class IceHermitHud {
     /** 最近一次掉血的系统时间（毫秒），0 表示当前没有闪光。 */
     private static long lastHitAt = 0L;
 
-    /** 当前名称对应的实体 id，用于在切换 BOSS 时重新播放名称溶解动画。 */
-    private static int lastNameBossId = Integer.MIN_VALUE;
-    /** 名称溶解显现的起始时间（毫秒）。 */
-    private static long nameAppearAt = 0L;
-
     private IceHermitHud() {
     }
 
@@ -117,7 +110,7 @@ public final class IceHermitHud {
         }
         // 原版血条的 x 原点比贴图边框靠右 14 像素，这里左移使边框与槽体对齐
         renderBar(event.getGuiGraphics(), event.getX() - 14, event.getY(),
-                event.getBossEvent().getProgress(), name, boss);
+                event.getBossEvent().getProgress(), boss);
         event.setIncrement(52);
         event.setCanceled(true);
     }
@@ -135,35 +128,24 @@ public final class IceHermitHud {
      * @param x           210×47 外框左上角的屏幕 X 坐标
      * @param y           210×47 外框左上角的屏幕 Y 坐标
      * @param rawProgress 事件给出的血量比例（0~1）
-     * @param name        BOSS 显示名称，居中绘制在外框上方 9 像素处
      * @param boss        对应的冰霜隐士实体，用于读取 id 驱动受击闪光
      */
     private static void renderBar(GuiGraphics graphics, int x, int y, float rawProgress,
-                                  Component name, IceHermitEntity boss) {
+                                  IceHermitEntity boss) {
         float progress = Mth.clamp(rawProgress, 0.0F, 1.0F);
         // 用 ceil 保证血量极低时仍至少绘制 1 像素，不会出现视觉上的“空血”
         int filled = Mth.ceil(progress * FILL_WIDTH);
 
-        // 绘制顺序：空槽 → 血量 → 边框 → 冰晶。
-        // 所有 blit 都使用 9 参重载并传入真实的 210×96 贴图尺寸，避免 UV 按 256 采样错位。
+        // 绘制顺序：空槽 → 血量 → 边框。
+        // 所有 blit 都使用 9 参重载并传入真实的 256×256 贴图尺寸，避免采样区域错位。
         graphics.blit(BAR, x + 15, y + 17, 15, 62, FILL_WIDTH, 9, TEXTURE_WIDTH, TEXTURE_HEIGHT);
         if (filled > 0) {
-            graphics.blit(BAR, x + 15, y + 17, 15, 49, filled, 10, TEXTURE_WIDTH, TEXTURE_HEIGHT);
+            graphics.blit(BAR, x + 15, y + 17, 15, 49, filled, 9, TEXTURE_WIDTH, TEXTURE_HEIGHT);
         }
         // 边框最后绘制，盖住血条两端，形成内嵌槽体的效果
         graphics.blit(BAR, x, y, 0, 0, 210, 47, TEXTURE_WIDTH, TEXTURE_HEIGHT);
-        // 冰晶图标（贴图左下角 15×15）
-        graphics.blit(BAR, x + 15, y + 13, 0, 74, 15, 15, TEXTURE_WIDTH, TEXTURE_HEIGHT);
-
-        Font font = Minecraft.getInstance().font;
-        // 名称水平居中于 210 宽的外框，位于外框上方 9 像素；
-        // 首次出现时走 dissolve_text 专用路径，由噪声图驱动逐渐显形（工单 C7）
-        if (boss.getId() != lastNameBossId) {
-            lastNameBossId = boss.getId();
-            nameAppearAt = Util.getMillis();
-        }
-        DissolveText.draw(graphics, font, name, x + 105 - font.width(name) / 2, y - 9, 0xD8F4FF,
-                true, DissolveText.appearProgress(nameAppearAt));
+        // 冰晶图标（贴图 (15,74) 起的 15×15）
+        graphics.blit(BAR, x + 15, y + 13, 15, 74, 15, 15, TEXTURE_WIDTH, TEXTURE_HEIGHT);
 
         renderHitFlash(graphics, x, y, progress, filled, boss);
     }

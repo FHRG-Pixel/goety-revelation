@@ -183,6 +183,18 @@ public abstract class ApostleApollyonMixin extends SpellCastingCultist implement
         }
     }
 
+    /**
+     * 读档发生在演出中时，原版 {@code readAdditionalSaveData} 会用存档里的 Health
+     * 覆盖构造后的生命值；必须在 TAIL 再夹回 1.0，避免把演出期间积累的回血值带入下一段演出。
+     */
+    @Inject(method = "readAdditionalSaveData", at = @At("TAIL"))
+    private void revelation$clampPerformanceHealth(CompoundTag tag, CallbackInfo ci) {
+        if (this.revelation$getDeathTimeLeft() > 0) {
+            this.setHealth(1.0F);
+            this.setRegen(false);
+        }
+    }
+
     @Inject(method = "defineSynchedData", at = @At("TAIL"))
     private void revelation$defineData(SynchedEntityData.Builder builder, CallbackInfo ci) {
         builder.define(APOLLYON, false);
@@ -288,6 +300,20 @@ public abstract class ApostleApollyonMixin extends SpellCastingCultist implement
             com.goetyrevelation.death.DeathPerformance.start(apostle, source);
         } else {
             com.goetyrevelation.death.DeathPerformance.recordSource(apostle, source);
+        }
+    }
+
+    /**
+     * 演出期间禁止一切治疗（原作 {@code ApollyonMixin#doomNoHealing}）。
+     * <p>
+     * Goety 的 {@code Apostle.aiStep} 在下界即使 {@code Regen()==false} 仍会按固定周期
+     * 调用 {@code heal(1.0)}（另有巨石护盾回血与二阶段切换回血），只靠
+     * {@code setRegen(false)} 无法阻止。这里在 HEAD 直接取消，确保演出期间生命不增长。
+     */
+    @Inject(method = "heal", at = @At("HEAD"), cancellable = true)
+    private void revelation$banHealDuringPerformance(float amount, CallbackInfo ci) {
+        if (com.goetyrevelation.death.DeathPerformance.isPerforming((Apostle) (Object) this)) {
+            ci.cancel();
         }
     }
 

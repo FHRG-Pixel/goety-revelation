@@ -14,6 +14,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 
 /**
  * 终末仪式类型（原作 revelationfix 的 {@code TheEndRitualType}，craftType 为 {@code the_end}）。
@@ -44,6 +46,29 @@ public class TheEndRitualType implements IRitualType {
                 player.displayClientMessage(
                         Component.translatable("info.goety_revelation.ritual.the_end.dimension"), true);
             }
+            return false;
+        }
+
+        if (pos.getY() > 10) {
+            return false;
+        }
+        // 祭坛周围须按原作摆满末地专属方块，计数范围与展示框范围一致
+        int radius = Ritual.range();
+        int endRods = 0;
+        int purpurBlocks = 0;
+        int endStoneBricks = 0;
+        for (BlockPos cursor : BlockPos.betweenClosed(
+                pos.offset(-radius, -radius, -radius), pos.offset(radius, radius, radius))) {
+            BlockState state = level.getBlockState(cursor);
+            if (state.is(Blocks.END_ROD)) {
+                endRods++;
+            } else if (state.is(Blocks.PURPUR_BLOCK)) {
+                purpurBlocks++;
+            } else if (state.is(Blocks.END_STONE_BRICKS)) {
+                endStoneBricks++;
+            }
+        }
+        if (endRods < 4 || purpurBlocks < 8 || endStoneBricks < 16) {
             return false;
         }
         boolean[] found = new boolean[4];
