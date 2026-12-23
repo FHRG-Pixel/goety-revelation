@@ -1,0 +1,43 @@
+=== Style.applyTo(Style): 传入为父样式，字段非空者来自 receiver(子) ===
+  public net.minecraft.network.chat.Style applyTo(net.minecraft.network.chat.Style);
+    Code:
+       0: aload_0
+       1: getstatic     #60                 // Field EMPTY:Lnet/minecraft/network/chat/Style;
+       4: if_acmpne     9
+       7: aload_1
+       8: areturn
+       9: aload_1
+      10: getstatic     #60                 // Field EMPTY:Lnet/minecraft/network/chat/Style;
+      13: if_acmpne     18
+      16: aload_0
+      17: areturn
+      18: new           #2                  // class net/minecraft/network/chat/Style
+      21: dup
+      22: aload_0
+      23: getfield      #87                 // Field color:Lnet/minecraft/network/chat/TextColor;
+      26: ifnull        36
+      29: aload_0
+      30: getfield      #87                 // Field color:Lnet/minecraft/network/chat/TextColor;
+      33: goto          40
+      36: aload_1
+      37: getfield      #87                 // Field color:Lnet/minecraft/network/chat/TextColor;
+      40: aload_0
+      41: getfield      #89                 // Field bold:Ljava/lang/Boolean;
+      44: ifnull        54
+      47: aload_0
+      48: getfield      #89                 // Field bold:Ljava/lang/Boolean;
+      51: goto          58
+      54: aload_1
+      55: getfield      #89                 // Field bold:Ljava/lang/Boolean;
+      58: aload_0
+      59: getfield      #91                 // Field italic:Ljava/lang/Boolean;
+      62: ifnull        72
+      65: aload_0
+      66: getfield      #91                 // Field italic:Ljava/lang/Boolean;
+      69: goto          76
+      72: aload_1
+      73: getfield      #91                 // Field italic:Ljava/lang/Boolean;
+      76: aload_0
+      77: getfield      #93                 // Field underlined:Ljava/lang/Boolean;
+
+=== Component.visit ===

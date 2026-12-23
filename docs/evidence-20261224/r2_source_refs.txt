@@ -1,0 +1,75 @@
+=== META-INF/enumextensions.json ===
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "goetyrevelation_gr_spectre",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/goetyrevelation/item/RevelationRarities",
+        "field": "SPECTRE"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "goetyrevelation_gr_spider",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/goetyrevelation/item/RevelationRarities",
+        "field": "SPIDER"
+      }
+    }
+  ]
+}
+
+=== RevelationRarities.java ===
+5:import net.neoforged.fml.common.asm.enumextension.EnumProxy;
+12: *   <li>{@code GR_SPECTRE}：{@code style.withColor(9356796)}，即 {@code #8EC5FC}；</li>
+13: *   <li>{@code GR_SPIDER}：{@code style.withColor(7293011)}，即 {@code #6F4853}。</li>
+15: * 1.21.1 的 {@code Rarity} 是枚举，这里通过 NeoForge 枚举扩展（{@code EnumProxy} +
+18:public final class RevelationRarities {
+21:    public static final EnumProxy<Rarity> SPECTRE = new EnumProxy<>(Rarity.class,
+22:            4, "goetyrevelation:gr_spectre", (UnaryOperator<Style>) style -> style.withColor(9356796));
+23:    public static final EnumProxy<Rarity> SPIDER = new EnumProxy<>(Rarity.class,
+24:            5, "goetyrevelation:gr_spider", (UnaryOperator<Style>) style -> style.withColor(7293011));
+30:        return SPECTRE.getValue();
+34:        return SPIDER.getValue();
+
+=== SpectreWhipItem.getName ===
+40-    }
+41-
+42:    /** 与 1.20.1 的 {@code Item#getName} 一致：名称颜色由稀有度的 Style 修饰器决定。 */
+43-    @Override
+44:    public Component getName(ItemStack stack) {
+45-        return Component.translatable(this.getDescriptionId(stack))
+46-                .withStyle(stack.getRarity().getStyleModifier());
+47-    }
+48-
+49-    @Override
+50-    public boolean hurtEnemy(@NotNull ItemStack stack, @NotNull LivingEntity target, @NotNull LivingEntity attacker) {
+
+=== VenomousSpiderWhipItem.getName ===
+39-    }
+40-
+41:    /** 与 1.20.1 的 {@code Item#getName} 一致：名称颜色由稀有度的 Style 修饰器决定。 */
+42-    @Override
+43:    public Component getName(ItemStack stack) {
+44-        return Component.translatable(this.getDescriptionId(stack))
+45-                .withStyle(stack.getRarity().getStyleModifier());
+46-    }
+47-
+48-    @Override
+49-    public boolean hurtEnemy(@NotNull ItemStack stack, @NotNull LivingEntity target, @NotNull LivingEntity attacker) {
+
+=== 名称 lang 是否含 § ===
+src/main/resources/assets/goety_revelation/lang/en_us.json:33:  "item.goety_revelation.valettein.desc1": "§5Dashes forward when swung; hits inflict Quietus effects",
+src/main/resources/assets/goety_revelation/lang/en_us.json:34:  "item.goety_revelation.valettein.desc2": "§7Negates fall damage and heals nearby servants while held",
+src/main/resources/assets/goety_revelation/lang/en_us.json:43:  "item.goety_revelation.quietus_star.guide": "§7The origin of life's withering.\n§7Drops from the Wither with a 2.5% chance.\n§7Increased to 6.66% when wearing the Apollyon hat and robe.",
+src/main/resources/assets/goety_revelation/lang/en_us.json:54:  "item.goety_revelation.atonement_voucher.desc": "§5Right click to §6remove§5 \"Apollyon\" around you",
+src/main/resources/assets/goety_revelation/lang/en_us.json:58:  "item.goety_revelation.dimensional_will.desc": "§770% resistance to all damage; 33% chance to survive lethal damage",
+src/main/resources/assets/goety_revelation/lang/en_us.json:60:  "item.goety_revelation.eternal_watch.desc": "§7Grants immunity to Slowness and Mining Fatigue while worn",
+src/main/resources/assets/goety_revelation/lang/en_us.json:62:  "item.goety_revelation.the_needle.desc": "§7+70% armor penetration, +50% enchantment piercing",
+src/main/resources/assets/goety_revelation/lang/en_us.json:122:  "item.goety_revelation.curios_storage_crystal.desc": "§5Shift+Right-click the ground to withdraw stored curios",
+src/main/resources/assets/goety_revelation/lang/en_us.json:132:  "item.goety_revelation.blessing_scroll.desc0": "§6These traits are multiplied by total amount of",
+src/main/resources/assets/goety_revelation/lang/en_us.json:133:  "item.goety_revelation.blessing_scroll.desc1": "§eLuck §6that you now have",
+(空=物品名无§)

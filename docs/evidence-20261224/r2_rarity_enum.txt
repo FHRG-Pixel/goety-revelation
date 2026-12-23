@@ -1,0 +1,84 @@
+Compiled from "RevelationRarities.java"
+public final class com.goetyrevelation.item.RevelationRarities {
+  public static final net.neoforged.fml.common.asm.enumextension.EnumProxy<net.minecraft.world.item.Rarity> SPECTRE;
+
+  public static final net.neoforged.fml.common.asm.enumextension.EnumProxy<net.minecraft.world.item.Rarity> SPIDER;
+
+  private com.goetyrevelation.item.RevelationRarities();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static net.minecraft.world.item.Rarity spectre();
+    Code:
+       0: getstatic     #7                  // Field SPECTRE:Lnet/neoforged/fml/common/asm/enumextension/EnumProxy;
+       3: invokevirtual #13                 // Method net/neoforged/fml/common/asm/enumextension/EnumProxy.getValue:()Ljava/lang/Enum;
+       6: checkcast     #19                 // class net/minecraft/world/item/Rarity
+       9: areturn
+
+  public static net.minecraft.world.item.Rarity spider();
+    Code:
+       0: getstatic     #21                 // Field SPIDER:Lnet/neoforged/fml/common/asm/enumextension/EnumProxy;
+       3: invokevirtual #13                 // Method net/neoforged/fml/common/asm/enumextension/EnumProxy.getValue:()Ljava/lang/Enum;
+       6: checkcast     #19                 // class net/minecraft/world/item/Rarity
+       9: areturn
+
+  private static net.minecraft.network.chat.Style lambda$static$1(net.minecraft.network.chat.Style);
+    Code:
+       0: aload_0
+       1: ldc           #24                 // int 7293011
+       3: invokevirtual #25                 // Method net/minecraft/network/chat/Style.withColor:(I)Lnet/minecraft/network/chat/Style;
+       6: areturn
+
+  private static net.minecraft.network.chat.Style lambda$static$0(net.minecraft.network.chat.Style);
+    Code:
+       0: aload_0
+       1: ldc           #31                 // int 9356796
+       3: invokevirtual #25                 // Method net/minecraft/network/chat/Style.withColor:(I)Lnet/minecraft/network/chat/Style;
+       6: areturn
+
+  static {};
+    Code:
+       0: new           #14                 // class net/neoforged/fml/common/asm/enumextension/EnumProxy
+       3: dup
+       4: ldc           #19                 // class net/minecraft/world/item/Rarity
+       6: iconst_3
+       7: anewarray     #2                  // class java/lang/Object
+      10: dup
+      11: iconst_0
+      12: iconst_4
+      13: invokestatic  #32                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      16: aastore
+      17: dup
+      18: iconst_1
+      19: ldc           #38                 // String goetyrevelation:gr_spectre
+      21: aastore
+      22: dup
+      23: iconst_2
+      24: invokedynamic #40,  0             // InvokeDynamic #0:apply:()Ljava/util/function/UnaryOperator;
+      29: aastore
+      30: invokespecial #44                 // Method net/neoforged/fml/common/asm/enumextension/EnumProxy."<init>":(Ljava/lang/Class;[Ljava/lang/Object;)V
+      33: putstatic     #7                  // Field SPECTRE:Lnet/neoforged/fml/common/asm/enumextension/EnumProxy;
+      36: new           #14                 // class net/neoforged/fml/common/asm/enumextension/EnumProxy
+      39: dup
+      40: ldc           #19                 // class net/minecraft/world/item/Rarity
+      42: iconst_3
+      43: anewarray     #2                  // class java/lang/Object
+      46: dup
+      47: iconst_0
+      48: iconst_5
+      49: invokestatic  #32                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      52: aastore
+      53: dup
+      54: iconst_1
+      55: ldc           #47                 // String goetyrevelation:gr_spider
+      57: aastore
+      58: dup
+      59: iconst_2
+      60: invokedynamic #49,  0             // InvokeDynamic #1:apply:()Ljava/util/function/UnaryOperator;
+      65: aastore
+      66: invokespecial #44                 // Method net/neoforged/fml/common/asm/enumextension/EnumProxy."<init>":(Ljava/lang/Class;[Ljava/lang/Object;)V
+      69: putstatic     #21                 // Field SPIDER:Lnet/neoforged/fml/common/asm/enumextension/EnumProxy;
+      72: return
+}

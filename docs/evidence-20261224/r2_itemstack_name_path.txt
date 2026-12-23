@@ -1,0 +1,87 @@
+=== ItemStack.getHoverName (1380-1405) ===
+  public net.minecraft.network.chat.Component getHoverName();
+    Code:
+       0: aload_0
+       1: getstatic     #1164               // Field net/minecraft/core/component/DataComponents.CUSTOM_NAME:Lnet/minecraft/core/component/DataComponentType;
+       4: invokevirtual #1166               // Method get:(Lnet/minecraft/core/component/DataComponentType;)Ljava/lang/Object;
+       7: checkcast     #1168               // class net/minecraft/network/chat/Component
+      10: astore_1
+      11: aload_1
+      12: ifnull        17
+      15: aload_1
+      16: areturn
+      17: aload_0
+      18: getstatic     #1171               // Field net/minecraft/core/component/DataComponents.ITEM_NAME:Lnet/minecraft/core/component/DataComponentType;
+      21: invokevirtual #1166               // Method get:(Lnet/minecraft/core/component/DataComponentType;)Ljava/lang/Object;
+      24: checkcast     #1168               // class net/minecraft/network/chat/Component
+      27: astore_2
+      28: aload_2
+      29: ifnull        36
+      32: aload_2
+      33: goto          44
+      36: aload_0
+      37: invokevirtual #205                // Method getItem:()Lnet/minecraft/world/item/Item;
+      40: aload_0
+      41: invokevirtual #1175               // Method net/minecraft/world/item/Item.getName:(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/network/chat/Component;
+      44: areturn
+
+
+=== ItemStack.getTooltipLines 头部 (1422-1448) ===
+  public java.util.List<net.minecraft.network.chat.Component> getTooltipLines(net.minecraft.world.item.Item$TooltipContext, net.minecraft.world.entity.player.Player, net.minecraft.world.item.TooltipFlag);
+    Code:
+       0: aload_3
+       1: invokeinterface #1201,  1         // InterfaceMethod net/minecraft/world/item/TooltipFlag.isCreative:()Z
+       6: ifne          23
+       9: aload_0
+      10: getstatic     #1204               // Field net/minecraft/core/component/DataComponents.HIDE_TOOLTIP:Lnet/minecraft/core/component/DataComponentType;
+      13: invokevirtual #725                // Method has:(Lnet/minecraft/core/component/DataComponentType;)Z
+      16: ifeq          23
+      19: invokestatic  #1208               // InterfaceMethod java/util/List.of:()Ljava/util/List;
+      22: areturn
+      23: invokestatic  #1214               // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+      26: astore        4
+      28: invokestatic  #1218               // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+      31: aload_0
+      32: invokevirtual #1220               // Method getHoverName:()Lnet/minecraft/network/chat/Component;
+      35: invokevirtual #1226               // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      38: aload_0
+      39: invokevirtual #1230               // Method getRarity:()Lnet/minecraft/world/item/Rarity;
+      42: invokevirtual #1236               // Method net/minecraft/world/item/Rarity.getStyleModifier:()Ljava/util/function/UnaryOperator;
+      45: invokevirtual #1240               // Method net/minecraft/network/chat/MutableComponent.withStyle:(Ljava/util/function/UnaryOperator;)Lnet/minecraft/network/chat/MutableComponent;
+      48: astore        5
+      50: aload_0
+      51: getstatic     #1164               // Field net/minecraft/core/component/DataComponents.CUSTOM_NAME:Lnet/minecraft/core/component/DataComponentType;
+      54: invokevirtual #725                // Method has:(Lnet/minecraft/core/component/DataComponentType;)Z
+      57: ifeq          69
+      60: aload         5
+
+=== ItemStack.getDisplayName (2044-2072) ===
+  public net.minecraft.network.chat.Component getDisplayName();
+    Code:
+       0: invokestatic  #1218               // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+       3: aload_0
+       4: invokevirtual #1220               // Method getHoverName:()Lnet/minecraft/network/chat/Component;
+       7: invokevirtual #1226               // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      10: astore_1
+      11: aload_0
+      12: getstatic     #1164               // Field net/minecraft/core/component/DataComponents.CUSTOM_NAME:Lnet/minecraft/core/component/DataComponentType;
+      15: invokevirtual #725                // Method has:(Lnet/minecraft/core/component/DataComponentType;)Z
+      18: ifeq          29
+      21: aload_1
+      22: getstatic     #1246               // Field net/minecraft/ChatFormatting.ITALIC:Lnet/minecraft/ChatFormatting;
+      25: invokevirtual #1249               // Method net/minecraft/network/chat/MutableComponent.withStyle:(Lnet/minecraft/ChatFormatting;)Lnet/minecraft/network/chat/MutableComponent;
+      28: pop
+      29: aload_1
+      30: invokestatic  #1660               // Method net/minecraft/network/chat/ComponentUtils.wrapInSquareBrackets:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      33: astore_2
+      34: aload_0
+      35: invokevirtual #212                // Method isEmpty:()Z
+      38: ifne          62
+      41: aload_2
+      42: aload_0
+      43: invokevirtual #1230               // Method getRarity:()Lnet/minecraft/world/item/Rarity;
+      46: invokevirtual #1236               // Method net/minecraft/world/item/Rarity.getStyleModifier:()Ljava/util/function/UnaryOperator;
+      49: invokevirtual #1240               // Method net/minecraft/network/chat/MutableComponent.withStyle:(Ljava/util/function/UnaryOperator;)Lnet/minecraft/network/chat/MutableComponent;
+      52: aload_0
+      53: invokedynamic #1669,  0           // InvokeDynamic #17:apply:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/function/UnaryOperator;
+      58: invokevirtual #1240               // Method net/minecraft/network/chat/MutableComponent.withStyle:(Ljava/util/function/UnaryOperator;)Lnet/minecraft/network/chat/MutableComponent;

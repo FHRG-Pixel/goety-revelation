@@ -1,0 +1,88 @@
+=== Rarity 字段/构造器/取值方法 ===
+Compiled from "Rarity.java"
+public final class net.minecraft.world.item.Rarity extends java.lang.Enum<net.minecraft.world.item.Rarity> implements net.minecraft.util.StringRepresentable, net.neoforged.fml.common.asm.enumextension.IExtensibleEnum {
+  public static final net.minecraft.world.item.Rarity COMMON;
+  public static final net.minecraft.world.item.Rarity UNCOMMON;
+  public static final net.minecraft.world.item.Rarity RARE;
+  public static final net.minecraft.world.item.Rarity EPIC;
+  public static final com.mojang.serialization.Codec<net.minecraft.world.item.Rarity> CODEC;
+  public static final java.util.function.IntFunction<net.minecraft.world.item.Rarity> BY_ID;
+  public static final net.minecraft.network.codec.StreamCodec<io.netty.buffer.ByteBuf, net.minecraft.world.item.Rarity> STREAM_CODEC;
+  private final int id;
+  private final java.lang.String name;
+  private final net.minecraft.ChatFormatting color;
+  private final java.util.function.UnaryOperator<net.minecraft.network.chat.Style> styleModifier;
+  private static final net.minecraft.world.item.Rarity[] $VALUES;
+  public static net.minecraft.world.item.Rarity[] values();
+  public static net.minecraft.world.item.Rarity valueOf(java.lang.String);
+  private net.minecraft.world.item.Rarity(int, java.lang.String, net.minecraft.ChatFormatting);
+  private net.minecraft.world.item.Rarity(int, java.lang.String, java.util.function.UnaryOperator<net.minecraft.network.chat.Style>);
+  public net.minecraft.ChatFormatting color();
+  public java.util.function.UnaryOperator<net.minecraft.network.chat.Style> getStyleModifier();
+  public java.lang.String getSerializedName();
+  public static net.neoforged.fml.common.asm.enumextension.ExtensionInfo getExtensionInfo();
+  private static net.minecraft.network.chat.Style lambda$new$2(net.minecraft.ChatFormatting, net.minecraft.network.chat.Style);
+  private static int lambda$static$1(net.minecraft.world.item.Rarity);
+  private static int lambda$static$0(net.minecraft.world.item.Rarity);
+  private static net.minecraft.world.item.Rarity[] $values();
+  static {};
+}
+
+=== Rarity 3参构造器 ===
+
+=== Rarity.color() ===
+  public net.minecraft.ChatFormatting color();
+    Code:
+       0: aload_0
+       1: getfield      #43                 // Field color:Lnet/minecraft/ChatFormatting;
+       4: areturn
+
+=== Rarity(int,String,UnaryOperator) 构造器 ===
+  private net.minecraft.world.item.Rarity(int, java.lang.String, java.util.function.UnaryOperator<net.minecraft.network.chat.Style>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #31                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: iload_3
+       8: putfield      #35                 // Field id:I
+      11: aload_0
+      12: aload         4
+      14: putfield      #39                 // Field name:Ljava/lang/String;
+      17: aload_0
+      18: getstatic     #55                 // Field net/minecraft/ChatFormatting.BLACK:Lnet/minecraft/ChatFormatting;
+      21: putfield      #43                 // Field color:Lnet/minecraft/ChatFormatting;
+      24: aload_0
+      25: aload         5
+      27: putfield      #51                 // Field styleModifier:Ljava/util/function/UnaryOperator;
+      30: return
+
+  public net.minecraft.ChatFormatting color();
+    Code:
+       0: aload_0
+
+=== Rarity(int,String,ChatFormatting) 构造器 ===
+  private net.minecraft.world.item.Rarity(int, java.lang.String, net.minecraft.ChatFormatting);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #31                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: iload_3
+       8: putfield      #35                 // Field id:I
+      11: aload_0
+      12: aload         4
+      14: putfield      #39                 // Field name:Ljava/lang/String;
+      17: aload_0
+      18: aload         5
+      20: putfield      #43                 // Field color:Lnet/minecraft/ChatFormatting;
+      23: aload_0
+      24: aload         5
+      26: invokedynamic #47,  0             // InvokeDynamic #0:apply:(Lnet/minecraft/ChatFormatting;)Ljava/util/function/UnaryOperator;
+      31: putfield      #51                 // Field styleModifier:Ljava/util/function/UnaryOperator;
+      34: return
+
+  private net.minecraft.world.item.Rarity(int, java.lang.String, java.util.function.UnaryOperator<net.minecraft.network.chat.Style>);
+    Code:

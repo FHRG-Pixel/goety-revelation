@@ -1,0 +1,74 @@
+A7 现有数据集标量（来源：handoff 运行记录_20261222.md 复跑 1/2/3/4/5；仓库与共享盘内均无原始帧）
+id	desc	frames	interval_ms	pairMax	tailDiff	floor_median	floor_min	floor_max	flip_s	span_s	tail_after_flip_s
+D1	复跑1 24帧/150ms 普通背景(星点流动)	24	150	1.28	0.43	None	None	None	None	3.45	None
+D2	复跑2 40帧/150ms 普通背景(星点流动)	40	150	1.3	0.67	None	None	None	None	5.85	None
+D3a	复跑4 200帧/200ms 带雨(复跑4脚本读数)	200	200	81.95	16.84	None	None	None	16.026	39.8	23.774
+D3b	复跑4 同一带雨数据(v2脚本重算)	200	200	103.78	28.94	23.306	None	None	16.026	39.8	23.774
+D4	复跑5 400帧/100ms 纯黑静态背景	400	100	79.47	4.737	4.75	3.563	24.809	27.824	39.9	12.076
+D5	复跑3 713帧/200ms 人工左键(暂停冻结,不可用)	713	200	None	None	None	None	None	None	142.4	None
+
+【同一数据集的两套读数】
+D3a vs D3b 同属复跑4 的 200 帧带雨数据：pairMax 81.95 vs 103.78（差 21.83），tailDiff 16.84 vs 28.940（差 12.10）。
+→ 两版脚本（复跑4 dissolve_metric.py 与 v2 a7_judge.py）帧筛选/区域/尾帧实现不同，指标管线不可复现。
+
+【k = tailDiff / floor_median；PASS 条件 tailDiff <= k*floor】
+D3b: 28.94/23.306 = 1.2417 → k>1.2417 时 PASS
+D4: 4.737/4.75 = 0.9973 → k>0.9973 时 PASS
+
+用 v2 自洽读数：要 D4 PASS 且 D3b FAIL，k ∈ (0.9973, 1.2417)，宽度 0.2445；k=1.2 距上界 +0.0417（+3.48%）
+用复跑4 的 D3a tail 配 v2 的 floor：k ∈ (0.9973, 0.0000) 需 D3a FAIL 即 k<0.7226 → 窗口为空（0.9973 > 0.7226），k=1.2 时 D3a 反而 PASS
+→ “带雨数据集必 FAIL”的交叉校验无法从复跑4 记录复现，v2 的自洽性只在 v2 自己重算的数字上成立。
+
+【floor 估计量敏感性】
+D4 用 floor_min=3.563：需 k>1.3295 才 PASS（k=1.2 会 FAIL）
+D4 用 floor_max=24.809：k>0.1909 即 PASS（几乎恒 PASS，判别力消失）
+D3b 的 floor_min 未记录 → min 估计量对照无法完成（证据不足）
+
+【k 扫描（floor_median，k=0.95..1.35）】
+k	D4(静态)	D3b(带雨)	D3a(带雨/复跑4)
+0.95	FAIL	FAIL	PASS
+0.96	FAIL	FAIL	PASS
+0.97	FAIL	FAIL	PASS
+0.98	FAIL	FAIL	PASS
+0.99	FAIL	FAIL	PASS
+1.00	PASS	FAIL	PASS
+1.01	PASS	FAIL	PASS
+1.02	PASS	FAIL	PASS
+1.03	PASS	FAIL	PASS
+1.04	PASS	FAIL	PASS
+1.05	PASS	FAIL	PASS
+1.06	PASS	FAIL	PASS
+1.07	PASS	FAIL	PASS
+1.08	PASS	FAIL	PASS
+1.09	PASS	FAIL	PASS
+1.10	PASS	FAIL	PASS
+1.11	PASS	FAIL	PASS
+1.12	PASS	FAIL	PASS
+1.13	PASS	FAIL	PASS
+1.14	PASS	FAIL	PASS
+1.15	PASS	FAIL	PASS
+1.16	PASS	FAIL	PASS
+1.17	PASS	FAIL	PASS
+1.18	PASS	FAIL	PASS
+1.19	PASS	FAIL	PASS
+1.20	PASS	FAIL	PASS
+1.21	PASS	FAIL	PASS
+1.22	PASS	FAIL	PASS
+1.23	PASS	FAIL	PASS
+1.24	PASS	FAIL	PASS
+1.25	PASS	PASS	PASS
+1.26	PASS	PASS	PASS
+1.27	PASS	PASS	PASS
+1.28	PASS	PASS	PASS
+1.29	PASS	PASS	PASS
+1.30	PASS	PASS	PASS
+1.31	PASS	PASS	PASS
+1.32	PASS	PASS	PASS
+1.33	PASS	PASS	PASS
+1.34	PASS	PASS	PASS
+1.35	PASS	PASS	PASS
+
+【可比性】
+尾帧时刻：D4 翻转后 12.08 s；D3 翻转后 23.97 s。固定 tailDiff 不是同一“稳定时长”，不可跨数据集比较。
+D1/D2 无 floor 记录，v2 无法回算；其 pairMax≈1.3 与“星点自流动”量级一致，但无原始帧无法验证分布。
+D5（713 帧）因 pauseOnLostFocus 冻结，绝大多数相邻帧差 0.00，仅 2 次 124 的暂停遮罩跳变，不可用于任何指标。
