@@ -1,8 +1,8 @@
 # 单存档验收：cosmic / noise（A 段）+ C-1 临界（B 段）
 
-- 版本：2026-12-22（B 段预期已按 `9c51ed87` 构建更新）；**2026-12-24 修订 B.2 灵魂写法与 B.3 中止/判据**（`lit` 语义更正，见附录 H）
+- 版本：2026-12-22（B 段预期已按 `9c51ed87` 构建更新）；**2026-12-24 修订 B.2 灵魂写法与 B.3 中止/判据**（`lit` 语义更正，见附录 H）；**2026-12-24 已对被测 jar 本体反编译核对 C-1 四条判定**（见附录 I）
 - 适用：本机 1.21.1 测试实例，存档 `apollyon_ref`（由 1.20.1 的 `新的世界 (5)` 复制而来）
-- **目标构建：`9c51ed87…`（17,731,475 B / 1740 条目），不是 `4e75c02a…`**。该构建已实现 C-1（Y≤10 守卫 + `end_rod` ≥4 / `purpur_block` ≥8 / `end_stone_bricks` ≥16 计数），本清单 B 段是它的验收用例。
+- **目标构建：`9c51ed87…`（17,731,475 B / SHA-256 `9c51ed8710672db6588de5f822354d1dc4f13c90b2c8b570189e1891cbb49983`）**，不是 `4e75c02a…`。**该 jar 已实测核对：确实含 Y≤10 守卫 + `end_rod` ≥4 / `purpur_block` ≥8 / `end_stone_bricks` ≥16 计数 + 四展示框判定**（附录 I 给出字节码偏移），本清单 B 段是它的验收用例。
 - 性质：**只做验收，不改代码**。A 段测 `cosmic`/`noise` 的实机表现；B 段测 C-1 的五条临界限是否按预期拦截。
 - 硬约束：同一存档同一时刻**只允许 1 只 Boss**；亚波伦拍完立即清除，再进末地。
 
@@ -111,7 +111,7 @@
 
 ## B 段：C-1 临界（末地，目标构建 `9c51ed87`）
 
-> 本节所有「实然」列都以 **`9c51ed87…`（17,731,475 B / 1740 条目）** 为准。若你的实例仍是 `4e75c02a…` 或更早构建，五个失败用例会「全部通过」，那是旧构建的表现，不是回归，不要按本节判负。
+> 本节所有「实然」列都以 **`9c51ed87…`（17,731,475 B，SHA-256 `9c51ed87…b49983`）** 为准。若你的实例仍是 `4e75c02a…` 或更早构建，五个失败用例会「全部通过」，那是旧构建的表现，不是回归，不要按本节判负。上表「应然」列已由被测 jar 字节码逐条核对（附录 I）。
 
 ### B.1 场地
 
@@ -306,6 +306,7 @@
 | B10 | 展示框 4 | 补回第 4 个框 | 通过 | 通过 | `B10_frames4_pass.png` |
 
 - 每次测完都执行 B.3 的**可靠中止序列**（`setblock air` + `kill block_shaking_entity` + 四条校验），再改下一个条件。
+- 上表「应然」列已由被测 jar 字节码核对（附录 I）：**Y 与三类计数失败都是静默的（没有 action bar、也不会生成抖动虚影）**，只有四封印失败会弹 `…the_end.seals`。
 - **每次成功启动后必须在 2 秒内中止**（`setblock air` + `kill block_shaking_entity`）。
 - **每组开始前必须重新放回 `ascension_halo`**：中止会把激活物掉成物品；`/setblock …[lit=false]` 压不住 `lit`（见 B.3 说明）。
 - B9 最快做法：`/data merge entity @e[type=minecraft:item_frame,limit=1,sort=nearest] {Item:{id:"minecraft:air",count:0}}`（或直接 `/kill` 最近的一个框），只留 3 个有效封印。
@@ -394,7 +395,7 @@
 2. 二阶段触发是「血量 ≤ 50% **且** 玩家是目标」的 Goal 判定，不是纯血量脚本；创造空手左键一次正好到 280。
 3. C-1 的 Y 守卫：**按 RF 4.9 字节码保留 `Y ≤ 10`**（`pos.getY() > 10 → return false`，`pos` 为祭坛方块坐标），与旧记录「要求 Y>10」相反；`9c51ed87` 已按字节码实现。**2026-12-22 用户决策：把祭坛搬到 Y ≤ 10 后重试，不再改代码**（不撤回 Y 守卫）。B2 的判据就是**应静默失败；若通过则判回归**，不再作为「现状观察」。仍未做 1.20.1 主岛对照（原作是否故意要求低空），属**可选项**，不阻塞本清单。
 4. 三类方块阈值只在**祭坛中心 ±RANGEI（8）的立方体**内计数，平台、基座、展示框背板都不计入。
-5. 本清单的 B 段只对 `9c51ed87…`（17,731,475 B / 1740 条目）有效；用 `4e75c02a…` 或更早构建跑，五个失败用例会全部通过，属构建版本不符，不算回归。
+5. 本清单的 B 段只对 `9c51ed87…`（17,731,475 B，SHA-256 `9c51ed87…b49983`）有效；用 `4e75c02a…` 或更早构建跑，五个失败用例会全部通过，属构建版本不符，不算回归。该 jar 已反编译核对，四条判定齐备（附录 I）。
 
 ---
 
@@ -430,5 +431,47 @@
 **遗留（不在本轮范围）**：
 
 - `DarkAltarBlockEntityMixin` 只给 `stopRitual` 的 12 个调用点补发 `StopRitualEvent`，`removeItem`→`clearRitual` 这条「取回物品中止」路径**不会**发事件；原作 RF 4.9 是否同样漏发待 1.20.1 侧确认。
-- 本仓快照（单提交 `a8a390d`）的 `TheEndRitualType` 只实现「维度 + 四封印」，**没有** Y≤10 守卫与三类方块计数；`9c51ed87…` 不在本仓历史里。B2–B10 复跑前必须先确认被测 jar 确实含这两段判定，否则「该失败却通过」会被误判成 C-1 回归。
+- 本仓快照（单提交 `a8a390d`）的 `TheEndRitualType` 只实现「维度 + 四封印」，**没有** Y≤10 守卫与三类方块计数；但**被测 jar `9c51ed87` 里有**（附录 I）。也就是说仓库源码快照与被测二进制不同步 —— 复跑时以 jar 字节码为准（附录 I），并提醒维护方把这两段判定回灌进仓库。
+
+---
+
+## I. 被测 jar `9c51ed87` 的 C-1 判定核对（2026-12-24，只读反编译）
+
+被测二进制：`/home/trae/handoff/b1-abort-20261224/goety-revelation-0.1.0-9c51ed87.jar`
+= 17,731,475 B，SHA-256 `9c51ed8710672db6588de5f822354d1dc4f13c90b2c8b570189e1891cbb49983`（与 `builds-20261222/` 原件同大小同哈希）。核对方式：`javap -p -c com/goetyrevelation/ritual/TheEndRitualType.class`，偏移为 `getRequirement(RitualBlockEntity, Player, BlockPos, Level)` 方法内偏移。
+
+| 判定 | 是否在 jar 内 | 字节码证据 | 失败时表现 |
+|---|---|---|---|
+| 维度 = 末地 | 有 | `0–26`：`level.dimension() != Level.END` → action bar `info.goety_revelation.ritual.the_end.dimension`，`return false` | 有提示 |
+| **Y ≤ 10** | **有** | `27–37`：`pos.getY()`、`bipush 10`、`if_icmple 38`，否则 `iconst_0 / ireturn` | **静默**（无提示、无实体） |
+| **`end_rod` ≥ 4** | **有** | `38–164` 计数循环；`167–170`：`endRod < 4 → 187 (return false)` | **静默** |
+| **`purpur_block` ≥ 8** | **有** | `173–177`：`purpur < 8 → 187 (return false)` | **静默** |
+| **`end_stone_bricks` ≥ 16** | **有** | `180–184`：`bricks < 16 → 187 (return false)`（≥16 才跳 189） | **静默** |
+| **四个展示框** | **有** | `189–331`：`boolean[4] found`，`AABB.ofSize(atCenterOf(pos), 2*Ritual.range()+1, …, …)` 内 `getEntitiesOfClass(ItemFrame)`，逐框用 `ItemStack.is(PuzzleContext.get(i))` 置位；`343–381` 任一 `false` → action bar `info.goety_revelation.ritual.the_end.seals`，`return false` | 有提示 |
+| 通过后生成抖动虚影 | 有 | `384–397`：`BlockShakingEntity.spawnAt(level, pos, level.getBlockState(pos), 120)`，`return true` | — |
+
+计数范围：`BlockPos.betweenClosed(pos.offset(-r,-r,-r), pos.offset(r,r,r))`，`r = Ritual.range()` = 配置项 `ritualRange`（Goety 3.2.3 `MainConfig`：`defineInRange("ritualRange", 8, 1, Integer.MAX_VALUE)`，注释写明 *Default: 8*）→ 默认 **17×17×17 = ±8**，与清单 G.4 一致；改配置会同时改这里和展示框 AABB。
+
+判定顺序很重要（决定的正是 B 段的失败表现）：**维度 → Y → 三类计数 → 四封印 → 生成虚影**。所以 B2/B3/B5/B7 应「无提示、无实体、槽位不进物品」，只有 B9 会弹 `…the_end.seals`。
+
+祭坛方块与 `lit` 的准确写法（Goety 3.2.3 资源核对）：
+
+- 方块 id：`goety:dark_altar_end_stone`（祭坛有 10 个贴面变体 `dark_altar` / `_blackstone` / `_crypt_stone` / `_deepslate` / `_end_stone` / `_highrock` / `_marble` / `_nether_brick` / `_ominous_stone` / `_prismarine`，**都复用同一个 `DarkAltarBlock` 类与同一套 BE**，所以 C-1 判定与 `lit` 语义与选哪个变体无关）。
+- 该方块的 blockstate JSON 只有 `lit=true` / `lit=false` 两个变体键；方块类另有 `waterlogged`、`occupied` 两个属性，但模型/判定都不依赖它们。
+- 写法：`/execute if block 100 10 100 goety:dark_altar_end_stone[lit=true]`；放置时 `[lit=false]` 只是初始值，下一次 `tick` 就会按 `checkCage()` 重写（见附录 H）。
+
+jar 内 `data/goety_revelation/recipe/the_end_ritual.json` 实测字段：
+
+| 字段 | 值 |
+|---|---|
+| `type` / `ritual_type` | `goety:ritual` / `goety:craft` |
+| `craftType` | `the_end`（→ 本类） |
+| `soulCost` | **1000**（祭坛每 20 tick 扣一次，`duration=100` → 共 **5000**） |
+| `duration` | **100** tick |
+| `activation_item` | `goety_revelation:ascension_halo` |
+| `research` | `forbidden` |
+| `entity_to_sacrifice` | tag `goety_revelation:player` |
+| `ingredients` | 7 项（`dimensional_will` / `the_needle` / `eternal_watch` / `mystery_fragment` ×4 变体） |
+| `result` | **`goety_revelation:halo_of_the_end`**（craft 型，产物品，不召唤 Boss） |
+
 
