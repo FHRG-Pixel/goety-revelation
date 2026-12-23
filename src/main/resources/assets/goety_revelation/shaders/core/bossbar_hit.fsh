@@ -17,8 +17,8 @@ vec4 over(vec4 front, vec4 back) {
 }
 
 vec4 atlas(vec2 pixel) {
-    // Port: the ice hermit atlas is 210x96, not 256x256 (see IceHermitHud).
-    return texture(Sampler0, (floor(pixel) + 0.5) / vec2(210.0, 96.0));
+    // Match GuiGraphics' 256x256 atlas coordinates and sample at pixel centers.
+    return texture(Sampler0, (floor(pixel) + 0.5) / 256.0);
 }
 
 vec4 sampleBar(vec2 pixel) {

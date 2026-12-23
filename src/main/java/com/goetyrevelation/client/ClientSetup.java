@@ -52,6 +52,11 @@ public final class ClientSetup {
                 com.goetyrevelation.client.model.armor.SpiderArmorModel::createBodyLayer);
         event.registerLayerDefinition(com.goetyrevelation.client.model.armor.SpiderDarkmageArmorModel.LAYER,
                 com.goetyrevelation.client.model.armor.SpiderDarkmageArmorModel::createBodyLayer);
+        // 幽魂暗法师头盔：原作 64×64 帽子模型（仅 HEAD 槽，其余槽位走原版分层贴图）
+        event.registerLayerDefinition(com.goetyrevelation.client.model.armor.SpectreDarkmageHatModel.LAYER,
+                com.goetyrevelation.client.model.armor.SpectreDarkmageHatModel::createHatLayer);
+        event.registerLayerDefinition(com.goetyrevelation.client.model.armor.SpectreDarkmageHatModel.LAYER_VILLAGER,
+                com.goetyrevelation.client.model.armor.SpectreDarkmageHatModel::createHatLayer);
         // 亚波伦帽 / 袍：原作 Curios 佩戴模型
         event.registerLayerDefinition(com.goetyrevelation.client.model.curio.ApollyonHatModel.LAYER,
                 com.goetyrevelation.client.model.curio.ApollyonHatModel::createBodyLayer);
@@ -303,6 +308,11 @@ public final class ClientSetup {
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_CHESTPLATE,
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_LEGGINGS,
                 com.goetyrevelation.RevelationLegacyItems.SPIDER_DARKMAGE_BOOTS);
+        // 幽魂暗法师护甲：只给头盔注册扩展（自定义 64×64 帽子模型）。
+        // 胸/腿/靴不注册：它们的 64×32 贴图由 ArmorMaterial.Layer 直接解析，不依赖 extension，
+        // 这样非 HEAD 槽根本不会进入我们的 getHumanoidArmorModel。
+        event.registerItem(com.goetyrevelation.client.model.armor.SpectreDarkmageArmorClient.INSTANCE,
+                com.goetyrevelation.RevelationLegacyItems.SPECTRE_DARKMAGE_HELMET);
     }
 
     /** 资源重载后丢弃已烘焙的自定义护甲模型。 */
@@ -314,6 +324,7 @@ public final class ClientSetup {
                     com.goetyrevelation.client.model.armor.ApocalyptiumArmorClient.INSTANCE.clearModel();
                     com.goetyrevelation.client.model.armor.SpiderArmorClient.SPIDER.clearModel();
                     com.goetyrevelation.client.model.armor.SpiderArmorClient.DARKMAGE.clearModel();
+                    com.goetyrevelation.client.model.armor.SpectreDarkmageArmorClient.INSTANCE.clearModel();
                     com.goetyrevelation.client.render.curio.ApollyonHatCurioRenderer.clearModel();
                     com.goetyrevelation.client.render.curio.ApollyonRobeCurioRenderer.clearModel();
                 });
