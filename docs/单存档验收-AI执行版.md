@@ -254,16 +254,17 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 > - 判据是 `pos.getY() > 10 → return false`（RF 4.9 字节码），因此**主岛 y≈60 的祭坛必被静默拒绝**（聊天栏无任何提示）。
 > - 此前「主岛 y≈60 的祭坛也能触发」的假设：**已否定**。
 > - 1.20.1 主岛对照仍未做，属**可选项**，不阻塞本清单。
+> - **避坑：笼子不是灵魂容器**。`/data merge block … {Souls:…}` 对 `goety:cursed_cage` 无效（`CursedCageBlockEntity` 只持久化 `item`）；`checkCage()` 要求笼内 `item` 非空且 `getSouls() > 0`，灵魂只来自物品（`goety:totem_of_souls` 的 `custom_data.Souls`，或 `goety:soul_transfer` 绑定的玩家 SE）。
 
 ### B 段前置：搬建检查清单（B0 / B0.1 完成后逐条确认，再右键）
 
 1. 祭坛方块 **Y ≤ 10**（B0 用 `100 10 100`，正好卡在上限）。
-2. `goety:cursed_cage` 在祭坛**正下方** `(X, Y-1, Z)`，且 `Souls ≥ 1000`（B0 给 2000）。
+2. `goety:cursed_cage` 在祭坛**正下方** `(X, Y-1, Z)`，且**笼内必须插有物品**（灵魂图腾 `goety:totem_of_souls`，`custom_data.Souls ≥ 5000`，建议 10000）。**笼子不是灵魂容器，`/data merge block … {Souls:…}` 对笼子无效**（`CursedCageBlockEntity` 只持久化 `item`，灵魂从物品 `custom_data.Souls` 读）。
 3. 以祭坛为中心 ±8（17×17×17）内：`minecraft:end_rod ≥ 4`、`minecraft:purpur_block ≥ 8`、`minecraft:end_stone_bricks ≥ 16`。
 4. 4 个物品展示框各放 1 件谜题物品，内容与存档 `goety_revelation_the_end_puzzle.dat` 的 `Puzzle1..Puzzle4` 一致。
 5. 玩家已解锁 `forbidden` 研究（`/goety research add @s forbidden`）。
 6. 主手持有 `goety_revelation:ascension_halo`，7 件材料已放上 7 个基座（B0.1）。
-7. **第一次右键可能只取出祭坛槽残留物**：`useItemOn` 在祭坛槽位非空时会 `removeItem` 并直接返回 SUCCESS（不启动仪式）。若右键后聊天栏无任何仪式反馈，先 `/data get block 100 10 100` 确认槽位已空，再右键一次。
+7. **右键语义（按 Goety 3.2.3 字节码）**：`activate` 里 `heldStack == ItemStack.EMPTY` 才走 `removeItem()`，即**空手右键祭坛才是取出**；另外 `checkCage()` 为 false 时也会 `removeItem()` 清空祭坛槽并**静默 `return true`（无任何提示）**。所以「右键没反应且槽被清空」= 笼子不达标，不是残留物问题。
 
 ### B0 搭场（一次性）
 
@@ -272,7 +273,8 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 /fill 88 9 88 112 9 112 minecraft:end_stone
 /setblock 100 9 100 goety:cursed_cage
 /setblock 100 10 100 goety:dark_altar_end_stone[lit=false]
-/data merge block 100 9 100 {Souls:2000}
+/data merge block 100 9 100 {item:{id:"goety:totem_of_souls",count:1,components:{"minecraft:custom_data":{Souls:10000,"Max Souls":10000}}}}
+/data get block 100 9 100
 /setblock 102 10 100 goety:pedestal
 /setblock 98 10 100 goety:pedestal
 /setblock 100 10 102 goety:pedestal
@@ -310,7 +312,8 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 
 - `<SEAL1..4>`：从 `<实例>/saves/apollyon_ref/data/goety_revelation_the_end_puzzle.dat` 的 `Puzzle1..Puzzle4` 读取，逐字替换（不改存档字段）
 - 期望回执：所有 `setblock` 返回 `Changed the block …`；4 条 `summon` 返回 `Summoned new Item Frame`；`give` 返回 `Given …`
-- PASS：无 `Incorrect argument` / `Unknown block` / `Failed`
+- **笼子复核（必须）**：最后那条 `/data get block 100 9 100` 应读到 `item:{id:"goety:totem_of_souls",…,custom_data:{Souls:10000,"Max Souls":10000}}`。若只见 `item:{}` 或没有 `Souls`，说明图腾没写进去 —— **`/data merge block … {Souls:…}` 对笼子永远无效**（`CursedCageBlockEntity` 只持久化 `item`，灵魂来自物品的 `custom_data.Souls`）。
+- PASS：无 `Incorrect argument` / `Unknown block` / `Failed`，且笼内读到图腾
 - FAIL：任一条失败 → 记录行号与报错，终止 B 段
 
 ### B0.1 材料放置（人工一键不可省略）
@@ -390,11 +393,11 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 /setblock 100 11 100 goety:dark_altar_end_stone[lit=false]
 /setblock 100 10 100 goety:cursed_cage
 /setblock 100 9 100 minecraft:end_stone
-/data merge block 100 10 100 {Souls:2000}
+/data merge block 100 10 100 {item:{id:"goety:totem_of_souls",count:1,components:{"minecraft:custom_data":{Souls:10000,"Max Souls":10000}}}}
 /tp @s 100 11 104 180 15
 ```
 
-- 期望回执：三条 `Changed the block`
+- 期望回执：三条 `Changed the block` + 一条 `Modified block data`（写图腾）；无 `Incorrect argument`
 - PASS：无报错
 - FAIL：报错 → 按 §1.3 重试一次
 
@@ -416,7 +419,8 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 /kill @e[type=goety_revelation:block_shaking_entity]
 /setblock 100 10 100 goety:dark_altar_end_stone[lit=false]
 /setblock 100 9 100 goety:cursed_cage
-/data merge block 100 9 100 {Souls:2000}
+/data merge block 100 9 100 {item:{id:"goety:totem_of_souls",count:1,components:{"minecraft:custom_data":{Souls:10000,"Max Souls":10000}}}}
+/data get block 100 9 100
 ```
 
 - PASS：`/data get block 100 10 100` 含 `lit=false`，且 `/execute if block 100 9 100 goety:cursed_cage run say RST` 输出 `RST`
@@ -508,7 +512,7 @@ cp -r ~/.minecraft/saves/apollyon_ref ~/.minecraft/saves/apollyon_ref.bak_ai
 /execute if entity @e[type=minecraft:item_frame,x=100,y=10,z=100,distance=..8] run say FRAMES_OK
 ```
 
-- PASS：`Souls≥1000`、`lit=false`、研究含 `forbidden`、`FRAMES_OK`
+- PASS：笼内读到 `goety:totem_of_souls` 且 `custom_data.Souls ≥ 5000`、`lit=false`、研究含 `forbidden`、`FRAMES_OK`
 - FAIL：逐项补齐后重跑 B1 一次；仍不过 → 终止，按 `ENV_FAIL` 上报
 
 ---
